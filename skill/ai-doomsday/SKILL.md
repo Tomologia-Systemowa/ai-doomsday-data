@@ -1,6 +1,6 @@
 ---
 name: "ai-doomsday"
-description: "Daily \"AI Doomsday\" report – AI investment bubble risk scored 0–1000 from 28 signals (debt, capex, demand, hardware, macro, power, token prices), with a Friday weekly analysis, state kept in the data repo (state/), bilingual JSON published to a GitHub repo named in the task, and a push notification. Use this skill whenever a user or routine asks for the AI Doomsday report, the AI Doomsday score, an update of AI bubble signals, the weekly AI Doomsday analysis, or publishing AI Doomsday data – including short commands like \"zrób dzisiejszy raport\" / \"run today's report\" in this routine's context. Raport AI Doomsday, skala AI Doomsday, ryzyko bańki AI."
+description: "Daily \"AI Doomsday\" report – AI investment bubble risk scored 0–1000 from 33 signals (debt, capex, demand, hardware, macro incl. Japan, power, token prices, political backlash; US, South Korea, Japan and China) plus probability-weighted outlooks on decisions due within 30 days, with a Friday weekly analysis, state kept in the data repo (state/), bilingual JSON published to a GitHub repo named in the task, and a push notification. Use this skill whenever a user or routine asks for the AI Doomsday report, the AI Doomsday score, an update of AI bubble signals, the weekly AI Doomsday analysis, or publishing AI Doomsday data – including short commands like \"zrób dzisiejszy raport\" / \"run today's report\" in this routine's context. Raport AI Doomsday, skala AI Doomsday, ryzyko bańki AI."
 ---
 
 # AI Doomsday – AI bubble risk report
@@ -21,7 +21,9 @@ insurance against a company defaulting). No jokes, puns or pop-culture reference
 Instead, where today's data show the market behaving inconsistently – two readings that
 cannot both be right, or a price that contradicts what the same players say or do (e.g.
 capex guidance raised while the same companies' CDS hit records; lenders asking more for
-GPU-backed loans while equity valuations keep rising) – end with a short ironic punchline
+GPU-backed loans while equity valuations keep rising; a chipmaker announcing market-share
+gains while its listed peers lose half their value; a market pricing a moratorium as likely
+while capex guidance keeps rising) – end with a short ironic punchline
 that sets the two facts side by side and lets the contradiction speak. The irony comes
 only from the facts placed next to each other, never from a mocking adjective, and is
 about market behaviour, never about specific people. Both facts must be in the table with
@@ -65,12 +67,46 @@ This keeps the score computed identically every day and the files on a fixed sch
    report (at least the last 72 hours) run separate searches for each category A–G, and at
    minimum these terms combined with the current month and year: "CDS record",
    "credit default swaps", "downgrade", "refinancing", "GPU-backed loan", "data center
-   financing", "force majeure", "capex guidance", "private credit redemptions". Also search
+   financing", "force majeure", "capex guidance", "private credit redemptions", "Bank of
+   Japan", "yen carry trade", "SoftBank CDS", "Korea chip exports", "SK Hynix HBM",
+   "Samsung HBM", "STAR 50", "Hang Seng Tech", "China national team stocks", "Southbound
+   flows", "Alibaba capex", "Tencent capex", "ByteDance capex", "Huawei Ascend", "China
+   export controls AI", "data center moratorium", "data center ballot measure", "governor
+   data center pause", "utility commission data center tariff", "data center tax exemption
+   repeal", "Polymarket data center", "Kalshi AI", "Nvidia China import approval", "H200
+   China", "chip inventory write-down", "server DRAM orders", "CSP memory orders",
+   "HBM orders cut", "memory bit demand forecast". Read every TrendForce press release
+   since the last report (trendforce.com/presscenter), not only its price tables:
+   demand and order revisions there go to D2.
+   **Reuters sweep (every report).** Go through all Reuters reporting since the last
+   report on AI, semiconductors, data centers, AI financing and AI policy: search
+   "Reuters" + each of these topics + the current month and year, and read Reuters stories
+   through their reprints (MarketScreener, Yahoo Finance, Investing.com, US News, The Star,
+   Business Recorder) when reuters.com is not reachable. Every such story either goes to
+   the signal it touches (counting rules) or to the report's „Spoza sygnałów” line – none is
+   left out. Also search
    for the AI and data-center headlines of FT, Bloomberg, WSJ and Reuters (often paywalled
-   – look for their reprints and re-reports). Every hit that touches a signal goes through
+   – look for their reprints and re-reports), for Korea and Japan of Nikkei Asia,
+   Yonhap, The Korea Herald and Korea JoongAng Daily, and for China of SCMP and Caixin
+   Global. Treat claims by Chinese companies or officials about their own market share
+   (e.g. Huawei vs Nvidia) as the company's claim until an independent source confirms
+   it. Every hit that touches a signal goes through
    the corroboration rule below.
 4. **Statuses** from thresholds; for trend thresholds use "HISTORIA DO PROGÓW". Identify
-   triggers and heavy credit events – each forces a full report.
+   triggers, heavy credit events and beyond-red statuses (⚫, q150+) – each forces a full
+   report. Give every event `duration` (`transient`/`lasting`) and register new lasting
+   ones in `lasting_events` (references/signals.md, "Lasting effects"). In every full
+   report search for each active lasting event (from `latest.json`) whether its
+   `ends_when` is met and write the result in that signal's `note`; if it is, close it in
+   `lasting_events_ended` with a dated source and give the signal a fresh status.
+   For every signal look for dated decisions within the next 30 days (votes, meetings,
+   regulators' deadlines, laws taking effect) that would change its status, and record
+   them as `outlook` with a probability (references/signals.md, "Outlook"); a prediction
+   market counts only with stated resolution criteria and volume ≥ USD 50k.
+   **One-time migration:** if `data/latest.json` has no `lasting_events` field yet, review
+   the events behind today's statuses (A8 – the light events, A6 – the SEC exemption of
+   29 Jul 2026, F1) and mark each `transient` or `lasting` with a reason in `note`;
+   register the lasting ones. Never edit earlier daily files.
 5. **Score.** Build `report.json` without the text fields yet (without a repo, skip
    `--previous` and use the memory state file for carry-over), then run
    `python3 scripts/score.py --report report.json --out scored.json --previous <repo>/data/latest.json`.
@@ -84,7 +120,8 @@ This keeps the score computed identically every day and the files on a fixed sch
    `as_of` and source. Kept per series (`STATE_SERIES` in `scripts/config.py`): debt share
    of capex funding (A4) – 5 quarters; Ramp median spend (C1) – 3 months; Census BTOS share
    (C2) – 3 readings; GPU spot and contract rates (D1) – 3 months; memory makers' DIO (D3) –
-   4 quarters; used H100/A100 prices (D4) – 2 quarters; Ramp open-source share (G3) – 7
+   4 quarters; used H100/A100 prices (D4) – 2 quarters; Korea's semiconductor exports per
+   working day, y/y (D6) – 3 months; Ramp open-source share (G3) – 7
    months; Artificial Analysis index (G4) – last reading with version number.
    The repo is public: for licensed series (D1 – Ornn, Silicon Data) store only the monthly
    % change and direction, never the price level; the validator rejects a level there.
@@ -105,8 +142,8 @@ This keeps the score computed identically every day and the files on a fixed sch
   give the unchanged score.
 - Friday: SHORT REPORT + WEEKLY ANALYSIS.
 - Saturday/Sunday (manual runs only): SHORT REPORT.
-- No `data/latest.json` in the repo, any trigger, or a heavy credit event: always FULL
-  REPORT. A missing `state/historia-progow.json` alone does not force one: carry over
+- No `data/latest.json` in the repo, any trigger, a heavy credit event, or a beyond-red
+  status (⚫, ⚫⚫, q150, q200): always FULL REPORT. A missing `state/historia-progow.json` alone does not force one: carry over
   from `latest.json`, rebuild the history (step 1) and mark affected trend signals
   `preliminary: true`. On a Friday the weekly analysis is added to whichever report runs.
 
@@ -147,14 +184,31 @@ Compare only 0–1000 entries (0–100 entries are the old method; new method ba
 - End every report with "To nie jest porada inwestycyjna."
 
 ## Scoring (assessment rules; the script does the maths)
-- 🟢 = 0%, 🟡 = 50%, 🔴 = 100% of a signal's points. Qualitative signals: 0/25/50/75/100%
-  (`q0`…`q100`) with a one-sentence rationale in `note`/`note_en`.
+- 🟢 = 0%, 🟡 = 50%, 🔴 = 100%, ⚫ = 150%, ⚫⚫ = 200% of a signal's points. Qualitative
+  signals: 0/25/50/75/100/150/200% (`q0`…`q200`) with a one-sentence rationale in
+  `note`/`note_en`. ⚫ levels and q150/q200 are defined under each signal
+  (references/signals.md, "Beyond red"); they need a confirmed reading.
+- Event signals (A6, A8, B1, D4, F1, G2; C5 once it exists): each additional confirmed
+  🔴-level event active at the same time adds 50% (`stacked_events`), up to 200%.
+- Nothing is clipped: a signal may exceed its max points, a category its budget and the
+  score 1000 (shown as e.g. 187/150, 1080/1000 – „Krach – poza skalą”). The script
+  prints „PRZEKROCZENIE” lines; say so in the report.
+- Lasting events keep their signal at least at their `status_floor` until they end; the
+  90-day rule and the A8/A6 windows don't apply to them (references/signals.md, "Lasting
+  effects"). An unconfirmed reading never creates a lasting event.
 - Several measures with different statuses → take the higher-risk status ("more cautious"
   always means higher risk) and say so in `note`. This applies only between confirmed
   readings.
 - A reading is confirmed when it has a primary source, or two independent secondary
-  sources, and a known date inside the signal's time window. `status` always reflects
-  confirmed readings only.
+  sources, or Reuters' own reporting, and a known date inside the signal's time window.
+  `status` always reflects confirmed readings only.
+- Reuters is a trusted source: its own reporting (not its re-reports of other outlets)
+  confirms a reading on its own, also when it relies on people familiar with the matter;
+  name it „Reuters” in `source`/`note` even when read through a reprint. One limit: a
+  Reuters story based only on anonymous sources does not on its own set ⚫/⚫⚫/q150+, a
+  trigger, a heavy credit event or a lasting event – those also need a primary source or
+  a second independent one; until then score it at 🔴 (q100) at most and say so in
+  `note`.
 - Corroboration before "unconfirmed": a reading may be labelled unconfirmed only after at
   least two further targeted searches (company or instrument + key term + month/year;
   the name of the outlet that first reported it; the key number) have found no second
@@ -163,6 +217,10 @@ Compare only 0–1000 entries (0–100 entries are the old method; new method ba
   means own data or own reporting: re-reports of one article count as one source, while
   market readings (CDS, spreads, prices) from different data providers count separately.
   Re-check unconfirmed readings carried over from earlier reports on every run.
+- Outlook: a dated decision within 30 days moves a signal by 0.5 × probability × the gap
+  to the status it would reach, up or down (own estimate for a scheduled decision at most
+  0.6); the script drops it after `decision_date` – then record the outcome. With an
+  unconfirmed reading on the same signal the larger effect counts.
 - Unconfirmed reading: a single secondary source with a known date inside the signal's
   time window that points to a higher-risk status. Put it in the signal's `unconfirmed`
   field (`status`, `as_of`, `source`, `note`, `note_en`); the script adds half of the gap
@@ -191,24 +249,36 @@ Compare only 0–1000 entries (0–100 entries are the old method; new method ba
 - Thresholds are a starting proposal to calibrate after a few weeks. The script tracks
   how long each signal has held its status (`status_since`) and prints „PRZEGLĄD
   KALIBRACJI” when the score has been ≥ 601 for 90+ days or a signal has been at 🔴, q75
-  or q100 for 90+ days; the Friday analysis then includes a calibration review.
+  or higher for 90+ days; the Friday analysis then includes a calibration review.
 
 ## Full report format (Polish)
-1. Header: date, score (e.g. 420/1000), change vs previous report, one sentence on what
-   changed; "na granicy" if the script flagged it.
+1. Header: date, score (e.g. 420/1000, or 1080/1000 – Krach – poza skalą), change vs
+   previous report, one sentence on what changed; "na granicy" if the script flagged it.
+   Below it, if any: „Spoza sygnałów:” – AI-related Reuters stories since the last report that
+   touch no signal, one line each with date and link (they are not scored; a story that
+   keeps recurring there is a candidate for a new signal in the calibration review).
 2. Table: Sygnał | Ostatni odczyt | Data | Zmiana | Status | Punkty (uzyskane/maks.) | Źródło
 3. Curve move (E2) – 2–3 sentences.
-4. Category scores A–G (points/budget) with a one-sentence rationale each; the 3 signals
-   adding the most points; the script's calculation table.
-5. Summary (max 150 words): where we are, what matters most today.
-6. Calendar for the next 2 weeks (earnings, Ramp, ISM, Fed meetings, IPOs, model releases,
-   expiry of signal time windows such as A7 and A8).
+4. Category scores A–G (points/budget, e.g. 187/150 when over budget) with a one-sentence
+   rationale each; the 3 signals adding the most points; the script's calculation table.
+5. Active lasting effects (only if any): Zdarzenie | Data | Sygnał | Skutek | Warunek
+   końca („nieodwracalny” when `ends_when` is null), plus the result of today's check.
+6. „Co może poruszyć barometr” (only if any outlook is active): Zdarzenie | Data decyzji |
+   Sygnał | Prawdopodobieństwo (źródło: rynek / ocena) | Wpływ na wynik (pkt), with the
+   total from the script's „Prognozy” line.
+7. Summary (max 150 words): where we are, what matters most today and what may move the
+   score in the coming days.
+8. Calendar for the next 2 weeks (earnings, Ramp, ISM, Fed and BoJ meetings, Korea's
+   export data (around the 1st, 11th and 21st), votes and regulators' deadlines on data
+   centers with a probability where one exists, IPOs, model releases,
+   expiry of signal time windows such as A7 and A8 – lasting events have no expiry date).
 
 ## Short report format (Polish)
-1. Header as above.
+1. Header as above (with the „Spoza sygnałów” line, if any).
 2. Table of changed signals only (same columns).
-3. Summary (max 80 words).
-4. Events in the next 3 business days.
+3. „Co może poruszyć barometr” – active outlooks (same columns), if any.
+4. Summary (max 80 words).
+5. Events in the next 3 business days.
 
 ## Weekly analysis (Fridays, after the report; Polish)
 Continuous professional prose, no bullet points, 400–700 words, impersonal form; tables only
@@ -232,7 +302,8 @@ for numbers.
 ## Notification
 Send one (PushNotification, content inside `<routine_summary>` tags, in Polish) when: the
 band changed (judge by the score range, not the name), the score moved ≥ 25 points, a trigger or heavy credit event occurred, a signal
-turned 🔴, it's Friday (weekly analysis), or publishing failed. Otherwise don't send. First
+turned 🔴, a signal first reached ⚫ or q150+, a category went over its budget, the score
+went over 1000, it's Friday (weekly analysis), or publishing failed. Otherwise don't send. First
 sentence: score, band and change; then the key changes and the next important event. End
 with "To nie jest porada inwestycyjna." On publishing failure add
 "Publikacja JSON nieudana: <powód>".

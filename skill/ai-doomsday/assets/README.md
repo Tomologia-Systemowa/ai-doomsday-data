@@ -33,7 +33,15 @@ Kolejność chronologiczną wyznacza pole `date` w `index.json`, nie nazwa pliku
 - Daty: `RRRR-MM-DD`; `updated_at`: ISO 8601 ze strefą Europa/Warszawa.
 - Przedziały (`band` / `band_en`): Zdrowy boom / Healthy boom (0–200), Przegrzanie /
   Overheating (201–400), Pęknięcia / Cracks (401–600), Korekta / Correction (601–800),
-  Krach / Crash (801–1000).
+  Krach / Crash (801–1000), a powyżej 1000: Krach – poza skalą / Crash – off the scale
+  (`overflow_band` w `scale.json`).
+- **Wartości ponad 100% (od 2026-11-06).** `points` sygnału może przekroczyć `max_points`
+  (statusy `black`/`black2`/`q150`/`q200` = 150%/200%, kumulacja zdarzeń
+  `stacked_events`), wynik kategorii jej budżet (np. 187/150), a `score` 1000 (np.
+  1080/1000). `total: 1000` w `scale.json`, `max_points` i budżety kategorii to punkt
+  odniesienia skali (100%), nie limit. **Dla konsumentów (strona tomologia.eu):** paski,
+  wskaźniki i wykresy muszą obsłużyć wartości > 100% – nie przycinaj ich do maksimum, tylko
+  pokaż przekroczenie (np. pasek wychodzący poza skalę i liczbę 187/150).
 
 Katalog `state/` (`state/historia-progow.json`) to roboczy stan skilla – krótkie serie
 odczytów do progów trendowych. Nie jest przeznaczony do wyświetlania; dla danych
@@ -44,7 +52,7 @@ licencjonowanych zawiera tylko zmianę procentową i kierunek, bez poziomów.
 | Pole | Opis |
 |---|---|
 | `date`, `report_type` | Data raportu; `full` albo `short` |
-| `score`, `band`, `band_en` | Wynik 0–1000 i przedział |
+| `score`, `band`, `band_en` | Wynik (skala 0–1000, może przekroczyć 1000) i przedział |
 | `change_vs_previous` | Zmiana względem poprzedniego wpisu (`null`, jeśli brak) |
 | `headline`, `headline_en` | Najważniejsza zmiana, 1 zdanie |
 | `summary`, `summary_en` | Podsumowanie raportu |
@@ -53,6 +61,10 @@ licencjonowanych zawiera tylko zmianę procentową i kierunek, bez poziomów.
 | `heavy_credit_event` | Czy wystąpiło ciężkie zdarzenie kredytowe |
 | `skipped_signals[]` | Sygnały pominięte (brak odczytu lub starszy niż 90 dni) |
 | `correlated_moves[]` | Wspólne ruchy skorelowanych sygnałów (grupa `credit_spreads`: A2, A3, A5, A7): `{group, signals: {id: {status, from}}, since, reason, reason_en, discount_points}`. Członek z największym wzrostem liczy się w pełni; u pozostałych poziom sprzed ruchu liczy się w pełni, a wzrost w nim w 50% |
+| `outlook_total` | Suma wpływu aktywnych prognoz na wynik (pkt, może być ujemna) |
+| `overflow` | `{categories: [...], score: bool}` – kategorie ponad budżetem i czy wynik > 1000 |
+| `lasting_events[]` | Aktywne trwałe skutki zdarzeń: `{id, date, signal, title, title_en, effect, effect_en, ends_when, ends_when_en, source, status_floor}`; `ends_when: null` = nieodwracalne. Trwają, dopóki nie zostaną zamknięte, bez względu na wiek |
+| `lasting_events_ended[]` | Trwałe skutki zamknięte w tym raporcie: `{id, date, source, note, note_en, signal, title, title_en}` |
 | `adjustments[]` | Korekty kategorii do progu minimalnego: `{category, points, floor, reason, reason_en}`. `score` = suma `points` sygnałów + suma `adjustments[].points` |
 | `signals[]` | Sygnały A1–G4 (niżej) |
 | `calendar[]` | `{date, title, title_en}` – najbliższe 2 tygodnie |
@@ -67,10 +79,20 @@ licencjonowanych, np. ICE BofA, i płatnych indeksach), `unit`, `as_of`, `status
 `status_since` (data, od której sygnał ma obecny status), `status_prev` (status
 poprzedni), `correlated` (`{group,
 discount_points}` – rabat za wspólny ruch skorelowanych sygnałów; `points` już go
-uwzględnia).
+uwzględnia), `stacked_events` i `stacked_points` (kumulacja kolejnych zdarzeń 🔴 w
+sygnale zdarzeniowym; `points` już ją zawiera), `lasting` (identyfikatory aktywnych
+trwałych skutków sygnału), `floor_from` (trwały skutek, który utrzymuje status),
+`outlook` (`{status, probability, decision_date, basis, basis_en, source,
+probability_source, added_points}` – prognoza decyzji w ciągu 30 dni; `added_points` może
+być ujemne, `points` już ją zawiera; `superseded: true`, gdy wygrał odczyt
+niepotwierdzony).
 
-`status`: `green` | `yellow` | `red` | `skipped` | `q0` | `q25` | `q50` | `q75` | `q100`
-(q* – ocena jakościowa, odsetek budżetu sygnału).
+`status`: `green` | `yellow` | `red` | `black` (⚫, 150%) | `black2` (⚫⚫, 200%) | `skipped` |
+`q0` | `q25` | `q50` | `q75` | `q100` | `q150` | `q200` (q* – ocena jakościowa, odsetek
+budżetu sygnału).
+
+Zdarzenia (`events[]` w plikach dziennych) mają `duration`: `transient` albo `lasting`
+(wtedy także `effect`, `ends_when`; starsze zdarzenia nie mają tego pola).
 
 ## data/history/index.json
 

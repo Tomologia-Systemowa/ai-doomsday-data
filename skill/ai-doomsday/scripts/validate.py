@@ -2,6 +2,9 @@
 """Checks the repo before commit. Exit code 1 = errors (warnings don't fail).
 
 Usage: python3 validate.py --repo <repo> --date YYYY-MM-DD
+
+Points may exceed max_points, categories their budget and the score 1000 ("beyond red");
+max_points must still sum to 1000. Lasting events are never dropped for their age.
 """
 import argparse
 import glob
@@ -13,7 +16,10 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from config import (SIGNALS, BUDGETS, SUMMARY_MAX_WORDS, WEEKLY_WORDS, FRIDAY, daily_filename,
-                    STATE_FILE, STATE_SERIES, STATE_NO_LEVEL, DEFAULT_RESTRICTED)
+                    STATE_FILE, STATE_SERIES, STATE_NO_LEVEL, DEFAULT_RESTRICTED,
+                    STATUS_SHARE, EVENT_SIGNALS, LASTING_FIELDS, LASTING_ENDED_FIELDS,
+                    EVENT_DURATIONS, OUTLOOK_FIELDS, OUTLOOK_SOURCES, OUTLOOK_MAX_DAYS,
+                    OUTLOOK_SCHEDULED_MAX, BEYOND_RED)
 
 errors, warnings = [], []
 
@@ -36,6 +42,74 @@ def need_en(obj, field, where):
 
 def words(t):
     return len((t or "").split())
+
+
+def check_outlook(s, d):
+    o = s.get("outlook")
+    if not o:
+        return
+    sid = s.get("id")
+    missing = [k for k in OUTLOOK_FIELDS if o.get(k) in (None, "")]
+    if missing:
+        errors.append(f"latest.json {sid}: outlook missing {missing}")
+        return
+    if o["status"] not in STATUS_SHARE or o["status"] == "skipped" or o["status"] in BEYOND_RED:
+        errors.append(f"latest.json {sid}: outlook status {o['status']!r} not allowed")
+    if o["probability_source"] not in OUTLOOK_SOURCES:
+        errors.append(f"latest.json {sid}: outlook probability_source {o['probability_source']!r}")
+    p = o["probability"]
+    if not isinstance(p, (int, float)) or not 0 < p <= 1:
+        errors.append(f"latest.json {sid}: outlook probability {p!r} not in (0, 1]")
+    elif o["probability_source"] == "scheduled" and p > OUTLOOK_SCHEDULED_MAX:
+        errors.append(f"latest.json {sid}: scheduled outlook probability {p} > {OUTLOOK_SCHEDULED_MAX}")
+    try:
+        days = (date.fromisoformat(o["decision_date"]) - date.fromisoformat(d)).days
+    except (TypeError, ValueError):
+        errors.append(f"latest.json {sid}: outlook decision_date is not YYYY-MM-DD")
+        return
+    if not 0 <= days <= OUTLOOK_MAX_DAYS:
+        errors.append(f"latest.json {sid}: outlook decision_date {o['decision_date']} outside "
+                      f"0–{OUTLOOK_MAX_DAYS} days from {d}")
+
+
+def check_signal_fields(s):
+    sid = s.get("id")
+    if s.get("status") not in STATUS_SHARE:
+        errors.append(f"latest.json {sid}: invalid status {s.get('status')!r}")
+    st = s.get("stacked_events")
+    if st is None:
+        return
+    if not isinstance(st, int) or isinstance(st, bool) or st < 1:
+        errors.append(f"latest.json {sid}: stacked_events must be a whole number ≥ 1, got {st!r}")
+    if sid not in EVENT_SIGNALS:
+        errors.append(f"latest.json {sid}: stacked_events on a non-event signal")
+
+
+def check_lasting(lt):
+    seen = set()
+    for e in lt.get("lasting_events", []) or []:
+        eid = e.get("id")
+        if eid in seen:
+            errors.append(f"lasting_events: duplicate id {eid!r}")
+        seen.add(eid)
+        missing = [k for k in LASTING_FIELDS if k not in e]
+        empty = [k for k in LASTING_FIELDS
+                 if k not in missing and k not in ("ends_when", "ends_when_en") and not e.get(k)]
+        if missing or empty:
+            errors.append(f"lasting event {eid!r}: missing {missing}, empty {empty}")
+            continue
+        if (e["ends_when"] is None) != (e["ends_when_en"] is None):
+            errors.append(f"lasting event {eid!r}: ends_when/ends_when_en must both be text or null")
+        if e["signal"] not in SIGNALS:
+            errors.append(f"lasting event {eid!r}: unknown signal {e['signal']!r}")
+        if not STATUS_SHARE.get(e["status_floor"]):
+            errors.append(f"lasting event {eid!r}: invalid status_floor {e['status_floor']!r}")
+    for x in lt.get("lasting_events_ended", []) or []:
+        missing = [k for k in LASTING_ENDED_FIELDS if not x.get(k)]
+        if missing:
+            errors.append(f"lasting_events_ended {x.get('id')!r}: missing {missing}")
+        if x.get("id") in seen:
+            errors.append(f"lasting event {x.get('id')!r} is both active and ended")
 
 
 def main():
@@ -66,6 +140,9 @@ def main():
         for s in lt["signals"]:
             need_en(s, "name", f"latest.json {s['id']}")
             need_en(s, "note", f"latest.json {s['id']}")
+            check_signal_fields(s)
+            check_outlook(s, d)
+        check_lasting(lt)
         for c in lt.get("calendar", []):
             need_en(c, "title", f"latest.json calendar {c.get('date')}")
 
@@ -81,6 +158,10 @@ def main():
         seen = set()
         for ev in day.get("events", []):
             need_en(ev, "title", f"event {ev.get('title')}")
+            if ev.get("duration") not in EVENT_DURATIONS:
+                warnings.append(f"event {ev.get('title')!r}: no duration (transient/lasting)")
+            elif ev["duration"] == "lasting":
+                need_en(ev, "effect", f"event {ev.get('title')}")
             k = (ev["date"], ev.get("signal"), ev["title"])
             if k in seen:
                 errors.append(f"Duplicate event: {k}")

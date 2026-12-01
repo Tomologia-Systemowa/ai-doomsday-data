@@ -11,6 +11,8 @@ report: overwrites data/latest.json, creates/updates the daily file
         adds threshold_cross events automatically (status change vs the
         previous latest.json), creates scale.json and README.md if missing.
         Never touches data/history.json.
+        Points may exceed max_points, categories their budget and the score 1000
+        ("beyond red"); scale.json "total": 1000 is the scale's reference, not a limit.
 seed:   creates daily files from historical entries
         [{date, kind, score, categories, headline, headline_en}],
         skipping dates whose file already exists.
@@ -29,7 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from config import (SCHEMA_VERSION, TZ, DISCLAIMER, DISCLAIMER_EN, BUDGETS, BANDS,
                     CATEGORY_NAMES, STATUS_EMOJI, EVENT_TYPES, SEVERITIES,
-                    band_for, daily_filename)
+                    OVERFLOW_BAND, EVENT_DURATIONS, BEYOND_RED, band_for, daily_filename)
 
 
 
@@ -77,14 +79,18 @@ def ensure_static(repo):
     scale_p = os.path.join(repo, "data", "scale.json")
     bands = [{"min": lo, "max": hi, "band": pl, "band_en": en} for lo, hi, pl, en in BANDS]
     existing = load(scale_p, None)
-    if existing is not None and existing.get("bands") != bands:
+    overflow = {"min": BANDS[-1][1] + 1, "band": OVERFLOW_BAND[0], "band_en": OVERFLOW_BAND[1]}
+    if existing is not None and (existing.get("bands") != bands
+                                 or existing.get("overflow_band") != overflow):
         existing["bands"] = bands
+        existing["overflow_band"] = overflow
         dump(scale_p, existing)
-        print("Updated band names in data/scale.json")
+        print("Updated bands in data/scale.json")
     if existing is None:
         dump(scale_p, {
             "schema_version": SCHEMA_VERSION,
             "bands": bands,
+            "overflow_band": overflow,
             "categories": {c: {"name": CATEGORY_NAMES[c][0], "name_en": CATEGORY_NAMES[c][1],
                                "budget": b} for c, b in BUDGETS.items()},
             "total": 1000,
@@ -131,12 +137,19 @@ def write_daily(repo, d, entry, new_events, report=None):
 
 
 def check_event(e):
-    req = ("date", "type", "severity", "title", "title_en") + (() if e.get("type") == "threshold_cross" else ("source",))
+    req = ("date", "type", "severity", "title", "title_en", "duration") + (() if e.get("type") == "threshold_cross" else ("source",))
     missing = [k for k in req if not e.get(k)]
     if missing:
         die(f"event {e.get('title')!r} is missing {missing}")
     if e["type"] not in EVENT_TYPES or e["severity"] not in SEVERITIES:
         die(f"event {e['title']!r}: invalid type/severity")
+    if e["duration"] not in EVENT_DURATIONS:
+        die(f"event {e['title']!r}: duration must be one of {sorted(EVENT_DURATIONS)}")
+    if e["duration"] == "lasting":
+        lack = [k for k in ("effect", "effect_en") if not e.get(k)]
+        lack += [k for k in ("ends_when", "ends_when_en") if k not in e]
+        if lack:
+            die(f"lasting event {e['title']!r} is missing {lack} (ends_when null = irreversible)")
 
 
 def pair(sc, key, required):
@@ -172,6 +185,10 @@ def build_report(sc, out_signals):
         "weekly_analysis": weekly, "weekly_analysis_en": weekly_en,
         "adjustments": sc.get("adjustments", []),
         "correlated_moves": sc.get("correlated_moves", []),
+        "overflow": sc.get("overflow", {"categories": [], "score": False}),
+        "outlook_total": sc.get("outlook_total", 0),
+        "lasting_events": sc.get("lasting_events", []),
+        "lasting_events_ended": sc.get("lasting_events_ended", []),
         "signals": out_signals,
         "calendar": sc.get("calendar", []),
     }
@@ -204,10 +221,10 @@ def cmd_report(a):
         if old and old != new:
             events.append({
                 "date": d, "type": "threshold_cross", "signal": s["id"],
-                "severity": "medium" if new == "red" else "info",
+                "severity": ("heavy" if new in BEYOND_RED else "medium" if new == "red" else "info"),
                 "title": f"{s['id']} {s['name']}: zmiana statusu {STATUS_EMOJI[old]} → {STATUS_EMOJI[new]}",
                 "title_en": f"{s['id']} {s['name_en']}: status change {STATUS_EMOJI[old]} → {STATUS_EMOJI[new]}",
-                "source": s.get("source") or repo_web or "",
+                "source": s.get("source") or repo_web or "", "duration": "transient",
             })
     for e in events:
         check_event(e)
@@ -222,7 +239,8 @@ def cmd_report(a):
              "points": s["points"], "max_points": s["max_points"],
              "preliminary": bool(s.get("preliminary")), "source": s.get("source")}
         for k in ("note", "note_en", "expires", "conflict_of_interest", "unconfirmed",
-                  "status_since", "status_prev", "correlated"):
+                  "status_since", "status_prev", "correlated", "stacked_events",
+                  "stacked_points", "lasting", "floor_from", "outlook"):
             if s.get(k) not in (None, ""):
                 o[k] = s[k]
         out_signals.append(o)
@@ -240,6 +258,10 @@ def cmd_report(a):
         "skipped_signals": sc["skipped_signals"],
         "adjustments": sc.get("adjustments", []),
         "correlated_moves": sc.get("correlated_moves", []),
+        "overflow": sc.get("overflow", {"categories": [], "score": False}),
+        "outlook_total": sc.get("outlook_total", 0),
+        "lasting_events": sc.get("lasting_events", []),
+        "lasting_events_ended": sc.get("lasting_events_ended", []),
         "signals": out_signals,
         "calendar": sc.get("calendar", []),
         "disclaimer": DISCLAIMER, "disclaimer_en": DISCLAIMER_EN,

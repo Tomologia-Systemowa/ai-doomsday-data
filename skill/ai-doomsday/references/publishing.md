@@ -32,7 +32,24 @@ don't add them.
   ],
   "events": [
     {"date": "2026-10-05", "type": "credit_light", "signal": "A8", "severity": "light",
-     "title": "...", "title_en": "...", "source": "https://...", "expires": "2026-11-04"}
+     "title": "...", "title_en": "...", "source": "https://...", "expires": "2026-11-04",
+     "duration": "transient"},
+    {"date": "2026-10-05", "type": "credit_heavy", "signal": "A8", "severity": "heavy",
+     "title": "...", "title_en": "...", "source": "https://...", "duration": "lasting",
+     "effect": "...", "effect_en": "...", "ends_when": "...", "ends_when_en": "..."}
+  ],
+  "lasting_events": [
+    {"id": "L-2026-10-05-neocloud-x-junk", "date": "2026-10-05", "signal": "A8",
+     "title": "Obniżenie ratingu neoclouda X do śmieciowego",
+     "title_en": "Neocloud X downgraded to junk",
+     "effect": "Droższe refinansowanie.", "effect_en": "Costlier refinancing.",
+     "ends_when": "Rating podniesiony do inwestycyjnego.",
+     "ends_when_en": "Rating raised back to investment grade.",
+     "source": "https://...", "status_floor": "red"}
+  ],
+  "lasting_events_ended": [
+    {"id": "L-2026-08-01-...", "date": "2026-10-04", "source": "https://...",
+     "note": "Fundusz zniósł limity wypłat.", "note_en": "The fund lifted redemption limits."}
   ],
   "calendar": [{"date": "2026-10-07", "title": "Protokół FOMC", "title_en": "FOMC minutes"}],
 
@@ -49,7 +66,14 @@ don't add them.
 ```
 
 ### Signal fields
-- `status`: green | yellow | red | q0 | q25 | q50 | q75 | q100 | skipped.
+- `status`: green | yellow | red | black | black2 | q0 | q25 | q50 | q75 | q100 | q150 |
+  q200 | skipped. black/black2/q150/q200 = 150%/200% of the signal's points (signals.md,
+  "Beyond red"); confirmed readings only.
+- `stacked_events` (event signals only: A6, A8, B1, D4, F1, G2; C5 once it exists):
+  number of additional active 🔴-level events beyond the first, lasting ones included;
+  each adds 50% of the signal's points up to 200%. Counts only at 🔴/q100 or higher. The
+  script raises it to at least (active 🔴-level lasting events of the signal − 1) and
+  carries it in a short report. Published with `stacked_points`.
 - `as_of`: reading date YYYY-MM-DD. Readings older than 90 days are switched to skipped by
   the script, which redistributes the points within the category.
 - `value`: number or short text; `unit` e.g. "%", "pb", "USD/h", "pp". Always give the
@@ -73,11 +97,34 @@ don't add them.
   the largest rise get `correlated: {group, discount_points}` (50% of their rise in the
   move) and their `points` already include the cut. `status_prev` (set by the script) is
   the status before the current one.
+- `outlook`: optional dated decision within 30 days, e.g. `{"status": "red",
+  "probability": 0.6, "decision_date": "2026-11-17", "basis": "Głosowanie Loudoun County
+  nad pauzą do 12 miesięcy.", "basis_en": "Loudoun County vote on a pause of up to 12
+  months.", "source": "https://...", "probability_source": "scheduled"}`.
+  `probability_source`: `market` (prediction market with resolution criteria and volume ≥
+  USD 50k, FedWatch/OIS, options) or `scheduled` (own estimate, capped at 0.6). The status
+  may be lower than the current one; never beyond red. The script adds 0.5 × probability
+  × the gap (signed), drops it after `decision_date` and carries it in a short report;
+  with `unconfirmed` too, the larger effect counts and the other gets `superseded: true`.
+  Published with `added_points`; latest.json has `outlook_total`.
+- `events[].duration` (required): `transient` or `lasting`; a lasting one also has
+  `effect`/`effect_en` and `ends_when`/`ends_when_en` (null = irreversible).
+- `lasting_events` (report level): register each lasting event once, with all fields shown
+  above (`id` unique, e.g. `L-<date>-<slug>`; `status_floor` = the status it keeps in its
+  signal). The script carries active ones from the previous `latest.json` – don't repeat
+  them; re-send one only to correct it (same `id`). It keeps the signal at least at
+  `status_floor` (also past 90 days), sets `heavy_credit_event` while an A8 one is at 🔴,
+  dates `status_since` from the event and marks the signal `lasting`/`floor_from`.
+- `lasting_events_ended` (report level): `{id, date, source, note, note_en}` – the dated
+  source shows that `ends_when` is met. The same report must give that signal a fresh
+  status (the script stops otherwise). Ending an irreversible one prints a warning.
+- Scores are not clipped: `points` may exceed `max_points`, a category its budget and
+  `score` 1000; the script adds `overflow: {categories: [...], score: bool}`.
 - `status_since`: set by the script, never by hand – the date the current status began
   (kept while the status matches the previous `latest.json`, otherwise the report date).
   Used for the calibration review; published in the JSON.
 
-Full report: all 28 signals. Short report: only changed ones; the script carries the rest
+Full report: all 33 signals. Short report: only changed ones; the script carries the rest
 over from the previous `latest.json` (pass it via `--previous`).
 
 `events`: only events dated on the report day (credit_light, credit_heavy, rating,
