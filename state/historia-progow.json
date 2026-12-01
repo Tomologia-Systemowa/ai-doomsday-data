@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -209,6 +209,13 @@
         "value": 227,
         "unit": "% r/r na dzień roboczy",
         "source": "https://www.koreatimes.co.kr/economy/20261101/koreas-monthly-exports-hit-1153-bil-in-oct-on-record-chip-sales (56,44 mld USD, +259,4% r/r; ok. 22,0 vs 20,0 dni roboczych – wyliczenie własne z danych MOTIE za Newspim)"
+      },
+      {
+        "period": "2026-11",
+        "as_of": "2026-12-01",
+        "value": 257,
+        "unit": "% r/r na dzień roboczy",
+        "source": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling (62,98 mld USD, +264,9% r/r; łączny eksport na dzień roboczy +96% wobec +100,2% bez korekty – wyliczenie własne)"
       }
     ]
   }
