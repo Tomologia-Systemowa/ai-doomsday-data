@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -80,54 +80,6 @@
     ],
     "D1": [
       {
-        "period": "30d do 2026-11-03",
-        "as_of": "2026-11-03",
-        "measure": "spot_30d",
-        "change_pct": 43.5,
-        "direction": "up",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
-        "period": "30d do 2026-11-05",
-        "as_of": "2026-11-05",
-        "measure": "spot_30d",
-        "change_pct": 10.2,
-        "direction": "up",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
-        "period": "30d do 2026-11-10",
-        "as_of": "2026-11-10",
-        "measure": "spot_30d",
-        "change_pct": 16.1,
-        "direction": "up",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
-        "period": "30d do 2026-11-15",
-        "as_of": "2026-11-15",
-        "measure": "spot_30d",
-        "change_pct": 9.3,
-        "direction": "up",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
-        "period": "30d do 2026-11-18",
-        "as_of": "2026-11-18",
-        "measure": "spot_30d",
-        "change_pct": -2.0,
-        "direction": "down",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
-        "period": "30d do 2026-11-20",
-        "as_of": "2026-11-20",
-        "measure": "spot_30d",
-        "change_pct": -6.5,
-        "direction": "down",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
         "period": "30d do 2026-11-22",
         "as_of": "2026-11-22",
         "measure": "spot_30d",
@@ -141,6 +93,14 @@
         "measure": "spot_30d",
         "change_pct": 4.3,
         "direction": "up",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-01",
+        "as_of": "2026-12-01",
+        "measure": "spot_30d",
+        "change_pct": -5.0,
+        "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }
     ],
