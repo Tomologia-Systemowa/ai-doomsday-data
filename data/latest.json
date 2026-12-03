@@ -2,14 +2,14 @@
   "schema_version": "1.2",
   "date": "2026-12-03",
   "report_type": "short",
-  "score": 606,
-  "band": "Korekta",
-  "band_en": "Correction",
-  "change_vs_previous": 0,
-  "headline": "606/1000 bez zmian: Reuters policzył, że obligacje projektów centrów danych potaniały w trzy miesiące mocniej niż dług hiperskalerów, a S&P obniżył rating obligacji Edged Compute po opóźnieniu centrum w Chicago.",
-  "headline_en": "606/1000 unchanged: Reuters found that data-center project bonds lost more value over three months than hyperscaler debt, and S&P downgraded Edged Compute's bonds after a delay at its Chicago data center.",
-  "summary": "Wynik 606/1000 – bez zmian wobec poprzedniego raportu, tuż nad dolną granicą przedziału Korekta. Reuters policzył na danych LSEG, że w trzy miesiące spready obligacji projektów centrów danych wzrosły o medianę 118 pb, a obligacji hiperskalerów o 18 pb. Niezabezpieczone obligacje CoreWeave dają ok. 17,5%. S&P obniżył rating obligacji Edged Compute po opóźnieniu centrum w Chicago. W najbliższych dniach: przesłuchanie Jensena Huanga w Senacie, dane z rynku pracy USA i decyzja Fed 9 grudnia.",
-  "summary_en": "Score 606/1000 – unchanged from the previous report, just above the lower boundary of the Correction band. Reuters calculated from LSEG data that over three months spreads on data-center project bonds widened by a median 118 bp, and those on hyperscaler bonds by 18 bp. CoreWeave's unsecured bonds yield about 17.5%. S&P downgraded Edged Compute's bonds after a delay at its Chicago data center. In the coming days: Jensen Huang's Senate hearing, US jobs data and the Fed decision on 9 December.",
+  "score": 594,
+  "band": "Pęknięcia",
+  "band_en": "Cracks",
+  "change_vs_previous": -12,
+  "headline": "594/1000, z powrotem w przedziale Pęknięcia: dodatkowe oprocentowanie obligacji śmieciowych w USA spadło do 3,48%, a dług dostawców wynajmujących GPU wciąż kosztuje o ok. 11,5 pp więcej niż dług firm z ratingiem inwestycyjnym.",
+  "headline_en": "594/1000, back in the Cracks band: the extra yield on US junk bonds fell to 3.48%, while the debt of GPU rental providers still costs about 11.5 pp more than investment-grade debt.",
+  "summary": "Wynik 594/1000 – o 12 punktów mniej niż w porannym raporcie, znów w przedziale Pęknięcia, tuż pod granicą Korekty. Dodatkowe oprocentowanie, którego inwestorzy żądają od amerykańskich firm o niskim ratingu, spadło do 3,48%. Trump podpisał ustawę przyspieszającą pozwolenia, która każe dużym centrom danych płacić więcej za rozbudowę sieci. Dalej: dane z rynku pracy (4.12) i decyzja Fed (9.12). Szeroki rynek długu śmieciowego się uspokoił, a od dostawców wynajmujących GPU inwestorzy wciąż żądają ok. 11,5 pp ponad dług z ratingiem inwestycyjnym.",
+  "summary_en": "Score 594/1000 – 12 points lower than in the morning report, back in the Cracks band, just below the Correction boundary. The extra yield investors demand from low-rated US companies fell to 3.48%. Trump signed a permitting law that makes large data centers pay more for grid upgrades. Next: US jobs data (4 Dec) and the Fed decision (9 Dec). The broad junk-debt market has calmed down, while investors still demand about 11.5 pp over investment-grade debt from GPU rental providers.",
   "report_file": "history/history-03-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -19,25 +19,7 @@
     "C4"
   ],
   "adjustments": [],
-  "correlated_moves": [
-    {
-      "group": "credit_spreads",
-      "signals": {
-        "A3": {
-          "status": "yellow",
-          "from": "green"
-        },
-        "A5": {
-          "status": "red",
-          "from": "yellow"
-        }
-      },
-      "since": "2026-11-26",
-      "reason": "Przecena ryzyka kredytowego finansowania AI w czasie wyprzedaży akcji AI w listopadzie (A3 🟡 od 21.11, A5 🔴 od 26.11).",
-      "reason_en": "Repricing of the credit risk of AI financing during the November AI equity sell-off (A3 🟡 since 21 Nov, A5 🔴 since 26 Nov).",
-      "discount_points": 9.72
-    }
-  ],
+  "correlated_moves": [],
   "overflow": {
     "categories": [],
     "score": false
@@ -47,163 +29,168 @@
     "checked": {
       "A1": {
         "date": "2026-12-03",
-        "source": "https://fred.stlouisfed.org/series/DGS10",
-        "result": "unchanged",
-        "note": "Treasury TextView bez danych grudniowych – użyto FRED DGS10 (1.12: 5,06%)."
+        "source": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+        "result": "unchanged"
       },
       "A2": {
         "date": "2026-12-03",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI; FRED BAMLC0A0CM 1.12: 0,95%. Reuters 2.12: hiperskalerzy +18 pb, Oracle +178 pb w 3 mies. – to nie miara premii AI wobec indeksu IG."
+        "note": "BAMLC0A0CM 2.12: 0,94%; brak nowego odczytu premii AI."
       },
       "A3": {
         "date": "2026-12-03",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "unchanged",
-        "note": "FRED BAMLH0A0HYM2 1.12: 3,51% (bez nowszego odczytu)."
+        "result": "changed"
       },
       "A5": {
         "date": "2026-12-03",
-        "source": "https://cryptobriefing.com/tech-giants-cds-costs-hit-record-highs-amid-ai-debt-concerns/",
+        "source": "https://seekingalpha.com/news/4676499-ai-credit-risk-mounts-as-cds-spreads-for-oracle-coreweave-hit-record-levels",
         "result": "unchanged",
-        "note": "Brak nowych rekordów CDS w wyszukiwaniach z 3.12; liczba emitentów z rekordem (4) bez zmian."
+        "note": "Brak nowych rekordów CDS od porannego raportu."
       },
       "A6": {
         "date": "2026-12-03",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-        "result": "unchanged"
+        "source": "https://finance.yahoo.com/technology/ai/articles/coreweaves-4-3-billion-loan-013700386.html",
+        "result": "unchanged",
+        "note": "Kredyt CoreWeave 4,3 mld USD zamknięty przed terminem (zapisy ok. 2× cel) – nota, bez zmiany statusu."
       },
       "A7": {
         "date": "2026-12-03",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-        "result": "changed"
+        "source": "https://www.techflowpost.com/en-US/newsletter/147935/coreweave-4-3-billion-loan-completed-ahead-of-schedule-8-billion-subscription",
+        "result": "unchanged"
       },
       "A8": {
         "date": "2026-12-03",
-        "source": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
-        "result": "unchanged"
+        "source": "https://eu.36kr.com/en/p/4092973917750020",
+        "result": "unchanged",
+        "note": "Brak nowych obniżek ratingu ani zdarzeń kredytowych 3.12."
       },
       "B1": {
         "date": "2026-12-03",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
+        "source": "https://technode.global/2026/08/28/chinese-hyperscalers-ramp-up-ai-spending-but-trail-us-rivals-moodys/",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu."
+        "note": "Brak nowych zmian prognoz capeksu."
       },
       "B2": {
         "date": "2026-12-03",
-        "source": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+        "source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
         "result": "unchanged",
-        "note": "Brak nowego zestawienia od początku roku; KOSPI 3.12 +3,2% w trakcie sesji."
+        "note": "Nvidia ok. −3,7% w trakcie sesji, potem ok. −0,4%; brak nowego zestawienia od początku roku."
       },
       "B4": {
         "date": "2026-12-03",
-        "source": "https://www.fx168news.com/express/fastnews/1478580",
+        "source": "https://www.kotakneo.com/news/global-markets/hong-kong-stocks-fall-across-three-indexes-as-tech-auto-shares-weigh-pharma-stocks-rise-policy-news/",
         "result": "unchanged"
       },
       "B5": {
         "date": "2026-12-03",
-        "source": "https://www.buildwcg.com/blog-posts/update-data-center-ballot-measures-47-decided-december-votes-2026",
+        "source": "https://www.wfsb.com/2026/12/03/cromwell-hold-public-hearing-proposed-data-center-moratorium/",
         "result": "unchanged",
-        "note": "Brak aktualizacji Cleanview; Hollis (8.12), Mandan (15.12) – głosowania lokalne."
+        "note": "Lokalne pauzy (Cromwell – głosowanie 3.12 bez wyniku; Tulsa – przedłużenie do 31.03.2027) bez zmiany udziału Cleanview."
       },
       "C5": {
         "date": "2026-12-03",
-        "source": "https://capitolnewsillinois.com/news/data-center-inaction-power-act-negotiations-to-continue-after-veto-session/",
-        "result": "unchanged",
-        "note": "Illinois: POWER Act bez głosowania w sesji weta; nowy tekst do 18.12."
+        "source": "https://boereport.com/2026/12/03/trump-signs-energy-and-infrastructure-permitting-bill-into-law/",
+        "result": "unchanged"
       },
       "D1": {
         "date": "2026-12-03",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ornn H100 rozliczenie 1.12 – ten sam odczyt co 2.12; brak nowszego."
+        "result": "unchanged"
       },
       "D2": {
         "date": "2026-12-03",
-        "source": "https://www.eetasia.com/trendforce-cuts-2027-memory-revenue-forecasts-as-chinese-csp-orders-weaken/",
-        "result": "unchanged"
+        "source": "https://www.trendforce.com/presscenter",
+        "result": "unchanged",
+        "note": "Brak nowych komunikatów TrendForce od 2.12."
       },
       "D6": {
         "date": "2026-12-03",
-        "source": "https://en.sedaily.com/market/2026/12/03/kospi-opens-above-5350-as-foreigners-buy-for-fifth-day",
+        "source": "https://biz.heraldcorp.com/article/10943000",
         "result": "unchanged",
-        "note": "Kolejne dane 11.12 (1–10.12)."
+        "note": "Brak nowych danych o eksporcie (kolejne 11.12)."
       },
       "E2": {
         "date": "2026-12-03",
-        "source": "https://fred.stlouisfed.org/series/T10Y2Y",
-        "result": "unchanged",
-        "note": "FRED 1.12: 2Y 4,84%, 10Y 5,06% → 0,22 pp; T10Y2Y 2.12: 0,21 pp; Treasury niedostępny."
+        "source": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+        "result": "unchanged"
       },
       "E3": {
         "date": "2026-12-03",
-        "source": "https://www.world-today-news.com/bitcoin-slips-as-fed-rate-hike-odds-rise-to-91-3/",
-        "result": "unchanged"
+        "source": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+        "result": "unchanged",
+        "note": "Stopa 3,75–4,00%; FedWatch ok. 95% na podwyżkę 9.12."
       },
       "E4": {
         "date": "2026-12-03",
-        "source": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+        "source": "https://tmgm.com/en-in/analysis/market-news/article/16000-usd-jpy-is-back-in-the-intervention-danger-zone-202612031449",
         "result": "unchanged"
       },
       "F1": {
         "date": "2026-12-03",
-        "source": "https://www.kera.org/2026/12/02/denton-city-council-approves-temporary-moratorium-on-data-centers-in-unanimous-vote/",
+        "source": "https://www.wfsb.com/2026/12/03/cromwell-hold-public-hearing-proposed-data-center-moratorium/",
         "result": "unchanged",
-        "note": "Denton – już odnotowany; Cromwell (Connecticut) – głosowanie w toku."
+        "note": "Trwałe zdarzenia (NY, Oregon) bez zmian; nowe tylko lokalne pauzy."
       },
       "G2": {
         "date": "2026-12-03",
-        "source": "https://aitokencost.pages.dev/ai-api-price-changes/",
-        "result": "unchanged"
+        "source": "https://www.maximem.ai/blog/gemini-api-pricing-2026",
+        "result": "unchanged",
+        "note": "Gemini 4 Carbon/Argon: koniec cen wprowadzających 30.11 (podwyżka, nie obniżka) – bez zmiany statusu."
       },
       "G3": {
         "date": "2026-12-03",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
-        "note": "Brak nowego odczytu Ramp; odczyt wypada 8.12."
+        "note": "Brak nowego odczytu Ramp."
       },
       "G4": {
         "date": "2026-12-03",
-        "source": "https://officechai.com/ai/amazon-ergo-becomes-top-us-open-model-on-artificial-analysis-intelligence-index/",
+        "source": "https://the-decoder.com/minimax-m3-open-weight-model-with-a-million-token-context-challenges-proprietary-leaders/",
         "result": "unchanged",
-        "note": "Amazon Ergo 38 (v5.0.2) potwierdzony drugim źródłem (OfficeChai); luka bez zmian."
-      },
-      "C3": {
-        "date": "2026-12-03",
-        "source": "https://investing.com/news/stock-market-news/openai-expects-cash-burn-to-surge-to-45-billion-in-2026-the-information-reports-5059434",
-        "result": "unchanged",
-        "note": "Reuters 1.12 (za The Information): spalanie gotówki OpenAI 45 mld USD w 2026 r. – nota, bez zmiany oceny."
+        "note": "Brak potwierdzonej nowej premiery modelu open-weight 3.12."
       }
     },
     "reuters": [
       {
-        "date": "2026-12-02",
-        "title": "Analysis-AI debt selloff exposes growing divide in financing its growth",
-        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-        "signal": "A7"
+        "date": "2026-12-03",
+        "title": "Trump signs energy and infrastructure permitting bill into law",
+        "url": "https://boereport.com/2026/12/03/trump-signs-energy-and-infrastructure-permitting-bill-into-law/",
+        "signal": "C5"
       },
       {
-        "date": "2026-12-01",
-        "title": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
-        "url": "https://investing.com/news/stock-market-news/openai-expects-cash-burn-to-surge-to-45-billion-in-2026-the-information-reports-5059434",
-        "signal": "C3"
-      }
-    ],
-    "trendforce": [
+        "date": "2026-12-03",
+        "title": "TREASURIES-US yields down slightly while investors await November jobs report",
+        "url": "https://www.marketscreener.com/news/treasuries-us-yields-down-slightly-while-investors-await-november-jobs-report-ce7851dddf8df421",
+        "signal": "A1"
+      },
       {
         "date": "2026-12-03",
-        "title": "TrendForce cuts 2027 memory revenue forecasts as Chinese CSP orders weaken",
-        "url": "https://www.eetasia.com/trendforce-cuts-2027-memory-revenue-forecasts-as-chinese-csp-orders-weaken/",
-        "signal": "D2"
+        "title": "Nvidia chief admits chip smuggling in Senate grilling",
+        "url": "https://www.humenglish.com/news/1000200/nvidia-chief-admits-chip-smuggling-in-senate-grilling",
+        "signal": "D5"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Wall Street mixed; Nvidia weighs on Nasdaq",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D15Q:0-wall-street-mixed-nvidia-weighs-on-nasdaq/",
+        "signal": "B2"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "DayOne cuts ties with MegaSpeed after US chip curbs, Bloomberg News reports",
+        "url": "https://mymixfm.com/2026/12/02/dayone-cuts-ties-with-megaspeed-after-us-chip-curbs-bloomberg-news-reports/",
+        "signal": "D5"
       }
     ],
+    "trendforce": [],
     "searches": {
-      "A": 7,
-      "B": 3,
-      "C": 2,
-      "D": 3,
-      "E": 3,
+      "A": 6,
+      "B": 4,
+      "C": 3,
+      "D": 4,
+      "E": 4,
       "F": 2,
       "G": 2
     }
@@ -329,8 +316,8 @@
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "Treasury 30.11 (zamknięcie): 10Y 4,93% (27.11: 4,94%; 25.11: 4,85%). W przedziale 4,5–5,25% → 🟡 bez zmian. FRED DGS10 – potwierdzenie z opóźnieniem. Nota wieczorna 1.12: w trakcie sesji 1.12 rentowność 10Y przekroczyła 5% (5,05% ok. 11:24 czasu nowojorskiego; investingLive, Investing.com – wtórne) po danych JOLTS i ISM; zamknięcia Treasury za 1.12 jeszcze brak. Nawet 5,05% mieści się w 4,5–5,25% → 🟡 bez zmian. Nota 2.12: strona Treasury (TextView i kanał XML) nie zwróciła danych za 1.12 – niedostępna; zamknięcie 1.12 wg CNBC (wtórne): 10Y ok. 5,06% (+13 pb, najwyżej od 20.11), Trading Economics 5,07%; FRED DGS10 tylko do 30.11 (4,93%). Wzrost po danych JOLTS (7,74 mln ofert pracy w X) i ISM. Odczyt wtórny w przedziale 4,5–5,25% → 🟡 bez zmian; do potwierdzenia przez Treasury. Nota wieczorna 2.12: AP (BNN Bloomberg, 2.12, 10:56 ET – wtórne) – 10Y 5,08% w trakcie sesji (5,06% na koniec 1.12; 4,85% przed Świętem Dziękczynienia); Trading Economics – ok. 5,05–5,07%. Treasury (TextView, XML) i FRED DGS10 nadal bez danych za 1.12 i 2.12 – niedostępne. Wszystkie odczyty w przedziale 4,5–5,25% → 🟡 bez zmian. Nota 3.12: FRED DGS10 potwierdza zamknięcie 1.12 – 5,06% (źródło pierwotne; Treasury TextView nadal bez danych grudniowych – niedostępny). W trakcie sesji 2.12 ok. 5,075–5,08% (Morningstar/Dow Jones, AP – wtórne); FRED bez DGS10 za 2.12. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-      "note_en": "Treasury 30 Nov (close): 10Y 4.93% (27 Nov: 4.94%; 25 Nov: 4.85%). Within 4.5–5.25% → 🟡 unchanged. FRED DGS10 – lagged confirmation. Evening note 1 Dec: intraday on 1 Dec the 10Y yield rose above 5% (5.05% around 11:24 New York time; investingLive, Investing.com – secondary) after JOLTS and ISM data; no Treasury close for 1 Dec yet. Even 5.05% is within 4.5–5.25% → 🟡 unchanged. Note 2 Dec: the Treasury page (TextView and XML feed) returned no data for 1 Dec – unavailable; 1 Dec close per CNBC (secondary): 10Y about 5.06% (+13 bp, highest since 20 Nov), Trading Economics 5.07%; FRED DGS10 only to 30 Nov (4.93%). The rise followed JOLTS (7.74m job openings in October) and ISM data. The secondary reading is within 4.5–5.25% → 🟡 unchanged; to be confirmed by Treasury. Evening note 2 Dec: AP (BNN Bloomberg, 2 Dec, 10:56 ET – secondary) – 10Y at 5.08% intraday (5.06% at the end of 1 Dec; 4.85% before Thanksgiving); Trading Economics – about 5.05–5.07%. Treasury (TextView, XML) and FRED DGS10 still have no data for 1 and 2 Dec – unavailable. All readings within 4.5–5.25% → 🟡 unchanged. Note 3 Dec: FRED DGS10 confirms the 1 Dec close at 5.06% (primary source; Treasury TextView still has no December data – unavailable). Intraday 2 Dec about 5.075–5.08% (Morningstar/Dow Jones, AP – secondary); FRED has no DGS10 for 2 Dec yet. Within 4.5–5.25% → 🟡 unchanged.",
+      "note": "Treasury 30.11 (zamknięcie): 10Y 4,93% (27.11: 4,94%; 25.11: 4,85%). W przedziale 4,5–5,25% → 🟡 bez zmian. FRED DGS10 – potwierdzenie z opóźnieniem. Nota wieczorna 1.12: w trakcie sesji 1.12 rentowność 10Y przekroczyła 5% (5,05% ok. 11:24 czasu nowojorskiego; investingLive, Investing.com – wtórne) po danych JOLTS i ISM; zamknięcia Treasury za 1.12 jeszcze brak. Nawet 5,05% mieści się w 4,5–5,25% → 🟡 bez zmian. Nota 2.12: strona Treasury (TextView i kanał XML) nie zwróciła danych za 1.12 – niedostępna; zamknięcie 1.12 wg CNBC (wtórne): 10Y ok. 5,06% (+13 pb, najwyżej od 20.11), Trading Economics 5,07%; FRED DGS10 tylko do 30.11 (4,93%). Wzrost po danych JOLTS (7,74 mln ofert pracy w X) i ISM. Odczyt wtórny w przedziale 4,5–5,25% → 🟡 bez zmian; do potwierdzenia przez Treasury. Nota wieczorna 2.12: AP (BNN Bloomberg, 2.12, 10:56 ET – wtórne) – 10Y 5,08% w trakcie sesji (5,06% na koniec 1.12; 4,85% przed Świętem Dziękczynienia); Trading Economics – ok. 5,05–5,07%. Treasury (TextView, XML) i FRED DGS10 nadal bez danych za 1.12 i 2.12 – niedostępne. Wszystkie odczyty w przedziale 4,5–5,25% → 🟡 bez zmian. Nota 3.12: FRED DGS10 potwierdza zamknięcie 1.12 – 5,06% (źródło pierwotne; Treasury TextView nadal bez danych grudniowych – niedostępny). W trakcie sesji 2.12 ok. 5,075–5,08% (Morningstar/Dow Jones, AP – wtórne); FRED bez DGS10 za 2.12. W przedziale 4,5–5,25% → 🟡 bez zmian. Nota wieczorna 3.12: zamknięcie 2.12 ok. 5,08% (CNBC, AP – wtórne); 3.12 rano 5,072% (CNBC), w trakcie sesji spadek do ok. 5,02%, zamknięcie nowojorskie ok. 5,07% (Longbridge – wtórne). Treasury (TextView, XML) nadal bez danych grudniowych – niedostępny; FRED DGS10 tylko do 1.12 (5,06%). W przedziale 4,5–5,25% → 🟡 bez zmian.",
+      "note_en": "Treasury 30 Nov (close): 10Y 4.93% (27 Nov: 4.94%; 25 Nov: 4.85%). Within 4.5–5.25% → 🟡 unchanged. FRED DGS10 – lagged confirmation. Evening note 1 Dec: intraday on 1 Dec the 10Y yield rose above 5% (5.05% around 11:24 New York time; investingLive, Investing.com – secondary) after JOLTS and ISM data; no Treasury close for 1 Dec yet. Even 5.05% is within 4.5–5.25% → 🟡 unchanged. Note 2 Dec: the Treasury page (TextView and XML feed) returned no data for 1 Dec – unavailable; 1 Dec close per CNBC (secondary): 10Y about 5.06% (+13 bp, highest since 20 Nov), Trading Economics 5.07%; FRED DGS10 only to 30 Nov (4.93%). The rise followed JOLTS (7.74m job openings in October) and ISM data. The secondary reading is within 4.5–5.25% → 🟡 unchanged; to be confirmed by Treasury. Evening note 2 Dec: AP (BNN Bloomberg, 2 Dec, 10:56 ET – secondary) – 10Y at 5.08% intraday (5.06% at the end of 1 Dec; 4.85% before Thanksgiving); Trading Economics – about 5.05–5.07%. Treasury (TextView, XML) and FRED DGS10 still have no data for 1 and 2 Dec – unavailable. All readings within 4.5–5.25% → 🟡 unchanged. Note 3 Dec: FRED DGS10 confirms the 1 Dec close at 5.06% (primary source; Treasury TextView still has no December data – unavailable). Intraday 2 Dec about 5.075–5.08% (Morningstar/Dow Jones, AP – secondary); FRED has no DGS10 for 2 Dec yet. Within 4.5–5.25% → 🟡 unchanged. Evening note 3 Dec: 2 Dec close about 5.08% (CNBC, AP – secondary); 3 Dec morning 5.072% (CNBC), intraday down to about 5.02%, New York close about 5.07% (Longbridge – secondary). Treasury (TextView, XML) still has no December data – unavailable; FRED DGS10 only to 1 Dec (5.06%). Within 4.5–5.25% → 🟡 unchanged.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -359,20 +346,16 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-01",
-      "status": "yellow",
-      "points": 22.22,
+      "as_of": "2026-12-02",
+      "status": "green",
+      "points": 0.0,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 27.11: 3,68% (26.11: 3,77%; 25.11: 3,77%; 23.11: 3,63%). W przedziale 3,5–5% → 🟡 bez zmian; ruch pozostaje we wspólnym ruchu credit_spreads z A5 (od 26.11). Odczytu za 30.11 FRED jeszcze nie opublikował. Nota wieczorna 1.12: FRED BAMLH0A0HYM2 30.11: 3,60% (27.11: 3,68%) – nadal w przedziale 3,5–5% → 🟡 bez zmian. Nota wieczorna 2.12: FRED BAMLH0A0HYM2 1.12: 3,51% (30.11: 3,60%) – nadal w przedziale 3,5–5% → 🟡 bez zmian, blisko dolnego progu (odczyt poniżej 3,5% oznaczałby 🟢).",
-      "note_en": "FRED BAMLH0A0HYM2 27 Nov: 3.68% (26 Nov: 3.77%; 25 Nov: 3.77%; 23 Nov: 3.63%). Within 3.5–5% → 🟡 unchanged; the move remains part of the credit_spreads joint move with A5 (since 26 Nov). FRED has not yet published the 30 Nov reading. Evening note 1 Dec: FRED BAMLH0A0HYM2 30 Nov: 3.60% (27 Nov: 3.68%) – still within 3.5–5% → 🟡 unchanged. Evening note 2 Dec: FRED BAMLH0A0HYM2 1 Dec: 3.51% (30 Nov: 3.60%) – still within 3.5–5% → 🟡 unchanged, near the lower threshold (a reading below 3.5% would mean 🟢).",
-      "status_since": "2026-11-21",
-      "status_prev": "green",
-      "correlated": {
-        "group": "credit_spreads",
-        "discount_points": 0
-      }
+      "note": "FRED BAMLH0A0HYM2 27.11: 3,68% (26.11: 3,77%; 25.11: 3,77%; 23.11: 3,63%). W przedziale 3,5–5% → 🟡 bez zmian; ruch pozostaje we wspólnym ruchu credit_spreads z A5 (od 26.11). Odczytu za 30.11 FRED jeszcze nie opublikował. Nota wieczorna 1.12: FRED BAMLH0A0HYM2 30.11: 3,60% (27.11: 3,68%) – nadal w przedziale 3,5–5% → 🟡 bez zmian. Nota wieczorna 2.12: FRED BAMLH0A0HYM2 1.12: 3,51% (30.11: 3,60%) – nadal w przedziale 3,5–5% → 🟡 bez zmian, blisko dolnego progu (odczyt poniżej 3,5% oznaczałby 🟢). Nota wieczorna 3.12: FRED BAMLH0A0HYM2 2.12: 3,48% (1.12: 3,51%; 30.11: 3,60%; 27.11: 3,68%; 26.11: 3,77%) – piąty kolejny spadek i odczyt poniżej 3,5% → 🟢 (wcześniej 🟡). Wspólny ruch credit_spreads z A5 kończy się (A3 zmienił status, w ruchu zostaje jeden sygnał), więc A5 liczy się w pełni. Odczyt blisko progu – powrót powyżej 3,5% przywróci 🟡.",
+      "note_en": "FRED BAMLH0A0HYM2 27 Nov: 3.68% (26 Nov: 3.77%; 25 Nov: 3.77%; 23 Nov: 3.63%). Within 3.5–5% → 🟡 unchanged; the move remains part of the credit_spreads joint move with A5 (since 26 Nov). FRED has not yet published the 30 Nov reading. Evening note 1 Dec: FRED BAMLH0A0HYM2 30 Nov: 3.60% (27 Nov: 3.68%) – still within 3.5–5% → 🟡 unchanged. Evening note 2 Dec: FRED BAMLH0A0HYM2 1 Dec: 3.51% (30 Nov: 3.60%) – still within 3.5–5% → 🟡 unchanged, near the lower threshold (a reading below 3.5% would mean 🟢). Evening note 3 Dec: FRED BAMLH0A0HYM2 2 Dec: 3.48% (1 Dec: 3.51%; 30 Nov: 3.60%; 27 Nov: 3.68%; 26 Nov: 3.77%) – a fifth consecutive decline and a reading below 3.5% → 🟢 (previously 🟡). The credit_spreads joint move with A5 ends (A3 changed status, leaving a single signal in the move), so A5 counts in full. The reading is near the threshold – a return above 3.5% would restore 🟡.",
+      "status_since": "2026-12-03",
+      "status_prev": "yellow"
     },
     {
       "id": "A4",
@@ -401,7 +384,7 @@
       "unit": null,
       "as_of": "2026-11-25",
       "status": "red",
-      "points": 29.17,
+      "points": 38.89,
       "max_points": 38.89,
       "preliminary": false,
       "source": "https://financefeeds.com/oracle-stock-plunges-47-in-2026-as-debt-default-insurance-costs-hit-record-highs/",
@@ -409,11 +392,7 @@
       "note_en": "Reuters (own reporting, Singapore, 25 Nov; Investing.com reprint) using S&P Global Market Intelligence data: 5-year CDS of Oracle, Alphabet, SpaceX and CoreWeave hit record levels overnight on 24/25 Nov; CoreWeave's implied 5-year default probability is 68%. Levels per Disruption Banking (25 Nov, citing Reuters – secondary): CoreWeave 1,314 bp, Oracle 356 bp; no levels given for Alphabet and SpaceX. SoftBank 501 bp – widest since October 2022 (Markit), not a record. A market reading from a data provider in Reuters' own reporting – confirmed. Even without SpaceX (an AI business since its merger with xAI, not on the example list) that is 3 issuers → 🔴 (previously 🟡); ⚫ needs 6+ issuers or CDS ×4 within 3 months – not met. Declared as a joint move with A3 (credit_spreads group). The records leave the window on 25 Dec. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest; external sources only. New 28 Nov (note): IFR (issue of 28 Nov–4 Dec – secondary) – CoreWeave's 5-year CDS above 1,400 bp; CoreWeave is already counted among the issuers with a record, so the issuer count (4) and the 🔴 status are unchanged. Note 2 Dec: FinanceFeeds (secondary) – Oracle 5-year CDS 371 bp on 30 Nov (new record; Oracle already counted); Yahoo Finance citing Barclays (1 Dec) – Alphabet CDS about 95 bp, highest in the measurement period (Alphabet already counted). SoftBank 516 bp on 26 Nov (Bloomberg via Seoul Economic Daily) – highest since 2022, not a record. Number of issuers with a record unchanged (4) → 🔴 unchanged.",
       "conflict_of_interest": true,
       "status_since": "2026-11-26",
-      "status_prev": "yellow",
-      "correlated": {
-        "group": "credit_spreads",
-        "discount_points": 9.72
-      }
+      "status_prev": "yellow"
     },
     {
       "id": "A6",
@@ -542,8 +521,8 @@
       "max_points": 15.0,
       "preliminary": false,
       "source": "https://www.fx168news.com/express/fastnews/1478580",
-      "note": "Zamknięcia 1.12: Hang Seng Tech 3587,07 pkt (−2,31%; Longbridge/Zhitong, hsi.com.hk) wobec 52-tygodniowego szczytu 6162,47 pkt → −41,8%; STAR 50 1371,68 pkt (ok. −3,5%; CLS, Xueqiu) wobec szczytu 2185,83 pkt (9.07) → −37,2%. Spadki prowadziły spółki internetowe (Meituan −4,2%, Tencent ok. −2,6%) i chipowe (SMIC ok. −4,3%). Obie miary w przedziale 30–45% → 🔴 bez zmian. 30.11 odbicie wsparte decyzjami państwa (obniżka minimalnego depozytu przy zakupie akcji na kredyt ze 100% do 80% od 30.11; CSRC) – nota, status z cen rynkowych. Hang Seng Tech rozszerzany z 30 do 50 spółek od 7.12. Nota wieczorna 2.12: zamknięcie 2.12 – Hang Seng Tech 3540,35 pkt (−1,30%; Longbridge, TokenPost) → −42,5% od szczytu 6162,47 pkt; spadki prowadziły spółki samochodowe (NIO −8,5%, BYD ok. −7%), producenci chipów rośli. STAR 50 – brak zamknięcia za 2.12 w dostępnych źródłach. Nadal w przedziale 30–45% → 🔴 bez zmian. Nota 3.12: zamknięcie 2.12 – STAR 50 1397,74 pkt (+1,90%; FX168, 21jingji) → −36,1% od szczytu 2185,83 pkt; Hang Seng Tech 3540,35 pkt → −42,5%. 3.12 w trakcie sesji Hang Seng Tech ok. 3515–3529 pkt. Obie miary w przedziale 30–45% → 🔴 bez zmian.",
-      "note_en": "Closes on 1 Dec: Hang Seng Tech 3,587.07 (−2.31%; Longbridge/Zhitong, hsi.com.hk) vs its 52-week high of 6,162.47 → −41.8%; STAR 50 1,371.68 (about −3.5%; CLS, Xueqiu) vs its high of 2,185.83 (9 Jul) → −37.2%. Declines were led by internet names (Meituan −4.2%, Tencent about −2.6%) and chipmakers (SMIC about −4.3%). Both measures within 30–45% → 🔴 unchanged. The 30 Nov rebound was supported by state decisions (minimum margin for buying shares on credit cut from 100% to 80% from 30 Nov; CSRC) – note, status from market prices. Hang Seng Tech expands from 30 to 50 members from 7 Dec. Evening note 2 Dec: close on 2 Dec – Hang Seng Tech 3,540.35 (−1.30%; Longbridge, TokenPost) → −42.5% from the 6,162.47 high; carmakers led the losses (NIO −8.5%, BYD about −7%), chipmakers rose. STAR 50 – no 2 Dec close in available sources. Still within 30–45% → 🔴 unchanged. Note 3 Dec: close 2 Dec – STAR 50 1,397.74 (+1.90%; FX168, 21jingji) → −36.1% from the 2,185.83 high; Hang Seng Tech 3,540.35 → −42.5%. Intraday 3 Dec Hang Seng Tech about 3,515–3,529. Both measures within 30–45% → 🔴 unchanged.",
+      "note": "Zamknięcia 1.12: Hang Seng Tech 3587,07 pkt (−2,31%; Longbridge/Zhitong, hsi.com.hk) wobec 52-tygodniowego szczytu 6162,47 pkt → −41,8%; STAR 50 1371,68 pkt (ok. −3,5%; CLS, Xueqiu) wobec szczytu 2185,83 pkt (9.07) → −37,2%. Spadki prowadziły spółki internetowe (Meituan −4,2%, Tencent ok. −2,6%) i chipowe (SMIC ok. −4,3%). Obie miary w przedziale 30–45% → 🔴 bez zmian. 30.11 odbicie wsparte decyzjami państwa (obniżka minimalnego depozytu przy zakupie akcji na kredyt ze 100% do 80% od 30.11; CSRC) – nota, status z cen rynkowych. Hang Seng Tech rozszerzany z 30 do 50 spółek od 7.12. Nota wieczorna 2.12: zamknięcie 2.12 – Hang Seng Tech 3540,35 pkt (−1,30%; Longbridge, TokenPost) → −42,5% od szczytu 6162,47 pkt; spadki prowadziły spółki samochodowe (NIO −8,5%, BYD ok. −7%), producenci chipów rośli. STAR 50 – brak zamknięcia za 2.12 w dostępnych źródłach. Nadal w przedziale 30–45% → 🔴 bez zmian. Nota 3.12: zamknięcie 2.12 – STAR 50 1397,74 pkt (+1,90%; FX168, 21jingji) → −36,1% od szczytu 2185,83 pkt; Hang Seng Tech 3540,35 pkt → −42,5%. 3.12 w trakcie sesji Hang Seng Tech ok. 3515–3529 pkt. Obie miary w przedziale 30–45% → 🔴 bez zmian. Nota wieczorna 3.12: zamknięcie 3.12 – Hang Seng Tech 3517,81 pkt (−0,64%; Longbridge, Kotak Neo) → −42,9% od szczytu 6162,47 pkt; STAR 50 – brak zamknięcia za 3.12 w dostępnych źródłach. W przedziale 30–45% → 🔴 bez zmian.",
+      "note_en": "Closes on 1 Dec: Hang Seng Tech 3,587.07 (−2.31%; Longbridge/Zhitong, hsi.com.hk) vs its 52-week high of 6,162.47 → −41.8%; STAR 50 1,371.68 (about −3.5%; CLS, Xueqiu) vs its high of 2,185.83 (9 Jul) → −37.2%. Declines were led by internet names (Meituan −4.2%, Tencent about −2.6%) and chipmakers (SMIC about −4.3%). Both measures within 30–45% → 🔴 unchanged. The 30 Nov rebound was supported by state decisions (minimum margin for buying shares on credit cut from 100% to 80% from 30 Nov; CSRC) – note, status from market prices. Hang Seng Tech expands from 30 to 50 members from 7 Dec. Evening note 2 Dec: close on 2 Dec – Hang Seng Tech 3,540.35 (−1.30%; Longbridge, TokenPost) → −42.5% from the 6,162.47 high; carmakers led the losses (NIO −8.5%, BYD about −7%), chipmakers rose. STAR 50 – no 2 Dec close in available sources. Still within 30–45% → 🔴 unchanged. Note 3 Dec: close 2 Dec – STAR 50 1,397.74 (+1.90%; FX168, 21jingji) → −36.1% from the 2,185.83 high; Hang Seng Tech 3,540.35 → −42.5%. Intraday 3 Dec Hang Seng Tech about 3,515–3,529. Both measures within 30–45% → 🔴 unchanged. Evening note 3 Dec: close 3 Dec – Hang Seng Tech 3,517.81 (−0.64%; Longbridge, Kotak Neo) → −42.9% from the 6,162.47 high; STAR 50 – no 3 Dec close in available sources. Within 30–45% → 🔴 unchanged.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -650,8 +629,8 @@
       "max_points": 26.09,
       "preliminary": false,
       "source": "https://taxnews.ey.com/news/2026-1662-north-carolina-repeals-sales-and-use-tax-exemption-for-electricity-used-at-qualifying-data-centers",
-      "note": "Trwałe zdarzenia 🔴 (prawo lub decyzja w mocy): Ohio (wstrzymanie nowych zwolnień podatkowych, 27.05), Illinois (wstrzymanie umów DCIP od 1.07) oraz – nowe w przeglądzie 23.11, wcześniej przeoczone – Karolina Płn. (SB 257, podpisana 7.07: uchylenie zwolnienia energii elektrycznej dla centrów danych, stawka 7% od okresów rozliczeniowych od 6.08; EY Tax News 31.07, Data Center Knowledge), Waszyngton (ESSB 6231, podpisana w kwietniu: koniec zwolnienia dla sprzętu zastępczego od 1.07; Spokesman-Review 3.07, Bloomberg Tax, raport legislacyjny) i Arizona (budżet FY2027: brak nowych certyfikacji do zwolnienia od 1.07.2026 do 30.06.2029; azfamily 10.06, Axios, KPMG). Każde to uchylenie lub wstrzymanie stanowej ulgi podatkowej → 🔴; pięć zdarzeń aktywnych jednocześnie (cztery dodatkowe), skala ograniczona do 200%. Kontrola 23.11: Ohio Tax Credit Authority nie wznowiła rozpatrywania wniosków, DCEO w Illinois nie wznowiło umów; ustawa POWER Act w Illinois bez głosowania (sesja weta do 3.12; St. Louis Public Radio 19.11). Wirginia – stanowy podatek od zużycia energii przez centra danych (budżet 30.06) przy zachowanym zwolnieniu sprzętu – nota. Oregon: taryfa dla centrów ≥ 20 MW od 1.01.2027 – jeszcze nie w mocy. Nota wieczorna 23.11: Komisja Usług Komunalnych Karoliny Płn. (18.11) utworzyła osobną taryfę dla centrów danych ≥ 50 MW z wieloletnimi umowami minimalnymi (WFAE, DCD) – obowiązuje od 1.01.2027, więc jeszcze nie w mocy; skala i tak na maksimum 200%. Kontrola trwałych zdarzeń 30.11: brak informacji o wznowieniu ulg w Ohio, Illinois i Arizonie ani o przywróceniu zwolnień w Waszyngtonie i Karolinie Płn. – warunki końca niespełnione. Nota wieczorna 30.11: Cameron County (Teksas) odrzuciło 3:2 ulgę podatkową hrabstwa dla projektu centrum danych SpaceX za 24 mld USD (Crypto Briefing – wtórne) – decyzja lokalna, skala i tak na maksimum 200%.",
-      "note_en": "Lasting 🔴 events (law or decision in force): Ohio (pause on new tax exemptions, 27 May), Illinois (pause on DCIP agreements from 1 Jul) and – new in the 23 Nov sweep, previously missed – North Carolina (SB 257, signed 7 Jul: repeal of the electricity exemption for data centers, taxed at 7% for billing periods from 6 Aug; EY Tax News 31 Jul, Data Center Knowledge), Washington (ESSB 6231, signed in April: end of the exemption for replacement equipment from 1 Jul; Spokesman-Review 3 Jul, Bloomberg Tax, bill report) and Arizona (FY2027 budget: no new certifications for the exemption from 1 Jul 2026 to 30 Jun 2029; azfamily 10 Jun, Axios, KPMG). Each is a repeal or pause of a state tax break → 🔴; five events active at once (four additional), the scale is capped at 200%. Check 23 Nov: the Ohio Tax Credit Authority has not resumed considering applications, Illinois DCEO has not resumed agreements; Illinois' POWER Act has had no vote (veto session until 3 Dec; St. Louis Public Radio 19 Nov). Virginia – a state tax on data-center electricity use (budget of 30 Jun) with the equipment exemption kept – note. Oregon: tariff for centers ≥ 20 MW from 1 Jan 2027 – not yet in force. Evening note 23 Nov: the North Carolina Utilities Commission (18 Nov) created a separate rate class for data centers ≥ 50 MW with multi-year minimum contracts (WFAE, DCD) – effective 1 Jan 2027, so not yet in force; the signal is at its 200% maximum anyway. Lasting-event check on 30 Nov: no report of Ohio, Illinois or Arizona resuming incentives, or of Washington or North Carolina restoring exemptions – end conditions not met. Evening note 30 Nov: Cameron County (Texas) rejected 3–2 a county tax break for SpaceX's USD 24bn data-center project (Crypto Briefing – secondary) – a local decision; the scale is at its 200% maximum anyway.",
+      "note": "Trwałe zdarzenia 🔴 (prawo lub decyzja w mocy): Ohio (wstrzymanie nowych zwolnień podatkowych, 27.05), Illinois (wstrzymanie umów DCIP od 1.07) oraz – nowe w przeglądzie 23.11, wcześniej przeoczone – Karolina Płn. (SB 257, podpisana 7.07: uchylenie zwolnienia energii elektrycznej dla centrów danych, stawka 7% od okresów rozliczeniowych od 6.08; EY Tax News 31.07, Data Center Knowledge), Waszyngton (ESSB 6231, podpisana w kwietniu: koniec zwolnienia dla sprzętu zastępczego od 1.07; Spokesman-Review 3.07, Bloomberg Tax, raport legislacyjny) i Arizona (budżet FY2027: brak nowych certyfikacji do zwolnienia od 1.07.2026 do 30.06.2029; azfamily 10.06, Axios, KPMG). Każde to uchylenie lub wstrzymanie stanowej ulgi podatkowej → 🔴; pięć zdarzeń aktywnych jednocześnie (cztery dodatkowe), skala ograniczona do 200%. Kontrola 23.11: Ohio Tax Credit Authority nie wznowiła rozpatrywania wniosków, DCEO w Illinois nie wznowiło umów; ustawa POWER Act w Illinois bez głosowania (sesja weta do 3.12; St. Louis Public Radio 19.11). Wirginia – stanowy podatek od zużycia energii przez centra danych (budżet 30.06) przy zachowanym zwolnieniu sprzętu – nota. Oregon: taryfa dla centrów ≥ 20 MW od 1.01.2027 – jeszcze nie w mocy. Nota wieczorna 23.11: Komisja Usług Komunalnych Karoliny Płn. (18.11) utworzyła osobną taryfę dla centrów danych ≥ 50 MW z wieloletnimi umowami minimalnymi (WFAE, DCD) – obowiązuje od 1.01.2027, więc jeszcze nie w mocy; skala i tak na maksimum 200%. Kontrola trwałych zdarzeń 30.11: brak informacji o wznowieniu ulg w Ohio, Illinois i Arizonie ani o przywróceniu zwolnień w Waszyngtonie i Karolinie Płn. – warunki końca niespełnione. Nota wieczorna 30.11: Cameron County (Teksas) odrzuciło 3:2 ulgę podatkową hrabstwa dla projektu centrum danych SpaceX za 24 mld USD (Crypto Briefing – wtórne) – decyzja lokalna, skala i tak na maksimum 200%. Nota wieczorna 3.12: Trump podpisał 3.12 federalną ustawę o pozwoleniach BAAJA (Reuters; CBS News, Washington Times). Ustawa przyspiesza pozwolenia m.in. dla centrów danych i linii przesyłowych, a jednocześnie każe dużym centrom danych pokrywać większą część kosztów rozbudowy sieci (ABC News: zakaz przenoszenia przyrostowych kosztów dużych centrów danych na innych odbiorców). Środek mieszany: przenosi koszty sieci na centra danych (poziom 🔴), ale ułatwia budowę; sygnał ma już pełne kumulowanie zdarzeń (200%), więc punkty bez zmian → 🔴 bez zmian.",
+      "note_en": "Lasting 🔴 events (law or decision in force): Ohio (pause on new tax exemptions, 27 May), Illinois (pause on DCIP agreements from 1 Jul) and – new in the 23 Nov sweep, previously missed – North Carolina (SB 257, signed 7 Jul: repeal of the electricity exemption for data centers, taxed at 7% for billing periods from 6 Aug; EY Tax News 31 Jul, Data Center Knowledge), Washington (ESSB 6231, signed in April: end of the exemption for replacement equipment from 1 Jul; Spokesman-Review 3 Jul, Bloomberg Tax, bill report) and Arizona (FY2027 budget: no new certifications for the exemption from 1 Jul 2026 to 30 Jun 2029; azfamily 10 Jun, Axios, KPMG). Each is a repeal or pause of a state tax break → 🔴; five events active at once (four additional), the scale is capped at 200%. Check 23 Nov: the Ohio Tax Credit Authority has not resumed considering applications, Illinois DCEO has not resumed agreements; Illinois' POWER Act has had no vote (veto session until 3 Dec; St. Louis Public Radio 19 Nov). Virginia – a state tax on data-center electricity use (budget of 30 Jun) with the equipment exemption kept – note. Oregon: tariff for centers ≥ 20 MW from 1 Jan 2027 – not yet in force. Evening note 23 Nov: the North Carolina Utilities Commission (18 Nov) created a separate rate class for data centers ≥ 50 MW with multi-year minimum contracts (WFAE, DCD) – effective 1 Jan 2027, so not yet in force; the signal is at its 200% maximum anyway. Lasting-event check on 30 Nov: no report of Ohio, Illinois or Arizona resuming incentives, or of Washington or North Carolina restoring exemptions – end conditions not met. Evening note 30 Nov: Cameron County (Texas) rejected 3–2 a county tax break for SpaceX's USD 24bn data-center project (Crypto Briefing – secondary) – a local decision; the scale is at its 200% maximum anyway. Evening note 3 Dec: Trump signed the federal BAAJA permitting law on 3 Dec (Reuters; CBS News, Washington Times). The law speeds permits for data centers and transmission lines among others, and at the same time makes large data centers pay a bigger share of grid-upgrade costs (ABC News: a bar on allocating the incremental costs of large data centers to other ratepayers). A mixed measure: it shifts grid costs to data centers (🔴 level) but eases building; the signal already has full event stacking (200%), so points are unchanged → 🔴 unchanged.",
       "status_since": "2026-05-27",
       "stacked_events": 4,
       "stacked_points": 26.09,
@@ -676,8 +655,8 @@
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 23.11): +4,1% d/d, −4,1% w 7 dni, −3,2% w 30 dni (22.11: −7,6%). Listopad do 23.11: +1,0% wobec końca października. Spadek 30-dniowy wyhamował; warunek wczesnego ostrzeżenia (spot −15% w miesiąc) niespełniony, stawki kontraktowe niepubliczne → 🟡 bez zmian. Indeks licencjonowany – publikujemy tylko zmiany procentowe. Nota wieczorna 1.12: Ornn OCPI H100 (rozliczenie 30.11): −2,2% d/d, +3,3% w 7 dni, +4,3% w 30 dni. Stawki spot odbiły po spadkach z drugiej połowy listopada; stawki kontraktowe niepubliczne; jeden odczyt to szum → 🟡 bez zmian. Nota 2.12: Ornn OCPI H100 (rozliczenie 1.12): −8,3% d/d, −9,2% w 7 dni, −5,0% w 30 dni. Spot znów w dół po krótkim odbiciu; spadek 30-dniowy daleko od progu wczesnego ostrzeżenia (−15%), stawki kontraktowe niepubliczne → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (23 Nov settle): +4.1% d/d, −4.1% over 7 days, −3.2% over 30 days (22 Nov: −7.6%). November to 23 Nov: +1.0% vs end of October. The 30-day decline has eased; the early-warning condition (spot −15% in a month) is not met and contract rates are not public → 🟡 unchanged. Licensed index – only percentage changes are published. Evening note 1 Dec: Ornn OCPI H100 (30 Nov settlement): −2.2% d/d, +3.3% over 7 days, +4.3% over 30 days. Spot rates rebounded after declines in the second half of November; contract rates not public; one reading is noise → 🟡 unchanged. Note 2 Dec: Ornn OCPI H100 (1 Dec settlement): −8.3% d/d, −9.2% over 7 days, −5.0% over 30 days. Spot down again after a brief rebound; the 30-day decline is far from the early-warning threshold (−15%), contract rates not public → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 23.11): +4,1% d/d, −4,1% w 7 dni, −3,2% w 30 dni (22.11: −7,6%). Listopad do 23.11: +1,0% wobec końca października. Spadek 30-dniowy wyhamował; warunek wczesnego ostrzeżenia (spot −15% w miesiąc) niespełniony, stawki kontraktowe niepubliczne → 🟡 bez zmian. Indeks licencjonowany – publikujemy tylko zmiany procentowe. Nota wieczorna 1.12: Ornn OCPI H100 (rozliczenie 30.11): −2,2% d/d, +3,3% w 7 dni, +4,3% w 30 dni. Stawki spot odbiły po spadkach z drugiej połowy listopada; stawki kontraktowe niepubliczne; jeden odczyt to szum → 🟡 bez zmian. Nota 2.12: Ornn OCPI H100 (rozliczenie 1.12): −8,3% d/d, −9,2% w 7 dni, −5,0% w 30 dni. Spot znów w dół po krótkim odbiciu; spadek 30-dniowy daleko od progu wczesnego ostrzeżenia (−15%), stawki kontraktowe niepubliczne → 🟡 bez zmian. Nota wieczorna 3.12: Ornn OCPI H100 (rozliczenie 2.12): +3,8% d/d, −3,9% w 7 dni, −11,8% w 30 dni. Spadek 30-dniowy się pogłębił (część to efekt bazy – szczyt sprzed miesiąca), ale nadal poniżej progu wczesnego ostrzeżenia (−15%); stawki kontraktowe niepubliczne → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (23 Nov settle): +4.1% d/d, −4.1% over 7 days, −3.2% over 30 days (22 Nov: −7.6%). November to 23 Nov: +1.0% vs end of October. The 30-day decline has eased; the early-warning condition (spot −15% in a month) is not met and contract rates are not public → 🟡 unchanged. Licensed index – only percentage changes are published. Evening note 1 Dec: Ornn OCPI H100 (30 Nov settlement): −2.2% d/d, +3.3% over 7 days, +4.3% over 30 days. Spot rates rebounded after declines in the second half of November; contract rates not public; one reading is noise → 🟡 unchanged. Note 2 Dec: Ornn OCPI H100 (1 Dec settlement): −8.3% d/d, −9.2% over 7 days, −5.0% over 30 days. Spot down again after a brief rebound; the 30-day decline is far from the early-warning threshold (−15%), contract rates not public → 🟡 unchanged. Evening note 3 Dec: Ornn OCPI H100 (2 Dec settlement): +3.8% d/d, −3.9% over 7 days, −11.8% over 30 days. The 30-day decline deepened (partly a base effect – a peak a month ago), but is still short of the early-warning threshold (−15%); contract rates not public → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -801,8 +780,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://www.cnbc.com/amp/2026/12/01/treasury-yields-bonds-fed.html",
-      "note": "Treasury 30.11: 2Y 4,74%, 10Y 4,93% → 0,19 pp (27.11: 0,25 pp). W tydzień (od 23.11: 2Y 4,63%, 10Y 4,92%) 2Y +11 pb, 10Y +1 pb; w miesiąc (od 30.10: 2Y 4,56%, 10Y 4,94%) 2Y +18 pb, 10Y −1 pb. W obu okresach spłaszczenie przez wzrost 2Y – zaostrzanie polityki pieniężnej przy wycenianej grudniowej podwyżce Fed → 🔴 (wcześniej 🟡: miesiąc wskazywał spadek 10Y). FRED T10Y2Y – potwierdzenie z opóźnieniem. Nota wieczorna 1.12 (w trakcie sesji, wtórne – investingLive): 2Y 4,83% (+9,8 pb), 10Y 5,05% (+12,4 pb) → 0,22 pp; dzienny ruch to lekkie wystromienie przez wzrost 10Y (premia terminowa). W tydzień (od 23.11) 2Y ok. +20 pb, 10Y ok. +13 pb; w miesiąc (od 30.10) 2Y ok. +27 pb, 10Y ok. +11 pb – nadal spłaszczenie przez wzrost 2Y → 🔴 bez zmian; zamknięcie Treasury za 1.12 do potwierdzenia. Nota 2.12 (wtórne – CNBC, Treasury niedostępny): zamknięcie 1.12 – 2Y ok. 4,83% (+9 pb), 10Y ok. 5,06% (+13 pb) → ok. 0,23 pp. Dzienny ruch: lekkie wystromienie przez wzrost 10Y. W tydzień (od 23.11) 2Y ok. +20 pb, 10Y ok. +14 pb; w miesiąc (od 30.10) 2Y ok. +27 pb, 10Y ok. +12 pb – w obu okresach spłaszczenie przez wzrost 2Y (zaostrzanie polityki pieniężnej) → 🔴 bez zmian. Nota wieczorna 2.12: AP (wtórne) – 10Y 5,08% w trakcie sesji 2.12; brak zamknięcia 2Y za 2.12 w dostępnych źródłach (Treasury niedostępny). Bez zmiany oceny tygodniowej i miesięcznej (spłaszczenie przez wzrost 2Y) → 🔴 bez zmian.",
-      "note_en": "Treasury 30 Nov: 2Y 4.74%, 10Y 4.93% → 0.19 pp (27 Nov: 0.25 pp). Over the week (since 23 Nov: 2Y 4.63%, 10Y 4.92%) 2Y +11 bp, 10Y +1 bp; over the month (since 30 Oct: 2Y 4.56%, 10Y 4.94%) 2Y +18 bp, 10Y −1 bp. In both periods flattening via a rising 2Y – tightening monetary policy with a December Fed hike priced in → 🔴 (previously 🟡: the month showed a falling 10Y). FRED T10Y2Y – lagged confirmation. Evening note 1 Dec (intraday, secondary – investingLive): 2Y 4.83% (+9.8 bp), 10Y 5.05% (+12.4 bp) → 0.22 pp; the daily move is a slight steepening via a rising 10Y (term premium). Over the week (since 23 Nov) 2Y about +20 bp, 10Y about +13 bp; over the month (since 30 Oct) 2Y about +27 bp, 10Y about +11 bp – still flattening via a rising 2Y → 🔴 unchanged; Treasury close for 1 Dec to be confirmed. Note 2 Dec (secondary – CNBC, Treasury unavailable): 1 Dec close – 2Y about 4.83% (+9 bp), 10Y about 5.06% (+13 bp) → about 0.23 pp. Daily move: a slight steepening via a rising 10Y. Over the week (since 23 Nov) 2Y about +20 bp, 10Y about +14 bp; over the month (since 30 Oct) 2Y about +27 bp, 10Y about +12 bp – in both periods flattening via a rising 2Y (tightening monetary policy) → 🔴 unchanged. Evening note 2 Dec: AP (secondary) – 10Y at 5.08% intraday on 2 Dec; no 2Y close for 2 Dec in available sources (Treasury unavailable). Weekly and monthly assessment unchanged (flattening via rising 2Y) → 🔴 unchanged.",
+      "note": "Treasury 30.11: 2Y 4,74%, 10Y 4,93% → 0,19 pp (27.11: 0,25 pp). W tydzień (od 23.11: 2Y 4,63%, 10Y 4,92%) 2Y +11 pb, 10Y +1 pb; w miesiąc (od 30.10: 2Y 4,56%, 10Y 4,94%) 2Y +18 pb, 10Y −1 pb. W obu okresach spłaszczenie przez wzrost 2Y – zaostrzanie polityki pieniężnej przy wycenianej grudniowej podwyżce Fed → 🔴 (wcześniej 🟡: miesiąc wskazywał spadek 10Y). FRED T10Y2Y – potwierdzenie z opóźnieniem. Nota wieczorna 1.12 (w trakcie sesji, wtórne – investingLive): 2Y 4,83% (+9,8 pb), 10Y 5,05% (+12,4 pb) → 0,22 pp; dzienny ruch to lekkie wystromienie przez wzrost 10Y (premia terminowa). W tydzień (od 23.11) 2Y ok. +20 pb, 10Y ok. +13 pb; w miesiąc (od 30.10) 2Y ok. +27 pb, 10Y ok. +11 pb – nadal spłaszczenie przez wzrost 2Y → 🔴 bez zmian; zamknięcie Treasury za 1.12 do potwierdzenia. Nota 2.12 (wtórne – CNBC, Treasury niedostępny): zamknięcie 1.12 – 2Y ok. 4,83% (+9 pb), 10Y ok. 5,06% (+13 pb) → ok. 0,23 pp. Dzienny ruch: lekkie wystromienie przez wzrost 10Y. W tydzień (od 23.11) 2Y ok. +20 pb, 10Y ok. +14 pb; w miesiąc (od 30.10) 2Y ok. +27 pb, 10Y ok. +12 pb – w obu okresach spłaszczenie przez wzrost 2Y (zaostrzanie polityki pieniężnej) → 🔴 bez zmian. Nota wieczorna 2.12: AP (wtórne) – 10Y 5,08% w trakcie sesji 2.12; brak zamknięcia 2Y za 2.12 w dostępnych źródłach (Treasury niedostępny). Bez zmiany oceny tygodniowej i miesięcznej (spłaszczenie przez wzrost 2Y) → 🔴 bez zmian. Nota wieczorna 3.12 (CNBC, 3.12 – wtórne; Treasury niedostępny): 2Y 4,852%, 10Y 5,072% → 0,22 pp. W tydzień i miesiąc nadal spłaszczenie przez wzrost 2Y przy wycenianej na ok. 95% podwyżce Fed 9.12 (CME FedWatch) → 🔴 bez zmian.",
+      "note_en": "Treasury 30 Nov: 2Y 4.74%, 10Y 4.93% → 0.19 pp (27 Nov: 0.25 pp). Over the week (since 23 Nov: 2Y 4.63%, 10Y 4.92%) 2Y +11 bp, 10Y +1 bp; over the month (since 30 Oct: 2Y 4.56%, 10Y 4.94%) 2Y +18 bp, 10Y −1 bp. In both periods flattening via a rising 2Y – tightening monetary policy with a December Fed hike priced in → 🔴 (previously 🟡: the month showed a falling 10Y). FRED T10Y2Y – lagged confirmation. Evening note 1 Dec (intraday, secondary – investingLive): 2Y 4.83% (+9.8 bp), 10Y 5.05% (+12.4 bp) → 0.22 pp; the daily move is a slight steepening via a rising 10Y (term premium). Over the week (since 23 Nov) 2Y about +20 bp, 10Y about +13 bp; over the month (since 30 Oct) 2Y about +27 bp, 10Y about +11 bp – still flattening via a rising 2Y → 🔴 unchanged; Treasury close for 1 Dec to be confirmed. Note 2 Dec (secondary – CNBC, Treasury unavailable): 1 Dec close – 2Y about 4.83% (+9 bp), 10Y about 5.06% (+13 bp) → about 0.23 pp. Daily move: a slight steepening via a rising 10Y. Over the week (since 23 Nov) 2Y about +20 bp, 10Y about +14 bp; over the month (since 30 Oct) 2Y about +27 bp, 10Y about +12 bp – in both periods flattening via a rising 2Y (tightening monetary policy) → 🔴 unchanged. Evening note 2 Dec: AP (secondary) – 10Y at 5.08% intraday on 2 Dec; no 2Y close for 2 Dec in available sources (Treasury unavailable). Weekly and monthly assessment unchanged (flattening via rising 2Y) → 🔴 unchanged. Evening note 3 Dec (CNBC, 3 Dec – secondary; Treasury unavailable): 2Y 4.852%, 10Y 5.072% → 0.22 pp. Over the week and the month still flattening via a rising 2Y, with a Fed hike on 9 Dec priced at about 95% (CME FedWatch) → 🔴 unchanged.",
       "status_since": "2026-12-01",
       "status_prev": "yellow"
     },
@@ -837,8 +816,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
-      "note": "Prezes BoJ Ueda (przemówienie w Nagoi 30.11, Reuters): bank podejmie „właściwe” decyzje na posiedzeniu 17–18.12; po wystąpieniu swapy OIS wyceniają grudniową podwyżkę do 1,5% z 1,25% na ok. 86% (wcześniej 79%) → > 50% → 🟡 bez zmian. USD/JPY ok. 159,72 30.11 w trakcie sesji (Reuters; piątkowe zamknięcie 159,52) – jen nie umocnił się, zmiana w ostatnim miesiącu w przedziale ±3%. Ankieta Reutersa: większość analityków oczekuje 1,5% w grudniu i 1,75% do końca marca. Grudniowa podwyżka utrzymałaby 🟡, więc bez prognozy w punktach. Nota wieczorna 1.12: USD/JPY wzrósł ok. 0,6% do ok. 160,50 (FinScans – wtórne) po mocnych danych z USA; jen słabszy, nie silniejszy → kryterium kursowe nie wskazuje 🟡/🔴; status 🟡 nadal z wyceny podwyżki BoJ (ok. 86%). Nota 2.12: Reuters (2.12; przedruk Investing.com) – dolar blisko 21-miesięcznego szczytu, jen do 160,85 za dolara, rośnie ryzyko interwencji; FinScans (wtórne) – USD/JPY blisko 161,00. Jen słabszy, nie silniejszy → kryterium kursowe nie wskazuje 🟡/🔴; wycena podwyżki BoJ 17–18.12 ok. 86–90% → 🟡 bez zmian. Nota 3.12: USD/JPY 160,96 (3.12, AP) wobec 160,83; jen dalej słabszy, zmiana w miesiąc w przedziale ±3%; wycena podwyżki BoJ 17–18.12 ok. 75–95% w zależności od źródła → 🟡 bez zmian.",
-      "note_en": "BoJ Governor Ueda (Nagoya speech, 30 Nov, Reuters): the bank will make \"appropriate\" decisions at its 17–18 Dec meeting; after the speech OIS price a December hike to 1.5% from 1.25% at about 86% (previously 79%) → > 50% → 🟡 unchanged. USD/JPY about 159.72 on 30 Nov intraday (Reuters; Friday close 159.52) – the yen did not strengthen, the one-month change is within ±3%. Reuters poll: most analysts expect 1.5% in December and 1.75% by end-March. A December hike would keep 🟡, so no outlook in points. Evening note 1 Dec: USD/JPY rose about 0.6% to around 160.50 (FinScans – secondary) after strong US data; the yen weaker, not stronger → the exchange-rate criterion points to neither 🟡 nor 🔴; 🟡 still from pricing of a BoJ hike (about 86%). Note 2 Dec: Reuters (2 Dec; Investing.com reprint) – the dollar near a 21-month high, the yen down to 160.85 per dollar, intervention risk rising; FinScans (secondary) – USD/JPY near 161.00. The yen weaker, not stronger → the exchange-rate criterion points to neither 🟡 nor 🔴; pricing of a BoJ hike on 17–18 Dec about 86–90% → 🟡 unchanged. Note 3 Dec: USD/JPY 160.96 (3 Dec, AP) vs 160.83; the yen still weaker, the monthly change within ±3%; pricing of a BoJ hike on 17–18 Dec about 75–95% depending on the source → 🟡 unchanged.",
+      "note": "Prezes BoJ Ueda (przemówienie w Nagoi 30.11, Reuters): bank podejmie „właściwe” decyzje na posiedzeniu 17–18.12; po wystąpieniu swapy OIS wyceniają grudniową podwyżkę do 1,5% z 1,25% na ok. 86% (wcześniej 79%) → > 50% → 🟡 bez zmian. USD/JPY ok. 159,72 30.11 w trakcie sesji (Reuters; piątkowe zamknięcie 159,52) – jen nie umocnił się, zmiana w ostatnim miesiącu w przedziale ±3%. Ankieta Reutersa: większość analityków oczekuje 1,5% w grudniu i 1,75% do końca marca. Grudniowa podwyżka utrzymałaby 🟡, więc bez prognozy w punktach. Nota wieczorna 1.12: USD/JPY wzrósł ok. 0,6% do ok. 160,50 (FinScans – wtórne) po mocnych danych z USA; jen słabszy, nie silniejszy → kryterium kursowe nie wskazuje 🟡/🔴; status 🟡 nadal z wyceny podwyżki BoJ (ok. 86%). Nota 2.12: Reuters (2.12; przedruk Investing.com) – dolar blisko 21-miesięcznego szczytu, jen do 160,85 za dolara, rośnie ryzyko interwencji; FinScans (wtórne) – USD/JPY blisko 161,00. Jen słabszy, nie silniejszy → kryterium kursowe nie wskazuje 🟡/🔴; wycena podwyżki BoJ 17–18.12 ok. 86–90% → 🟡 bez zmian. Nota 3.12: USD/JPY 160,96 (3.12, AP) wobec 160,83; jen dalej słabszy, zmiana w miesiąc w przedziale ±3%; wycena podwyżki BoJ 17–18.12 ok. 75–95% w zależności od źródła → 🟡 bez zmian. Nota wieczorna 3.12: USD/JPY ok. 160,50 (TMGM, 3.12 – wtórne) po szczycie ok. 161,50 2.12; jen nie umocnił się → 🟡 bez zmian (wycena podwyżki BoJ 17–18.12).",
+      "note_en": "BoJ Governor Ueda (Nagoya speech, 30 Nov, Reuters): the bank will make \"appropriate\" decisions at its 17–18 Dec meeting; after the speech OIS price a December hike to 1.5% from 1.25% at about 86% (previously 79%) → > 50% → 🟡 unchanged. USD/JPY about 159.72 on 30 Nov intraday (Reuters; Friday close 159.52) – the yen did not strengthen, the one-month change is within ±3%. Reuters poll: most analysts expect 1.5% in December and 1.75% by end-March. A December hike would keep 🟡, so no outlook in points. Evening note 1 Dec: USD/JPY rose about 0.6% to around 160.50 (FinScans – secondary) after strong US data; the yen weaker, not stronger → the exchange-rate criterion points to neither 🟡 nor 🔴; 🟡 still from pricing of a BoJ hike (about 86%). Note 2 Dec: Reuters (2 Dec; Investing.com reprint) – the dollar near a 21-month high, the yen down to 160.85 per dollar, intervention risk rising; FinScans (secondary) – USD/JPY near 161.00. The yen weaker, not stronger → the exchange-rate criterion points to neither 🟡 nor 🔴; pricing of a BoJ hike on 17–18 Dec about 86–90% → 🟡 unchanged. Note 3 Dec: USD/JPY 160.96 (3 Dec, AP) vs 160.83; the yen still weaker, the monthly change within ±3%; pricing of a BoJ hike on 17–18 Dec about 75–95% depending on the source → 🟡 unchanged. Evening note 3 Dec: USD/JPY about 160.50 (TMGM, 3 Dec – secondary) after a high of about 161.50 on 2 Dec; the yen did not strengthen → 🟡 unchanged (pricing of a BoJ hike on 17–18 Dec).",
       "status_since": "2026-10-16"
     },
     {
@@ -939,11 +918,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-12-03",
-      "title": "Jensen Huang przed senacką Komisją Bankową; zamknięcie księgi kredytu CoreWeave 4,3 mld USD (A6, A7)",
-      "title_en": "Jensen Huang before the Senate Banking Committee; book close for CoreWeave's USD 4.3bn loan (A6, A7)"
-    },
     {
       "date": "2026-12-04",
       "title": "Dane o zatrudnieniu w USA za listopad (E3)",
