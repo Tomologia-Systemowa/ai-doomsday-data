@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "updated_at": "2026-12-03T21:57:27+01:00",
+  "updated_at": "2026-12-04T08:01:19+01:00",
   "files": [
     {
       "date": "2026-10-04",
@@ -427,6 +427,13 @@
       "file": "history-03-12-2026.json",
       "kind": "short",
       "score": 594,
+      "band": "Pęknięcia"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "history-04-12-2026.json",
+      "kind": "short",
+      "score": 599,
       "band": "Pęknięcia"
     }
   ]
