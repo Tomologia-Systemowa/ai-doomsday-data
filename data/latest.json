@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "report_type": "short",
   "score": 599,
   "band": "Pęknięcia",
   "band_en": "Cracks",
   "change_vs_previous": 0,
-  "headline": "Sobotni wieczór bez nowych odczytów: rynki zamknięte, a raporty z piątku – opóźniony raport kwartalny Nvidii i słabsze tempo sprzedaży OpenAI według WSJ – nadal czekają na potwierdzenie i dalszy ciąg.",
-  "headline_en": "A Saturday evening with no new readings: markets are closed, and Friday's reports – Nvidia's delayed quarterly report and OpenAI's slower sales pace according to the WSJ – still await confirmation and follow-up.",
-  "summary": "Wynik 599/1000 – bez zmian wobec porannego raportu; Pęknięcia, na granicy Korekty. Wieczorny przegląd nie przyniósł nowych odczytów: rynki są zamknięte, Treasury nie opublikował jeszcze piątkowego zamknięcia, a doniesienie WSJ o tempie sprzedaży OpenAI blisko 20% poniżej celu na IV kw. wciąż nie ma drugiego, niezależnego źródła. Dalej: rozszerzenie Hang Seng Tech 7.12 i decyzja Fed 9.12.",
-  "summary_en": "Score 599/1000 – unchanged from the morning report; Cracks, on the edge of Correction. The evening review brought no new readings: markets are closed, Treasury has not yet published Friday's close, and the WSJ report of OpenAI's sales pace running nearly 20% below its Q4 target still has no second, independent source. Next: the Hang Seng Tech expansion on 7 Dec and the Fed decision on 9 Dec.",
-  "report_file": "history/history-05-12-2026.json",
+  "headline": "Niedziela bez przełomu: wynajem procesorów graficznych H100 potaniał w sobotę o 6%, a doniesienie o słabszej sprzedaży OpenAI wciąż opiera się na jednym źródle.",
+  "headline_en": "A Sunday with no breakthrough: renting H100 graphics processors got 6% cheaper on Saturday, and the report of OpenAI's weaker sales still rests on a single source.",
+  "summary": "Wynik 599/1000 – bez zmian wobec sobotniego raportu; Pęknięcia, na granicy Korekty. Jedyny nowy odczyt to indeks cen wynajmu procesorów H100 (Ornn): −6,3% w ciągu dnia i −9,3% w miesiąc – spadek, ale wciąż poniżej progu zmiany statusu. Doniesienie WSJ o tempie sprzedaży OpenAI ok. 20% poniżej planu nadal nie ma drugiego niezależnego źródła. W tym tygodniu: rozszerzenie Hang Seng Tech 7.12, decyzja Fed i ewentualny raport 10-Q Nvidii 9.12.",
+  "summary_en": "Score 599/1000 – unchanged from Saturday's report; Cracks, on the edge of Correction. The only new reading is the H100 rental price index (Ornn): −6.3% on the day and −9.3% over a month – a decline, but still below the threshold for a status change. The WSJ report of OpenAI's sales pace running about 20% below plan still has no second independent source. This week: the Hang Seng Tech expansion on 7 Dec, the Fed decision and a possible Nvidia 10-Q on 9 Dec.",
+  "report_file": "history/history-06-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -28,151 +28,170 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "result": "unchanged",
-        "note": "Wieczór 5.12: plik Treasury nadal kończy się na 3.12 (10Y 5,08%); zamknięcie 4.12 nieopublikowane."
+        "note": "Plik Treasury nadal kończy się na 3.12 (10Y 5,08%); zamknięcie 4.12 nieopublikowane. briefs.co (4.12, przed danymi o zatrudnieniu – wtórne): 10Y ok. 5,07%."
       },
       "A2": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI; FRED do 3.12."
+        "note": "FRED do 3.12 (0,93%); brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "FRED 3.12: 3,48% (2.12: 3,48%) → 🟢; brak odczytu 4.12."
+        "note": "FRED 3.12: 3,48% → 🟢; brak nowszego odczytu."
       },
       "A5": {
-        "date": "2026-12-05",
-        "source": "https://www.thestandard.com.hk/finance/article/345561/Cost-of-AI-default-insurance-spikes-as-data-centre-confidence-wobbles",
+        "date": "2026-12-06",
+        "source": "https://www.junkbondinvestor.com/p/credit-weekly-record-ai-cds-read",
         "result": "unchanged",
-        "note": "Wyszukiwanie „credit default swaps AI record December 2026”: brak nowych rekordów po 25.11."
+        "note": "Brak nowych rekordów CDS po 25.11 w wyszukiwaniach weekendowych."
       },
       "A6": {
-        "date": "2026-12-05",
-        "source": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/",
+        "date": "2026-12-06",
+        "source": "https://menafn.com/1112069458/New-US-Chip-Export-Curbs-Tighten-Financing-Conditions-For-Asias-AI-Data-Centres",
         "result": "unchanged",
-        "note": "Gwarancja Nvidii dla kampusu SB Energy w Ohio (limit 105 mld USD) – nota; brak nowych transakcji ABS/CMBS."
+        "note": "Brak nowych transakcji ABS/CMBS centrów danych; komunikat prasowy o ostrożności kredytodawców w Azji – nota, bez danych."
       },
       "A7": {
-        "date": "2026-12-05",
-        "source": "https://www.tikr.com/blog/coreweave-bonds-now-yield-over-17-lenders-are-pricing-a-neocloud-in-distress",
+        "date": "2026-12-06",
+        "source": "https://finance.biggo.com/news/da3b3785-a9cd-4d62-9a16-e66ffd2c762d",
         "result": "unchanged",
-        "note": "Brak nowego odczytu rentowności obligacji CoreWeave po 2.12."
+        "note": "Brak datowanego odczytu rentowności obligacji CoreWeave po 2.12 (doniesienia o ok. 18% bez daty – nieuwzględnione)."
       },
       "A8": {
-        "date": "2026-12-05",
-        "source": "https://www.thestandard.com.hk/finance/article/345561/Cost-of-AI-default-insurance-spikes-as-data-centre-confidence-wobbles",
+        "date": "2026-12-06",
+        "source": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
         "result": "unchanged",
-        "note": "Brak nowych zdarzeń kredytowych 4–5.12; Akamai bez zmian."
+        "note": "Brak nowych zdarzeń kredytowych; NT 10-Q Nvidii (4.12) to zdarzenie sprawozdawcze, nie kredytowe – nota z 5.12."
       },
       "B1": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.trendforce.com/presscenter/news",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu hiperskalerów."
+        "note": "Brak zmian prognoz capeksu hiperskalerów w weekend."
       },
       "B2": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://finance.yahoo.com/quote/MAGS/",
         "result": "unchanged",
-        "note": "Sobota – rynki zamknięte; zamknięcie 4.12 już w raporcie porannym (−7,4 pp)."
+        "note": "Weekend – rynki zamknięte; odczyt 4.12 (−7,4 pp) aktualny."
       },
       "B4": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
         "result": "unchanged",
-        "note": "Zamknięcie Hang Seng Tech 4.12 nieznalezione (ostatnie: 3.12 3517,81 pkt); STAR 50 bez zmian wobec raportu porannego."
+        "note": "Zamknięcie Hang Seng Tech 4.12 nadal nieznalezione; rozszerzenie indeksu 7.12."
       },
       "B5": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
         "result": "unchanged",
-        "note": "Brak aktualizacji Cleanview; nowe głosowania lokalne (Denton 1.12) już w nocie."
-      },
-      "C5": {
-        "date": "2026-12-05",
-        "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
-        "result": "unchanged",
-        "note": "Brak nowych środków stanowych lub federalnych 4–5.12."
+        "note": "Brak aktualizacji Cleanview; ostatnie głosowanie lokalne Denton (1.12) już w nocie."
       },
       "C3": {
-        "date": "2026-12-05",
-        "source": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/",
+        "date": "2026-12-06",
+        "source": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
         "result": "unchanged",
-        "note": "Wyszukiwanie „OpenAI November revenue below fourth-quarter target confirmed Reuters”: tylko przedruki WSJ; odczyt niepotwierdzony trwa."
+        "note": "Wyszukiwanie „OpenAI revenue below target confirmed December 2026”: tylko re-raporty WSJ (Bloomberg Government, City AM, The Decoder); brak komentarza OpenAI – odczyt nadal niepotwierdzony."
+      },
+      "C5": {
+        "date": "2026-12-06",
+        "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
+        "result": "unchanged",
+        "note": "Brak nowych środków stanowych lub federalnych 5–6.12."
       },
       "D1": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "OCPI H100 4.12: +3,8% d/d, −1,3% w 7 dni, −13,9% w 30 dni – bez zmian wobec raportu porannego."
+        "result": "changed",
+        "note": "OCPI H100 5.12: −6,3% d/d, −9,3% w 7 i 30 dni → 🟡 bez zmian."
       },
       "D2": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.trendforce.com/presscenter/news",
         "result": "unchanged",
         "note": "Brak komunikatów TrendForce po 4.12."
       },
       "D6": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.koreajoongangdaily.com/",
         "result": "unchanged",
         "note": "Następny odczyt (1–10.12) 11.12."
       },
       "E2": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "result": "unchanged",
-        "note": "Treasury bez zamknięcia 4.12; status oparty na odczycie z raportu porannego."
+        "note": "Treasury bez zamknięcia 4.12; status na odczycie z 4.12 (CNBC)."
       },
       "E3": {
-        "date": "2026-12-05",
-        "source": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/",
+        "date": "2026-12-06",
+        "source": "https://www.briefs.co/?p=36107",
         "result": "unchanged",
-        "note": "Brak nowego odczytu FedWatch po danych z 4.12; decyzja 9.12."
+        "note": "briefs.co (4.12, przed danymi o zatrudnieniu – wtórne): kontrakty ok. 91,5% na podwyżkę o 25 pb 9.12; stopa bez zmian do decyzji."
       },
       "E4": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
         "result": "unchanged",
         "note": "Rynki zamknięte; posiedzenie BoJ 17–18.12."
       },
       "F1": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
         "result": "unchanged",
-        "note": "Brak nowych moratoriów stanowych."
+        "note": "Brak nowych moratoriów stanowych; lokalnie Denton (1.12) już w nocie."
       },
       "G2": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://thenextweb.com/news/openai-gpt-6-sol-luna-api-price-cut",
         "result": "unchanged",
-        "note": "Brak nowych zmian cenników modeli frontier 4–5.12."
+        "note": "Brak nowych zmian cenników modeli frontier."
       },
       "G3": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
         "note": "Brak nowego udziału open-source w Ramp; odczyt wygasa 8.12."
       },
       "G4": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "https://artificialanalysis.ai/models/open-source",
         "result": "unchanged",
         "note": "Brak nowych wyników AA dla modeli open-weight po 4.12."
       }
     },
-    "reuters": [],
+    "reuters": [
+      {
+        "date": "2026-12-05",
+        "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
+        "url": "https://aiuniversejournal.org/issues/2026-12-05/",
+        "signal": null
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
+        "url": "https://aiuniversejournal.org/issues/2026-12-05/",
+        "signal": null
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Mozilla plans to move Firefox off P-256 encryption standard",
+        "url": "https://artificiallyintimidating.com/p/ai-brief-december-5-2026",
+        "signal": null
+      }
+    ],
     "trendforce": [],
     "searches": {
-      "A": 3,
+      "A": 4,
       "B": 2,
       "C": 2,
-      "D": 2,
+      "D": 3,
       "E": 2,
       "F": 1,
       "G": 1
@@ -638,16 +657,16 @@
       "category": "D",
       "name": "Stawki wynajmu GPU",
       "name_en": "GPU rental rates",
-      "value": -13.9,
+      "value": null,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (odczyt 3.12, sprawdzone 4.12 wieczorem): −2,0% d/d, −8,5% w 7 dni, −17,3% w 30 dni. Spot w dół ≥ 15% w miesiąc przy braku potwierdzonego spadku stawek kontraktowych → 🟡 (wczesne ostrzeżenie); 🔴 wymaga spadku stawek kontraktowych 3 miesiące z rzędu lub równoczesnego spadku spot i kontraktów. Nota 5.12: Ornn OCPI H100 – rozliczenie 4.12: +3,8% d/d, −1,3% w 7 dni, −13,9% w 30 dni (3.12: −17,3%). Spadek spot w miesiąc wrócił poniżej 15%, ale stawki nie rosną; brak odczytu stawek kontraktowych → 🟡 bez zmian, blisko progu.",
-      "note_en": "Ornn OCPI H100 (3 Dec reading, checked on the evening of 4 Dec): −2.0% d/d, −8.5% over 7 days, −17.3% over 30 days. Spot down ≥ 15% in a month with no confirmed fall in contract rates → 🟡 (early warning); 🔴 requires contract rates falling 3 months in a row or spot and contracts falling together. Note 5 Dec: Ornn OCPI H100 – 4 Dec settle: +3.8% d/d, −1.3% over 7 days, −13.9% over 30 days (3 Dec: −17.3%). The monthly spot fall is back below 15%, but rates are not rising; no contract-rate reading → 🟡 unchanged, near threshold.",
+      "note": "Ornn OCPI H100 (odczyt 3.12, sprawdzone 4.12 wieczorem): −2,0% d/d, −8,5% w 7 dni, −17,3% w 30 dni. Spot w dół ≥ 15% w miesiąc przy braku potwierdzonego spadku stawek kontraktowych → 🟡 (wczesne ostrzeżenie); 🔴 wymaga spadku stawek kontraktowych 3 miesiące z rzędu lub równoczesnego spadku spot i kontraktów. Nota 5.12: Ornn OCPI H100 – rozliczenie 4.12: +3,8% d/d, −1,3% w 7 dni, −13,9% w 30 dni (3.12: −17,3%). Spadek spot w miesiąc wrócił poniżej 15%, ale stawki nie rosną; brak odczytu stawek kontraktowych → 🟡 bez zmian, blisko progu. Nota 6.12: Ornn OCPI H100 – rozliczenie 5.12: −6,3% d/d, −9,3% w 7 dni, −9,3% w 30 dni. Spadek w miesiąc pozostaje poniżej 15%; brak odczytu stawek kontraktowych → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (3 Dec reading, checked on the evening of 4 Dec): −2.0% d/d, −8.5% over 7 days, −17.3% over 30 days. Spot down ≥ 15% in a month with no confirmed fall in contract rates → 🟡 (early warning); 🔴 requires contract rates falling 3 months in a row or spot and contracts falling together. Note 5 Dec: Ornn OCPI H100 – 4 Dec settle: +3.8% d/d, −1.3% over 7 days, −13.9% over 30 days (3 Dec: −17.3%). The monthly spot fall is back below 15%, but rates are not rising; no contract-rate reading → 🟡 unchanged, near threshold. Note 6 Dec: Ornn OCPI H100 – 5 Dec settlement: −6.3% d/d, −9.3% over 7 days, −9.3% over 30 days. The monthly decline stays below 15%; no contract-rate reading → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
