@@ -6,10 +6,10 @@
   "band": "Pęknięcia",
   "band_en": "Cracks",
   "change_vs_previous": 0,
-  "headline": "Niedziela bez przełomu: wynajem procesorów graficznych H100 potaniał w sobotę o 6%, a doniesienie o słabszej sprzedaży OpenAI wciąż opiera się na jednym źródle.",
-  "headline_en": "A Sunday with no breakthrough: renting H100 graphics processors got 6% cheaper on Saturday, and the report of OpenAI's weaker sales still rests on a single source.",
-  "summary": "Wynik 599/1000 – bez zmian wobec sobotniego raportu; Pęknięcia, na granicy Korekty. Jedyny nowy odczyt to indeks cen wynajmu procesorów H100 (Ornn): −6,3% w ciągu dnia i −9,3% w miesiąc – spadek, ale wciąż poniżej progu zmiany statusu. Doniesienie WSJ o tempie sprzedaży OpenAI ok. 20% poniżej planu nadal nie ma drugiego niezależnego źródła. W tym tygodniu: rozszerzenie Hang Seng Tech 7.12, decyzja Fed i ewentualny raport 10-Q Nvidii 9.12.",
-  "summary_en": "Score 599/1000 – unchanged from Saturday's report; Cracks, on the edge of Correction. The only new reading is the H100 rental price index (Ornn): −6.3% on the day and −9.3% over a month – a decline, but still below the threshold for a status change. The WSJ report of OpenAI's sales pace running about 20% below plan still has no second independent source. This week: the Hang Seng Tech expansion on 7 Dec, the Fed decision and a possible Nvidia 10-Q on 9 Dec.",
+  "headline": "Spokojny niedzielny wieczór: żadnych nowych odczytów, które zmieniałyby obraz – barometr czeka na decyzję Fed i raport Nvidii.",
+  "headline_en": "A quiet Sunday evening: no new readings that change the picture – the barometer is waiting for the Fed decision and Nvidia's report.",
+  "summary": "Wynik 599/1000 – bez zmian wobec porannego raportu; Pęknięcia, na granicy Korekty. Od rana nie pojawił się żaden nowy odczyt zmieniający status sygnału. W nocie do zdarzeń kredytowych odnotowano, że fundusz private credit Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty – oddał 5% wobec wniosków o ok. 15% – ale raporty nie wskazują jego ekspozycji na AI. W tym tygodniu: rozszerzenie Hang Seng Tech 7.12, decyzja Fed 9.12, wyniki Oracle ok. 10.12.",
+  "summary_en": "Score 599/1000 – unchanged from the morning report; Cracks, at the boundary with Correction. Since the morning no new reading has changed any signal's status. A note on credit events records that the private credit fund Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row – paying out 5% against requests of about 15% – but the reports give no exposure of the fund to AI. This week: Hang Seng Tech expansion on 7 Dec, the Fed decision on 9 Dec, Oracle results around 10 Dec.",
   "report_file": "history/history-06-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -29,87 +29,81 @@
     "checked": {
       "A1": {
         "date": "2026-12-06",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Plik Treasury nadal kończy się na 3.12 (10Y 5,08%); zamknięcie 4.12 nieopublikowane. briefs.co (4.12, przed danymi o zatrudnieniu – wtórne): 10Y ok. 5,07%."
+        "note": "Niedziela – rynki zamknięte; brak nowego zamknięcia po porannym raporcie."
       },
       "A2": {
         "date": "2026-12-06",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "FRED do 3.12 (0,93%); brak nowego odczytu premii AI."
+        "note": "Brak nowego odczytu premii AI w wyszukiwaniach wieczornych."
       },
       "A3": {
         "date": "2026-12-06",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "FRED 3.12: 3,48% → 🟢; brak nowszego odczytu."
+        "note": "Niedziela – brak nowego odczytu FRED."
       },
       "A5": {
         "date": "2026-12-06",
-        "source": "https://www.junkbondinvestor.com/p/credit-weekly-record-ai-cds-read",
+        "source": "https://fourweekmba.com/?p=324409",
         "result": "unchanged",
-        "note": "Brak nowych rekordów CDS po 25.11 w wyszukiwaniach weekendowych."
+        "note": "Wyszukiwania „CDS record”, „SoftBank CDS”, „CoreWeave CDS” grudzień 2026: brak nowych rekordów po 25.11."
       },
       "A6": {
         "date": "2026-12-06",
-        "source": "https://menafn.com/1112069458/New-US-Chip-Export-Curbs-Tighten-Financing-Conditions-For-Asias-AI-Data-Centres",
+        "source": "https://finance.yahoo.com/news/cliffwaters-33b-private-credit-fund-180553191.html",
         "result": "unchanged",
-        "note": "Brak nowych transakcji ABS/CMBS centrów danych; komunikat prasowy o ostrożności kredytodawców w Azji – nota, bez danych."
+        "note": "Brak nowych transakcji ABS/CMBS centrów danych ani zmian standardów."
       },
       "A7": {
         "date": "2026-12-06",
-        "source": "https://finance.biggo.com/news/da3b3785-a9cd-4d62-9a16-e66ffd2c762d",
+        "source": "https://news.bgov.com/bankruptcy-law/coreweave-woes-risk-shutting-down-ai-junk-market-credit-weekly",
         "result": "unchanged",
-        "note": "Brak datowanego odczytu rentowności obligacji CoreWeave po 2.12 (doniesienia o ok. 18% bez daty – nieuwzględnione)."
+        "note": "Brak nowego datowanego odczytu rentowności obligacji neocloudów po 2.12."
       },
       "A8": {
         "date": "2026-12-06",
-        "source": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+        "source": "https://fourweekmba.com/ai-cliffwater-caps-withdrawals-from-30b-credit-fund-again/",
         "result": "unchanged",
-        "note": "Brak nowych zdarzeń kredytowych; NT 10-Q Nvidii (4.12) to zdarzenie sprawozdawcze, nie kredytowe – nota z 5.12."
+        "note": "Limit wypłat Cliffwater (Bloomberg 3.12) bez potwierdzonej ekspozycji na AI – nota; Akamai nadal BB+."
       },
       "B1": {
         "date": "2026-12-06",
-        "source": "https://www.trendforce.com/presscenter/news",
+        "source": "https://www.nasdaq.com/articles/will-oracles-35b-capex-plan-ensure-future-growth-or-prove-risky",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu hiperskalerów w weekend."
+        "note": "Brak zmian prognoz capeksu; wyniki Oracle ok. 10.12."
       },
       "B2": {
         "date": "2026-12-06",
         "source": "https://finance.yahoo.com/quote/MAGS/",
         "result": "unchanged",
-        "note": "Weekend – rynki zamknięte; odczyt 4.12 (−7,4 pp) aktualny."
+        "note": "Weekend – rynki zamknięte; odczyt 4.12 aktualny."
       },
       "B4": {
         "date": "2026-12-06",
-        "source": "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
+        "source": "https://www.thestandard.com.hk/finance/article/349152/Hang-Seng-Tech-Index-expands-to-50-stocks-adding-CATL-and-Luxshare-HSI-unchanged",
         "result": "unchanged",
-        "note": "Zamknięcie Hang Seng Tech 4.12 nadal nieznalezione; rozszerzenie indeksu 7.12."
+        "note": "Weekend – rynki zamknięte; rozszerzenie Hang Seng Tech do 50 spółek od 7.12."
       },
       "B5": {
         "date": "2026-12-06",
         "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
         "result": "unchanged",
-        "note": "Brak aktualizacji Cleanview; ostatnie głosowanie lokalne Denton (1.12) już w nocie."
-      },
-      "C3": {
-        "date": "2026-12-06",
-        "source": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
-        "result": "unchanged",
-        "note": "Wyszukiwanie „OpenAI revenue below target confirmed December 2026”: tylko re-raporty WSJ (Bloomberg Government, City AM, The Decoder); brak komentarza OpenAI – odczyt nadal niepotwierdzony."
+        "note": "Brak aktualizacji Cleanview i nowych decyzji."
       },
       "C5": {
         "date": "2026-12-06",
         "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
         "result": "unchanged",
-        "note": "Brak nowych środków stanowych lub federalnych 5–6.12."
+        "note": "Wyszukiwanie „data center moratorium governor pause December 2026”: brak nowych środków."
       },
       "D1": {
         "date": "2026-12-06",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "changed",
-        "note": "OCPI H100 5.12: −6,3% d/d, −9,3% w 7 i 30 dni → 🟡 bez zmian."
+        "result": "unchanged",
+        "note": "OCPI H100: ostatni odczyt nadal 5.12 (−6,3% d/d, −9,3% w 30 dni) → 🟡 bez zmian."
       },
       "D2": {
         "date": "2026-12-06",
@@ -125,33 +119,33 @@
       },
       "E2": {
         "date": "2026-12-06",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Treasury bez zamknięcia 4.12; status na odczycie z 4.12 (CNBC)."
+        "note": "Niedziela – brak nowego zamknięcia."
       },
       "E3": {
         "date": "2026-12-06",
-        "source": "https://www.briefs.co/?p=36107",
+        "source": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/",
         "result": "unchanged",
-        "note": "briefs.co (4.12, przed danymi o zatrudnieniu – wtórne): kontrakty ok. 91,5% na podwyżkę o 25 pb 9.12; stopa bez zmian do decyzji."
+        "note": "Rynek nadal wycenia podwyżkę 9.12; brak nowych wypowiedzi Fed w weekend."
       },
       "E4": {
         "date": "2026-12-06",
-        "source": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+        "source": "https://www.boj.or.jp/en/",
         "result": "unchanged",
-        "note": "Rynki zamknięte; posiedzenie BoJ 17–18.12."
+        "note": "Rynki zamknięte; posiedzenie BoJ 17–18.12; brak nowych wypowiedzi."
       },
       "F1": {
         "date": "2026-12-06",
         "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
         "result": "unchanged",
-        "note": "Brak nowych moratoriów stanowych; lokalnie Denton (1.12) już w nocie."
+        "note": "Brak nowych moratoriów stanowych."
       },
       "G2": {
         "date": "2026-12-06",
-        "source": "https://thenextweb.com/news/openai-gpt-6-sol-luna-api-price-cut",
+        "source": "https://venturebeat.com/2026/07/30/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
         "result": "unchanged",
-        "note": "Brak nowych zmian cenników modeli frontier."
+        "note": "Wyszukiwanie „API price cut December 2026”: brak nowych zmian cenników modeli frontier."
       },
       "G3": {
         "date": "2026-12-06",
@@ -163,38 +157,25 @@
         "date": "2026-12-06",
         "source": "https://artificialanalysis.ai/models/open-source",
         "result": "unchanged",
-        "note": "Brak nowych wyników AA dla modeli open-weight po 4.12."
+        "note": "Brak nowych wydań open-weight z wynikiem AA po 4.12."
+      },
+      "C3": {
+        "date": "2026-12-06",
+        "source": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+        "result": "unchanged",
+        "note": "Ponowne wyszukiwanie „OpenAI revenue below target December 2026”: wyłącznie re-raporty WSJ (3.12) – odczyt nadal niepotwierdzony."
       }
     },
-    "reuters": [
-      {
-        "date": "2026-12-05",
-        "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
-        "url": "https://aiuniversejournal.org/issues/2026-12-05/",
-        "signal": null
-      },
-      {
-        "date": "2026-12-05",
-        "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
-        "url": "https://aiuniversejournal.org/issues/2026-12-05/",
-        "signal": null
-      },
-      {
-        "date": "2026-12-05",
-        "title": "Mozilla plans to move Firefox off P-256 encryption standard",
-        "url": "https://artificiallyintimidating.com/p/ai-brief-december-5-2026",
-        "signal": null
-      }
-    ],
+    "reuters": [],
     "trendforce": [],
     "searches": {
       "A": 4,
       "B": 2,
       "C": 2,
-      "D": 3,
+      "D": 2,
       "E": 2,
       "F": 1,
-      "G": 1
+      "G": 2
     }
   },
   "lasting_events": [
@@ -447,9 +428,8 @@
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
-      "note": "Trwałe zdarzenie ciężkie: 9.11 S&P obniżył rating Akamai Technologies do BB+ (poziom spekulacyjny); warunek końca (powrót do ratingu inwestycyjnego) niespełniony → 🔴. Nowe 25.11 (Reuters, Bloomberg): S&P umieścił rating Nvidii AA na liście CreditWatch z perspektywą negatywną z powodu ryzyk zarządczych i ładu korporacyjnego (niezależność rady, sukcesja, nadzór po odwołaniu i przywróceniu Huanga, pytania o kontrolę eksportu do Chin); ewentualna obniżka o jeden stopień do AA- w ciągu ok. 90 dni. To nie jest obniżka ani rating spekulacyjny – tylko nota, bez zmiany statusu. W poniedziałek 23.11 akcje Nvidii wzrosły o 31,48% po przywróceniu Huanga; 25.11 ok. 15:00 czasu nowojorskiego −4,76% (147,99 USD; StockTitan). Anthropic 25.11: w trakcie sesji do 79,65 USD, ok. 15:00 84,32 USD wobec ceny emisyjnej 83 USD (StockTitan) – notowania giełdowe, nie runda ani IPO po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Przegląd 24–25.11 („downgrade”, „refinancing”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń kredytowych. Kontrola 26.11: brak podwyższenia ratingu Akamai do poziomu inwestycyjnego – zdarzenie trwa. Kontrola trwałego zdarzenia 30.11: brak informacji o przywróceniu Akamai ratingu inwestycyjnego w S&P – warunek końca niespełniony. Kontrola wieczorna 30.11: brak informacji o przywróceniu Akamai ratingu inwestycyjnego przez S&P (ostatnia akcja: BB+ z perspektywą stabilną) – warunek końca niespełniony. Nowe 1.12 (Reuters za FT; przedruki Investing.com, MarketScreener): OpenAI ma trudności z domknięciem rundy 20 mld USD – inwestorzy wątpią w wycenę i zdolność pozyskiwania gotówki; według źródeł FT presję zwiększyło IPO Anthropic po wycenie niższej od oczekiwań. Reuters nie zweryfikował informacji. Wtórne (Longbridge, Unbiased Headlines): cel obniżony z ok. 30 mld USD przy wycenie ok. 1,4 bln USD do 20 mld USD przy 1,25 bln USD; termin zapisów przedłużony. Ostatnia zamknięta runda (IV 2026): 852 mld USD po rundzie – nawet obniżona wycena byłaby wyższa, a runda nie upadła, więc to nie jest runda po niższej wycenie; nota, bez zmiany statusu. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 1.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Kontrola 2.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. OpenAI (FT, przedruki 1.12): runda 20 mld USD wciąż otwarta, ok. 11 mld USD zebrane w pierwszym zamknięciu – nota, bez zmiany statusu. Przegląd „downgrade”, „force majeure”, „GPU-backed loan”, „private credit redemptions” (2.12) bez nowych zdarzeń. Nowe 3.12 (nota): S&P obniżył rating zabezpieczonych obligacji Edged Compute (1,3 mld USD) z BB+ do BB i potwierdził rating emitenta BB- z perspektywą negatywną; Fitch – Rating Watch Negative. Przyczyna: opóźnienie przyłącza energii przesuwa otwarcie centrum w Chicago (wynajętego CoreWeave na 16 lat) na II kw. 2028 r.; CoreWeave otrzymuje ulgi czynszowe (ok. 19 mln USD) i ma prawo wypowiedzenia przy dalszym poślizgu ok. 8 miesięcy (Reuters 2.12, DCD, Wisevoter). Emitent był już w kategorii spekulacyjnej, a to obligacje projektowe, nie transza ABS/CMBS; ulgi czynszowe wynikają z umowy, nie z roszczenia siły wyższej → poniżej poziomu 🔴, nota; blisko progu (dalsze opóźnienie lub wypowiedzenie najmu). Kontrola 3.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Reuters (1.12, za The Information): OpenAI spodziewa się spalić 45 mld USD gotówki w 2026 r. i 40 mld USD w 2027 r. – nota (C3). Kontrola 4.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Utknięta syndykacja kredytu Zankore 3,1 mld USD (Bloomberg 3.12) – opóźnienie, nie nieudane refinansowanie ani wezwanie gwarancji Nvidii; poniżej poziomu 🔴 – nota (A6). Wisevoter (4.12, jedno źródło) – OpenAI miał przesunąć IPO na I poł. 2027 r.; niepotwierdzone, a przesunięcie IPO bez spadku wyceny to co najwyżej zdarzenie lekkie – nota. Nota wieczorna 4.12: Reuters (własny tekst, Hongkong, 4.12, źródła anonimowe) potwierdza, że syndykacja kredytu do 3,1 mld USD dla Zankore (Indonezja) utknęła – banki (Citigroup, ING, Natixis, UOB) pytają, czy chipy Nvidii można legalnie wysłać do Indonezji po nowych regułach eksportowych z 19.11; kredyt nie został uruchomiony. To wstrzymana syndykacja, nie nieudane refinansowanie ani niewypłacalność – nie zdarzenie 🔴; status 🔴 z trwałego zdarzenia Akamai bez zmian. Nota wieczorna 4.12: Reuters (własny tekst, Hongkong, 4.12, źródła anonimowe) potwierdza, że syndykacja kredytu do 3,1 mld USD dla Zankore (Indonezja) utknęła – banki (Citigroup, ING, Natixis, UOB) pytają, czy chipy Nvidii można legalnie wysłać do Indonezji po nowych regułach eksportowych z 19.11; kredyt nie został uruchomiony. To wstrzymana syndykacja, nie nieudane refinansowanie ani niewypłacalność – nie zdarzenie 🔴; status 🔴 z trwałego zdarzenia Akamai bez zmian.",
-      "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai Technologies to BB+ (speculative grade); the end condition (back to investment grade) is not met → 🔴. New on 25 Nov (Reuters, Bloomberg): S&P placed Nvidia's AA rating on CreditWatch negative over management and governance risks (board independence, succession, oversight after Huang's removal and reinstatement, questions about export controls to China); a possible one-notch cut to AA- within about 90 days. This is neither a downgrade nor a speculative-grade rating – note only, no status change. On Monday 23 Nov Nvidia shares rose 31.48% after Huang was reinstated; on 25 Nov at about 3 p.m. New York time they were −4.76% (USD 147.99; StockTitan). Anthropic on 25 Nov: as low as USD 79.65 intraday, USD 84.32 at about 3 p.m. against the USD 83 offer price (StockTitan) – market trading, not a round or IPO at a lower valuation. Concerns Anthropic – potential conflict of interest; external sources only. Sweep 24–25 Nov ('downgrade', 'refinancing', 'force majeure', 'private credit redemptions') found no new credit events. Check on 26 Nov: no upgrade of Akamai back to investment grade – the event continues. Lasting-event check on 30 Nov: no report of S&P restoring Akamai to investment grade – end condition not met. Evening check 30 Nov: no report of S&P restoring Akamai to investment grade (latest action: BB+ with a stable outlook) – end condition not met. New 1 Dec (Reuters citing the FT; Investing.com, MarketScreener reprints): OpenAI is struggling to close a USD 20bn round – investors doubt its valuation and its ability to raise cash; according to the FT's sources, Anthropic's IPO at a lower-than-expected valuation added to the pressure. Reuters did not verify the report. Secondary (Longbridge, Unbiased Headlines): target cut from about USD 30bn at a valuation of about USD 1.4 trillion to USD 20bn at USD 1.25 trillion; the subscription deadline was extended. Last closed round (April 2026): USD 852bn post-money – even the reduced valuation would be higher, and the round has not failed, so this is not a down round; noted, no status change. Concerns Anthropic – potential conflict of interest; external sources only. Check 1 Dec: no report of Akamai regaining an investment-grade rating – end condition not met. Check 2 Dec: no information that Akamai's investment-grade rating was restored – end condition not met. OpenAI (FT, reprints 1 Dec): the USD 20bn round still open, about USD 11bn raised in a first close – note, no status change. Sweep of 'downgrade', 'force majeure', 'GPU-backed loan', 'private credit redemptions' (2 Dec) found no new events. New 3 Dec (note): S&P cut Edged Compute's secured notes (USD 1.3bn) from BB+ to BB and affirmed its BB- issuer rating with a negative outlook; Fitch – Rating Watch Negative. Cause: a delayed power connection pushes the opening of its Chicago data center (leased to CoreWeave for 16 years) to Q2 2028; CoreWeave receives rent credits (about USD 19m) and has a termination right if it slips about 8 more months (Reuters 2 Dec, DCD, Wisevoter). The issuer was already speculative grade, these are project bonds, not an ABS/CMBS tranche, and the rent credits come from the contract, not a force majeure claim → below the 🔴 level, note; near threshold (further delay or lease termination). Check 3 Dec: no news of Akamai regaining an investment-grade rating – end condition not met. Reuters (1 Dec, citing The Information): OpenAI expects to burn USD 45bn of cash in 2026 and USD 40bn in 2027 – note (C3). Check 4 Dec: no news of Akamai regaining an investment-grade rating – end condition not met. The stalled syndication of Zankore's USD 3.1bn loan (Bloomberg 3 Dec) is a delay, not a failed refinancing or a call on Nvidia's guarantee; below the 🔴 level – note (A6). Wisevoter (4 Dec, single source) – OpenAI reportedly postponed its IPO to H1 2027; unconfirmed, and a postponed IPO without a lower valuation is at most a light event – note. Evening note 4 Dec: Reuters (own reporting, Hong Kong, 4 Dec, anonymous sources) confirms that syndication of a loan of up to USD 3.1bn for Zankore (Indonesia) has stalled – banks (Citigroup, ING, Natixis, UOB) are asking whether Nvidia chips can legally be shipped to Indonesia under the new export rules of 19 Nov; the loan has not been drawn. This is a stalled syndication, not a failed refinancing or default – not a 🔴 event; status 🔴 from the lasting Akamai event unchanged. Evening note 4 Dec: Reuters (own reporting, Hong Kong, 4 Dec, anonymous sources) confirms that syndication of a loan of up to USD 3.1bn for Zankore (Indonesia) has stalled – banks (Citigroup, ING, Natixis, UOB) are asking whether Nvidia chips can legally be shipped to Indonesia under the new export rules of 19 Nov; the loan has not been drawn. This is a stalled syndication, not a failed refinancing or default – not a 🔴 event; status 🔴 from the lasting Akamai event unchanged.",
-      "conflict_of_interest": true,
+      "note": "Trwałe zdarzenie ciężkie: 9.11 S&P obniżył rating Akamai Technologies do BB+ (poziom spekulacyjny); warunek końca (powrót do ratingu inwestycyjnego) niespełniony → 🔴. Nowe 25.11 (Reuters, Bloomberg): S&P umieścił rating Nvidii AA na liście CreditWatch z perspektywą negatywną z powodu ryzyk zarządczych i ładu korporacyjnego (niezależność rady, sukcesja, nadzór po odwołaniu i przywróceniu Huanga, pytania o kontrolę eksportu do Chin); ewentualna obniżka o jeden stopień do AA- w ciągu ok. 90 dni. To nie jest obniżka ani rating spekulacyjny – tylko nota, bez zmiany statusu. W poniedziałek 23.11 akcje Nvidii wzrosły o 31,48% po przywróceniu Huanga; 25.11 ok. 15:00 czasu nowojorskiego −4,76% (147,99 USD; StockTitan). Anthropic 25.11: w trakcie sesji do 79,65 USD, ok. 15:00 84,32 USD wobec ceny emisyjnej 83 USD (StockTitan) – notowania giełdowe, nie runda ani IPO po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Przegląd 24–25.11 („downgrade”, „refinancing”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń kredytowych. Kontrola 26.11: brak podwyższenia ratingu Akamai do poziomu inwestycyjnego – zdarzenie trwa. Kontrola trwałego zdarzenia 30.11: brak informacji o przywróceniu Akamai ratingu inwestycyjnego w S&P – warunek końca niespełniony. Kontrola wieczorna 30.11: brak informacji o przywróceniu Akamai ratingu inwestycyjnego przez S&P (ostatnia akcja: BB+ z perspektywą stabilną) – warunek końca niespełniony. Nowe 1.12 (Reuters za FT; przedruki Investing.com, MarketScreener): OpenAI ma trudności z domknięciem rundy 20 mld USD – inwestorzy wątpią w wycenę i zdolność pozyskiwania gotówki; według źródeł FT presję zwiększyło IPO Anthropic po wycenie niższej od oczekiwań. Reuters nie zweryfikował informacji. Wtórne (Longbridge, Unbiased Headlines): cel obniżony z ok. 30 mld USD przy wycenie ok. 1,4 bln USD do 20 mld USD przy 1,25 bln USD; termin zapisów przedłużony. Ostatnia zamknięta runda (IV 2026): 852 mld USD po rundzie – nawet obniżona wycena byłaby wyższa, a runda nie upadła, więc to nie jest runda po niższej wycenie; nota, bez zmiany statusu. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 1.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Kontrola 2.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. OpenAI (FT, przedruki 1.12): runda 20 mld USD wciąż otwarta, ok. 11 mld USD zebrane w pierwszym zamknięciu – nota, bez zmiany statusu. Przegląd „downgrade”, „force majeure”, „GPU-backed loan”, „private credit redemptions” (2.12) bez nowych zdarzeń. Nowe 3.12 (nota): S&P obniżył rating zabezpieczonych obligacji Edged Compute (1,3 mld USD) z BB+ do BB i potwierdził rating emitenta BB- z perspektywą negatywną; Fitch – Rating Watch Negative. Przyczyna: opóźnienie przyłącza energii przesuwa otwarcie centrum w Chicago (wynajętego CoreWeave na 16 lat) na II kw. 2028 r.; CoreWeave otrzymuje ulgi czynszowe (ok. 19 mln USD) i ma prawo wypowiedzenia przy dalszym poślizgu ok. 8 miesięcy (Reuters 2.12, DCD, Wisevoter). Emitent był już w kategorii spekulacyjnej, a to obligacje projektowe, nie transza ABS/CMBS; ulgi czynszowe wynikają z umowy, nie z roszczenia siły wyższej → poniżej poziomu 🔴, nota; blisko progu (dalsze opóźnienie lub wypowiedzenie najmu). Kontrola 3.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Reuters (1.12, za The Information): OpenAI spodziewa się spalić 45 mld USD gotówki w 2026 r. i 40 mld USD w 2027 r. – nota (C3). Kontrola 4.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Utknięta syndykacja kredytu Zankore 3,1 mld USD (Bloomberg 3.12) – opóźnienie, nie nieudane refinansowanie ani wezwanie gwarancji Nvidii; poniżej poziomu 🔴 – nota (A6). Wisevoter (4.12, jedno źródło) – OpenAI miał przesunąć IPO na I poł. 2027 r.; niepotwierdzone, a przesunięcie IPO bez spadku wyceny to co najwyżej zdarzenie lekkie – nota. Nota wieczorna 4.12: Reuters (własny tekst, Hongkong, 4.12, źródła anonimowe) potwierdza, że syndykacja kredytu do 3,1 mld USD dla Zankore (Indonezja) utknęła – banki (Citigroup, ING, Natixis, UOB) pytają, czy chipy Nvidii można legalnie wysłać do Indonezji po nowych regułach eksportowych z 19.11; kredyt nie został uruchomiony. To wstrzymana syndykacja, nie nieudane refinansowanie ani niewypłacalność – nie zdarzenie 🔴; status 🔴 z trwałego zdarzenia Akamai bez zmian. Nota wieczorna 4.12: Reuters (własny tekst, Hongkong, 4.12, źródła anonimowe) potwierdza, że syndykacja kredytu do 3,1 mld USD dla Zankore (Indonezja) utknęła – banki (Citigroup, ING, Natixis, UOB) pytają, czy chipy Nvidii można legalnie wysłać do Indonezji po nowych regułach eksportowych z 19.11; kredyt nie został uruchomiony. To wstrzymana syndykacja, nie nieudane refinansowanie ani niewypłacalność – nie zdarzenie 🔴; status 🔴 z trwałego zdarzenia Akamai bez zmian. Kontrola wieczorna 6.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Nota (Bloomberg 3.12 za osobami znającymi sprawę; przedruki StockAnalysis, Investing.com, FourWeekMBA 4.12): fundusz Cliffwater (ok. 30 mld USD) w IV kw. odkupił 5% udziałów wobec wniosków o ok. 15% – czwarty z rzędu kwartał z limitem; S&P obniżył rating funduszu o stopień do A-. Raporty nie podają ekspozycji funduszu na AI ani centra danych – jak przy wcześniejszych limitach (IX–X) nieliczone, bez zmiany statusu.",
+      "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai Technologies to BB+ (speculative grade); the end condition (back to investment grade) is not met → 🔴. New on 25 Nov (Reuters, Bloomberg): S&P placed Nvidia's AA rating on CreditWatch negative over management and governance risks (board independence, succession, oversight after Huang's removal and reinstatement, questions about export controls to China); a possible one-notch cut to AA- within about 90 days. This is neither a downgrade nor a speculative-grade rating – note only, no status change. On Monday 23 Nov Nvidia shares rose 31.48% after Huang was reinstated; on 25 Nov at about 3 p.m. New York time they were −4.76% (USD 147.99; StockTitan). Anthropic on 25 Nov: as low as USD 79.65 intraday, USD 84.32 at about 3 p.m. against the USD 83 offer price (StockTitan) – market trading, not a round or IPO at a lower valuation. Concerns Anthropic – potential conflict of interest; external sources only. Sweep 24–25 Nov ('downgrade', 'refinancing', 'force majeure', 'private credit redemptions') found no new credit events. Check on 26 Nov: no upgrade of Akamai back to investment grade – the event continues. Lasting-event check on 30 Nov: no report of S&P restoring Akamai to investment grade – end condition not met. Evening check 30 Nov: no report of S&P restoring Akamai to investment grade (latest action: BB+ with a stable outlook) – end condition not met. New 1 Dec (Reuters citing the FT; Investing.com, MarketScreener reprints): OpenAI is struggling to close a USD 20bn round – investors doubt its valuation and its ability to raise cash; according to the FT's sources, Anthropic's IPO at a lower-than-expected valuation added to the pressure. Reuters did not verify the report. Secondary (Longbridge, Unbiased Headlines): target cut from about USD 30bn at a valuation of about USD 1.4 trillion to USD 20bn at USD 1.25 trillion; the subscription deadline was extended. Last closed round (April 2026): USD 852bn post-money – even the reduced valuation would be higher, and the round has not failed, so this is not a down round; noted, no status change. Concerns Anthropic – potential conflict of interest; external sources only. Check 1 Dec: no report of Akamai regaining an investment-grade rating – end condition not met. Check 2 Dec: no information that Akamai's investment-grade rating was restored – end condition not met. OpenAI (FT, reprints 1 Dec): the USD 20bn round still open, about USD 11bn raised in a first close – note, no status change. Sweep of 'downgrade', 'force majeure', 'GPU-backed loan', 'private credit redemptions' (2 Dec) found no new events. New 3 Dec (note): S&P cut Edged Compute's secured notes (USD 1.3bn) from BB+ to BB and affirmed its BB- issuer rating with a negative outlook; Fitch – Rating Watch Negative. Cause: a delayed power connection pushes the opening of its Chicago data center (leased to CoreWeave for 16 years) to Q2 2028; CoreWeave receives rent credits (about USD 19m) and has a termination right if it slips about 8 more months (Reuters 2 Dec, DCD, Wisevoter). The issuer was already speculative grade, these are project bonds, not an ABS/CMBS tranche, and the rent credits come from the contract, not a force majeure claim → below the 🔴 level, note; near threshold (further delay or lease termination). Check 3 Dec: no news of Akamai regaining an investment-grade rating – end condition not met. Reuters (1 Dec, citing The Information): OpenAI expects to burn USD 45bn of cash in 2026 and USD 40bn in 2027 – note (C3). Check 4 Dec: no news of Akamai regaining an investment-grade rating – end condition not met. The stalled syndication of Zankore's USD 3.1bn loan (Bloomberg 3 Dec) is a delay, not a failed refinancing or a call on Nvidia's guarantee; below the 🔴 level – note (A6). Wisevoter (4 Dec, single source) – OpenAI reportedly postponed its IPO to H1 2027; unconfirmed, and a postponed IPO without a lower valuation is at most a light event – note. Evening note 4 Dec: Reuters (own reporting, Hong Kong, 4 Dec, anonymous sources) confirms that syndication of a loan of up to USD 3.1bn for Zankore (Indonesia) has stalled – banks (Citigroup, ING, Natixis, UOB) are asking whether Nvidia chips can legally be shipped to Indonesia under the new export rules of 19 Nov; the loan has not been drawn. This is a stalled syndication, not a failed refinancing or default – not a 🔴 event; status 🔴 from the lasting Akamai event unchanged. Evening note 4 Dec: Reuters (own reporting, Hong Kong, 4 Dec, anonymous sources) confirms that syndication of a loan of up to USD 3.1bn for Zankore (Indonesia) has stalled – banks (Citigroup, ING, Natixis, UOB) are asking whether Nvidia chips can legally be shipped to Indonesia under the new export rules of 19 Nov; the loan has not been drawn. This is a stalled syndication, not a failed refinancing or default – not a 🔴 event; status 🔴 from the lasting Akamai event unchanged. Evening check 6 Dec: no report of Akamai's investment-grade rating being restored – end condition not met. Note (Bloomberg 3 Dec citing people familiar with the matter; reprints StockAnalysis, Investing.com, FourWeekMBA 4 Dec): the Cliffwater fund (about USD 30bn) bought back 5% of shares in Q4 against requests of about 15% – the fourth capped quarter in a row; S&P cut the fund's rating one notch to A-. The reports give no exposure of the fund to AI or data centers – as with earlier limits (Sep–Oct) not counted, no status change.",
       "status_since": "2026-11-09",
       "status_prev": "yellow",
       "lasting": [
