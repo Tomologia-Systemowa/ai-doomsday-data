@@ -1,24 +1,36 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-06",
-  "report_type": "short",
-  "score": 599,
-  "band": "Pęknięcia",
-  "band_en": "Cracks",
-  "change_vs_previous": 0,
-  "headline": "Spokojny niedzielny wieczór: żadnych nowych odczytów, które zmieniałyby obraz – barometr czeka na decyzję Fed i raport Nvidii.",
-  "headline_en": "A quiet Sunday evening: no new readings that change the picture – the barometer is waiting for the Fed decision and Nvidia's report.",
-  "summary": "Wynik 599/1000 – bez zmian wobec porannego raportu; Pęknięcia, na granicy Korekty. Od rana nie pojawił się żaden nowy odczyt zmieniający status sygnału. W nocie do zdarzeń kredytowych odnotowano, że fundusz private credit Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty – oddał 5% wobec wniosków o ok. 15% – ale raporty nie wskazują jego ekspozycji na AI. W tym tygodniu: rozszerzenie Hang Seng Tech 7.12, decyzja Fed 9.12, wyniki Oracle ok. 10.12.",
-  "summary_en": "Score 599/1000 – unchanged from the morning report; Cracks, at the boundary with Correction. Since the morning no new reading has changed any signal's status. A note on credit events records that the private credit fund Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row – paying out 5% against requests of about 15% – but the reports give no exposure of the fund to AI. This week: Hang Seng Tech expansion on 7 Dec, the Fed decision on 9 Dec, Oracle results around 10 Dec.",
-  "report_file": "history/history-06-12-2026.json",
-  "triggers": [],
-  "triggers_en": [],
+  "date": "2026-12-07",
+  "report_type": "full",
+  "score": 606,
+  "band": "Korekta",
+  "band_en": "Correction",
+  "change_vs_previous": 7,
+  "headline": "Barometr przechodzi do pasma Korekty bez nowego szoku: stres nadal skupia się w długu firm AI, a w tym tygodniu ruch wyznaczą Fed, Nvidia i Oracle.",
+  "headline_en": "The barometer moves into the Correction band without a new shock: stress remains concentrated in AI companies' debt, and this week the Fed, Nvidia and Oracle will set the direction.",
+  "summary": "Wynik 606/1000, o 7 punktów wyżej niż w niedzielę – wzrost nie wynika z nowych danych rynkowych, lecz z ponownego uwzględnienia w pełnym raporcie faktu, że czterej najwięksi operatorzy chmury wydają na inwestycje więcej gotówki, niż jej zarabiają (raporty skrócone tego nie przenosiły). Stres pozostaje skupiony w długu firm AI: koszt ubezpieczenia od niewypłacalności Oracle (CDS) ustanowił 4.12 kolejny rekord, a szeroki rynek obligacji wysokodochodowych jest spokojny. Reuters opisuje, że banki zaostrzają finansowanie centrów danych AI w Azji po nowych regułach eksportowych USA. Census: odsetek firm używających AI spadł z 25,0% do 24,6%. W tym tygodniu: decyzja Fed 9.12 (rynek wycenia podwyżkę), raport kwartalny Nvidii do 9.12, wyniki Oracle 10 lub 14.12. Ten sam CoreWeave pożyczył w zeszłym tygodniu pod kontrakt z Metą na ok. 7–7,5%, a za jego niezabezpieczone obligacje rynek żąda ok. 17,5%.",
+  "summary_en": "Score 606/1000, 7 points higher than on Sunday – the rise does not come from new market data but from the full report again counting the fact that the four largest cloud operators spend more cash on investment than they generate (the short reports did not carry this over). Stress remains concentrated in AI companies' debt: the cost of insurance against an Oracle default (CDS) set another record on 4 Dec, while the broad high-yield bond market is calm. Reuters reports that banks are tightening financing of AI data centers in Asia after the new US export rules. Census: the share of firms using AI fell from 25.0% to 24.6%. This week: the Fed decision on 9 Dec (the market prices a hike), Nvidia's quarterly report by 9 Dec, Oracle results on 10 or 14 Dec. The same CoreWeave borrowed last week against its Meta contract at about 7–7.5%, while the market demands about 17.5% for its unsecured bonds.",
+  "report_file": "history/history-07-12-2026.json",
+  "triggers": [
+    "Łączny FCF Wielkiej Czwórki ujemny (B3 🔴)"
+  ],
+  "triggers_en": [
+    "Big Four combined FCF negative (B3 🔴)"
+  ],
   "heavy_credit_event": true,
   "skipped_signals": [
     "A4",
     "C4"
   ],
-  "adjustments": [],
+  "adjustments": [
+    {
+      "category": "B",
+      "points": 7.5,
+      "floor": 105.0,
+      "reason": "wyzwalacz: Łączny FCF Wielkiej Czwórki ujemny (B3 🔴)",
+      "reason_en": "trigger: Big Four combined FCF negative (B3 🔴)"
+    }
+  ],
   "correlated_moves": [],
   "overflow": {
     "categories": [],
@@ -28,154 +40,194 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged",
-        "note": "Niedziela – rynki zamknięte; brak nowego zamknięcia po porannym raporcie."
+        "result": "unchanged"
       },
       "A2": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-        "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI w wyszukiwaniach wieczornych."
+        "result": "unchanged"
       },
       "A3": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+        "result": "unchanged"
+      },
+      "A4": {
+        "date": "2026-12-07",
+        "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
         "result": "unchanged",
-        "note": "Niedziela – brak nowego odczytu FRED."
+        "note": "Brak nowego odczytu udziału długu (FactSet) – sygnał pominięty."
       },
       "A5": {
-        "date": "2026-12-06",
-        "source": "https://fourweekmba.com/?p=324409",
+        "date": "2026-12-07",
+        "source": "https://primexbt.com/news/oracles-credit-default-swaps-hit-a-record-384-87-basis-points-as-ai-buildout-wor/",
         "result": "unchanged",
-        "note": "Wyszukiwania „CDS record”, „SoftBank CDS”, „CoreWeave CDS” grudzień 2026: brak nowych rekordów po 25.11."
+        "note": "Nowy rekord CDS Oracle 4.12 – emitent już liczony."
       },
       "A6": {
-        "date": "2026-12-06",
-        "source": "https://finance.yahoo.com/news/cliffwaters-33b-private-credit-fund-180553191.html",
-        "result": "unchanged",
-        "note": "Brak nowych transakcji ABS/CMBS centrów danych ani zmian standardów."
+        "date": "2026-12-07",
+        "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+        "result": "unchanged"
       },
       "A7": {
-        "date": "2026-12-06",
-        "source": "https://news.bgov.com/bankruptcy-law/coreweave-woes-risk-shutting-down-ai-junk-market-credit-weekly",
-        "result": "unchanged",
-        "note": "Brak nowego datowanego odczytu rentowności obligacji neocloudów po 2.12."
+        "date": "2026-12-07",
+        "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+        "result": "unchanged"
       },
       "A8": {
-        "date": "2026-12-06",
-        "source": "https://fourweekmba.com/ai-cliffwater-caps-withdrawals-from-30b-credit-fund-again/",
-        "result": "unchanged",
-        "note": "Limit wypłat Cliffwater (Bloomberg 3.12) bez potwierdzonej ekspozycji na AI – nota; Akamai nadal BB+."
+        "date": "2026-12-07",
+        "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+        "result": "unchanged"
       },
       "B1": {
-        "date": "2026-12-06",
-        "source": "https://www.nasdaq.com/articles/will-oracles-35b-capex-plan-ensure-future-growth-or-prove-risky",
-        "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu; wyniki Oracle ok. 10.12."
+        "date": "2026-12-07",
+        "source": "https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026",
+        "result": "unchanged"
       },
       "B2": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "https://finance.yahoo.com/quote/MAGS/",
-        "result": "unchanged",
-        "note": "Weekend – rynki zamknięte; odczyt 4.12 aktualny."
+        "result": "unchanged"
+      },
+      "B3": {
+        "date": "2026-12-07",
+        "source": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+        "result": "unchanged"
       },
       "B4": {
-        "date": "2026-12-06",
-        "source": "https://www.thestandard.com.hk/finance/article/349152/Hang-Seng-Tech-Index-expands-to-50-stocks-adding-CATL-and-Luxshare-HSI-unchanged",
+        "date": "2026-12-07",
+        "source": "https://www.kotakneo.com/news/global-markets/hong-kong-stocks-fall-across-three-indexes-as-tech-auto-shares-weigh-pharma-stocks-rise-policy-news",
         "result": "unchanged",
-        "note": "Weekend – rynki zamknięte; rozszerzenie Hang Seng Tech do 50 spółek od 7.12."
+        "note": "Zamknięcie 7.12 jeszcze niedostępne; ostatnie odczyty 3–4.12."
       },
       "B5": {
-        "date": "2026-12-06",
-        "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
-        "result": "unchanged",
-        "note": "Brak aktualizacji Cleanview i nowych decyzji."
+        "date": "2026-12-07",
+        "source": "https://aiweekly.co/alerts/cleanview-1586-gw-of-us-data-center-plans-face-governor-pauses",
+        "result": "unchanged"
       },
-      "C5": {
-        "date": "2026-12-06",
-        "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
-        "result": "unchanged",
-        "note": "Wyszukiwanie „data center moratorium governor pause December 2026”: brak nowych środków."
-      },
-      "D1": {
-        "date": "2026-12-06",
-        "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "OCPI H100: ostatni odczyt nadal 5.12 (−6,3% d/d, −9,3% w 30 dni) → 🟡 bez zmian."
-      },
-      "D2": {
-        "date": "2026-12-06",
-        "source": "https://www.trendforce.com/presscenter/news",
-        "result": "unchanged",
-        "note": "Brak komunikatów TrendForce po 4.12."
-      },
-      "D6": {
-        "date": "2026-12-06",
-        "source": "https://www.koreajoongangdaily.com/",
-        "result": "unchanged",
-        "note": "Następny odczyt (1–10.12) 11.12."
-      },
-      "E2": {
-        "date": "2026-12-06",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged",
-        "note": "Niedziela – brak nowego zamknięcia."
-      },
-      "E3": {
-        "date": "2026-12-06",
-        "source": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/",
-        "result": "unchanged",
-        "note": "Rynek nadal wycenia podwyżkę 9.12; brak nowych wypowiedzi Fed w weekend."
-      },
-      "E4": {
-        "date": "2026-12-06",
-        "source": "https://www.boj.or.jp/en/",
-        "result": "unchanged",
-        "note": "Rynki zamknięte; posiedzenie BoJ 17–18.12; brak nowych wypowiedzi."
-      },
-      "F1": {
-        "date": "2026-12-06",
-        "source": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers",
-        "result": "unchanged",
-        "note": "Brak nowych moratoriów stanowych."
-      },
-      "G2": {
-        "date": "2026-12-06",
-        "source": "https://venturebeat.com/2026/07/30/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
-        "result": "unchanged",
-        "note": "Wyszukiwanie „API price cut December 2026”: brak nowych zmian cenników modeli frontier."
-      },
-      "G3": {
-        "date": "2026-12-06",
+      "C1": {
+        "date": "2026-12-07",
         "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged",
-        "note": "Brak nowego udziału open-source w Ramp; odczyt wygasa 8.12."
+        "result": "unchanged"
       },
-      "G4": {
-        "date": "2026-12-06",
-        "source": "https://artificialanalysis.ai/models/open-source",
-        "result": "unchanged",
-        "note": "Brak nowych wydań open-weight z wynikiem AA po 4.12."
+      "C2": {
+        "date": "2026-12-07",
+        "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx",
+        "result": "new",
+        "note": "Nowy cykl BTOS 202624 (publikacja 3.12): 24,6% – status bez zmian."
       },
       "C3": {
-        "date": "2026-12-06",
-        "source": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+        "date": "2026-12-07",
+        "source": "https://blockspace.media/insight/openai-revenue-misses-q4-target/",
+        "result": "unchanged"
+      },
+      "C4": {
+        "date": "2026-12-07",
+        "source": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
         "result": "unchanged",
-        "note": "Ponowne wyszukiwanie „OpenAI revenue below target December 2026”: wyłącznie re-raporty WSJ (3.12) – odczyt nadal niepotwierdzony."
+        "note": "Brak nowej ankiety ROI/porzucania inicjatyw – sygnał pominięty."
+      },
+      "C5": {
+        "date": "2026-12-07",
+        "source": "https://www.stlpr.org/government-politics-issues/2026-12-03/data-center-inaction-illinois-power-act-negotiations-continue-after-veto-session",
+        "result": "unchanged"
+      },
+      "D1": {
+        "date": "2026-12-07",
+        "source": "https://data.ornn.com/markets/h100-sxm",
+        "result": "unchanged",
+        "note": "Ornn OCPI H100 rozliczenie 6.12: −13,1% w 30 dni."
+      },
+      "D2": {
+        "date": "2026-12-07",
+        "source": "https://www.trendforce.com/presscenter/news",
+        "result": "unchanged"
+      },
+      "D3": {
+        "date": "2026-12-07",
+        "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+        "result": "unchanged"
+      },
+      "D4": {
+        "date": "2026-12-07",
+        "source": "https://cryptobriefing.com/nvidia-h100-gpu-value-rises-30-percent/",
+        "result": "unchanged"
+      },
+      "D5": {
+        "date": "2026-12-07",
+        "source": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
+        "result": "unchanged"
+      },
+      "D6": {
+        "date": "2026-12-07",
+        "source": "https://www.sphericalinsights.com/news/south-koreas-semiconductor-exports-reach-record-usd-62-98-billion-in-november-2026-amid-ai-chip-demand",
+        "result": "unchanged"
+      },
+      "E1": {
+        "date": "2026-12-07",
+        "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "result": "unchanged"
+      },
+      "E2": {
+        "date": "2026-12-07",
+        "source": "https://fred.stlouisfed.org/series/T10Y2Y",
+        "result": "unchanged"
+      },
+      "E3": {
+        "date": "2026-12-07",
+        "source": "https://kalshi.com/economics/fed-rate-odds",
+        "result": "unchanged"
+      },
+      "E4": {
+        "date": "2026-12-07",
+        "source": "https://www.businesstoday.com.my/2026/12/01/boj-likely-to-increase-rates-later-this-month/",
+        "result": "unchanged"
+      },
+      "F1": {
+        "date": "2026-12-07",
+        "source": "https://news.ballotpedia.org/?p=52893",
+        "result": "unchanged"
+      },
+      "G1": {
+        "date": "2026-12-07",
+        "source": "https://ramp.com/data/ai-index",
+        "result": "unchanged"
+      },
+      "G2": {
+        "date": "2026-12-07",
+        "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
+        "result": "unchanged"
+      },
+      "G3": {
+        "date": "2026-12-07",
+        "source": "https://ramp.com/data/ai-index",
+        "result": "unchanged"
+      },
+      "G4": {
+        "date": "2026-12-07",
+        "source": "https://artificialanalysis.ai/models/open-source",
+        "result": "unchanged"
       }
     },
-    "reuters": [],
+    "reuters": [
+      {
+        "date": "2026-12-06",
+        "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+        "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+        "signal": "A6"
+      }
+    ],
     "trendforce": [],
     "searches": {
-      "A": 4,
-      "B": 2,
-      "C": 2,
-      "D": 2,
-      "E": 2,
-      "F": 1,
-      "G": 2
+      "A": 9,
+      "B": 7,
+      "C": 7,
+      "D": 6,
+      "E": 5,
+      "F": 4,
+      "G": 3
     }
   },
   "lasting_events": [
@@ -299,8 +351,8 @@
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "note": "Treasury 3.12 (ostatnie opublikowane zamknięcie): 10Y 5,08%. Nota wieczorna 4.12: po danych o zatrudnieniu rentowność spadła do ok. 5,00–5,04% w trakcie sesji (CNBC: 5,008%, −6 pb; Yahoo Finance ^TNX ok. 5,02% przed zamknięciem – wtórne); Treasury nie opublikował jeszcze zamknięcia 4.12. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-      "note_en": "Treasury 3 Dec (latest published close): 10Y 5.08%. Evening note 4 Dec: after the jobs data the yield fell to about 5.00–5.04% intraday (CNBC: 5.008%, −6 bp; Yahoo Finance ^TNX about 5.02% before the close – secondary); Treasury has not yet published the 4 Dec close. Within 4.5–5.25% → 🟡 unchanged.",
+      "note": "Treasury (ostatnie opublikowane zamknięcie, 3.12): 10Y 5,08%; FRED DGS10 3.12: 5,08%. Briefs (4.12, wtórne): 10Y ok. 5,066% (−1 pb) przed danymi o zatrudnieniu; Treasury nie opublikował jeszcze zamknięć 4.12. W przedziale 4,5–5,25% → 🟡 bez zmian.",
+      "note_en": "Treasury (latest published close, 3 Dec): 10Y 5.08%; FRED DGS10 3 Dec: 5.08%. Briefs (4 Dec, secondary): 10Y about 5.066% (−1 bp) ahead of the payrolls data; Treasury has not yet published the 4 Dec closes. Within 4.5–5.25% → 🟡 unchanged.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -317,8 +369,8 @@
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://www.lseg.com/en/insights/ftse-russell/ais-borrowing-boom-what-it-means-for-bond-indices",
-      "note": "Ostatni potwierdzony odczyt: premia AI 33 pb (FTSE Russell/LSEG, dane do 21.10) → 🟡. Niepotwierdzony odczyt MarketWatch/BofA z 5.11 (ok. 71 pb) wygasł 19.11 bez drugiego niezależnego źródła; ponowne wyszukiwania 20.11 („AI companies investment-grade bond spreads November 2026”, „AI bonds spread BofA”) nie dały poziomu premii. Nowe dane pośrednie (nota): Pimco (Bloomberg, 17.11) – obligacje IG zabezpieczone centrami danych wynajmowanymi hiperskalerom ok. 146 pb szerzej niż dług najemców (10.11) wobec ok. 180 pb pod koniec września; Fitch (18.11, za Bloombergiem) – obligacje Mety z terminem 2056 ok. 2,2 pp nad obligacjami skarbowymi, ok. 0,9 pp więcej niż analogiczna emisja z kwietnia. To inne miary niż premia AI wobec całego rynku IG → 🟡 bez zmian.",
-      "note_en": "Last confirmed reading: AI premium 33 bp (FTSE Russell/LSEG, data to 21 Oct) → 🟡. The unconfirmed MarketWatch/BofA reading of 5 Nov (about 71 bp) expired on 19 Nov without a second independent source; repeat searches on 20 Nov (\"AI companies investment-grade bond spreads November 2026\", \"AI bonds spread BofA\") gave no level of the premium. New indirect data (note): Pimco (Bloomberg, 17 Nov) – IG bonds backed by data centers leased to hyperscalers about 146 bp wider than the tenants' debt (10 Nov) vs about 180 bp in late September; Fitch (18 Nov, citing Bloomberg) – Meta's 2056 notes about 2.2 pp over Treasuries, about 0.9 pp more than an equivalent April issue. These are different measures from the AI premium over the whole IG market → 🟡 unchanged.",
+      "note": "Ostatni potwierdzony odczyt premii AI: 33 pb (FTSE Russell/LSEG, dane do 21.10) → 🟡. Spread całego rynku IG (FRED BAMLC0A0CM) 3.12: 0,93% (26.11: 0,99%) – zawęża się. Reuters (analiza 2.12, dane LSEG) – obligacje hiperskalerów +18 pb, producentów chipów +30 pb w trzy miesiące, obligacje projektów centrów danych +118 pb (mediana); to inne miary niż premia AI wobec całego rynku IG. Przegląd 7.12 bez nowego poziomu premii → 🟡 bez zmian.",
+      "note_en": "Latest confirmed AI premium reading: 33 bp (FTSE Russell/LSEG, data to 21 Oct) → 🟡. Whole-market IG spread (FRED BAMLC0A0CM) 3 Dec: 0.93% (26 Nov: 0.99%) – narrowing. Reuters (analysis 2 Dec, LSEG data) – hyperscaler bonds +18 bp, chipmakers +30 bp over three months, data-center project bonds +118 bp (median); these are different measures from the AI premium over the whole IG market. Review on 7 Dec found no new premium level → 🟡 unchanged.",
       "status_since": "2026-10-31",
       "status_prev": "skipped"
     },
@@ -329,14 +381,14 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "status": "green",
       "points": 0.0,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 27.11: 3,68% (26.11: 3,77%; 25.11: 3,77%; 23.11: 3,63%). W przedziale 3,5–5% → 🟡 bez zmian; ruch pozostaje we wspólnym ruchu credit_spreads z A5 (od 26.11). Odczytu za 30.11 FRED jeszcze nie opublikował. Nota wieczorna 1.12: FRED BAMLH0A0HYM2 30.11: 3,60% (27.11: 3,68%) – nadal w przedziale 3,5–5% → 🟡 bez zmian. Nota wieczorna 2.12: FRED BAMLH0A0HYM2 1.12: 3,51% (30.11: 3,60%) – nadal w przedziale 3,5–5% → 🟡 bez zmian, blisko dolnego progu (odczyt poniżej 3,5% oznaczałby 🟢). Nota wieczorna 3.12: FRED BAMLH0A0HYM2 2.12: 3,48% (1.12: 3,51%; 30.11: 3,60%; 27.11: 3,68%; 26.11: 3,77%) – piąty kolejny spadek i odczyt poniżej 3,5% → 🟢 (wcześniej 🟡). Wspólny ruch credit_spreads z A5 kończy się (A3 zmienił status, w ruchu zostaje jeden sygnał), więc A5 liczy się w pełni. Odczyt blisko progu – powrót powyżej 3,5% przywróci 🟡.",
-      "note_en": "FRED BAMLH0A0HYM2 27 Nov: 3.68% (26 Nov: 3.77%; 25 Nov: 3.77%; 23 Nov: 3.63%). Within 3.5–5% → 🟡 unchanged; the move remains part of the credit_spreads joint move with A5 (since 26 Nov). FRED has not yet published the 30 Nov reading. Evening note 1 Dec: FRED BAMLH0A0HYM2 30 Nov: 3.60% (27 Nov: 3.68%) – still within 3.5–5% → 🟡 unchanged. Evening note 2 Dec: FRED BAMLH0A0HYM2 1 Dec: 3.51% (30 Nov: 3.60%) – still within 3.5–5% → 🟡 unchanged, near the lower threshold (a reading below 3.5% would mean 🟢). Evening note 3 Dec: FRED BAMLH0A0HYM2 2 Dec: 3.48% (1 Dec: 3.51%; 30 Nov: 3.60%; 27 Nov: 3.68%; 26 Nov: 3.77%) – a fifth consecutive decline and a reading below 3.5% → 🟢 (previously 🟡). The credit_spreads joint move with A5 ends (A3 changed status, leaving a single signal in the move), so A5 counts in full. The reading is near the threshold – a return above 3.5% would restore 🟡.",
+      "note": "FRED BAMLH0A0HYM2 3.12: 3,48% (2.12: 3,48%; 1.12: 3,51%; 26.11: 3,77%). Poniżej 3,5% → 🟢 bez zmian; blisko progu – powrót powyżej 3,5% przywróci 🟡. Niski spread junk przy wysokich premiach neocloudów (A7) i CDS (A5) = obraz stresu sektorowego, nie systemowego.",
+      "note_en": "FRED BAMLH0A0HYM2 3 Dec: 3.48% (2 Dec: 3.48%; 1 Dec: 3.51%; 26 Nov: 3.77%). Below 3.5% → 🟢 unchanged; near threshold – a return above 3.5% would restore 🟡. A low junk spread alongside high neocloud premiums (A7) and CDS (A5) = a picture of sector, not systemic, stress.",
       "status_since": "2026-12-03",
       "status_prev": "yellow"
     },
@@ -353,8 +405,8 @@
       "max_points": 0,
       "preliminary": false,
       "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
-      "note": "Brak nowego odczytu udziału długu w finansowaniu capeksu: ostatni FactSet 32% (LTM do II kw., 23.07) jest starszy niż 90 dni – sygnał pominięty, punkty rozdzielone w kategorii A. Goldman Sachs prognozuje ok. 33% w 2026 r. i 35% w 2027 r. – to prognoza, nie odczyt. Walnut: capex czterech spółek = 115% przepływów operacyjnych w III kw. (61% rok wcześniej) – luka finansowana długiem, akcjami, leasingiem i gotówką, bez rozbicia.",
-      "note_en": "No new reading of the debt share of capex funding: the last FactSet 32% (LTM to Q2, 23 Jul) is older than 90 days – signal skipped, points redistributed within category A. Goldman Sachs forecasts about 33% in 2026 and 35% in 2027 – a forecast, not a reading. Walnut: the four companies' capex was 115% of operating cash flow in Q3 (61% a year earlier) – a gap funded by debt, equity, leases and cash, with no breakdown.",
+      "note": "Brak nowego odczytu udziału długu w finansowaniu capeksu: ostatni FactSet 32% (LTM do II kw., 23.07) starszy niż 90 dni – sygnał pominięty, punkty rozdzielone w kategorii A. Struktury pozabilansowe (nota, liczone w A6): SPV SpaceX Saturn Funding Trust 40,2 mld USD pod leasing GPU (CNBC 1.12, w przygotowaniu), zabezpieczony kredyt CoreWeave 4,3–4,4 mld USD pod kontrakt z Metą (zamknięty 3.12).",
+      "note_en": "No new reading of the debt share of capex funding: the latest FactSet 32% (LTM to Q2, 23 Jul) is older than 90 days – signal skipped, points redistributed within category A. Off-balance-sheet structures (note, counted in A6): SpaceX SPV Saturn Funding Trust USD 40.2bn backed by GPU leases (CNBC 1 Dec, in preparation), CoreWeave secured loan USD 4.3–4.4bn backed by its Meta contract (closed 3 Dec).",
       "status_since": "2026-10-22",
       "status_prev": "yellow"
     },
@@ -371,8 +423,8 @@
       "max_points": 38.89,
       "preliminary": false,
       "source": "https://financefeeds.com/oracle-stock-plunges-47-in-2026-as-debt-default-insurance-costs-hit-record-highs/",
-      "note": "Reuters (własny tekst, Singapur, 25.11; przedruk Investing.com) na podstawie danych S&P Global Market Intelligence: 5-letnie CDS Oracle, Alphabetu, SpaceX i CoreWeave osiągnęły w nocy 24/25.11 rekordowe poziomy; implikowane prawdopodobieństwo niewypłacalności CoreWeave w ciągu 5 lat 68%. Poziomy wg Disruption Banking (25.11, za Reutersem – wtórne): CoreWeave 1314 pb, Oracle 356 pb; Alphabet i SpaceX bez podanych poziomów. SoftBank 501 pb – najszerzej od października 2022 r. (Markit), nie rekord. Odczyt rynkowy z dostawcy danych w reportażu Reutersa – potwierdzony. Nawet bez SpaceX (spółka z działalnością AI po połączeniu z xAI, poza listą przykładową) to 3 emitentów → 🔴 (wcześniej 🟡); do ⚫ potrzeba 6+ emitentów lub CDS ×4 w 3 miesiące – niespełnione. Ruch deklarowany jako wspólny z A3 (grupa credit_spreads). Rekordy wypadają z okna 25.12. CoreWeave i SpaceX mają umowy z Anthropic – potencjalny konflikt interesów, tylko źródła zewnętrzne. Nota wieczorna 4.12 (CNBC – wtórne): 5-letnie CDS Oracle ustanowiły kolejny rekord przy spadku akcji o ok. 8–10% do najniższego poziomu od maja 2023 r.; Oracle jest już liczony wśród emitentów z rekordem, więc liczba emitentów (4) i status 🔴 bez zmian; do ⚫ potrzeba 6+. Nota wieczorna 4.12 (CNBC – wtórne): 5-letnie CDS Oracle ustanowiły kolejny rekord przy spadku akcji o ok. 8–10% do najniższego poziomu od maja 2023 r.; Oracle jest już liczony wśród emitentów z rekordem, więc liczba emitentów (4) i status 🔴 bez zmian; do ⚫ potrzeba 6+.",
-      "note_en": "Reuters (own reporting, Singapore, 25 Nov; Investing.com reprint) using S&P Global Market Intelligence data: 5-year CDS of Oracle, Alphabet, SpaceX and CoreWeave hit record levels overnight on 24/25 Nov; CoreWeave's implied 5-year default probability is 68%. Levels per Disruption Banking (25 Nov, citing Reuters – secondary): CoreWeave 1,314 bp, Oracle 356 bp; no levels given for Alphabet and SpaceX. SoftBank 501 bp – widest since October 2022 (Markit), not a record. A market reading from a data provider in Reuters' own reporting – confirmed. Even without SpaceX (an AI business since its merger with xAI, not on the example list) that is 3 issuers → 🔴 (previously 🟡); ⚫ needs 6+ issuers or CDS ×4 within 3 months – not met. Declared as a joint move with A3 (credit_spreads group). The records leave the window on 25 Dec. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest; external sources only. Evening note 4 Dec (CNBC – secondary): Oracle's 5-year CDS set another record as its shares fell about 8–10% to the lowest since May 2023; Oracle is already counted among issuers with a record, so the issuer count (4) and status 🔴 are unchanged; ⚫ needs 6+. Evening note 4 Dec (CNBC – secondary): Oracle's 5-year CDS set another record as its shares fell about 8–10% to the lowest since May 2023; Oracle is already counted among issuers with a record, so the issuer count (4) and status 🔴 are unchanged; ⚫ needs 6+.",
+      "note": "Reuters (25.11, dane S&P Global Market Intelligence): rekordowe 5-letnie CDS Oracle, Alphabetu, SpaceX i CoreWeave → 4 emitentów → 🔴. Nowe (nota): 4.12 CDS Oracle kolejny rekord – 384,87 pb, +21,27 pb (PrimeXBT za Crypto Briefing – wtórne; CNBC 4.12 potwierdza rekord bez poziomu); Oracle już liczony, liczba emitentów bez zmian. SoftBank – ostatni odczyt ok. 501 pb (najszerzej od X 2022 r., nie rekord). Wyszukiwania 7.12 („CDS record”, „SoftBank CDS”, „CoreWeave CDS” grudzień 2026) bez nowych emitentów; wcześniejsze rekordy Nvidii, Intela i Amazona (FT VII, Crypto Briefing X) są poza oknem miesiąca. Do ⚫ potrzeba 6+ emitentów; rekordy z 25.11 wypadają z okna 25.12. CoreWeave i SpaceX mają umowy z Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Reuters (25 Nov, S&P Global Market Intelligence data): record 5-year CDS for Oracle, Alphabet, SpaceX and CoreWeave → 4 issuers → 🔴. New (note): on 4 Dec Oracle CDS set another record – 384.87 bp, +21.27 bp (PrimeXBT citing Crypto Briefing – secondary; CNBC 4 Dec confirms a record without a level); Oracle is already counted, issuer count unchanged. SoftBank – latest reading about 501 bp (widest since Oct 2022, not a record). Searches on 7 Dec (\"CDS record\", \"SoftBank CDS\", \"CoreWeave CDS\" December 2026) found no new issuers; earlier records for Nvidia, Intel and Amazon (FT July, Crypto Briefing October) fall outside the one-month window. ⚫ needs 6+ issuers; the 25 Nov records leave the window on 25 Dec. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-11-26",
       "status_prev": "yellow"
@@ -389,9 +441,9 @@
       "points": 33.33,
       "max_points": 33.33,
       "preliminary": false,
-      "source": "https://wrenews.com/trepp-data-center-cmbs-spreads-widen-october-2026-ai-credit/",
-      "note": "Status 🔴 opiera się na mierzonym poszerzeniu spreadów CMBS centrów danych (Trepp: AAA o stałej stopie 182 pb, 27.10) potwierdzonym przez CREFC (spread 5-letnich obligacji zabezpieczonych centrami danych z ratingiem A: 1,95 pp w I kw. → 2,57 pp w ostatnich trzech miesiącach; za Korea Daily 14.11); emisje ABS/CMBS centrów danych w ostatnich trzech miesiącach −19,9% r/r. Pimco (Bloomberg 17.11) – zawężenie do ok. 146 pb wobec ok. 180 pb pod koniec września – odczyt w przeciwną stronę; przy różnych statusach przyjęto bardziej ryzykowny. Nowe (nota): Korea JoongAng Daily (20.11) – banki ograniczają ekspozycję na kredyty dla centrów danych transakcjami z ubezpieczycielami, a emisje ABS centrów danych spadają; BloombergNEF (19.11) – co najmniej 1,8 bln USD finansowania centrów danych od 2020 r. i co najmniej 1 bln USD długu z terminem w ciągu pięciu lat. Wyników aukcji kredytów ING (oferty do 19.11) nadal brak. Nowe 25.11 (nota): Bloomberg – po regule BIS z 19.11 kredytodawcy wstrzymali lub ponownie oceniają kredyty na miliardy USD dla centrów danych w Azji powiązanych z ByteDance, Alibabą i Tencentem (kredyty dla firm centrów danych w Azji i Pacyfiku ponad 49 mld USD); ING, Société Générale i HSBC sprzedają kredyty na centra danych powiązane z projektami Oracle (wtórne, za Crypto Briefing). → 🔴 bez zmian. Część finansowania dotyczy obiektów dla Anthropic – potencjalny konflikt interesów. Nowe 26.11 (nota): Reuters (przedruk The Star) – Fitch: amerykańskie ograniczenia eksportu chipów spowolnią inwestycje w centra danych w Azji i Pacyfiku i zaostrzą finansowanie projektów z niepewnymi dostawami chipów; największa presja na neocloudy. Ocena agencji bez liczb i bez zmiany ratingów – nota, bez zmiany statusu. Nowe 27.11 (nota): kredyty na centra danych powiązane z projektami Oracle notowane powyżej 90 centów za dolara (Wisconsin, Teksas) i w połowie przedziału 80–90 centów (Nowy Meksyk) (Crypto Briefing – wtórne); IFR (27.11) – banki nadal oferują inwestorom kredyt dla CoreWeave na 4,5 mld USD mimo pogorszenia nastrojów. To kredyty bankowe, nie transze ABS/CMBS → bez zmiany statusu. Nowe 28.11 (nota): IFR (wydanie 28.11–4.12 – wtórne, jedno źródło; wyszukiwania „Compass Datacenters ABS postponed” i „Zayo securitisation January” nie dały drugiego) – Compass Datacenters zawiesił emisję ABS centrów danych, a Zayo wstrzymał część 144A sekurytyzacji światłowodów; obie przesunięte na styczeń. Morgan Stanley szacuje emisje długu związanego z AI na 885 mld USD w 2027 r. wobec 620 mld USD w 2026 r. Przełożona emisja to zdarzenie przejściowe, nie poziom 🔴 – nota, status 🔴 bez zmian. Nowe 29.11 (nota): Semafor (26.11; wtórne, przedruk Benzinga) – Citi i JPMorgan oferują inwestorom portfele kredytów związanych z AI, część w formie syntetycznego transferu ryzyka (kredyty zostają w bilansie banku, a straty przejmują inwestorzy); część banków mówi, że zdejmuje ryzyko, by móc udzielać kolejnych kredytów; Bloomberg (25.11, za Briefs) – UOB przygotowuje transfer ryzyka ok. 1 mld USD kredytów na centra danych i infrastrukturę, Citigroup i Standard Chartered przeglądają ekspozycje na centra danych. Transakcje w przygotowaniu, bez kwot i bez wpływu na spready ABS/CMBS – nota, 🔴 bez zmian. Nowe 30.11 (nota): PitchBook (wtórne) – Morgan Stanley i MUFG rozpoczęły syndykację zabezpieczonego kredytu CoreWeave 4,3 mld USD (term loan B na 6 lat, wstępna marża SOFR+325 pb, zapisy do 3.12) pod GPU wynajęte Mecie, z oczekiwanym ratingiem inwestycyjnym (Bloomberg 11.11: co najmniej 4 mld USD). Transakcja w toku – nota, 🔴 bez zmian. Nota wieczorna 1.12: Reuters (1.12; przedruk Investing.com) – Société Générale zaostrzy standardy kredytowania centrów danych w oczekiwaniu na spowolnienie (m.in. po wyborach w USA); w 2026 r. udzielił 7,2 mld EUR finansowania (5,2 mld w 2025 r.), ponad połowę sprzedał inwestorom, część ze stratą. CNBC (1.12) – SPV SpaceX Saturn Funding Trust wyemituje 40,2 mld USD papierów pod leasing GPU (Class A 27,2 mld USD, Moody's wstępnie A3; Class B 2,4 mld USD, Baa1; pakiet 44 mld USD, Apollo i Goldman Sachs) – sekurytyzacja samych GPU, bez informacji o zwolnieniu regulacyjnym i bez zamknięcia; kredyt CoreWeave 4,3 mld USD pod GPU dla Mety „znacząco nadsubskrybowany” (cena 98,5–99 centów, SOFR+325 pb). Barclays: rynek niezabezpieczonego długu „blisko granicy” chłonności. Nota – 🔴 bez zmian. Dotyczy też finansowania obiektów dla Anthropic – potencjalny konflikt interesów. Nota 2.12: Moody's (za Bloomberg 30.11, Max's Digest – wtórne): pięciu największych hiperskalerów i CoreWeave wyda w 2027 r. ponad 1 bln USD, co przenosi więcej ryzyka na banki i fundusze private credit; ok. 2,8 bln USD innych zobowiązań, w tym 1 bln USD nierozpoczętych umów najmu centrów danych. Kredyt CoreWeave 4,3 mld USD (zapisy do 3.12) nadal w syndykacji. Brak nowego odczytu spreadów ABS/CMBS → 🔴 bez zmian. Nota wieczorna 2.12: Bloomberg (2.12, za Wisevoter i Quartz – wtórne) – zabezpieczony kredyt CoreWeave 4,3 mld USD (6 lat, SOFR+325 pb, cena 98,5–99 centów) zebrał ponad 8 mld USD zapisów; księga zamykana 3.12 w południe czasu nowojorskiego, ok. 5 godzin wcześniej niż planowano; kredyt finansuje ok. 60 tys. chipów Nvidia GB300 dla kontraktu z Metą (Dalton, Georgia), oczekiwany rating inwestycyjny. Transakcja w toku, bez zwolnienia regulacyjnego i bez odczytu spreadów ABS/CMBS → 🔴 bez zmian. Core Scientific zamknął 23.11 pomostowy kredyt 1,125 mld USD na budowę centrów danych (364 dni, SOFR+350 pb; 8-K z 30.11) – nota. Nota 3.12: Reuters (analiza 2.12, dane LSEG dla 110 obligacji z terminami 2029–2033; przedruk The Star) – spready obligacji projektów centrów danych wobec bezpiecznych benchmarków poszerzyły się w trzy miesiące o medianę 118 pb (hiperskalerzy +18 pb, producenci chipów +30 pb); Galaxy (kampus Helios wynajęty CoreWeave) +290 pb, Black Pearl Compute (najemca Amazon) +61 pb. To obligacje projektowe, nie transze ABS/CMBS, ale kierunek zgodny z odczytem Trepp/CREFC → 🔴 bez zmian. Kredyt CoreWeave 4,3 mld USD – oczekiwana rentowność 7–7,5% (Reuters); księga zamykana 3.12. Nota 4.12: Reuters (3.12, za FT; Reuters nie zweryfikował) – TeraWulf planuje emisję obligacji wysokodochodowych ok. 5 mld USD (plus ok. 1 mld USD kapitału) na kampus w Hawesville (Kentucky) wynajęty Anthropic na 20 lat; struktura zakłada, że najemca wkrótce uzyska rating inwestycyjny. Bloomberg (3.12) – syndykacja kredytu 3,1 mld USD na chipy Nvidia dla indonezyjskiej Zankore (5 lat, SOFR+330 pb; Citi, ING, Natixis, QNB, UOB) utknęła po minięciu październikowego terminu; zabezpieczenie Nvidii (odkup niewykorzystanej mocy do 100 MW) bez ostatecznych warunków, przeszkodą są też kontrole eksportu do Indonezji. Transakcje w toku, bez odczytu spreadów ABS/CMBS → 🔴 bez zmian. TeraWulf dotyczy Anthropic – potencjalny konflikt interesów. Nota 5.12: Bloomberg (4.12 – wtórne) – zabezpieczony chipami kredyt CoreWeave 4,4 mld USD (SPV wsparte kontraktem z Metą) przyciągnął silny popyt mimo spekulacyjnego ratingu spółki. Kredyt bankowy, nie transza ABS/CMBS; brak nowego odczytu spreadów → 🔴 bez zmian.",
-      "note_en": "The 🔴 status rests on the measured widening of data-center CMBS spreads (Trepp: fixed-rate AAA 182 bp, 27 Oct) confirmed by CREFC (5-year A-rated data-center-backed bonds: 1.95 pp in Q1 → 2.57 pp over the last three months; via Korea Daily 14 Nov); data-center ABS/CMBS issuance over the last three months −19.9% y/y. Pimco (Bloomberg 17 Nov) – tightening to about 146 bp from about 180 bp at end-September – a reading in the opposite direction; with differing statuses the higher-risk one is used. New (note): Korea JoongAng Daily (20 Nov) – banks are cutting exposure to data-center loans through deals with insurers while data-center ABS issuance falls; BloombergNEF (19 Nov) – at least USD 1.8tn of data-center financing since 2020 and at least USD 1tn of debt due within five years. Results of the ING loan auction (bids due 19 Nov) still not reported. New 25 Nov (note): Bloomberg – after the BIS rule of 19 Nov lenders paused or are reassessing billions of dollars of data-center loans in Asia tied to ByteDance, Alibaba and Tencent (loans to Asia-Pacific data-center companies over USD 49bn); ING, Société Générale and HSBC are selling data-center loans tied to Oracle projects (secondary, via Crypto Briefing). → 🔴 unchanged. Part of the financing concerns facilities for Anthropic – potential conflict of interest. New 26 Nov (note): Reuters (reprinted by The Star) – Fitch: US chip export curbs will slow Asia-Pacific data-center investment and tighten financing for projects with uncertain chip supply; neoclouds face the greatest pressure. An agency assessment without figures or rating actions – note, no status change. New on 27 Nov (note): data-center loans tied to Oracle projects quoted above 90 cents on the dollar (Wisconsin, Texas) and in the mid-80s (New Mexico) (Crypto Briefing – secondary); IFR (27 Nov) – banks are still marketing a USD 4.5bn CoreWeave loan to investors despite weaker sentiment. These are bank loans, not ABS/CMBS tranches → no status change. New 28 Nov (note): IFR (issue of 28 Nov–4 Dec – secondary, single source; searches for “Compass Datacenters ABS postponed” and “Zayo securitisation January” found no second one) – Compass Datacenters suspended a data-center ABS deal and Zayo halted the 144A portion of a fiber securitization; both pushed to January. Morgan Stanley expects AI-related debt issuance of USD 885bn in 2027 versus USD 620bn in 2026. A postponed issue is a transient event, not a 🔴-level one – note, 🔴 status unchanged. New 29 Nov (note): Semafor (26 Nov; secondary, re-reported by Benzinga) – Citi and JPMorgan are marketing portfolios of AI-related loans to investors, partly as synthetic risk transfers (the loans stay on the bank's balance sheet while investors take the losses); some banks say they are offloading the risk so they can lend more; Bloomberg (25 Nov, via Briefs) – UOB is preparing a risk transfer of about USD 1bn of data-center and infrastructure loans, and Citigroup and Standard Chartered are reviewing their data-center exposures. Deals in preparation, without amounts and without an effect on ABS/CMBS spreads – note, 🔴 unchanged. New 30 Nov (note): PitchBook (secondary) – Morgan Stanley and MUFG began syndicating a USD 4.3bn secured CoreWeave loan (6-year term loan B, price talk SOFR+325 bp, commitments due 3 Dec) backed by GPUs leased to Meta, expected to be rated investment grade (Bloomberg 11 Nov: at least USD 4bn). Deal in progress – note, 🔴 unchanged. Evening note 1 Dec: Reuters (1 Dec; Investing.com reprint) – Société Générale will tighten data-center lending standards as it expects a slowdown (partly after the US elections); in 2026 it provided EUR 7.2bn of financing (5.2bn in 2025) and sold more than half to investors, some at a loss. CNBC (1 Dec) – SpaceX's SPV Saturn Funding Trust will issue USD 40.2bn of securities backed by GPU leases (Class A USD 27.2bn, Moody's provisional A3; Class B USD 2.4bn, Baa1; USD 44bn package, Apollo and Goldman Sachs) – a securitization of GPUs alone, with no information on a regulatory exemption and not yet closed; CoreWeave's USD 4.3bn loan backed by GPUs leased to Meta 'meaningfully oversubscribed' (price 98.5–99 cents, SOFR+325 bp). Barclays: the unsecured market is 'near the limit' of what it can absorb. Note – 🔴 unchanged. Also concerns financing of facilities for Anthropic – potential conflict of interest. Note 2 Dec: Moody's (via Bloomberg 30 Nov, Max's Digest – secondary): the five largest hyperscalers and CoreWeave will spend over USD 1tn in 2027, shifting more risk to banks and private credit funds; about USD 2.8tn of other commitments, incl. USD 1tn of data-center leases not yet started. CoreWeave's USD 4.3bn loan (commitments due 3 Dec) still in syndication. No new ABS/CMBS spread reading → 🔴 unchanged. Evening note 2 Dec: Bloomberg (2 Dec, via Wisevoter and Quartz – secondary) – CoreWeave's secured USD 4.3bn loan (6 years, SOFR+325 bp, price 98.5–99 cents) drew more than USD 8bn of orders; books close on 3 Dec at noon New York time, about 5 hours earlier than planned; the loan funds about 60,000 Nvidia GB300 chips for the Meta contract (Dalton, Georgia), with an expected investment-grade rating. The deal is in progress, with no regulatory exemption and no ABS/CMBS spread reading → 🔴 unchanged. Core Scientific closed a USD 1.125bn bridge loan for data-center construction on 23 Nov (364 days, SOFR+350 bp; 8-K of 30 Nov) – note. Note 3 Dec: Reuters (analysis of 2 Dec, LSEG data on 110 bonds maturing 2029–2033; reprinted by The Star) – spreads of data-center project bonds over safe-haven benchmarks widened by a median 118 bp in three months (hyperscalers +18 bp, chipmakers +30 bp); Galaxy (Helios campus leased to CoreWeave) +290 bp, Black Pearl Compute (Amazon as tenant) +61 bp. These are project bonds, not ABS/CMBS tranches, but the direction matches the Trepp/CREFC reading → 🔴 unchanged. CoreWeave's USD 4.3bn loan – expected yield 7–7.5% (Reuters); book closing 3 Dec. Note 4 Dec: Reuters (3 Dec, citing the FT; Reuters could not verify) – TeraWulf plans a high-yield bond sale of about USD 5bn (plus about USD 1bn of equity) for its Hawesville (Kentucky) campus leased to Anthropic for 20 years; the structure assumes the tenant will soon obtain an investment-grade rating. Bloomberg (3 Dec) – syndication of a USD 3.1bn loan for Nvidia chips for Indonesia's Zankore (5 years, SOFR+330 bp; Citi, ING, Natixis, QNB, UOB) has stalled after missing an October target; Nvidia's backstop (buying unused capacity up to 100 MW) has no final terms, and export controls on Indonesia are another obstacle. Deals in progress, no ABS/CMBS spread reading → 🔴 unchanged. TeraWulf concerns Anthropic – potential conflict of interest. Note 5 Dec: Bloomberg (4 Dec – secondary) – CoreWeave's USD 4.4bn chip-backed loan (an SPV backed by a Meta contract) drew strong demand despite the company's speculative-grade rating. A bank loan, not an ABS/CMBS tranche; no new spread reading → 🔴 unchanged.",
+      "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+      "note": "Status 🔴 z mierzonego poszerzenia spreadów CMBS centrów danych (Trepp: AAA o stałej stopie 182 pb, 27.10; CREFC: obligacje z ratingiem A 1,95 → 2,57 pp) i spadku emisji ABS/CMBS centrów danych (−19,9% r/r w trzy miesiące); kierunek potwierdza Reuters (analiza 2.12, LSEG: obligacje projektów centrów danych +118 pb w trzy miesiące, mediana). Nowe (Reuters, Hongkong 4.12, przedruk Investing.com 6.12): po regułach eksportowych USA banki zaostrzają ocenę finansowania centrów AI w Azji – syndykacja kredytu do 3,1 mld USD dla Zankore (Citigroup, ING, Natixis, UOB) utknęła, kredyt nieuruchomiony; PaleBlueDot szuka ok. 600 mln USD od private credit (m.in. Brookfield) na obiekt w Korei dla Xiaohongshu, a kredytodawcy pytają o licencję USA; pożyczki dla centrów danych w Azji i Pacyfiku 36,9 mld USD od początku 2026 r. (+45% r/r, Dealogic). Bez nowego odczytu spreadów ABS/CMBS → 🔴 bez zmian. IFR (28.11, jedno źródło): Compass Datacenters przełożył emisję ABS na styczeń – nota. Część finansowania (TeraWulf, kampusy CoreWeave) dotyczy Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Status 🔴 from the measured widening of data-center CMBS spreads (Trepp: fixed-rate AAA 182 bp, 27 Oct; CREFC: A-rated bonds 1.95 → 2.57 pp) and lower data-center ABS/CMBS issuance (−19.9% y/y over three months); the direction is confirmed by Reuters (analysis 2 Dec, LSEG: data-center project bonds +118 bp over three months, median). New (Reuters, Hong Kong 4 Dec, Investing.com reprint 6 Dec): after the US export rules banks are tightening scrutiny of AI data-center financing in Asia – syndication of an up to USD 3.1bn loan for Zankore (Citigroup, ING, Natixis, UOB) has stalled and the loan is undrawn; PaleBlueDot is seeking about USD 600m from private credit (including Brookfield) for a Korean site serving Xiaohongshu, and lenders are asking whether a US licence is needed; Asia-Pacific data-center borrowing USD 36.9bn year to date (+45% y/y, Dealogic). No new ABS/CMBS spread reading → 🔴 unchanged. IFR (28 Nov, single source): Compass Datacenters postponed an ABS issue to January – note. Part of the financing (TeraWulf, CoreWeave campuses) concerns Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-10-29",
       "status_prev": "yellow"
@@ -409,8 +461,8 @@
       "max_points": 38.89,
       "preliminary": false,
       "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-      "note": "Reuters (25.11, dane Tradeweb; przedruk Investing.com): obligacje CoreWeave z terminem październik 2031 spadły o 1,92 centa do 74,23 centa za dolara, rentowność 17,91%; obligacje z terminem czerwiec 2030 spadły o 3,79 centa do 76,55 centa – najniżej w historii; akcje −10%. Potwierdzenie: CNBC (24.11) – rentowność obligacji 9,75% 2031 powyżej 17%. Odczyt rynkowy Reutersa – potwierdzony. Rentowność IG 5,83% (10Y 4,85% z 25.11 wg Treasury + spread IG 0,98% z 24.11 wg FRED BAMLC0A0CM) → premia ok. 1208 pb > 1100 pb → ⚫⚫ (poprzednio ⚫, 1089 pb z 24.11). Ruch dotyczy finansowania jednego neoclouda, więc nie jest deklarowany jako wspólny z A3/A5. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nota 30.11: zabezpieczony kredyt CoreWeave pod kontrakt z Metą (wstępnie SOFR+325 pb, ok. 8%; PitchBook – wtórne, w syndykacji) byłby znacznie tańszy niż niezabezpieczone obligacje (ok. 18%); przy kilku miarach liczy się ostrożniejsza (obligacje) → ⚫⚫ bez zmian. Akcje CoreWeave i Nebius rosły 30.11 (Reuters). Nota wieczorna 1.12: CNBC (1.12, wtórne) – obligacje CoreWeave 9,75% 2031 z rentownością 16,57%, co przy rentowności IG ok. 5,9% dawałoby ok. 1070 pb (⚫); BondTerminal (24.11) – rentowność do najgorszego wariantu 17,02%, a notowanie 75,50 centa z 29.11 odpowiada rentowności ok. 17%. Odczyty różnią się datą i źródłem; przy kilku miarach liczy się ostrożniejsza (Reuters/Tradeweb, 1208 pb) → ⚫⚫ bez zmian. Nota wieczorna 2.12: Bloomberg (2.12, za Wisevoter – wtórne) – obligacje CoreWeave 1,25 mld USD z terminem 2032 notowane poniżej 75 centów za dolara; rentowność niezabezpieczonych obligacji ok. 15,7% (tylko wpisy w mediach społecznościowych, bez nazwy obligacji – nie jest odczytem). Kredyt zabezpieczony pod kontrakt z Metą ok. 7,6% (nadsubskrybowany ponad 1,9 raza). Brak nowego potwierdzonego odczytu rentowności obligacji; przy kilku miarach liczy się ostrożniejsza (Reuters/Tradeweb, 1208 pb) → ⚫⚫ bez zmian. Nowy odczyt 3.12: Reuters (analiza 2.12, dane LSEG; przedruk The Star) – cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%, spread +557 pb w trzy miesiące. Rentowność IG 6,01% (10Y 5,06% z 1.12 wg FRED DGS10 + spread IG 0,95% z 1.12 wg FRED BAMLC0A0CM) → premia ok. 1149 pb > 1100 pb → ⚫⚫ bez zmian (poprzednio 1208 pb z 25.11). Zabezpieczony kredyt pod kontrakt z Metą ok. 7–7,5%; przy kilku miarach liczy się ostrożniejsza (obligacje).",
-      "note_en": "Reuters (25 Nov, Tradeweb data; Investing.com reprint): CoreWeave's October 2031 notes fell 1.92 cents to 74.23 cents on the dollar, a yield of 17.91%; the June 2030 notes fell 3.79 cents to 76.55 cents – a record low; shares −10%. Confirmation: CNBC (24 Nov) – the yield on the 9.75% 2031 notes above 17%. A Reuters market reading – confirmed. IG yield 5.83% (10Y 4.85% on 25 Nov per Treasury + IG spread 0.98% on 24 Nov per FRED BAMLC0A0CM) → premium about 1208 bp > 1100 bp → ⚫⚫ (previously ⚫, 1089 bp on 24 Nov). The move concerns one neocloud's funding, so it is not declared joint with A3/A5. CoreWeave has contracts with Anthropic – potential conflict of interest; external sources only. Note 30 Nov: CoreWeave's secured loan backed by the Meta contract (price talk SOFR+325 bp, about 8%; PitchBook – secondary, in syndication) would be far cheaper than its unsecured bonds (about 18%); with several measures the more cautious one (bonds) counts → ⚫⚫ unchanged. CoreWeave and Nebius shares rose on 30 Nov (Reuters). Evening note 1 Dec: CNBC (1 Dec, secondary) – CoreWeave's 9.75% 2031 bonds yield 16.57%, which with an IG yield of about 5.9% would give about 1,070 bp (⚫); BondTerminal (24 Nov) – yield to worst 17.02%, and the 75.50-cent quote of 29 Nov corresponds to a yield of about 17%. Readings differ by date and source; with several measures the more cautious one counts (Reuters/Tradeweb, 1,208 bp) → ⚫⚫ unchanged. Evening note 2 Dec: Bloomberg (2 Dec, via Wisevoter – secondary) – CoreWeave's USD 1.25bn notes due 2032 trade below 75 cents on the dollar; yield on unsecured bonds about 15.7% (social-media posts only, bond not named – not a reading). The loan secured by the Meta contract is about 7.6% (oversubscribed more than 1.9 times). No new confirmed bond-yield reading; with several measures the more cautious one counts (Reuters/Tradeweb, 1208 bp) → ⚫⚫ unchanged. New reading 3 Dec: Reuters (analysis of 2 Dec, LSEG data; reprinted by The Star) – CoreWeave's four unsecured bonds yield about 17.5%, spread +557 bp in three months. IG yield 6.01% (10Y 5.06% on 1 Dec per FRED DGS10 + IG spread 0.95% on 1 Dec per FRED BAMLC0A0CM) → premium about 1149 bp > 1100 bp → ⚫⚫ unchanged (previously 1208 bp on 25 Nov). The secured loan backed by the Meta contract about 7–7.5%; with several measures the more cautious one counts (bonds).",
+      "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5% (spread +557 pb w trzy miesiące). Rentowność IG 6,01% (10Y 5,08% z 3.12 wg Treasury + spread IG 0,93% z 3.12 wg FRED BAMLC0A0CM) → premia ok. 1149 pb > 1100 pb → ⚫⚫ bez zmian. Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb); przy kilku miarach liczy się ostrożniejsza (obligacje niezabezpieczone). Brak nowszego datowanego odczytu rentowności obligacji (wyszukiwania 7.12); Stocktwits (4.12): akcje CoreWeave, Nebius i IREN +20% w tygodniu – nota. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5% (spread +557 bp over three months). IG yield 6.01% (10Y 5.08% on 3 Dec per Treasury + IG spread 0.93% on 3 Dec per FRED BAMLC0A0CM) → premium about 1149 bp > 1100 bp → ⚫⚫ unchanged. CoreWeave secured loan backed by its Meta contract about 7–7.5% (SOFR+325 bp); with several measures the more cautious counts (unsecured bonds). No newer dated bond-yield reading (searches on 7 Dec); Stocktwits (4 Dec): CoreWeave, Nebius and IREN shares +20% on the week – note. CoreWeave has contracts with Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-11-26",
       "status_prev": "black"
@@ -428,8 +480,8 @@
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
-      "note": "Trwałe zdarzenie ciężkie: 9.11 S&P obniżył rating Akamai Technologies do BB+ (poziom spekulacyjny); warunek końca (powrót do ratingu inwestycyjnego) niespełniony → 🔴. Nowe 25.11 (Reuters, Bloomberg): S&P umieścił rating Nvidii AA na liście CreditWatch z perspektywą negatywną z powodu ryzyk zarządczych i ładu korporacyjnego (niezależność rady, sukcesja, nadzór po odwołaniu i przywróceniu Huanga, pytania o kontrolę eksportu do Chin); ewentualna obniżka o jeden stopień do AA- w ciągu ok. 90 dni. To nie jest obniżka ani rating spekulacyjny – tylko nota, bez zmiany statusu. W poniedziałek 23.11 akcje Nvidii wzrosły o 31,48% po przywróceniu Huanga; 25.11 ok. 15:00 czasu nowojorskiego −4,76% (147,99 USD; StockTitan). Anthropic 25.11: w trakcie sesji do 79,65 USD, ok. 15:00 84,32 USD wobec ceny emisyjnej 83 USD (StockTitan) – notowania giełdowe, nie runda ani IPO po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Przegląd 24–25.11 („downgrade”, „refinancing”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń kredytowych. Kontrola 26.11: brak podwyższenia ratingu Akamai do poziomu inwestycyjnego – zdarzenie trwa. Kontrola trwałego zdarzenia 30.11: brak informacji o przywróceniu Akamai ratingu inwestycyjnego w S&P – warunek końca niespełniony. Kontrola wieczorna 30.11: brak informacji o przywróceniu Akamai ratingu inwestycyjnego przez S&P (ostatnia akcja: BB+ z perspektywą stabilną) – warunek końca niespełniony. Nowe 1.12 (Reuters za FT; przedruki Investing.com, MarketScreener): OpenAI ma trudności z domknięciem rundy 20 mld USD – inwestorzy wątpią w wycenę i zdolność pozyskiwania gotówki; według źródeł FT presję zwiększyło IPO Anthropic po wycenie niższej od oczekiwań. Reuters nie zweryfikował informacji. Wtórne (Longbridge, Unbiased Headlines): cel obniżony z ok. 30 mld USD przy wycenie ok. 1,4 bln USD do 20 mld USD przy 1,25 bln USD; termin zapisów przedłużony. Ostatnia zamknięta runda (IV 2026): 852 mld USD po rundzie – nawet obniżona wycena byłaby wyższa, a runda nie upadła, więc to nie jest runda po niższej wycenie; nota, bez zmiany statusu. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 1.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Kontrola 2.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. OpenAI (FT, przedruki 1.12): runda 20 mld USD wciąż otwarta, ok. 11 mld USD zebrane w pierwszym zamknięciu – nota, bez zmiany statusu. Przegląd „downgrade”, „force majeure”, „GPU-backed loan”, „private credit redemptions” (2.12) bez nowych zdarzeń. Nowe 3.12 (nota): S&P obniżył rating zabezpieczonych obligacji Edged Compute (1,3 mld USD) z BB+ do BB i potwierdził rating emitenta BB- z perspektywą negatywną; Fitch – Rating Watch Negative. Przyczyna: opóźnienie przyłącza energii przesuwa otwarcie centrum w Chicago (wynajętego CoreWeave na 16 lat) na II kw. 2028 r.; CoreWeave otrzymuje ulgi czynszowe (ok. 19 mln USD) i ma prawo wypowiedzenia przy dalszym poślizgu ok. 8 miesięcy (Reuters 2.12, DCD, Wisevoter). Emitent był już w kategorii spekulacyjnej, a to obligacje projektowe, nie transza ABS/CMBS; ulgi czynszowe wynikają z umowy, nie z roszczenia siły wyższej → poniżej poziomu 🔴, nota; blisko progu (dalsze opóźnienie lub wypowiedzenie najmu). Kontrola 3.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Reuters (1.12, za The Information): OpenAI spodziewa się spalić 45 mld USD gotówki w 2026 r. i 40 mld USD w 2027 r. – nota (C3). Kontrola 4.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Utknięta syndykacja kredytu Zankore 3,1 mld USD (Bloomberg 3.12) – opóźnienie, nie nieudane refinansowanie ani wezwanie gwarancji Nvidii; poniżej poziomu 🔴 – nota (A6). Wisevoter (4.12, jedno źródło) – OpenAI miał przesunąć IPO na I poł. 2027 r.; niepotwierdzone, a przesunięcie IPO bez spadku wyceny to co najwyżej zdarzenie lekkie – nota. Nota wieczorna 4.12: Reuters (własny tekst, Hongkong, 4.12, źródła anonimowe) potwierdza, że syndykacja kredytu do 3,1 mld USD dla Zankore (Indonezja) utknęła – banki (Citigroup, ING, Natixis, UOB) pytają, czy chipy Nvidii można legalnie wysłać do Indonezji po nowych regułach eksportowych z 19.11; kredyt nie został uruchomiony. To wstrzymana syndykacja, nie nieudane refinansowanie ani niewypłacalność – nie zdarzenie 🔴; status 🔴 z trwałego zdarzenia Akamai bez zmian. Nota wieczorna 4.12: Reuters (własny tekst, Hongkong, 4.12, źródła anonimowe) potwierdza, że syndykacja kredytu do 3,1 mld USD dla Zankore (Indonezja) utknęła – banki (Citigroup, ING, Natixis, UOB) pytają, czy chipy Nvidii można legalnie wysłać do Indonezji po nowych regułach eksportowych z 19.11; kredyt nie został uruchomiony. To wstrzymana syndykacja, nie nieudane refinansowanie ani niewypłacalność – nie zdarzenie 🔴; status 🔴 z trwałego zdarzenia Akamai bez zmian. Kontrola wieczorna 6.12: brak informacji o przywróceniu Akamai ratingu inwestycyjnego – warunek końca niespełniony. Nota (Bloomberg 3.12 za osobami znającymi sprawę; przedruki StockAnalysis, Investing.com, FourWeekMBA 4.12): fundusz Cliffwater (ok. 30 mld USD) w IV kw. odkupił 5% udziałów wobec wniosków o ok. 15% – czwarty z rzędu kwartał z limitem; S&P obniżył rating funduszu o stopień do A-. Raporty nie podają ekspozycji funduszu na AI ani centra danych – jak przy wcześniejszych limitach (IX–X) nieliczone, bez zmiany statusu.",
-      "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai Technologies to BB+ (speculative grade); the end condition (back to investment grade) is not met → 🔴. New on 25 Nov (Reuters, Bloomberg): S&P placed Nvidia's AA rating on CreditWatch negative over management and governance risks (board independence, succession, oversight after Huang's removal and reinstatement, questions about export controls to China); a possible one-notch cut to AA- within about 90 days. This is neither a downgrade nor a speculative-grade rating – note only, no status change. On Monday 23 Nov Nvidia shares rose 31.48% after Huang was reinstated; on 25 Nov at about 3 p.m. New York time they were −4.76% (USD 147.99; StockTitan). Anthropic on 25 Nov: as low as USD 79.65 intraday, USD 84.32 at about 3 p.m. against the USD 83 offer price (StockTitan) – market trading, not a round or IPO at a lower valuation. Concerns Anthropic – potential conflict of interest; external sources only. Sweep 24–25 Nov ('downgrade', 'refinancing', 'force majeure', 'private credit redemptions') found no new credit events. Check on 26 Nov: no upgrade of Akamai back to investment grade – the event continues. Lasting-event check on 30 Nov: no report of S&P restoring Akamai to investment grade – end condition not met. Evening check 30 Nov: no report of S&P restoring Akamai to investment grade (latest action: BB+ with a stable outlook) – end condition not met. New 1 Dec (Reuters citing the FT; Investing.com, MarketScreener reprints): OpenAI is struggling to close a USD 20bn round – investors doubt its valuation and its ability to raise cash; according to the FT's sources, Anthropic's IPO at a lower-than-expected valuation added to the pressure. Reuters did not verify the report. Secondary (Longbridge, Unbiased Headlines): target cut from about USD 30bn at a valuation of about USD 1.4 trillion to USD 20bn at USD 1.25 trillion; the subscription deadline was extended. Last closed round (April 2026): USD 852bn post-money – even the reduced valuation would be higher, and the round has not failed, so this is not a down round; noted, no status change. Concerns Anthropic – potential conflict of interest; external sources only. Check 1 Dec: no report of Akamai regaining an investment-grade rating – end condition not met. Check 2 Dec: no information that Akamai's investment-grade rating was restored – end condition not met. OpenAI (FT, reprints 1 Dec): the USD 20bn round still open, about USD 11bn raised in a first close – note, no status change. Sweep of 'downgrade', 'force majeure', 'GPU-backed loan', 'private credit redemptions' (2 Dec) found no new events. New 3 Dec (note): S&P cut Edged Compute's secured notes (USD 1.3bn) from BB+ to BB and affirmed its BB- issuer rating with a negative outlook; Fitch – Rating Watch Negative. Cause: a delayed power connection pushes the opening of its Chicago data center (leased to CoreWeave for 16 years) to Q2 2028; CoreWeave receives rent credits (about USD 19m) and has a termination right if it slips about 8 more months (Reuters 2 Dec, DCD, Wisevoter). The issuer was already speculative grade, these are project bonds, not an ABS/CMBS tranche, and the rent credits come from the contract, not a force majeure claim → below the 🔴 level, note; near threshold (further delay or lease termination). Check 3 Dec: no news of Akamai regaining an investment-grade rating – end condition not met. Reuters (1 Dec, citing The Information): OpenAI expects to burn USD 45bn of cash in 2026 and USD 40bn in 2027 – note (C3). Check 4 Dec: no news of Akamai regaining an investment-grade rating – end condition not met. The stalled syndication of Zankore's USD 3.1bn loan (Bloomberg 3 Dec) is a delay, not a failed refinancing or a call on Nvidia's guarantee; below the 🔴 level – note (A6). Wisevoter (4 Dec, single source) – OpenAI reportedly postponed its IPO to H1 2027; unconfirmed, and a postponed IPO without a lower valuation is at most a light event – note. Evening note 4 Dec: Reuters (own reporting, Hong Kong, 4 Dec, anonymous sources) confirms that syndication of a loan of up to USD 3.1bn for Zankore (Indonesia) has stalled – banks (Citigroup, ING, Natixis, UOB) are asking whether Nvidia chips can legally be shipped to Indonesia under the new export rules of 19 Nov; the loan has not been drawn. This is a stalled syndication, not a failed refinancing or default – not a 🔴 event; status 🔴 from the lasting Akamai event unchanged. Evening note 4 Dec: Reuters (own reporting, Hong Kong, 4 Dec, anonymous sources) confirms that syndication of a loan of up to USD 3.1bn for Zankore (Indonesia) has stalled – banks (Citigroup, ING, Natixis, UOB) are asking whether Nvidia chips can legally be shipped to Indonesia under the new export rules of 19 Nov; the loan has not been drawn. This is a stalled syndication, not a failed refinancing or default – not a 🔴 event; status 🔴 from the lasting Akamai event unchanged. Evening check 6 Dec: no report of Akamai's investment-grade rating being restored – end condition not met. Note (Bloomberg 3 Dec citing people familiar with the matter; reprints StockAnalysis, Investing.com, FourWeekMBA 4 Dec): the Cliffwater fund (about USD 30bn) bought back 5% of shares in Q4 against requests of about 15% – the fourth capped quarter in a row; S&P cut the fund's rating one notch to A-. The reports give no exposure of the fund to AI or data centers – as with earlier limits (Sep–Oct) not counted, no status change.",
+      "note": "Trwałe zdarzenie ciężkie: S&P obniżył 9.11 rating Akamai do BB+ (spekulacyjny); kontrola 7.12 – nadal BB+ z perspektywą stabilną, warunek końca (powrót do BBB-) niespełniony → 🔴. Przegląd 7.12 („downgrade”, „refinancing”, „force majeure”, „GPU-backed loan”, „private credit redemptions”) bez nowych zdarzeń 🔴. Noty: Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty (5% wobec wniosków ok. 15%), S&P obniżył rating funduszu do A- – brak wskazanej ekspozycji na AI, nieliczone; utknięta syndykacja kredytu Zankore (Reuters 4/6.12) to wstrzymanie, nie nieudane refinansowanie – nota w A6; Edged Compute (S&P BB+ → BB, 2.12) – emitent już spekulacyjny, nota; OpenAI – runda 20 mld USD wciąż otwarta (FT 1.12), nie runda po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai to BB+ (speculative grade); check on 7 Dec – still BB+ with a stable outlook, end condition (return to BBB-) not met → 🔴. Review on 7 Dec (\"downgrade\", \"refinancing\", \"force majeure\", \"GPU-backed loan\", \"private credit redemptions\") found no new 🔴-level events. Notes: Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row (5% against requests of about 15%), S&P cut the fund to A- – no stated AI exposure, not counted; the stalled Zankore loan syndication (Reuters 4/6 Dec) is a hold-up, not a failed refinancing – note in A6; Edged Compute (S&P BB+ → BB, 2 Dec) – issuer already speculative, note; OpenAI – USD 20bn round still open (FT 1 Dec), not a lower-valuation round. Concerns Anthropic – potential conflict of interest; external sources only.",
       "status_since": "2026-11-09",
       "status_prev": "yellow",
       "lasting": [
@@ -449,8 +501,8 @@
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
-      "note": "Bez zmian prognoz capeksu od wyników z 29–30.10: Amazon ok. 220 mld USD w 2026 r. i „znacząco więcej” w 2027 r.; pozostali hiperskalerzy podnieśli lub utrzymali plany. Goldman Sachs: emisje długu hiperskalerów 296 mld USD w 2026 r. (prognoza 250 mld), w 2027 r. 440 mld. Chińskie platformy: wyniki Alibaby i Baidu w tym tygodniu. → 🟢 bez zmian. 21.11 (nota): Ming-Chi Kuo (TF International Securities, ankieta branżowa, 20.11) – Google miał obniżyć plan dostaw chipów TPU 8i projektowanych przez Broadcom na 2027 r. o ok. 1 mln sztuk (ok. 20%), przesuwając część zamówień do MediaTek; Google i Broadcom nie potwierdziły (Investing.com, StockAnalysis). To szacunek analityka dotyczący dostaw chipów, nie zmiana prognozy capeksu → 🟢 bez zmian; wyniki Broadcomu 9.12. Nota 5.12: TrendForce (4.12) obniżył szacunek łącznego capeksu dziewięciu największych CSP na 2027 r. do ok. 1,46 bln USD (+ok. 55% r/r) i oczekuje mocniejszego cięcia capeksu przez Oracle oraz przesunięcia części wydatków Microsoftu do najmu mocy (opex). To szacunek analityków, nie zmiana prognozy spółki → 🟢 bez zmian; wyniki Oracle ok. 10.12.",
-      "note_en": "No capex guidance changes since the 29–30 Oct results: Amazon about USD 220bn in 2026 and \"meaningfully more\" in 2027; the other hyperscalers raised or kept their plans. Goldman Sachs: hyperscaler debt issuance USD 296bn in 2026 (forecast 250bn), USD 440bn in 2027. Chinese platforms: Alibaba and Baidu report this week. → 🟢 unchanged. 21 Nov (note): Ming-Chi Kuo (TF International Securities, industry survey, 20 Nov) – Google has reportedly cut its 2027 plan for Broadcom-designed TPU 8i chips by about 1 million units (about 20%), shifting part of the orders to MediaTek; Google and Broadcom have not confirmed (Investing.com, StockAnalysis). This is an analyst estimate of chip shipments, not a capex guidance change → 🟢 unchanged; Broadcom reports on 9 Dec. Note 5 Dec: TrendForce (4 Dec) lowered its estimate of the top nine CSPs' combined 2027 capex to about USD 1.46trn (about +55% y/y) and expects Oracle to cut capex more sharply and Microsoft to shift part of its spending to compute leasing (opex). This is an analyst estimate, not a change in company guidance → 🟢 unchanged; Oracle results around 10 Dec.",
+      "note": "Bez zmian prognoz capeksu od wyników z 29–30.10 (Amazon ok. 220 mld USD w 2026 r. i „znacząco więcej” w 2027 r.; pozostali podnieśli lub utrzymali plany) → 🟢. Nota: TrendForce (4.12) obniżył szacunek capeksu dziewięciu największych CSP na 2027 r. do ok. 1,46 bln USD (+ok. 55% r/r) i oczekuje, że Oracle „bardziej znacząco” obniży capex, a Microsoft przesunie część wydatków do najmu mocy (opex) – szacunek analityków, nie zmiana prognozy spółki. Wyniki Oracle za II kw. FY2027: 10.12 lub 14.12 – spółka nie ogłosiła jeszcze daty (ostatnia prognoza FY2027: 90–95 mld USD capeksu, wrzesień); bez ogłoszonej daty brak prognozy w punktach.",
+      "note_en": "No change in capex guidance since the 29–30 Oct results (Amazon about USD 220bn in 2026 and \"significantly more\" in 2027; the others raised or kept plans) → 🟢. Note: TrendForce (4 Dec) cut its estimate of the nine largest CSPs' 2027 capex to about USD 1.46tn (+about 55% y/y) and expects Oracle to revise capex down \"more substantially\" and Microsoft to shift part of its spending to compute leasing (opex) – an analyst estimate, not a company guidance change. Oracle fiscal Q2 2027 results: 10 or 14 Dec – the company has not yet announced the date (latest FY2027 guidance: USD 90–95bn capex, September); with no announced date there is no outlook in points.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -467,8 +519,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://finance.yahoo.com/quote/MAGS/",
-      "note": "USA 4.12 (Yahoo Finance, ceny tuż przed zamknięciem – wtórne): MAGS ok. −0,8% od początku roku wobec S&P 500 ok. +6,6% → ok. −7,5 pp (23.11: −4,8 pp). Sesja 4.12 (Reuters): Nvidia −7,5% po doniesieniu Semafor o opóźnieniu raportu 10-Q, Oracle prawie −10%, indeks chipów PHLX ponad −5%, Nasdaq ok. −2,3%. Korea i Japonia: KOSPI ok. −5% w trakcie sesji 4.12, Samsung Electronics i SK hynix ponad −5% (Bloomberg – wtórne); brak nowego zestawienia od początku roku. Bardziej ryzykowna miara (USA) w przedziale 0–10 pp → 🟡 bez zmian, bliżej progu 🔴. Nota 5.12: zamknięcie 4.12 (Yahoo Finance – wtórne): MAGS 65,40 USD wobec 65,96 USD na koniec 2025 r. (−0,8%), S&P 500 7297,07 pkt wobec 6845,50 pkt (+6,6%) → −7,4 pp. Sesja 4.12: KOSPI −5,0% (5241,55 pkt), SK hynix −6,3%, Samsung Electronics −6,1%; Advantest −5,8%, Tokyo Electron −6,9% (Yahoo Finance). Brak nowego zestawienia od początku roku dla Korei i Japonii. Bardziej ryzykowna miara (USA) w przedziale 0–10 pp → 🟡 bez zmian.",
-      "note_en": "US 4 Dec (Yahoo Finance, prices just before the close – secondary): MAGS about −0.8% year to date against the S&P 500 about +6.6% → about −7.5 pp (23 Nov: −4.8 pp). 4 Dec session (Reuters): Nvidia −7.5% after a Semafor report of a delayed 10-Q filing, Oracle almost −10%, PHLX chip index more than −5%, Nasdaq about −2.3%. Korea and Japan: KOSPI about −5% intraday on 4 Dec, Samsung Electronics and SK hynix more than −5% (Bloomberg – secondary); no new year-to-date comparison. The higher-risk measure (US) is within 0–10 pp → 🟡 unchanged, closer to the 🔴 threshold. Note 5 Dec: 4 Dec close (Yahoo Finance – secondary): MAGS USD 65.40 vs USD 65.96 at end-2025 (−0.8%), S&P 500 7,297.07 vs 6,845.50 (+6.6%) → −7.4 pp. 4 Dec session: KOSPI −5.0% (5,241.55), SK hynix −6.3%, Samsung Electronics −6.1%; Advantest −5.8%, Tokyo Electron −6.9% (Yahoo Finance). No new year-to-date comparison for Korea and Japan. The higher-risk measure (US) within 0–10 pp → 🟡 unchanged.",
+      "note": "USA (zamknięcie 4.12, Yahoo Finance – wtórne): MAGS 65,40 USD wobec 65,96 USD na koniec 2025 r. (−0,8%), S&P 500 7297,07 pkt wobec 6845,50 pkt (+6,6%) → −7,4 pp. Korea i Japonia: sesja 4.12 – KOSPI −5,0%, SK hynix −6,3%, Samsung Electronics −6,1%, Advantest −5,8%, Tokyo Electron −6,9%; brak nowego zestawienia od początku roku. Bardziej ryzykowna miara (USA) w przedziale 0–10 pp → 🟡 bez zmian; sesja 7.12 w USA jeszcze się nie zaczęła.",
+      "note_en": "US (4 Dec close, Yahoo Finance – secondary): MAGS USD 65.40 vs USD 65.96 at end-2025 (−0.8%), S&P 500 7,297.07 vs 6,845.50 (+6.6%) → −7.4 pp. Korea and Japan: 4 Dec session – KOSPI −5.0%, SK hynix −6.3%, Samsung Electronics −6.1%, Advantest −5.8%, Tokyo Electron −6.9%; no new year-to-date comparison. The higher-risk measure (US) is within 0–10 pp → 🟡 unchanged; the 7 Dec US session has not started yet.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -485,8 +537,8 @@
       "max_points": 55.0,
       "preliminary": false,
       "source": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
-      "note": "III kw. 2026 (10-Q, komunikat Amazona 29.10): łączny OCF 175,5 mld USD, zakupy środków trwałych 201,9 mld USD → FCF −26,4 mld USD = −13,1% capeksu → 🔴 (wyzwalacz). Amazon −34,8, Alphabet −9,1, Meta −1,2, Microsoft +18,6 mld USD. Wynik ujemny przy każdej definicji (z wpływami ze sprzedaży aktywów, z leasingiem finansowym). Kontrargument: przepływy operacyjne rosną; ujemny FCF wynika z tempa inwestycji, nie ze spadku zysków.",
-      "note_en": "Q3 2026 (10-Qs, Amazon release 29 Oct): combined OCF USD 175.5bn, purchases of property and equipment USD 201.9bn → FCF −USD 26.4bn = −13.1% of capex → 🔴 (trigger). Amazon −34.8, Alphabet −9.1, Meta −1.2, Microsoft +18.6bn. Negative under every definition (with asset-sale proceeds, with finance leases). Counter-argument: operating cash flows are rising; negative FCF reflects the pace of investment, not falling profits.",
+      "note": "III kw. 2026 (10-Q, komunikat Amazona 29.10): łączny OCF 175,5 mld USD, zakupy środków trwałych 201,9 mld USD → FCF −26,4 mld USD = −13,1% capeksu → 🔴 (wyzwalacz: łączny FCF Wielkiej Czwórki ujemny). Amazon −34,8, Alphabet −9,1, Meta −1,2, Microsoft +18,6 mld USD; wynik ujemny przy każdej definicji. Kontrargument: przepływy operacyjne rosną; ujemny FCF wynika z tempa inwestycji, nie ze spadku zysków. Kolejne dane – wyniki za IV kw. (koniec I–początek II 2027).",
+      "note_en": "Q3 2026 (10-Qs, Amazon release 29 Oct): combined OCF USD 175.5bn, purchases of property and equipment USD 201.9bn → FCF −USD 26.4bn = −13.1% of capex → 🔴 (trigger: Big Four combined FCF negative). Amazon −34.8, Alphabet −9.1, Meta −1.2, Microsoft +18.6bn; negative under every definition. Counter-argument: operating cash flows are rising; negative FCF reflects the pace of investment, not falling profits. Next data – Q4 results (late Jan–early Feb 2027).",
       "status_since": "2026-10-29",
       "status_prev": "yellow"
     },
@@ -503,8 +555,8 @@
       "max_points": 15.0,
       "preliminary": false,
       "source": "https://longbridge.com/en/news/307698042",
-      "note": "Zamknięcia 1.12: Hang Seng Tech 3587,07 pkt (−2,31%; Longbridge/Zhitong, hsi.com.hk) wobec 52-tygodniowego szczytu 6162,47 pkt → −41,8%; STAR 50 1371,68 pkt (ok. −3,5%; CLS, Xueqiu) wobec szczytu 2185,83 pkt (9.07) → −37,2%. Spadki prowadziły spółki internetowe (Meituan −4,2%, Tencent ok. −2,6%) i chipowe (SMIC ok. −4,3%). Obie miary w przedziale 30–45% → 🔴 bez zmian. 30.11 odbicie wsparte decyzjami państwa (obniżka minimalnego depozytu przy zakupie akcji na kredyt ze 100% do 80% od 30.11; CSRC) – nota, status z cen rynkowych. Hang Seng Tech rozszerzany z 30 do 50 spółek od 7.12. Nota wieczorna 2.12: zamknięcie 2.12 – Hang Seng Tech 3540,35 pkt (−1,30%; Longbridge, TokenPost) → −42,5% od szczytu 6162,47 pkt; spadki prowadziły spółki samochodowe (NIO −8,5%, BYD ok. −7%), producenci chipów rośli. STAR 50 – brak zamknięcia za 2.12 w dostępnych źródłach. Nadal w przedziale 30–45% → 🔴 bez zmian. Nota 3.12: zamknięcie 2.12 – STAR 50 1397,74 pkt (+1,90%; FX168, 21jingji) → −36,1% od szczytu 2185,83 pkt; Hang Seng Tech 3540,35 pkt → −42,5%. 3.12 w trakcie sesji Hang Seng Tech ok. 3515–3529 pkt. Obie miary w przedziale 30–45% → 🔴 bez zmian. Nota wieczorna 3.12: zamknięcie 3.12 – Hang Seng Tech 3517,81 pkt (−0,64%; Longbridge, Kotak Neo) → −42,9% od szczytu 6162,47 pkt; STAR 50 – brak zamknięcia za 3.12 w dostępnych źródłach. W przedziale 30–45% → 🔴 bez zmian. Nota 4.12: Hang Seng Tech na półmetku sesji 4.12 – 3486 pkt (−0,9%; Longbridge, Futu) → −43,4% od szczytu 6162,47 pkt; Hang Seng −1,1% po raporcie WSJ o OpenAI (Bloomberg). STAR 50 – brak zamknięcia z 3.12 w dostępnych źródłach. W przedziale 30–45% → 🔴 bez zmian, blisko progu ⚫ (45%, ok. 3389 pkt). Nota 5.12: STAR 50 – zamknięcie 4.12: 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Hang Seng Tech – brak zamknięcia 4.12 w dostępnych źródłach (półmetek sesji 3486 pkt, −43,4%); ETF 3033.HK 3,446 HKD (3.12), −40,3% od szczytu z 28.01. Obie miary w przedziale 30–45% → 🔴 bez zmian, blisko progu ⚫. Od 7.12 Hang Seng Tech liczy 50 spółek.",
-      "note_en": "Closes on 1 Dec: Hang Seng Tech 3,587.07 (−2.31%; Longbridge/Zhitong, hsi.com.hk) vs its 52-week high of 6,162.47 → −41.8%; STAR 50 1,371.68 (about −3.5%; CLS, Xueqiu) vs its high of 2,185.83 (9 Jul) → −37.2%. Declines were led by internet names (Meituan −4.2%, Tencent about −2.6%) and chipmakers (SMIC about −4.3%). Both measures within 30–45% → 🔴 unchanged. The 30 Nov rebound was supported by state decisions (minimum margin for buying shares on credit cut from 100% to 80% from 30 Nov; CSRC) – note, status from market prices. Hang Seng Tech expands from 30 to 50 members from 7 Dec. Evening note 2 Dec: close on 2 Dec – Hang Seng Tech 3,540.35 (−1.30%; Longbridge, TokenPost) → −42.5% from the 6,162.47 high; carmakers led the losses (NIO −8.5%, BYD about −7%), chipmakers rose. STAR 50 – no 2 Dec close in available sources. Still within 30–45% → 🔴 unchanged. Note 3 Dec: close 2 Dec – STAR 50 1,397.74 (+1.90%; FX168, 21jingji) → −36.1% from the 2,185.83 high; Hang Seng Tech 3,540.35 → −42.5%. Intraday 3 Dec Hang Seng Tech about 3,515–3,529. Both measures within 30–45% → 🔴 unchanged. Evening note 3 Dec: close 3 Dec – Hang Seng Tech 3,517.81 (−0.64%; Longbridge, Kotak Neo) → −42.9% from the 6,162.47 high; STAR 50 – no 3 Dec close in available sources. Within 30–45% → 🔴 unchanged. Note 4 Dec: Hang Seng Tech at the 4 Dec midday break – 3,486 (−0.9%; Longbridge, Futu) → −43.4% from the 6,162.47 high; Hang Seng −1.1% after the WSJ report on OpenAI (Bloomberg). STAR 50 – no 3 Dec close in available sources. Within 30–45% → 🔴 unchanged, near the ⚫ threshold (45%, about 3,389). Note 5 Dec: STAR 50 – 4 Dec close: 1,361.08 (Yahoo Finance – secondary) → −37.7% from the 2,185.83 high (9 Jul). Hang Seng Tech – no 4 Dec close in the available sources (midday 3,486, −43.4%); ETF 3033.HK HKD 3.446 (3 Dec), −40.3% from its 28 Jan high. Both measures within 30–45% → 🔴 unchanged, near the ⚫ threshold. From 7 Dec Hang Seng Tech has 50 members.",
+      "note": "Hang Seng Tech: ostatnie potwierdzone zamknięcie 3.12 – 3517,81 pkt (Longbridge, Kotak Neo) → −42,9% od 52-tygodniowego szczytu 6162,47 pkt; półmetek sesji 4.12 – 3486 pkt (−43,4%). STAR 50: zamknięcie 4.12 – 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Obie miary w przedziale 30–45% → 🔴 bez zmian, Hang Seng Tech blisko progu ⚫ (45%, ok. 3389 pkt). Od 7.12 Hang Seng Tech liczy 50 spółek (m.in. CATL, Luxshare) – zmiana składu, szczyt liczony z tej samej serii indeksu. Zamknięcie 7.12 jeszcze nieopublikowane w dostępnych źródłach. Przyczyny spadków mieszane: wyprzedaż AI po raporcie WSJ o OpenAI i opóźnieniu 10-Q Nvidii oraz czynniki chińskie (sektor samochodowy, reguły eksportowe USA).",
+      "note_en": "Hang Seng Tech: latest confirmed close 3 Dec – 3,517.81 (Longbridge, Kotak Neo) → −42.9% from the 52-week high of 6,162.47; 4 Dec midday – 3,486 (−43.4%). STAR 50: 4 Dec close – 1,361.08 (Yahoo Finance – secondary) → −37.7% from the high of 2,185.83 (9 Jul). Both measures within 30–45% → 🔴 unchanged, Hang Seng Tech near the ⚫ threshold (45%, about 3,389). From 7 Dec Hang Seng Tech has 50 members (including CATL, Luxshare) – a composition change; the high is taken from the same index series. The 7 Dec close is not yet published in available sources. Causes are mixed: an AI sell-off after the WSJ report on OpenAI and Nvidia's 10-Q delay, plus China-specific factors (autos, US export rules).",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -521,8 +573,8 @@
       "max_points": 15.0,
       "preliminary": false,
       "source": "https://www.useluminix.com/reports/industry-analysis/data-center-moratoriums-after-the-midterms",
-      "note": "Cleanview: 158,6 GW, czyli 41% planowanego rurociągu centrów danych w USA (ok. 385 GW), w stanach z pauzą wprowadzoną lub zapowiedzianą (za Luminix, MPC Markets, CNN 5.11). Obowiązujące: Nowy Jork (rozporządzenie nr 62), Oregon (DEQ); zapowiedziane: Teksas (gubernator-elekt Hinojosa, 19.11), Georgia, Ohio; lokalnie w mocy: Loudoun County – rada formalnie przyjęła 17.11 (7-1-1) pauzę do 12 miesięcy na wnioski o centra danych i podstacje, wstecznie od 15.09 (komunikat hrabstwa – źródło pierwotne). Cleanview nie zaktualizował udziału ani nie podaje GW osobno dla grup. > 30% → 🔴 bez zmian.",
-      "note_en": "Cleanview: 158.6 GW, or 41% of the planned US data-center pipeline (about 385 GW), in states with a pause in force or pledged (via Luminix, MPC Markets, CNN 5 Nov). In force: New York (Executive Order 62), Oregon (DEQ); pledged: Texas (governor-elect Hinojosa, 19 Nov), Georgia, Ohio; locally in force: Loudoun County – the board formally adopted on 17 Nov (7-1-1) a pause of up to 12 months on data-center and substation applications, retroactive to 15 Sep (county release – primary source). Cleanview has not updated the share and gives no GW per group. > 30% → 🔴 unchanged.",
+      "note": "Cleanview: 158,6 GW, czyli 41% planowanego rurociągu centrów danych w USA (ok. 385 GW), w dziewięciu stanach z pauzą wprowadzoną lub zapowiedzianą przez gubernatora lub gubernatora-elekta (Teksas 88,4 GW, Ohio 21,9, Georgia 20,2, Nowy Meksyk 11, Nowy Jork 9,9). Obowiązujące: Nowy Jork (rozporządzenie nr 62), Oregon (DEQ); zapowiedziane: m.in. Teksas, Georgia, Ohio; lokalnie w mocy m.in. Loudoun County (pauza do 12 miesięcy od 17.11). Cleanview nie zaktualizował udziału ani nie rozbija GW na grupy; dalsze 69,2 GW (18%) w stanach, gdzie zwycięzcy chcą zmian ulg bez pauzy. > 30% → 🔴 bez zmian.",
+      "note_en": "Cleanview: 158.6 GW, i.e. 41% of the planned US data-center pipeline (about 385 GW), in nine states with a pause imposed or pledged by a governor or governor-elect (Texas 88.4 GW, Ohio 21.9, Georgia 20.2, New Mexico 11, New York 9.9). In force: New York (Executive Order 62), Oregon (DEQ); pledged: Texas, Georgia, Ohio and others; locally in force: Loudoun County among others (pause of up to 12 months from 17 Nov). Cleanview has not updated the share or split the GW by group; a further 69.2 GW (18%) sits in states whose winners want to change tax breaks without a pause. > 30% → 🔴 unchanged.",
       "status_since": "2026-11-06"
     },
     {
@@ -538,8 +590,8 @@
       "max_points": 58.7,
       "preliminary": false,
       "source": "https://ramp.com/data/ai-index",
-      "note": "Ramp AI Index za październik (publikacja 11.11, The Decoder): mediana wydatków na AI 16,32 USD na pracownika miesięcznie wobec 15,38 USD we wrześniu (wartość wrześniowa skorygowana z 15,70 USD); top 10% 800,84 USD, top 1% 10 199,20 USD; odsetek firm płacących 56,8% (IX 55,8%). Łączne wydatki +1,65% m/m. Mediana rośnie piąty miesiąc z rzędu → 🟢 bez zmian.",
-      "note_en": "Ramp AI Index for October (published 11 Nov, The Decoder): median AI spend USD 16.32 per employee per month vs USD 15.38 in September (September revised from USD 15.70); top 10% USD 800.84, top 1% USD 10,199.20; share of businesses paying 56.8% (Sep 55.8%). Total spend +1.65% m/m. The median has risen for a fifth month in a row → 🟢 unchanged.",
+      "note": "Ramp AI Index za październik (publikacja 11.11): mediana wydatków na AI 16,32 USD na pracownika miesięcznie wobec 15,38 USD we wrześniu; odsetek firm płacących 56,8% (rekord, +1,0 pp m/m); top 1% 10 199,20 USD (+ok. 9%); łączne wydatki +1,65% m/m. Mediana rośnie piąty miesiąc z rzędu → 🟢 bez zmian. Dane tygodniowe Ramp (tydzień do 15.11): wydatki na tokeny +12% wobec tego samego tygodnia miesiąc wcześniej. Kolejny odczyt (listopad) ok. 10–11.12.",
+      "note_en": "Ramp AI Index for October (published 11 Nov): median AI spend USD 16.32 per employee per month vs USD 15.38 in September; share of businesses paying 56.8% (record, +1.0 pp m/m); top 1% USD 10,199.20 (+about 9%); total spend +1.65% m/m. The median has risen for five months in a row → 🟢 unchanged. Ramp weekly data (week to 15 Nov): token spend +12% vs the same week a month earlier. Next reading (November) around 10–11 Dec.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -548,16 +600,16 @@
       "category": "C",
       "name": "Census BTOS: adopcja AI",
       "name_en": "Census BTOS: AI adoption",
-      "value": 25.0,
+      "value": 24.6,
       "unit": "%",
-      "as_of": "2026-11-19",
+      "as_of": "2026-12-03",
       "status": "green",
       "points": 0.0,
       "max_points": 26.09,
       "preliminary": false,
       "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx",
-      "note": "BTOS cykl 202623 (okres odniesienia ok. 19.10–1.11, publikacja ok. 19.11; Census National.xlsx, pobrany 23.11): 25,0% firm używających AI (SI) wobec 24,2% w cyklu 202622 i 24,6% w 202621 – wzrost po jednym spadku (23,8 → 24,6 → 24,2 → 25,0). Od 19.10 pytanie mówi o „Super Intelligence or SI (formerly referred to as Artificial Intelligence or AI)” – dwa ostatnie odczyty są w nowym brzmieniu. Rośnie → 🟢 bez zmian.",
-      "note_en": "BTOS cycle 202623 (reference period about 19 Oct–1 Nov, published about 19 Nov; Census National.xlsx, downloaded 23 Nov): 25.0% of firms using AI (SI) vs 24.2% in cycle 202622 and 24.6% in 202621 – a rise after one fall (23.8 → 24.6 → 24.2 → 25.0). Since 19 Oct the question reads 'Super Intelligence or SI (formerly referred to as Artificial Intelligence or AI)' – the last two readings use the new wording. Rising → 🟢 unchanged.",
+      "note": "BTOS cykl 202624 (okres odniesienia 2–15.11, publikacja 3.12; Census National.xlsx, pobrany 7.12 – wcześniej nieuwzględniony): 24,6% firm używających AI (SI) wobec 25,0% w cyklu 202623 i 24,2% w 202622 (seria: 23,8 → 24,6 → 24,2 → 25,0 → 24,6). Jeden spadek po wzroście – trend kilku odczytów wciąż rosnący → 🟢 bez zmian; blisko progu: kolejny spadek (cykl 202625, ok. 17.12) dałby 🔴 (spadek 2 odczyty z rzędu). Firmy planujące użycie AI w ciągu 6 miesięcy 28,3% (28,2%).",
+      "note_en": "BTOS cycle 202624 (reference period 2–15 Nov, published 3 Dec; Census National.xlsx, downloaded 7 Dec – not counted before): 24.6% of firms using AI (SI) vs 25.0% in cycle 202623 and 24.2% in 202622 (series: 23.8 → 24.6 → 24.2 → 25.0 → 24.6). One fall after a rise – the trend over several readings is still rising → 🟢 unchanged; near threshold: another fall (cycle 202625, around 17 Dec) would give 🔴 (falling 2 readings in a row). Firms planning AI use within 6 months 28.3% (28.2%).",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -574,8 +626,8 @@
       "max_points": 39.13,
       "preliminary": false,
       "source": "https://www.investing.com/news/stock-market-news/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-4939854",
-      "note": "Przychody laboratoriów i chmury dalej rosną: Google Cloud +103% r/r (III kw.), AWS +39%; CoreWeave – przychody III kw. 3,66 mld USD (+168% r/r), portfel 132,5 mld USD; Nebius +571% r/r. OpenAI: run-rate blisko 50 mld USD na koniec IX. Anthropic (prospekt S-1): przychody 16,3 mld USD w I poł. 2026, ok. 20–25% od dwóch klientów. q25 – za nieaudytowany charakter run-rate i koncentrację klientów. Nota: akcje Anthropic (IPO 19.11 po 83 USD) – zamknięcie 20.11 na 88,30 USD (−8,5% w sesji, ok. 23% poniżej poziomu z pierwszego dnia; TradingKey, Investing.com); Gartner – inwestycje związane z AI 2,7 bln USD w 2026 r. i 3,6 bln USD w 2027 r. (Al Jazeera). To wyceny i prognozy, nie przychody – status bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. 23.11: akcje Anthropic 86,03 USD (−3,2%) mimo odbicia rynku (Yahoo Finance) – wycena, nie przychody. Dotyczy Anthropic – potencjalny konflikt interesów. Nota 4.12: WSJ (3.12, za Reuters i Bloomberg – jedno źródło, re-raporty jednego artykułu): roczne tempo przychodów OpenAI na koniec listopada ok. 50 mld USD – tyle co dwa miesiące wcześniej (Reuters, X: ok. 50 mld USD za wrzesień), prawie 20% poniżej wewnętrznego planu na IV kw.; przyczyna – słabe przyjęcie GPT-6.2. Reuters nie zweryfikował informacji, OpenAI bez komentarza. Wyszukiwania „OpenAI annualized revenue $50 billion November” (The Information, CNBC, FT) i przedruki Reutersa nie dały drugiego niezależnego źródła. Stagnacja run-rate wiodącego laboratorium uzasadnia q50 (niepotwierdzone); q150 wymagałby spadku. Potwierdzenie: komentarz OpenAI lub drugie niezależne źródło. Na rynku: SoftBank −8%, KOSPI −5% w trakcie sesji 4.12 (Bloomberg). Dotyczy konkurenta Anthropic (akcje Anthropic +7,8% w Azji) – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
-      "note_en": "Lab and cloud revenue keeps growing: Google Cloud +103% y/y (Q3), AWS +39%; CoreWeave – Q3 revenue USD 3.66bn (+168% y/y), backlog USD 132.5bn; Nebius +571% y/y. OpenAI: run-rate close to USD 50bn at end-September. Anthropic (S-1): revenue USD 16.3bn in H1 2026, about 20–25% from two customers. q25 – for the unaudited nature of run-rates and customer concentration. Note: Anthropic shares (IPO on 19 Nov at USD 83) closed 20 Nov at USD 88.30 (−8.5% on the day, about 23% below first-day levels; TradingKey, Investing.com); Gartner – AI-related investment of USD 2.7tn in 2026 and USD 3.6tn in 2027 (Al Jazeera). These are valuations and forecasts, not revenue – status unchanged. Concerns Anthropic – potential conflict of interest; external sources only. 23 Nov: Anthropic shares USD 86.03 (−3.2%) despite the market rebound (Yahoo Finance) – a valuation, not revenue. Concerns Anthropic – potential conflict of interest. Note 4 Dec: WSJ (3 Dec, via Reuters and Bloomberg – one source, re-reports of one article): OpenAI's annualized revenue at the end of November about USD 50bn – the same as two months earlier (Reuters, Oct: about USD 50bn for September), nearly 20% below its internal Q4 outlook; cause – the weak reception of GPT-6.2. Reuters could not verify the report, OpenAI did not comment. Searches for \"OpenAI annualized revenue $50 billion November\" (The Information, CNBC, FT) and Reuters reprints found no second independent source. A stalled run-rate at a leading lab justifies q50 (unconfirmed); q150 would need a decline. Confirmation: an OpenAI comment or a second independent source. Markets: SoftBank −8%, KOSPI −5% intraday on 4 Dec (Bloomberg). Concerns a competitor of Anthropic (Anthropic shares +7.8% in Asia) – potential conflict of interest; external sources only.",
+      "note": "Przychody laboratoriów i chmury dalej rosną: Google Cloud +103% r/r (III kw.), AWS +39%; CoreWeave III kw. 3,66 mld USD (+168% r/r); Nebius +571% r/r. OpenAI: run-rate blisko 50 mld USD na koniec IX (CFO Friar). Anthropic (S-1): przychody 16,3 mld USD w I poł. 2026, ok. 20–25% od dwóch klientów. q25 – nieaudytowany charakter run-rate i koncentracja klientów. Niepotwierdzone (do 17.12): WSJ (3.12) – run-rate OpenAI na koniec XI ok. 50 mld USD, bez wzrostu od dwóch miesięcy, ok. 20% poniżej planu na IV kw.; Reuters nie zweryfikował, OpenAI bez komentarza. Ponowne wyszukiwania 7.12 („OpenAI revenue run-rate December 2026”, „OpenAI annualized revenue $50 billion November”) dały tylko re-raporty WSJ; tekst FT/Bloomberg z 8.10 o ok. 50 mld USD dotyczy września. Potwierdzenie: komentarz OpenAI lub drugie niezależne źródło. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Lab and cloud revenue keeps growing: Google Cloud +103% y/y (Q3), AWS +39%; CoreWeave Q3 USD 3.66bn (+168% y/y); Nebius +571% y/y. OpenAI: run-rate close to USD 50bn at end-September (CFO Friar). Anthropic (S-1): revenue USD 16.3bn in H1 2026, about 20–25% from two customers. q25 – the unaudited nature of run-rates and customer concentration. Unconfirmed (until 17 Dec): WSJ (3 Dec) – OpenAI run-rate at end-November about USD 50bn, no growth for two months, about 20% below its Q4 plan; Reuters could not verify, OpenAI did not comment. Repeat searches on 7 Dec (\"OpenAI revenue run-rate December 2026\", \"OpenAI annualized revenue $50 billion November\") found only re-reports of the WSJ; the FT/Bloomberg story of 8 Oct about USD 50bn refers to September. Confirmation: an OpenAI comment or a second independent source. Concerns Anthropic – potential conflict of interest; external sources only.",
       "conflict_of_interest": true,
       "unconfirmed": {
         "status": "q50",
@@ -601,8 +653,8 @@
       "max_points": 0,
       "preliminary": false,
       "source": "https://enterprisedna.co/resources/news/mckinsey-state-of-ai-2026-enterprise-roi-gap/",
-      "note": "Ostatni odczyt z 2026-08-26 jest starszy niż 90 dni – sygnał pominięty.",
-      "note_en": "Last reading from 2026-08-26 is older than 90 days – signal skipped.",
+      "note": "Ostatni odczyt (McKinsey State of AI 2026, publikacja 26.08: 37% firm z wpływem AI na EBIT, bez zmian r/r; liderzy ok. 6%) jest starszy niż 90 dni – sygnał pominięty. Wyszukiwanie 7.12 („survey AI EBIT impact abandon initiatives” XI–XII 2026) bez nowej ankiety z miarą porzucania inicjatyw.",
+      "note_en": "The latest reading (McKinsey State of AI 2026, published 26 Aug: 37% of firms with an AI impact on EBIT, unchanged y/y; leaders about 6%) is older than 90 days – signal skipped. A search on 7 Dec (\"survey AI EBIT impact abandon initiatives\" Nov–Dec 2026) found no new survey measuring abandonment.",
       "status_since": "2026-11-25",
       "status_prev": "yellow"
     },
@@ -618,9 +670,9 @@
       "points": 52.18,
       "max_points": 26.09,
       "preliminary": false,
-      "source": "https://taxnews.ey.com/news/2026-1662-north-carolina-repeals-sales-and-use-tax-exemption-for-electricity-used-at-qualifying-data-centers",
-      "note": "Trwałe zdarzenia 🔴 (prawo lub decyzja w mocy): Ohio (wstrzymanie nowych zwolnień podatkowych, 27.05), Illinois (wstrzymanie umów DCIP od 1.07) oraz – nowe w przeglądzie 23.11, wcześniej przeoczone – Karolina Płn. (SB 257, podpisana 7.07: uchylenie zwolnienia energii elektrycznej dla centrów danych, stawka 7% od okresów rozliczeniowych od 6.08; EY Tax News 31.07, Data Center Knowledge), Waszyngton (ESSB 6231, podpisana w kwietniu: koniec zwolnienia dla sprzętu zastępczego od 1.07; Spokesman-Review 3.07, Bloomberg Tax, raport legislacyjny) i Arizona (budżet FY2027: brak nowych certyfikacji do zwolnienia od 1.07.2026 do 30.06.2029; azfamily 10.06, Axios, KPMG). Każde to uchylenie lub wstrzymanie stanowej ulgi podatkowej → 🔴; pięć zdarzeń aktywnych jednocześnie (cztery dodatkowe), skala ograniczona do 200%. Kontrola 23.11: Ohio Tax Credit Authority nie wznowiła rozpatrywania wniosków, DCEO w Illinois nie wznowiło umów; ustawa POWER Act w Illinois bez głosowania (sesja weta do 3.12; St. Louis Public Radio 19.11). Wirginia – stanowy podatek od zużycia energii przez centra danych (budżet 30.06) przy zachowanym zwolnieniu sprzętu – nota. Oregon: taryfa dla centrów ≥ 20 MW od 1.01.2027 – jeszcze nie w mocy. Nota wieczorna 23.11: Komisja Usług Komunalnych Karoliny Płn. (18.11) utworzyła osobną taryfę dla centrów danych ≥ 50 MW z wieloletnimi umowami minimalnymi (WFAE, DCD) – obowiązuje od 1.01.2027, więc jeszcze nie w mocy; skala i tak na maksimum 200%. Kontrola trwałych zdarzeń 30.11: brak informacji o wznowieniu ulg w Ohio, Illinois i Arizonie ani o przywróceniu zwolnień w Waszyngtonie i Karolinie Płn. – warunki końca niespełnione. Nota wieczorna 30.11: Cameron County (Teksas) odrzuciło 3:2 ulgę podatkową hrabstwa dla projektu centrum danych SpaceX za 24 mld USD (Crypto Briefing – wtórne) – decyzja lokalna, skala i tak na maksimum 200%. Nota wieczorna 3.12: Trump podpisał 3.12 federalną ustawę o pozwoleniach BAAJA (Reuters; CBS News, Washington Times). Ustawa przyspiesza pozwolenia m.in. dla centrów danych i linii przesyłowych, a jednocześnie każe dużym centrom danych pokrywać większą część kosztów rozbudowy sieci (ABC News: zakaz przenoszenia przyrostowych kosztów dużych centrów danych na innych odbiorców). Środek mieszany: przenosi koszty sieci na centra danych (poziom 🔴), ale ułatwia budowę; sygnał ma już pełne kumulowanie zdarzeń (200%), więc punkty bez zmian → 🔴 bez zmian.",
-      "note_en": "Lasting 🔴 events (law or decision in force): Ohio (pause on new tax exemptions, 27 May), Illinois (pause on DCIP agreements from 1 Jul) and – new in the 23 Nov sweep, previously missed – North Carolina (SB 257, signed 7 Jul: repeal of the electricity exemption for data centers, taxed at 7% for billing periods from 6 Aug; EY Tax News 31 Jul, Data Center Knowledge), Washington (ESSB 6231, signed in April: end of the exemption for replacement equipment from 1 Jul; Spokesman-Review 3 Jul, Bloomberg Tax, bill report) and Arizona (FY2027 budget: no new certifications for the exemption from 1 Jul 2026 to 30 Jun 2029; azfamily 10 Jun, Axios, KPMG). Each is a repeal or pause of a state tax break → 🔴; five events active at once (four additional), the scale is capped at 200%. Check 23 Nov: the Ohio Tax Credit Authority has not resumed considering applications, Illinois DCEO has not resumed agreements; Illinois' POWER Act has had no vote (veto session until 3 Dec; St. Louis Public Radio 19 Nov). Virginia – a state tax on data-center electricity use (budget of 30 Jun) with the equipment exemption kept – note. Oregon: tariff for centers ≥ 20 MW from 1 Jan 2027 – not yet in force. Evening note 23 Nov: the North Carolina Utilities Commission (18 Nov) created a separate rate class for data centers ≥ 50 MW with multi-year minimum contracts (WFAE, DCD) – effective 1 Jan 2027, so not yet in force; the signal is at its 200% maximum anyway. Lasting-event check on 30 Nov: no report of Ohio, Illinois or Arizona resuming incentives, or of Washington or North Carolina restoring exemptions – end conditions not met. Evening note 30 Nov: Cameron County (Texas) rejected 3–2 a county tax break for SpaceX's USD 24bn data-center project (Crypto Briefing – secondary) – a local decision; the scale is at its 200% maximum anyway. Evening note 3 Dec: Trump signed the federal BAAJA permitting law on 3 Dec (Reuters; CBS News, Washington Times). The law speeds permits for data centers and transmission lines among others, and at the same time makes large data centers pay a bigger share of grid-upgrade costs (ABC News: a bar on allocating the incremental costs of large data centers to other ratepayers). A mixed measure: it shifts grid costs to data centers (🔴 level) but eases building; the signal already has full event stacking (200%), so points are unchanged → 🔴 unchanged.",
+      "source": "https://www.stlpr.org/government-politics-issues/2026-12-03/data-center-inaction-illinois-power-act-negotiations-continue-after-veto-session",
+      "note": "Trwałe zdarzenia 🔴 (prawo lub decyzja w mocy): Ohio (wstrzymanie nowych zwolnień podatkowych, 27.05), Arizona (brak nowych certyfikacji do zwolnienia 1.07.2026–30.06.2029), Illinois (wstrzymanie umów DCIP od 1.07), Waszyngton (koniec zwolnienia dla sprzętu zastępczego od 1.07), Karolina Płn. (uchylenie zwolnienia energii elektrycznej, SB 257). Kontrola 7.12: żaden warunek końca niespełniony (Ballotpedia 2.12: sześć z siedmiu częściowych moratoriów stanowych nadal aktywnych). Pięć zdarzeń aktywnych (cztery dodatkowe) – skala na maksimum 200%. Noty: federalna ustawa BAAJA (3.12) przenosi koszty rozbudowy sieci na duże centra danych, a jednocześnie przyspiesza pozwolenia; Illinois – POWER Act nie przeszedł w sesji weta (1–3.12), negocjacje przeniesione na sesję lame duck w styczniu (NPR Illinois, St. Louis Public Radio); Massachusetts wstrzymało ulgi dla centrów danych (Bloomberg Government) – skala i tak na maksimum.",
+      "note_en": "Lasting 🔴 events (law or decision in force): Ohio (pause on new tax exemptions, 27 May), Arizona (no new exemption certifications 1 Jul 2026–30 Jun 2029), Illinois (DCIP agreements paused from 1 Jul), Washington (end of the replacement-equipment exemption from 1 Jul), North Carolina (repeal of the electricity exemption, SB 257). Check on 7 Dec: no end condition met (Ballotpedia 2 Dec: six of seven partial state moratoria still active). Five active events (four additional) – scale at the 200% maximum. Notes: the federal BAAJA law (3 Dec) shifts grid-expansion costs onto large data centers while speeding up permits; Illinois – the POWER Act did not pass in the veto session (1–3 Dec), talks moved to the January lame-duck session (NPR Illinois, St. Louis Public Radio); Massachusetts paused data-center incentives (Bloomberg Government) – scale already at maximum.",
       "status_since": "2026-05-27",
       "stacked_events": 4,
       "stacked_points": 26.09,
@@ -639,14 +691,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (odczyt 3.12, sprawdzone 4.12 wieczorem): −2,0% d/d, −8,5% w 7 dni, −17,3% w 30 dni. Spot w dół ≥ 15% w miesiąc przy braku potwierdzonego spadku stawek kontraktowych → 🟡 (wczesne ostrzeżenie); 🔴 wymaga spadku stawek kontraktowych 3 miesiące z rzędu lub równoczesnego spadku spot i kontraktów. Nota 5.12: Ornn OCPI H100 – rozliczenie 4.12: +3,8% d/d, −1,3% w 7 dni, −13,9% w 30 dni (3.12: −17,3%). Spadek spot w miesiąc wrócił poniżej 15%, ale stawki nie rosną; brak odczytu stawek kontraktowych → 🟡 bez zmian, blisko progu. Nota 6.12: Ornn OCPI H100 – rozliczenie 5.12: −6,3% d/d, −9,3% w 7 dni, −9,3% w 30 dni. Spadek w miesiąc pozostaje poniżej 15%; brak odczytu stawek kontraktowych → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (3 Dec reading, checked on the evening of 4 Dec): −2.0% d/d, −8.5% over 7 days, −17.3% over 30 days. Spot down ≥ 15% in a month with no confirmed fall in contract rates → 🟡 (early warning); 🔴 requires contract rates falling 3 months in a row or spot and contracts falling together. Note 5 Dec: Ornn OCPI H100 – 4 Dec settle: +3.8% d/d, −1.3% over 7 days, −13.9% over 30 days (3 Dec: −17.3%). The monthly spot fall is back below 15%, but rates are not rising; no contract-rate reading → 🟡 unchanged, near threshold. Note 6 Dec: Ornn OCPI H100 – 5 Dec settlement: −6.3% d/d, −9.3% over 7 days, −9.3% over 30 days. The monthly decline stays below 15%; no contract-rate reading → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 6.12, sprawdzone 7.12): +0,4% d/d, −10,9% w 7 dni, −13,1% w 30 dni (5.12: −9,3% w 30 dni; 3.12: −17,3%). Spadek spot w miesiąc poniżej 15% i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian (stawki nie rosną); blisko progu – spadek ≥ 15% w miesiąc przy stabilnych kontraktach utrzymałby 🟡, a równoczesny spadek kontraktów dałby 🔴 (wyzwalacz).",
+      "note_en": "Ornn OCPI H100 (6 Dec settlement, checked 7 Dec): +0.4% d/d, −10.9% over 7 days, −13.1% over 30 days (5 Dec: −9.3% over 30 days; 3 Dec: −17.3%). The monthly spot fall is below 15% and there is no contract (1-year+) rate reading → 🟡 unchanged (rates are not rising); near threshold – a monthly fall ≥ 15% with stable contracts would keep 🟡, while contracts falling at the same time would give 🔴 (trigger).",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -663,8 +715,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
-      "note": "TrendForce (komunikat 27.11, źródło pierwotne): chińscy dostawcy chmury (CSP) od początku IV kw. 2026 ograniczają zapotrzebowanie na serwerowe DRAM, a uwolnioną podaż w dużej mierze przejęli północnoamerykańscy CSP; uczestnicy łańcucha dostaw od początku IV kw. przeglądają plany na 2027–2028, nieco spowalniając zakupy DRAM. Udział w globalnym popycie nie podany; przyczyny: niepewność po wyborach w USA, ograniczenia zasilania, możliwe zmiany wsparcia finansowego Nvidii dla neocloudów, reguły BIS dla chińskich klientów, słabsza elektronika użytkowa. Scenariusz bazowy: wzrosty cen kontraktowych zwężają się w 2027 r., spadki od I kw. 2028 r.; scenariusz niedźwiedzi – spadki od IV kw. 2027 r. (prognozy > 30 dni – do kalendarza). Popyt: jeden region tnie zamówienia, inne je przejmują → 🟡 (wcześniej 🟢; komunikat przeoczony w poprzednich przeglądach). Ceny kontraktowe nadal rosną (IV kw. +10–15% k/k, prezentacja 18.11) → 🟢; bardziej ryzykowna miara → 🟡. Czy cięcia dotyczą zamówień poza LTA – TrendForce nie podaje w tym komunikacie. Komunikat TrendForce z 19.11 o cięciach chińskich CSP w zamówieniach SSD na 2027 r. dotyczy NAND – nota. Nota 2.12: TrendForce (komunikat 1.12, źródło pierwotne): przychody branży DRAM w III kw. +24,5% kw/kw do ponad 192,6 mld USD; wzrosty cen kontraktowych napędzali głównie północnoamerykańscy CSP, którzy po wieloletnich umowach LTA złożyli dodatkowe zamówienia na RDIMM; prognoza na IV kw.: ceny kontraktowe konwencjonalnych DRAM +10–15% kw/kw, z HBM +15–20%; blisko połowa wolumenów objęta limitami cen w LTA. Brak nowych cięć zamówień. Komunikat 30.11 (MLCC): zamówienia na serwery AI +ok. 5% kw/kw w I kw. 2027. Cena 🟢, popyt 🟡 (cięcia chińskich CSP z 25/27.11 przejęte przez CSP z Ameryki Płn.) → 🟡 bez zmian. Nota wieczorna 2.12: TrendForce (komunikat 2.12) – przychody pięciu największych producentów NAND w III kw. +25,2% kw/kw (ponad 86,25 mld USD); ok. połowa mocy NAND na 2027 r. objęta umowami długoterminowymi; dostawcy przesuwają moce do DRAM i HBM; bez informacji o cięciach zamówień DRAM → 🟡 bez zmian. Nota 3.12: TrendForce (komunikat za EE Times Asia, 3.12) obniżył prognozy przychodów branży pamięci na 2027 r.: DRAM 1,15 bln USD (+69% r/r), NAND ok. 419,3 mld USD (+29% r/r), z powodu słabszych zamówień chińskich CSP; prognoza popytu na bity DRAM nadal zakłada wzrost (napędzany serwerami), a cięcia chińskich CSP poza LTA nadal przejmują CSP z Ameryki Płn. W NAND (SSD) cięcia chińskich CSP przewyższyły dodatkowe zamówienia z Ameryki Płn. – NAND, nota. Obniżka prognozy przychodów to nie obniżka prognozy popytu na bity DRAM → 🟡 bez zmian, blisko progu. Nota 5.12: TrendForce (komunikat 4.12, źródło pierwotne): prognoza wzrostu dostaw serwerów AI w 2027 r. obniżona z 36% do blisko 30% r/r (2028 r. ok. 10%), łączny capex dziewięciu największych CSP w 2027 r. obniżony do ok. 1,46 bln USD (+ok. 55% r/r); przyczyny: kontrole eksportu BIS, wynik wyborów w USA, braki GPU, CPU i podłoży. Komunikat nie zmienia prognozy popytu na bity DRAM ani nie podaje cięć zamówień pamięci → 🟡 bez zmian, blisko progu 🔴 (obniżka prognozy popytu na bity przez prognostę dałaby 🔴).",
-      "note_en": "TrendForce (release of 27 Nov, primary source): Chinese cloud providers (CSPs) have been scaling back server DRAM demand since early Q4 2026, and North American CSPs have largely absorbed the freed-up supply; supply chain participants have been reviewing 2027–2028 plans since early Q4, slightly slowing DRAM procurement. Share of global demand not given; reasons: uncertainty after the US elections, power constraints, possible changes to Nvidia's financing support for neoclouds, BIS rules for Chinese customers, weaker consumer electronics. Base case: contract price gains narrow in 2027, declines from Q1 2028; bear case – declines from Q4 2027 (forecasts > 30 days – to the calendar). Demand: one region cuts orders, others absorb them → 🟡 (previously 🟢; the release was missed in earlier reviews). Contract prices still rising (Q4 +10–15% q/q, presentation 18 Nov) → 🟢; the higher-risk measure → 🟡. Whether the cuts concern non-LTA orders is not stated in this release. TrendForce's 19 Nov release on Chinese CSPs cutting 2027 SSD orders concerns NAND – note. Note 2 Dec: TrendForce (1 Dec release, primary source): DRAM industry revenue in Q3 +24.5% q/q to over USD 192.6bn; contract price increases were driven mainly by North American CSPs, which placed additional RDIMM orders after multi-year LTAs; Q4 outlook: conventional DRAM contract prices +10–15% q/q, including HBM +15–20%; nearly half of volumes are under LTA price ceilings. No new order cuts. 30 Nov release (MLCC): AI server orders about +5% q/q in Q1 2027. Price 🟢, demand 🟡 (Chinese CSP cuts of 25/27 Nov absorbed by North American CSPs) → 🟡 unchanged. Evening note 2 Dec: TrendForce (release of 2 Dec) – revenue of the top five NAND makers in Q3 +25.2% q/q (over USD 86.25bn); about half of 2027 NAND capacity covered by long-term agreements; suppliers are shifting capacity to DRAM and HBM; nothing on DRAM order cuts → 🟡 unchanged. Note 3 Dec: TrendForce (release via EE Times Asia, 3 Dec) cut its 2027 memory revenue forecasts: DRAM USD 1.15tn (+69% y/y), NAND about USD 419.3bn (+29% y/y), on weaker Chinese CSP orders; its DRAM bit-demand forecast still assumes growth (server-driven), and Chinese CSPs' non-LTA cuts are still absorbed by North American CSPs. In NAND (SSD) Chinese CSP cuts exceeded extra North American orders – NAND, note. A cut in the revenue forecast is not a cut in the DRAM bit-demand forecast → 🟡 unchanged, near threshold. Note 5 Dec: TrendForce (release of 4 Dec, primary source): 2027 AI server shipment growth forecast cut from 36% to nearly 30% y/y (2028 about 10%), combined 2027 capex of the top nine CSPs lowered to about USD 1.46trn (about +55% y/y); reasons: BIS export controls, the US election result, shortages of GPUs, CPUs and substrates. The release does not change the DRAM bit-demand forecast or report memory order cuts → 🟡 unchanged, near the 🔴 threshold (a forecaster cutting its bit-demand forecast would give 🔴).",
+      "note": "Popyt: TrendForce (25/27.11, źródło pierwotne) – część chińskich CSP od początku IV kw. ogranicza zamówienia na serwerowe DRAM na 2027 r. poza umowami LTA, uwolnioną podaż w dużej mierze przejęli CSP z Ameryki Płn.; udział w globalnym popycie nie podany; przyczyny: niepewność po wyborach w USA, reguły BIS, ograniczenia zasilania, słabsza elektronika. Jeden region tnie poza LTA, inne przejmują → 🟡. Ceny kontraktowe nadal rosną (IV kw. konwencjonalne DRAM +10–15% k/k, z HBM +15–20%; TrendForce 1.12) → 🟢; bardziej ryzykowna miara → 🟡 bez zmian. TrendForce 4.12 – prognoza dostaw serwerów AI w 2027 r. obniżona z 36% do blisko 30% r/r, bez zmiany prognozy popytu na bity DRAM; HBM: dostawy bitów +50–60% r/r w 2027 r., nadal poniżej popytu. Blisko progu 🔴 (obniżka prognozy popytu na bity przez prognostę lub cięcia w Ameryce Płn.). Brak nowych komunikatów TrendForce od 4.12 (sprawdzone 7.12).",
+      "note_en": "Demand: TrendForce (25/27 Nov, primary) – some Chinese CSPs have been cutting 2027 server DRAM orders outside LTAs since early Q4, and North American CSPs have largely absorbed the freed supply; share of global demand not given; reasons: post-election uncertainty in the US, BIS rules, power constraints, weaker electronics. One region cutting outside LTAs, others absorbing → 🟡. Contract prices still rising (Q4 conventional DRAM +10–15% q/q, including HBM +15–20%; TrendForce 1 Dec) → 🟢; the higher-risk measure → 🟡 unchanged. TrendForce 4 Dec – 2027 AI server shipment growth forecast cut from 36% to nearly 30% y/y, with no change to the DRAM bit-demand forecast; HBM: bit shipments +50–60% y/y in 2027, still below demand. Near the 🔴 threshold (a forecaster cutting its bit-demand forecast, or North American cuts). No new TrendForce releases since 4 Dec (checked 7 Dec).",
       "status_since": "2026-12-01",
       "status_prev": "green"
     },
@@ -681,8 +733,8 @@
       "max_points": 15.0,
       "preliminary": false,
       "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-      "note": "Micron DIO (×91 dni): 124,5 → 123,2 → 121,8 → 131,4 – wzrost w jednym kwartale (kwartał 14-tygodniowy); capex FY26 30,7 mld USD. Samsung i SK hynix poniżej 10 dni zapasów (KB Securities, wtórne). → 🟢 bez zmian.",
-      "note_en": "Micron DIO (×91 days): 124.5 → 123.2 → 121.8 → 131.4 – a rise in one quarter (a 14-week quarter); FY26 capex USD 30.7bn. Samsung and SK hynix below 10 days of inventory (KB Securities, secondary). → 🟢 unchanged.",
+      "note": "Micron DIO (×91 dni): 124,5 → 123,2 → 121,8 → 131,4 – wzrost w jednym kwartale (kwartał 14-tygodniowy); capex FY26 30,7 mld USD. Samsung i SK hynix poniżej 10 dni zapasów (KB Securities, wtórne). → 🟢 bez zmian. Kolejny odczyt: wyniki Micronu za I kw. FY27 (ok. 17.12).",
+      "note_en": "Micron DIO (×91 days): 124.5 → 123.2 → 121.8 → 131.4 – a rise in one quarter (a 14-week quarter); FY26 capex USD 30.7bn. Samsung and SK hynix below 10 days of inventory (KB Securities, secondary). → 🟢 unchanged. Next reading: Micron fiscal Q1 FY27 results (around 17 Dec).",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -699,8 +751,8 @@
       "max_points": 25.0,
       "preliminary": true,
       "source": "https://cryptobriefing.com/nvidia-h100-gpu-value-rises-30-percent/",
-      "note": "Nowy odczyt (przegląd 23.11; poprzedni z 24.08 przekroczył 90 dni): Crypto Briefing (16.10) – używane i odnowione H100 na rynku wtórnym 25–40 tys. USD, ok. 30% więcej niż rok wcześniej; CloudZero (aktualizacja 5.10) – 25–35 tys. USD. Dwa niezależne źródła wtórne wskazują ceny stabilne lub rosnące → 🟢. AMcompute (Rack Report z października, dane do sierpnia) – typowa cena transakcyjna H100 SXM 14 250 USD, węzeł 8×H100 195 tys. USD (24,4 tys. USD na GPU) – różne SKU i metody, brak porównywalnej serii kwartał do kwartału (preliminary). Brak skrócenia okresów amortyzacji serwerów przez hiperskalerów w 2026 r. (Microsoft wydłużył okres użytkowania centrów danych). → 🟢.",
-      "note_en": "New reading (23 Nov sweep; the previous one of 24 Aug was older than 90 days): Crypto Briefing (16 Oct) – used and refurbished H100s on the secondary market at USD 25–40k, about 30% more than a year earlier; CloudZero (updated 5 Oct) – USD 25–35k. Two independent secondary sources show stable or rising prices → 🟢. AMcompute (October Rack Report, data to August) – typical H100 SXM transaction price USD 14,250, 8×H100 node USD 195k (USD 24.4k per GPU) – different SKUs and methods, no comparable quarter-on-quarter series (preliminary). No hyperscaler shortened server depreciation periods in 2026 (Microsoft extended data-center useful lives). → 🟢.",
+      "note": "Crypto Briefing (16.10) – używane i odnowione H100 25–40 tys. USD, ok. 30% więcej r/r; CloudZero (5.10) – 25–35 tys. USD. Ceny stabilne lub rosnące → 🟢. Brak skrócenia okresów amortyzacji serwerów przez hiperskalerów (Microsoft wydłużył okres użytkowania centrów danych). Wyszukiwanie 7.12 bez nowej serii cen używanych GPU. Spadek stawek najmu H100 (D1, −13% w 30 dni) może z opóźnieniem obniżyć ceny używanych kart – do obserwacji.",
+      "note_en": "Crypto Briefing (16 Oct) – used and refurbished H100s USD 25–40k, about 30% more y/y; CloudZero (5 Oct) – USD 25–35k. Prices stable or rising → 🟢. No hyperscaler has shortened server depreciation periods (Microsoft lengthened data-center useful life). A search on 7 Dec found no new used-GPU price series. Falling H100 rental rates (D1, −13% over 30 days) may lower used-card prices with a lag – to watch.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -717,8 +769,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony. Handel chipami AI (nota): reguła BIS z 16.11 (licencje na eksport chipów AI do krajów trzecich i centrów danych obsługujących firmy z Chin); Digitimes (23.11) – przepisy obowiązujące od 19.11 obejmują wszystkie zaawansowane chipy logiczne, TSMC zapowiada ich przestrzeganie; FT/Reuters (19–20.11) – TSMC i Samsung wstrzymały część dostaw do Chin do czasu licencji; Reuters (18.11) – Nvidia nie planuje dalszych dostaw licencjonowanych chipów Hopper do Chin, ok. 600 tys. H200 czeka w Hongkongu. Chipy wstrzymane na granicy, ale brak odpisów zapasów ani cięcia prognoz z tego powodu → 🟢 bez zmian. Nowe 26–27.11 (FT, za Tom's Hardware/Yahoo Finance i Tech Times – wtórne): Nvidia poleciła partnerom serwerowym (m.in. Dell i Super Micro) wstrzymać dostawy serwerów AI do Malezji, Singapuru, Tajlandii i Indonezji w związku z regułą licencyjną obowiązującą od 19.11; działający sprzęt nie jest objęty, a operatorzy mają czas na licencje do 17.02.2027. Brak odpisów zapasów ani cięcia prognoz → 🟢 bez zmian. Nowe 30.11 (Reuters, za Benzinga): Gigabyte potwierdził, że serwer z zakazanymi chipami Nvidia Blackwell znaleziony w centrum danych w Szanghaju pochodził z dostawy z końca 2025 r. do nieznanego nabywcy z Malezji; wcześniej Reuters (25.11) – do 270 mln USD serwerów AI jako zabezpieczenie finansowania firm powiązanych z Alice Huang. Nota, bez zmiany statusu. Nota 5.12: Nvidia złożyła 4.12 formularz NT 10-Q (SEC, źródło pierwotne): raport 10-Q za kwartał do 25.10 opóźniony; spółka wykazała istotne słabości kontroli wewnętrznej (nadzór zarządu, zgłaszanie relacji kadry kierowniczej), a wcześniejsze oceny skuteczności kontroli w 10-K za FY2026 i 10-Q za dwa kwartały „nie powinny być podstawą”; ponownie ocenia część wysyłek produktów objętych kontrolą eksportu na Tajwanie pod kątem zgodności z przepisami USA i ich skutki księgowe; zapowiada złożenie 10-Q w okresie przedłużenia. TrendForce (4.12): Nvidia miała poprosić o czasowe wstrzymanie dostaw serwerów AI do Azji Płd.-Wsch. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
-      "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained. AI-chip trade (note): BIS rule of 16 Nov (licences for AI-chip exports to third countries and to data centers serving Chinese firms); Digitimes (23 Nov) – rules in force since 19 Nov cover all advanced logic chips and TSMC says it will comply; FT/Reuters (19–20 Nov) – TSMC and Samsung paused some shipments to China pending licences; Reuters (18 Nov) – Nvidia has no plans for further shipments of licensed Hopper chips to China, about 600k H200s waiting in Hong Kong. Chips held at the border, but no inventory write-downs or guidance cuts because of it → 🟢 unchanged. New on 26–27 Nov (FT, via Tom's Hardware/Yahoo Finance and Tech Times – secondary): Nvidia told its server partners (incl. Dell and Super Micro) to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia under the licence rule in force since 19 Nov; installed equipment is not affected and operators have until 17 Feb 2027 to obtain licences. No inventory write-downs or guidance cuts → 🟢 unchanged. New on 30 Nov (Reuters, via Benzinga): Gigabyte confirmed that a server with banned Nvidia Blackwell chips found at a Shanghai data center came from a late-2025 shipment to an unidentified Malaysian buyer; earlier Reuters (25 Nov) found up to USD 270 million of AI servers used as collateral for financing by firms linked to Alice Huang. Note only, no status change. Note 5 Dec: Nvidia filed an NT 10-Q on 4 Dec (SEC, primary source): the 10-Q for the quarter to 25 Oct is delayed; the company identified material weaknesses in internal control (tone at the top, reporting of executive relationships), and earlier conclusions on control effectiveness in the FY2026 10-K and two 10-Qs \"should no longer be relied upon\"; it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules and their accounting effects; it intends to file the 10-Q within the extension period. TrendForce (4 Dec): Nvidia reportedly asked for a temporary halt to AI server shipments to Southeast Asia. No inventory write-down or guidance cut → 🟢 unchanged.",
+      "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
+      "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -735,8 +787,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling",
-      "note": "Listopad (MOTIE, 1.12; Seoul Economic Daily, VLSI.kr): eksport 121,64 mld USD (+100,2% r/r), chipy 62,98 mld USD (+264,9% r/r, rekord, 51,8% eksportu). Średni eksport na dzień roboczy +96% r/r (5,29 mld USD), co oznacza ok. 2% więcej dni roboczych niż rok wcześniej → chipy na dzień roboczy ok. +257% r/r (wyliczenie własne). Wzrost napędzają głównie ceny pamięci i HBM (kontrakt DDR5 16Gb 51 USD w XI wobec 50 USD w X; D2). > +10% → 🟢 bez zmian.",
-      "note_en": "November (MOTIE, 1 Dec; Seoul Economic Daily, VLSI.kr): exports USD 121.64bn (+100.2% y/y), chips USD 62.98bn (+264.9% y/y, a record, 51.8% of exports). Average exports per working day +96% y/y (USD 5.29bn), implying about 2% more working days than a year earlier → chips per working day about +257% y/y (own calculation). The rise is driven mainly by memory prices and HBM (DDR5 16Gb contract USD 51 in Nov vs USD 50 in Oct; D2). > +10% → 🟢 unchanged.",
+      "note": "Listopad (MOTIE, 1.12): eksport 121,64 mld USD (+100,2% r/r), chipy 62,98 mld USD (+264,9% r/r, rekord, 51,8% eksportu). Chipy na dzień roboczy ok. +257% r/r (wyliczenie własne; ok. 2% więcej dni roboczych). Wzrost napędzają głównie ceny pamięci i HBM (D2). > +10% → 🟢 bez zmian. Dane za 1–10.12 – 11.12 (nota).",
+      "note_en": "November (MOTIE, 1 Dec): exports USD 121.64bn (+100.2% y/y), chips USD 62.98bn (+264.9% y/y, record, 51.8% of exports). Chips per working day about +257% y/y (own calculation; about 2% more working days). Growth is driven mainly by memory and HBM prices (D2). > +10% → 🟢 unchanged. Data for 1–10 Dec – 11 Dec (note).",
       "status_since": "2026-10-16"
     },
     {
@@ -752,8 +804,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
-      "note": "ISM Manufacturing PMI za listopad (1.12; ISM, PR Newswire): 55,4 po 55,5 w październiku – spadek o 0,1 pkt przy odczycie wciąż > 50 → 🟡 (wcześniej 🟢); prognoza rynkowa ok. 55,0. Indeks cen 70,2 (−5,0 pkt), nowe zamówienia 56,9, zatrudnienie 54,2 (52,4). Spadek minimalny – blisko progu 🟢; kolejny wzrost przywróciłby 🟢.",
-      "note_en": "ISM Manufacturing PMI for November (1 Dec; ISM, PR Newswire): 55.4 after 55.5 in October – down 0.1 pt with the reading still > 50 → 🟡 (previously 🟢); consensus about 55.0. Prices index 70.2 (−5.0 pts), new orders 56.9, employment 54.2 (52.4). A minimal fall – near the 🟢 threshold; another rise would restore 🟢.",
+      "note": "ISM Manufacturing PMI za listopad (1.12): 55,4 po 55,5 – minimalny spadek przy odczycie > 50 → 🟡; indeks cen 70,2 (−5,0 pkt), nowe zamówienia 56,9. Blisko progu 🟢. Kolejny odczyt 4.01.2027.",
+      "note_en": "ISM Manufacturing PMI for November (1 Dec): 55.4 after 55.5 – a minimal fall with the reading > 50 → 🟡; prices index 70.2 (−5.0 pts), new orders 56.9. Near the 🟢 threshold. Next reading 4 Jan 2027.",
       "status_since": "2026-12-01",
       "status_prev": "green"
     },
@@ -770,8 +822,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "note": "Nota wieczorna 4.12 (CNBC, w trakcie sesji – wtórne; Treasury bez zamknięcia 4.12): 2Y 4,79% (−7 pb), 10Y ok. 5,01–5,02% → ok. 0,23–0,24 pp. Dzienny spadek obu rentowności po słabych danych o zatrudnieniu. W tydzień (od 25.11: 2Y 4,61%, 10Y 4,85%) 2Y ok. +18 pb, 10Y ok. +17 pb – równoległy wzrost; w miesiąc (od 4.11: 2Y ok. 4,6%, 10Y 4,89%) 2Y ok. +18 pb, 10Y ok. +13 pb – spłaszczenie przez wzrost 2Y przy wycenianej podwyżce Fed 9.12 → 🔴 bez zmian. Treasury 3.12: 0,22 pp. Nota 5.12: FRED T10Y2Y 4.12: 0,22 pp (Treasury nie opublikował jeszcze zamknięcia 4.12; 3.12: 2Y 4,86%, 10Y 5,08%). W miesiąc spłaszczenie przez wzrost 2Y przy wycenianej podwyżce Fed 9.12 → 🔴 bez zmian.",
-      "note_en": "Evening note 4 Dec (CNBC, intraday – secondary; no Treasury close for 4 Dec yet): 2Y 4.79% (−7 bp), 10Y about 5.01–5.02% → about 0.23–0.24 pp. Both yields fell on the day after weak jobs data. Over the week (from 25 Nov: 2Y 4.61%, 10Y 4.85%) 2Y about +18 bp, 10Y about +17 bp – a parallel rise; over the month (from 4 Nov: 2Y about 4.6%, 10Y 4.89%) 2Y about +18 bp, 10Y about +13 bp – flattening via a rising 2Y with a Fed hike priced for 9 Dec → 🔴 unchanged. Treasury 3 Dec: 0.22 pp. Note 5 Dec: FRED T10Y2Y 4 Dec: 0.22 pp (Treasury has not yet published the 4 Dec close; 3 Dec: 2Y 4.86%, 10Y 5.08%). Over the month flattening via a rising 2Y with a Fed hike priced for 9 Dec → 🔴 unchanged.",
+      "note": "FRED T10Y2Y 4.12: 0,22 pp (3.12: 0,22; 30.11: 0,19; 25.11 wg Treasury: 0,24). Treasury 3.12: 2Y 4,86%, 10Y 5,08%. W tydzień (od 25.11: 2Y 4,61%, 10Y 4,85%) 2Y +25 pb, 10Y +23 pb; w miesiąc (od 4.11: 2Y ok. 4,6%, 10Y 4,89%) 2Y ok. +26 pb, 10Y ok. +19 pb – spłaszczenie przez wzrost 2Y przy wycenianej podwyżce Fed 9.12 → 🔴 (zaostrzanie polityki pieniężnej) bez zmian.",
+      "note_en": "FRED T10Y2Y 4 Dec: 0.22 pp (3 Dec: 0.22; 30 Nov: 0.19; 25 Nov per Treasury: 0.24). Treasury 3 Dec: 2Y 4.86%, 10Y 5.08%. Over a week (from 25 Nov: 2Y 4.61%, 10Y 4.85%) 2Y +25 bp, 10Y +23 bp; over a month (from 4 Nov: 2Y about 4.6%, 10Y 4.89%) 2Y about +26 bp, 10Y about +19 bp – flattening via a rising 2Y with a Fed hike priced for 9 Dec → 🔴 (tightening monetary policy) unchanged.",
       "status_since": "2026-12-01",
       "status_prev": "yellow"
     },
@@ -788,8 +840,8 @@
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "note": "Stopa Fed 3,75–4,00%. Dane o zatrudnieniu za listopad (BLS, 4.12; CNBC): −6 tys. miejsc pracy wobec oczekiwanych ok. +86–90 tys., rewizja września i października łącznie −78 tys.; stopa bezrobocia 4,0% (z 4,1%), głównie przez kurczenie się siły roboczej. Mimo to CME FedWatch (za CNBC, 4.12) wycenia podwyżkę 9.12: 87,5% o 25 pb i 12,5% o 50 pb; rynek ograniczył zakłady na kolejne podwyżki w 2027 r. (Reuters). Wycena podwyżki > 50% → 🔴 bez zmian.",
-      "note_en": "Fed rate 3.75–4.00%. November jobs data (BLS, 4 Dec; CNBC): −6k jobs against an expected about +86–90k, September and October revised down by a combined 78k; unemployment rate 4.0% (from 4.1%), mainly due to a shrinking labour force. Even so, CME FedWatch (via CNBC, 4 Dec) prices a hike on 9 Dec: 87.5% for 25 bp and 12.5% for 50 bp; the market scaled back bets on further hikes in 2027 (Reuters). Hike priced > 50% → 🔴 unchanged.",
+      "note": "Stopa Fed 3,75–4,00%. Posiedzenie 8–9.12: Kalshi (ok. 26.11) – podwyżka o 25 pb 94%; CME FedWatch (za CNBC, 4.12, po danych o zatrudnieniu: −6 tys. miejsc pracy) – 87,5% za 25 pb i 12,5% za 50 pb. Wycena podwyżki > 50% → 🔴 bez zmian; decyzja o podwyżce utrzyma 🔴 (podwyżka w ostatnich 3 miesiącach), więc bez prognozy w punktach. Wyzwalacz E wymagałby podwyżki przy 10Y > 5,25% (obecnie 5,08%).",
+      "note_en": "Fed rate 3.75–4.00%. 8–9 Dec meeting: Kalshi (around 26 Nov) – 25 bp hike 94%; CME FedWatch (via CNBC, 4 Dec, after the payrolls data: −6k jobs) – 87.5% for 25 bp and 12.5% for 50 bp. Hike priced > 50% → 🔴 unchanged; a hike would keep 🔴 (a hike in the last 3 months), so no outlook in points. The E trigger would need a hike with 10Y > 5.25% (currently 5.08%).",
       "status_since": "2026-10-06",
       "status_prev": "red"
     },
@@ -806,8 +858,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bitcoin-falls:-markets-wrap/92485213",
-      "note": "Prezes BoJ Ueda (przemówienie w Nagoi 30.11, Reuters): bank podejmie „właściwe” decyzje na posiedzeniu 17–18.12; po wystąpieniu swapy OIS wyceniają grudniową podwyżkę do 1,5% z 1,25% na ok. 86% (wcześniej 79%) → > 50% → 🟡 bez zmian. USD/JPY ok. 159,72 30.11 w trakcie sesji (Reuters; piątkowe zamknięcie 159,52) – jen nie umocnił się, zmiana w ostatnim miesiącu w przedziale ±3%. Ankieta Reutersa: większość analityków oczekuje 1,5% w grudniu i 1,75% do końca marca. Grudniowa podwyżka utrzymałaby 🟡, więc bez prognozy w punktach. Nota wieczorna 1.12: USD/JPY wzrósł ok. 0,6% do ok. 160,50 (FinScans – wtórne) po mocnych danych z USA; jen słabszy, nie silniejszy → kryterium kursowe nie wskazuje 🟡/🔴; status 🟡 nadal z wyceny podwyżki BoJ (ok. 86%). Nota 2.12: Reuters (2.12; przedruk Investing.com) – dolar blisko 21-miesięcznego szczytu, jen do 160,85 za dolara, rośnie ryzyko interwencji; FinScans (wtórne) – USD/JPY blisko 161,00. Jen słabszy, nie silniejszy → kryterium kursowe nie wskazuje 🟡/🔴; wycena podwyżki BoJ 17–18.12 ok. 86–90% → 🟡 bez zmian. Nota 3.12: USD/JPY 160,96 (3.12, AP) wobec 160,83; jen dalej słabszy, zmiana w miesiąc w przedziale ±3%; wycena podwyżki BoJ 17–18.12 ok. 75–95% w zależności od źródła → 🟡 bez zmian. Nota wieczorna 3.12: USD/JPY ok. 160,50 (TMGM, 3.12 – wtórne) po szczycie ok. 161,50 2.12; jen nie umocnił się → 🟡 bez zmian (wycena podwyżki BoJ 17–18.12). Nota 4.12: USD/JPY 160,71 (jen +0,1%; Bloomberg, 4.12 – wtórne); jen nie umocnił się, zmiana w miesiąc w przedziale ±3%; wycena podwyżki BoJ 17–18.12 wysoka (investingLive – wtórne) → 🟡 bez zmian. Nota 5.12: USD/JPY 160,93 na zamknięciu 4.12 (Yahoo Finance – wtórne); jen nie umocnił się, zmiana w miesiąc w przedziale ±3%; status 🟡 z wyceny podwyżki BoJ 17–18.12 → bez zmian.",
-      "note_en": "BoJ Governor Ueda (Nagoya speech, 30 Nov, Reuters): the bank will make \"appropriate\" decisions at its 17–18 Dec meeting; after the speech OIS price a December hike to 1.5% from 1.25% at about 86% (previously 79%) → > 50% → 🟡 unchanged. USD/JPY about 159.72 on 30 Nov intraday (Reuters; Friday close 159.52) – the yen did not strengthen, the one-month change is within ±3%. Reuters poll: most analysts expect 1.5% in December and 1.75% by end-March. A December hike would keep 🟡, so no outlook in points. Evening note 1 Dec: USD/JPY rose about 0.6% to around 160.50 (FinScans – secondary) after strong US data; the yen weaker, not stronger → the exchange-rate criterion points to neither 🟡 nor 🔴; 🟡 still from pricing of a BoJ hike (about 86%). Note 2 Dec: Reuters (2 Dec; Investing.com reprint) – the dollar near a 21-month high, the yen down to 160.85 per dollar, intervention risk rising; FinScans (secondary) – USD/JPY near 161.00. The yen weaker, not stronger → the exchange-rate criterion points to neither 🟡 nor 🔴; pricing of a BoJ hike on 17–18 Dec about 86–90% → 🟡 unchanged. Note 3 Dec: USD/JPY 160.96 (3 Dec, AP) vs 160.83; the yen still weaker, the monthly change within ±3%; pricing of a BoJ hike on 17–18 Dec about 75–95% depending on the source → 🟡 unchanged. Evening note 3 Dec: USD/JPY about 160.50 (TMGM, 3 Dec – secondary) after a high of about 161.50 on 2 Dec; the yen did not strengthen → 🟡 unchanged (pricing of a BoJ hike on 17–18 Dec). Note 4 Dec: USD/JPY 160.71 (yen +0.1%; Bloomberg, 4 Dec – secondary); the yen has not strengthened, the monthly change is within ±3%; a BoJ hike on 17–18 Dec is highly priced (investingLive – secondary) → 🟡 unchanged. Note 5 Dec: USD/JPY 160.93 at the 4 Dec close (Yahoo Finance – secondary); the yen did not strengthen, monthly change within ±3%; 🟡 from the pricing of a BoJ hike on 17–18 Dec → unchanged.",
+      "note": "BoJ: posiedzenie 17–18.12; po wystąpieniu prezesa Uedy (30.11) swapy OIS wyceniają podwyżkę do 1,5% na ok. 86–93% (Reuters, Newsquawk ok. 1.12) → > 50% → 🟡. USD/JPY 160,93 na zamknięciu 4.12 (Yahoo Finance – wtórne), w miesiąc w przedziale ±3% – jen nie umacnia się. FRED DEXJPUS do 23.11 (159,28). Podwyżka BoJ utrzyma 🟡, więc bez prognozy w punktach; 🔴 wymagałby umocnienia jena o > 3% w 5 sesji przy podwyżce. FXStreet: podwyżka BoJ sama nie umocni jena, bo Fed podniesie stopy 9 dni wcześniej.",
+      "note_en": "BoJ: meeting on 17–18 Dec; after Governor Ueda's speech (30 Nov) OIS swaps price a hike to 1.5% at about 86–93% (Reuters, Newsquawk around 1 Dec) → > 50% → 🟡. USD/JPY 160.93 at the 4 Dec close (Yahoo Finance – secondary), within ±3% over the month – the yen is not strengthening. FRED DEXJPUS to 23 Nov (159.28). A BoJ hike would keep 🟡, so no outlook in points; 🔴 would need the yen to strengthen > 3% within 5 sessions alongside a hike. FXStreet: a BoJ hike alone will not lift the yen, because the Fed is expected to hike nine days earlier.",
       "status_since": "2026-10-16"
     },
     {
@@ -822,9 +874,9 @@
       "points": 50.0,
       "max_points": 50.0,
       "preliminary": false,
-      "source": "https://www.loudoun.gov/DocumentCenter/View/223074/Release---Loudoun-Board-Formally-Adopts-Data-Center-Pause",
-      "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 23.11: nadal obowiązują. Teksas – TCEQ wznowił pozwolenia 17.11 (zdarzenie zamknięte 20.11); gubernator-elekt Hinojosa zapowiada moratorium od stycznia (B5). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County – formalnie przyjęta 17.11 pauza do 12 miesięcy, wstecznie od 15.09 (komunikat hrabstwa), San Joaquin County. Moratoria w mocy w dwóch stanach plus lokalne pauzy → q100 bez zmian. Kontrola 30.11: brak informacji o uchyleniu rozporządzenia nr 62 w Nowym Jorku ani o wznowieniu pozwoleń DEQ w Oregonie – oba nadal obowiązują. 1.12 głosowania nad lokalnymi pauzami w Denton (Teksas) i Bulloch County (Georgia) – lokalne, nie zmieniają oceny. Nota wieczorna 30.11: Rada Hrabstwa Maui skierowała 9:0 projekt dwuletniego moratorium na centra danych do komisji planowania (Maui Now) – projekt, nie moratorium w mocy; q100 bez zmian. Nota 2.12: Denton (Teksas) przyjął 1.12 jednogłośnie (6:0) 90-dniowe moratorium na nowe centra danych (Denton Record-Chronicle, Community Impact, Dallas News) – lokalne, nie zmienia oceny. Belgia: władze Walonii wstrzymały 26.11 budowę centrum Google w Farciennes; Wirginia: sąd unieważnił 23.11 zgodę Botetourt County dla Google (Fortune 29.11) – nota. Kontrola trwałych zdarzeń: rozporządzenie nr 62 (Nowy Jork) i pauza DEQ (Oregon) nadal obowiązują → q100 bez zmian.",
-      "note_en": "Lasting events: New York (Executive Order 62) and Oregon (DEQ directive until 1 Jul 2027) – check 23 Nov: still in force. Texas – TCEQ resumed permits on 17 Nov (event closed 20 Nov); governor-elect Hinojosa pledges a moratorium from January (B5). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County – pause of up to 12 months formally adopted on 17 Nov, retroactive to 15 Sep (county release), San Joaquin County. Moratoria in force in two states plus local pauses → q100 unchanged. Check on 30 Nov: no report of New York repealing Executive Order 62 or of Oregon DEQ resuming permits – both remain in force. On 1 Dec there are votes on local pauses in Denton (Texas) and Bulloch County (Georgia) – local, they do not change the assessment. Evening note 30 Nov: the Maui County Council referred 9–0 a draft two-year data-center moratorium to the planning commissions (Maui Now) – a draft, not a moratorium in force; q100 unchanged. Note 2 Dec: Denton (Texas) unanimously (6–0) adopted a 90-day moratorium on new data centers on 1 Dec (Denton Record-Chronicle, Community Impact, Dallas News) – local, does not change the assessment. Belgium: Wallonia halted construction of Google's Farciennes data center on 26 Nov; Virginia: a court voided Botetourt County's approval for Google on 23 Nov (Fortune 29 Nov) – note. Lasting-event check: Executive Order 62 (New York) and the DEQ pause (Oregon) still in force → q100 unchanged.",
+      "source": "https://news.ballotpedia.org/?p=52893",
+      "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji.",
+      "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee.",
       "status_since": "2026-11-20",
       "status_prev": "q150",
       "lasting": [
@@ -845,8 +897,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://ramp.com/data/ai-index",
-      "note": "Ramp AI Index: łączna cena miliona tokenów OpenAI i Anthropic 0,53 USD w tygodniu do 1.11 wobec 0,62 USD w tygodniu do 4.10 (spadek); jednocześnie mediana wydatków na pracownika rośnie (C1: 16,32 USD za X). Spadające ceny przy rosnących wydatkach = zdrowa adopcja → 🟢 bez zmian. Miara obejmuje cennik Anthropic – potencjalny konflikt interesów, tylko źródło zewnętrzne.",
-      "note_en": "Ramp AI Index: blended price per million OpenAI and Anthropic tokens USD 0.53 in the week to 1 Nov vs USD 0.62 in the week to 4 Oct (falling); meanwhile median spend per employee is rising (C1: USD 16.32 for Oct). Falling prices with rising spend = healthy adoption → 🟢 unchanged. The measure includes Anthropic pricing – potential conflict of interest, external source only.",
+      "note": "Ramp AI Index: łączna cena miliona tokenów OpenAI i Anthropic 0,53 USD w tygodniu do 1.11 wobec 0,62 USD w tygodniu do 4.10 (spadek; średnio −21% m/m wg Ramp); mediana wydatków na pracownika rośnie (C1: 16,32 USD za X). Spadające ceny przy rosnących wydatkach = zdrowa adopcja → 🟢 bez zmian. Kolejny odczyt ok. 10–11.12. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Ramp AI Index: combined price per million OpenAI and Anthropic tokens USD 0.53 in the week to 1 Nov vs USD 0.62 in the week to 4 Oct (a fall; about −21% m/m per Ramp); median spend per employee rising (C1: USD 16.32 for Oct). Falling prices with rising spend = healthy adoption → 🟢 unchanged. Next reading around 10–11 Dec. Concerns Anthropic – potential conflict of interest; external sources only.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -863,8 +915,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://www.vktr.com/ai-platforms/openai-launches-gpt6-sol-and-luna-cuts-api-prices-in-half/",
-      "note": "Opus 5.5 −20% wobec Opus 5 (frontier), GPT-6 Sol/Luna −50% (modele średnie i tanie); flagowiec OpenAI GPT-6 Astra droższy; Gemini 4 Carbon z ceną wprowadzającą (nowy model). Obniżka na modelu frontier u jednego dostawcy → 🟡; brak wojny cenowej. Dotyczy cennika Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nota 2.12: Google od 1.12 podwoił ceny Gemini 4 Carbon i Argon z wprowadzających 2/10 do 4/20 USD za mln tokenów (koniec ceny promocyjnej; morphllm, DEV Community – wtórne) – podwyżka, nie obniżka. Brak nowych obniżek na modelach frontier → 🟡 bez zmian (obniżka Opus 5.5 z 30.09 w oknie kwartału). Dotyczy też cennika Anthropic – potencjalny konflikt interesów. Nota 3.12 (trackery cen, wtórne): Google zakończył 1.12 ceny wprowadzające Gemini 4 Carbon i Argon (2/10 → 4/20 USD za mln tokenów); OpenAI GPT-5.6 Sol – koniec promocji 30.11, nowa cena niepotwierdzona. To podwyżki, nie obniżki; status 🟡 nadal z obniżki Opus 5.5 (30.09, w oknie 90 dni). Dotyczy też cennika Anthropic – potencjalny konflikt interesów.",
-      "note_en": "Opus 5.5 −20% vs Opus 5 (frontier), GPT-6 Sol/Luna −50% (mid and low-cost models); OpenAI's flagship GPT-6 Astra pricier; Gemini 4 Carbon with introductory pricing (a new model). A frontier-model cut at one provider → 🟡; no price war. Concerns Anthropic pricing – potential conflict of interest; external sources only. Note 2 Dec: from 1 Dec Google doubled Gemini 4 Carbon and Argon prices from the introductory USD 2/10 to 4/20 per million tokens (end of promotional pricing; morphllm, DEV Community – secondary) – an increase, not a cut. No new cuts on frontier models → 🟡 unchanged (the Opus 5.5 cut of 30 Sep within the quarter window). Also concerns Anthropic pricing – potential conflict of interest. Note 3 Dec (price trackers, secondary): Google ended introductory pricing for Gemini 4 Carbon and Argon on 1 Dec (USD 2/10 → 4/20 per million tokens); OpenAI GPT-5.6 Sol – promotion ended 30 Nov, new price unconfirmed. These are increases, not cuts; the 🟡 status still rests on the Opus 5.5 cut (30 Sep, within the 90-day window). Also concerns Anthropic pricing – potential conflict of interest.",
+      "note": "Obniżka na modelu frontier u jednego dostawcy (Opus 5.5 −20% wobec Opus 5, 30.9) → 🟡; GPT-6 Sol/Luna −50% (modele średnie i tanie). Od 1.12 podwyżki: Google zakończył ceny wprowadzające Gemini 4 Carbon i Argon (2/10 → 4/20 USD za mln tokenów), OpenAI zakończył promocję GPT-5.6 Sol (30.11). Wyszukiwanie 7.12 („API price cut frontier model December 2026”) bez nowych obniżek; brak wojny cenowej → 🟡 bez zmian (obniżka z 30.09 w oknie kwartału do 29.12). Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "A frontier-model cut at one provider (Opus 5.5 −20% vs Opus 5, 30 Sep) → 🟡; GPT-6 Sol/Luna −50% (mid and cheap models). Increases from 1 Dec: Google ended introductory pricing for Gemini 4 Carbon and Argon (2/10 → 4/20 USD per million tokens), OpenAI ended the GPT-5.6 Sol promotion (30 Nov). A search on 7 Dec (\"API price cut frontier model December 2026\") found no new cuts; no price war → 🟡 unchanged (the 30 Sep cut stays in the quarter window until 29 Dec). Concerns Anthropic – potential conflict of interest; external sources only.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -882,8 +934,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://ramp.com/data/ai-index-sept-2026",
-      "note": "Ramp (IX 2026, dane za VIII): modele open-source u 6,4% płacących firm → 🟢; październikowy Ramp AI Index nie podaje tego udziału. OpenRouter: open-weight ok. 49–67% tokenów w top 20 (tydzień do 3.10) – sygnał umiarkowany (ruch deweloperski). Odczyt Ramp starzeje się 8.12.",
-      "note_en": "Ramp (Sep 2026, August data): open-source models at 6.4% of paying firms → 🟢; the October Ramp AI Index does not report this share. OpenRouter: open-weight about 49–67% of top-20 tokens (week to 3 Oct) – a moderate signal (developer traffic). The Ramp reading goes stale on 8 Dec.",
+      "note": "Ramp (IX 2026, dane za VIII): modele open-source u 6,4% płacących firm → 🟢; październikowy Ramp AI Index nie podaje tego udziału. Odczyt z 9.09 – ostatni dzień ważności 8.12; bez nowego odczytu Ramp (ok. 10–11.12) sygnał wypadnie. OpenRouter: open-weight ok. 49–67% tokenów w top 20 (tydzień do 3.10) – sygnał umiarkowany (ruch deweloperski).",
+      "note_en": "Ramp (Sep 2026, August data): open-source models used by 6.4% of paying businesses → 🟢; the October Ramp AI Index does not report this share. The 9 Sep reading is valid until 8 Dec; without a new Ramp reading (around 10–11 Dec) the signal will drop out. OpenRouter: open-weight about 49–67% of top-20 tokens (week to 3 Oct) – a moderate signal (developer traffic).",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -894,14 +946,14 @@
       "name_en": "Open-weight vs closed quality gap",
       "value": 27.7,
       "unit": "% (AA v5.0.2)",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-07",
       "status": "yellow",
       "points": 15.0,
       "max_points": 30.0,
       "preliminary": false,
       "source": "https://artificialanalysis.ai/models/open-source",
-      "note": "Artificial Analysis Intelligence Index v5.0.2 (odczyt 1.12; zmiana wersji z v5.0 – porównanie tylko w obrębie v5.0.2): najlepszy zamknięty Claude Fable 5.2 (max) 65; najlepszy spoza Anthropic GPT-6.2 Astra (max) i Gemini 4 Neon (xhigh) po 62; najlepszy open-weight Kimi K3.1 Pro 47 (wagi na Hugging Face od początku listopada – TechNode, ai-tldr i inne; nieliczony w poprzednich przeglądach) → luka 18 pkt (27,7%), wobec najlepszego modelu spoza Anthropic 15 pkt (24,2%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nota 2.12: Crypto Briefing (1.12, jedno źródło wtórne, niezweryfikowane na stronie Artificial Analysis) – model open-weight Amazona „Ergo” z wynikiem 38 – poniżej Kimi K3.1 Pro (47), luka bez zmian → 🟡 bez zmian. Nota 5.12: Alibaba udostępnił 4.12 model open-weight Qwen4-35B-A3B (Apache 2.0; Hugging Face, za AI Weekly – wtórne); brak wyniku w Artificial Analysis, mały model – luka bez zmian → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów.",
-      "note_en": "Artificial Analysis Intelligence Index v5.0.2 (reading 1 Dec; version change from v5.0 – compared only within v5.0.2): best closed Claude Fable 5.2 (max) 65; best non-Anthropic GPT-6.2 Astra (max) and Gemini 4 Neon (xhigh) at 62 each; best open-weight Kimi K3.1 Pro 47 (weights on Hugging Face since early November – TechNode, ai-tldr and others; not counted in earlier reviews) → gap 18 pts (27.7%), vs the best non-Anthropic model 15 pts (24.2%). The index gives 🟢 (> 10%), Epoch AI estimates a lag of about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The best closed model is made by Anthropic – potential conflict of interest; external sources only. Note 2 Dec: Crypto Briefing (1 Dec, single secondary source, not verified on the Artificial Analysis site) – Amazon open-weight model 'Ergo' scoring 38 – below Kimi K3.1 Pro (47), gap unchanged → 🟡 unchanged. Note 5 Dec: Alibaba released the open-weight Qwen4-35B-A3B on 4 Dec (Apache 2.0; Hugging Face, via AI Weekly – secondary); no Artificial Analysis score yet, a small model – the gap is unchanged → 🟡 unchanged. The best closed model is from Anthropic – potential conflict of interest.",
+      "note": "Artificial Analysis Intelligence Index v5.0.2 (sprawdzone 7.12): najlepszy zamknięty Claude Fable 5.2 (max) 65; najlepszy spoza Anthropic GPT-6.2 Astra (max) i Gemini 4 Neon (xhigh) po 62; najlepszy open-weight Kimi K3.1 Pro 47 (dalej Amazon Ergo 38, Tencent Hy4 35, DeepSeek V4.1 Flash 1017 (max) 32, Qwen4 35B A3B (xhigh) 25) → luka 18 pkt (27,7%), wobec najlepszego modelu spoza Anthropic 15 pkt (24,2%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Artificial Analysis Intelligence Index v5.0.2 (checked 7 Dec): best closed Claude Fable 5.2 (max) 65; best non-Anthropic GPT-6.2 Astra (max) and Gemini 4 Neon (xhigh) at 62 each; best open-weight Kimi K3.1 Pro 47 (then Amazon Ergo 38, Tencent Hy4 35, DeepSeek V4.1 Flash 1017 (max) 32, Qwen4 35B A3B (xhigh) 25) → gap 18 pts (27.7%), vs the best non-Anthropic model 15 pts (24.2%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The best closed model is Anthropic's – potential conflict of interest; external sources only.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -909,29 +961,29 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-07",
-      "title": "Hang Seng Tech rozszerzony z 30 do 50 spółek (B4)",
-      "title_en": "Hang Seng Tech expands from 30 to 50 members (B4)"
-    },
-    {
       "date": "2026-12-08",
-      "title": "Odczyt Ramp (G3) starszy niż 90 dni – sygnał wypada bez nowego; referendum w Hollis (Maine) w sprawie 180-dniowego moratorium",
-      "title_en": "Ramp reading (G3) older than 90 days – the signal drops out without a new one; Hollis (Maine) vote on a 180-day moratorium"
+      "title": "Odczyt Ramp (G3) z 9.09 traci ważność – bez nowego sygnał wypada",
+      "title_en": "The Ramp reading (G3) of 9 Sep expires – without a new one the signal drops out"
     },
     {
       "date": "2026-12-09",
-      "title": "Decyzja Fed (posiedzenie 8–9.12; E3); wyniki Broadcom",
-      "title_en": "Fed decision (8–9 Dec meeting; E3); Broadcom results"
+      "title": "Decyzja Fed (posiedzenie 8–9.12; E3, rynek wycenia podwyżkę o 25 pb); termin raportu 10-Q Nvidii po przedłużeniu (D5); wyniki Broadcom",
+      "title_en": "Fed decision (8–9 Dec meeting; E3, market prices a 25 bp hike); Nvidia's extended 10-Q deadline (D5); Broadcom results"
     },
     {
       "date": "2026-12-10",
-      "title": "Inflacja CPI za listopad; szacowany termin wyników Oracle (B1, A5); głosowanie regulatora w Luizjanie nad elektrowniami gazowymi Entergy dla Mety (F1)",
-      "title_en": "November CPI; estimated date of Oracle's results (B1, A5); Louisiana regulator vote on Entergy gas plants for Meta (F1)"
+      "title": "Inflacja CPI za listopad; możliwy termin wyników Oracle (B1, A5 – data niepotwierdzona: 10 lub 14.12); ok. 10–11.12 Ramp AI Index za listopad (C1, G1, G3)",
+      "title_en": "November CPI; possible date of Oracle results (B1, A5 – unconfirmed: 10 or 14 Dec); around 10–11 Dec Ramp AI Index for November (C1, G1, G3)"
     },
     {
       "date": "2026-12-11",
-      "title": "Eksport Korei 1–10.12 (D6, nota); ewentualny raport 10-Q Nvidii po przedłużeniu terminu (do 5 dni na formularzu NT 10-Q)",
-      "title_en": "Korea's exports for 1–10 Dec (D6, note); a possible Nvidia 10-Q after an extension (up to 5 days on an NT 10-Q form)"
+      "title": "Eksport Korei 1–10.12 (D6, nota)",
+      "title_en": "Korea's exports for 1–10 Dec (D6, note)"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Możliwy termin wyników Oracle (B1) – według transkrypcji z września",
+      "title_en": "Possible date of Oracle results (B1) – per the September transcript"
     },
     {
       "date": "2026-12-15",
@@ -940,13 +992,18 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Posiedzenie BoJ 17–18.12 (E4); termin wygaśnięcia odczytu niepotwierdzonego C3 (17.12)",
-      "title_en": "BoJ meeting 17–18 Dec (E4); the unconfirmed C3 reading expires (17 Dec)"
+      "title": "Posiedzenie BoJ 17–18.12 (E4); wyniki Micron (D3, D5); BTOS cykl 202625 (C2); wygasa niepotwierdzony odczyt C3",
+      "title_en": "BoJ meeting 17–18 Dec (E4); Micron results (D3, D5); BTOS cycle 202625 (C2); the unconfirmed C3 reading expires"
     },
     {
       "date": "2026-12-18",
-      "title": "Illinois: termin nowego tekstu ustawy o centrach danych (POWER Act) przed sesją lame duck (C5)",
-      "title_en": "Illinois: deadline for new data-center bill text (POWER Act) before the lame-duck session (C5)"
+      "title": "Illinois: termin nowego tekstu ustawy o centrach danych przed sesją lame duck (C5)",
+      "title_en": "Illinois: deadline for new data-center bill text before the lame-duck session (C5)"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Eksport Korei 1–20.12 (D6); Anthropic wchodzi do Nasdaq-100",
+      "title_en": "Korea's exports for 1–20 Dec (D6); Anthropic joins the Nasdaq-100"
     }
   ],
   "disclaimer": "To nie jest porada inwestycyjna.",
