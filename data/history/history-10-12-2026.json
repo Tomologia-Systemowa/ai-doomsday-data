@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T07:57:45+01:00",
+  "updated_at": "2026-12-10T21:58:55+01:00",
   "entry": {
     "kind": "short",
     "score": 633,
@@ -16,15 +16,15 @@
       "F": 50.0,
       "G": 34.4
     },
-    "headline": "Nvidia złożyła zaległy raport z ostrzeżeniem o finansowaniu neocloudów, Nscale wstrzymuje budowę kampusu; barometr bez zmian na 633/1000.",
-    "headline_en": "Nvidia filed its overdue report with a warning about neocloud financing, Nscale pauses construction of a campus; the barometer is unchanged at 633/1000."
+    "headline": "Wall Street traci prawie 3% na obawach o inflację i finansowanie AI, kolejny projekt centrum danych wstrzymany; barometr bez zmian na 633/1000.",
+    "headline_en": "Wall Street loses almost 3% on worries about inflation and AI financing, another data-center project paused; the barometer is unchanged at 633/1000."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 633/1000 – bez zmian wobec wczoraj. Nvidia złożyła zaległy raport kwartalny i ostrzega w nim, że firmom wynajmującym jej chipy (neocloudom) trudniej o kapitał; jej gwarancje dla partnerów wzrosły do 118 mld USD. Nscale wstrzymał budowę kampusu w Wirginii Zach. do czasu domknięcia finansowania. Giełdy w Azji odpowiedziały wzrostami: KOSPI +2%, SK hynix +4,4% – po raporcie, którego główną nowością jest ostrzeżenie o finansowaniu. Dalej: eksport Korei i Ramp (11.12), Oracle (14.12).",
-    "summary_en": "Score 633/1000 – unchanged from yesterday. Nvidia filed its overdue quarterly report and warns in it that the firms renting out its chips (neoclouds) are finding it harder to raise capital; its guarantees for partners rose to USD 118bn. Nscale paused construction of its West Virginia campus until financing closes. Asian markets responded with gains: KOSPI +2%, SK hynix +4.4% – after a report whose main novelty is a warning about financing. Next: Korean exports and Ramp (11 Dec), Oracle (14 Dec).",
-    "curve_comment": null,
-    "curve_comment_en": null,
+    "summary": "Wynik 633/1000 – bez zmian wobec porannego raportu. S&P 500 spadł dziś o ok. 2,8% przy inflacji 3,7% i zapowiedzi kolejnych podwyżek stóp; Nvidia straciła ok. 5%. Największe spółki technologiczne (MAGS) są od początku roku 8,3 pp za S&P 500, blisko progu 10 pp. Rowan Digital wstrzymał centrum danych 300 MW w Teksasie, a Nscale wg FT rozważa sprzedaż kampusu z braku finansowania. Tego samego dnia Broadcom podniósł prognozę przychodów z chipów AI. Dalej: Korea i Ramp (11.12), Oracle (14.12).",
+    "summary_en": "Score 633/1000 – unchanged from the morning report. The S&P 500 fell about 2.8% today with inflation at 3.7% and further rate hikes signalled; Nvidia lost about 5%. The largest tech stocks (MAGS) are 8.3 pp behind the S&P 500 year to date, close to the 10 pp threshold. Rowan Digital paused a 300 MW data center in Texas, and Nscale, per the FT, is weighing a sale of its campus for lack of financing. On the same day Broadcom raised its AI chip revenue outlook. Next: Korea and Ramp (11 Dec), Oracle (14 Dec).",
+    "curve_comment": "Krzywa 10Y–2Y 0,15 pp (2Y 4,78%, 10Y 4,93%). W tydzień spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia), w miesiąc przez wzrost 2Y po podwyżce Fed – dominuje zaostrzanie polityki, 🔴 bez zmian.",
+    "curve_comment_en": "The 10Y–2Y curve is at 0.15 pp (2Y 4.78%, 10Y 4.93%). Over the week it flattened via a falling 10Y (slowdown expectations), over the month via a rising 2Y after the Fed hike – policy tightening dominates, 🔴 unchanged.",
     "category_comments": null,
     "top_signals": [
       "A7",
@@ -46,86 +46,86 @@
         "A1": {
           "date": "2026-12-10",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Ostatnie zamknięcie 9.12: 10Y 4,92%; dane za 10.12 jeszcze nieopublikowane (raport poranny)."
+          "result": "changed",
+          "note": "Zamknięcie 10.12: 10Y 4,93%."
         },
         "A2": {
           "date": "2026-12-10",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "IG 8.12: 0,95% (brak 9.12); brak nowego odczytu premii AI."
+          "note": "IG 9.12: 0,95%; brak nowego odczytu premii AI."
         },
         "A3": {
           "date": "2026-12-10",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged",
-          "note": "FRED 8.12: 3,60%; brak odczytu 9.12."
+          "result": "changed",
+          "note": "FRED 9.12: 3,65% (🟡 bez zmian)."
         },
         "A5": {
           "date": "2026-12-10",
-          "source": "https://cryptobriefing.com/softbank-default-insurance-2009-high/",
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
           "result": "unchanged",
-          "note": "„CDS record”, „credit default swaps”, „SoftBank CDS” grudzień 2026: SoftBank ok. 585 pb (najwyżej od 2009 r., nie rekord); brak nowych emitentów z rekordem."
+          "note": "„CDS record”, „Oracle credit default swaps” grudzień 2026: CDS Oracle wysoko (powyżej spreadu HY wg Yahoo), brak nowych emitentów z rekordem – 4 emitentów bez zmian."
         },
         "A6": {
           "date": "2026-12-10",
-          "source": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+          "source": "https://www.credaily.com/?p=224676",
           "result": "unchanged",
-          "note": "„data center financing” grudzień 2026: Giga Energy 465 mln USD (155 mln kapitału, 310 mln długu, 9.12) – finansowanie korporacyjne; brak nowego odczytu spreadów ABS/CMBS."
+          "note": "„data center ABS CMBS spread” grudzień 2026 – brak nowego odczytu spreadów."
         },
         "A7": {
           "date": "2026-12-10",
-          "source": "https://www.cnbc.com/2026/11/06/coreweave-bond-yield-tops-16percent-as-ai-credit-stress-rises.html",
-          "result": "unchanged",
-          "note": "Brak nowszego odczytu rentowności obligacji CoreWeave niż Reuters 2.12 (ok. 17,5%); premia ok. 1163 pb bez zmian (10Y i IG bez nowych odczytów)."
+          "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
+          "result": "changed",
+          "note": "Przeliczona premia ok. 1162 pb (10Y 4,93%, IG 0,95%); ⚫⚫ bez zmian."
         },
         "A8": {
           "date": "2026-12-10",
-          "source": "https://investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-          "result": "changed",
-          "note": "Nota: 10-Q Nvidii – ryzyko finansowania neocloudów, gwarancje 118 mld USD; Nscale wstrzymuje Monarch. Bez nowego zdarzenia 🔴."
+          "source": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+          "result": "unchanged",
+          "note": "„downgrade”, „refinancing”, „GPU-backed loan” grudzień 2026: Nscale – wygaszanie prac i rozważana sprzedaż Monarch (FT), bez nieudanego refinansowania ani obniżki ratingu; Akamai nadal BB+."
         },
         "B1": {
           "date": "2026-12-10",
           "source": "https://www.marketscreener.com/news/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-ce7851d3da8df526",
           "result": "unchanged",
-          "note": "„capex guidance”, „Alibaba/Tencent/ByteDance capex” grudzień 2026 – bez zmian prognoz; prognoza Oracle 14.12 aktywna."
+          "note": "Bez zmian prognoz capeksu; prognoza Oracle 14.12 aktywna."
         },
         "B2": {
           "date": "2026-12-10",
-          "source": "https://www.kotakneo.com/news/stocks/asian-stock-markets-today-rally-after-us-fed-rate-hike-as-kospi-jumps-3-5-percent-japans-nikkei-225-and-hang-seng-gain/",
+          "source": "https://finance.yahoo.com/quote/MAGS/",
           "result": "changed",
-          "note": "Nota: odbicie w Azji 10.12 (KOSPI +2%, SK hynix +4,4%); status z miary USA bez nowego zestawienia."
+          "note": "MAGS −5,2% r/r od początku roku vs S&P 500 +3,0% → −8,3 pp (15:55 ET)."
         },
         "B4": {
           "date": "2026-12-10",
-          "source": "https://thelibraryestate.com/hong-kong-markets-pre-market-briefing-hang-seng-slips-as-tech-and-property-weigh-before-the-fed-dec-10-2026/",
-          "result": "unchanged",
-          "note": "HSTECH 9.12: 3523,02 pkt (−42,8%), sesja 10.12 w toku; STAR 50 9.12 +1,09% (Finimize), poziom niepodany."
+          "source": "https://www.lookonchain.com/feeds/85166",
+          "result": "changed",
+          "note": "HSTECH 10.12 ok. 3549 (−42,4%)."
         },
         "B5": {
           "date": "2026-12-10",
           "source": "https://newsletter.cleanview.co/p/newly-elected-governors-could-pause",
           "result": "unchanged",
-          "note": "Cleanview bez aktualizacji udziału (41%)."
+          "note": "Cleanview bez aktualizacji (41%)."
         },
         "C5": {
           "date": "2026-12-10",
-          "source": "https://thesitingreport.substack.com/p/after-the-vote-the-fight-over-data",
+          "source": "https://news.bloomberglaw.com/us-law-week/data-center-tax-breaks-at-risk-as-states-rethink-cost-and-impact",
           "result": "unchanged",
-          "note": "„data center moratorium vote”, „Polymarket data center” grudzień 2026 – bez nowych ustaw w mocy; C5 na maksimum skali."
+          "note": "„data center tax exemption repeal”, „utility commission tariff” grudzień 2026 – brak nowych ustaw w mocy."
         },
         "D1": {
           "date": "2026-12-10",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Ornn 9.12: 2,90 USD/h, −12,1% w 30 dni."
+          "result": "unchanged",
+          "note": "Ornn 9.12: 2,90 USD/h, −12,1% w 30 dni (bez nowego rozliczenia)."
         },
         "D2": {
           "date": "2026-12-10",
           "source": "https://www.trendforce.com/presscenter/news",
           "result": "unchanged",
-          "note": "Komunikaty TrendForce 8–10.12 bez informacji o zamówieniach DRAM/HBM ani prognozie popytu na bity."
+          "note": "Brak nowych komunikatów TrendForce po raporcie porannym."
         },
         "D6": {
           "date": "2026-12-10",
@@ -136,32 +136,32 @@
         "E2": {
           "date": "2026-12-10",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Brak zamknięcia 10.12; 9.12: 0,14 pp."
+          "result": "changed",
+          "note": "10.12: 0,15 pp."
         },
         "E3": {
           "date": "2026-12-10",
-          "source": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
           "result": "unchanged",
-          "note": "Po podwyżce 9.12 bez nowych decyzji."
+          "note": "CPI XI: 3,7% r/r, bazowa 2,9%; po podwyżce 9.12 bez nowych decyzji."
         },
         "E4": {
           "date": "2026-12-10",
-          "source": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070",
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
           "result": "unchanged",
-          "note": "Reuters (7.12): BoJ ma podnieść stopę do 1,5% 17–18.12; sondaż Reuters (70 ekonomistów) oczekuje podwyżki; jen w pobliżu 160 za USD – brak dziennego kursu 10.12."
+          "note": "Dolar najsilniejszy od marca 2025 r. (jen słabnie); BoJ 18.12 – podwyżka wyceniana > 50%."
         },
         "F1": {
           "date": "2026-12-10",
-          "source": "https://www.magnifypost.com/nscale-funding-squeeze-halts-work-on-giant-us-data-center/",
+          "source": "https://cryptobriefing.com/rowan-pauses-texas-data-center-grid-audit/",
           "result": "changed",
-          "note": "Nota: Nscale wstrzymuje budowę Monarch; q100 bez zmian."
+          "note": "Nota: Rowan wstrzymuje Stampede (300 MW, Teksas); Nscale rozważa sprzedaż Monarch; q100 bez zmian."
         },
         "G2": {
           "date": "2026-12-10",
           "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
           "result": "unchanged",
-          "note": "„API price cut” grudzień 2026 – bez nowych obniżek cen modeli frontier."
+          "note": "„API price cut” grudzień 2026 – brak nowych obniżek."
         },
         "G3": {
           "date": "2026-12-10",
@@ -173,50 +173,18 @@
           "date": "2026-12-10",
           "source": "https://artificialanalysis.ai/models/open-source",
           "result": "unchanged",
-          "note": "AA v5.0.2: najlepszy open-weight Kimi K3.1 Pro 47 – bez zmian."
+          "note": "Brak nowego modelu open-weight powyżej Kimi K3.1 Pro (47, AA v5.0.2)."
         }
       },
-      "reuters": [
-        {
-          "date": "2026-12-09",
-          "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-          "url": "https://investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-          "signal": "A8"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
-          "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-pay-cut-5077920",
-          "signal": "A8"
-        }
-      ],
-      "trendforce": [
-        {
-          "date": "2026-12-08",
-          "title": "TrendForce: ten key technology trends for 2027",
-          "url": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
-          "signal": null
-        },
-        {
-          "date": "2026-12-09",
-          "title": "TrendForce: 2025 retail SSD shipments fell 19% YoY",
-          "url": "https://www.trendforce.com/presscenter/news/20261209-13347.html",
-          "signal": null
-        },
-        {
-          "date": "2026-12-10",
-          "title": "TrendForce: top-ten foundry revenue hit a record in 3Q26, up 13.9% QoQ",
-          "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
-          "signal": null
-        }
-      ],
+      "reuters": [],
+      "trendforce": [],
       "searches": {
-        "A": 7,
+        "A": 5,
         "B": 5,
-        "C": 2,
-        "D": 4,
+        "C": 1,
+        "D": 2,
         "E": 2,
-        "F": 2,
+        "F": 3,
         "G": 2
       }
     },
@@ -333,16 +301,16 @@
         "category": "A",
         "name": "Rentowność 10Y USA",
         "name_en": "US 10Y Treasury yield",
-        "value": 4.92,
+        "value": 4.93,
         "unit": "%",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 9.12): 10Y 4,92% (8.12: 5,01%; 7.12: 5,01%) – spadek o 9 pb w dniu podwyżki Fed; FRED DGS10 do 7.12: 5,01%. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-        "note_en": "Treasury (9 Dec close): 10Y 4.92% (8 Dec: 5.01%; 7 Dec: 5.01%) – down 9 bp on the day of the Fed hike; FRED DGS10 through 7 Dec: 5.01%. Within 4.5–5.25% → 🟡 unchanged.",
+        "note": "Treasury (zamknięcie 10.12): 10Y 4,93% (9.12: 4,92%; 8.12: 5,01%); FRED DGS10 do 8.12: 5,01% (opóźnienie). W przedziale 4,5–5,25% → 🟡 bez zmian.",
+        "note_en": "Treasury (10 Dec close): 10Y 4.93% (9 Dec: 4.92%; 8 Dec: 5.01%); FRED DGS10 through 8 Dec: 5.01% (lag). Within 4.5–5.25% → 🟡 unchanged.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -371,14 +339,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 8.12: 3,60% (7.12: 3,63%; 4.12: 3,55%). W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 8.12: 0,95%. Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads.",
-        "note_en": "FRED BAMLH0A0HYM2 8 Dec: 3.60% (7 Dec: 3.63%; 4 Dec: 3.55%). Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 8 Dec: 0.95%. A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move.",
+        "note": "FRED BAMLH0A0HYM2 9.12: 3,65% (8.12: 3,60%; 7.12: 3,63%). W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 9.12: 0,95%. Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads. Nota 10.12: wg bloga Yahoo Finance koszt ubezpieczenia długu Oracle przekracza dodatkową rentowność przeciętnej obligacji śmieciowej.",
+        "note_en": "FRED BAMLH0A0HYM2 9 Dec: 3.65% (8 Dec: 3.60%; 7 Dec: 3.63%). Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 9 Dec: 0.95%. A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move. Note 10 Dec: per the Yahoo Finance live blog, the cost of insuring Oracle's debt exceeds the extra yield paid by the average junk bond.",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -443,7 +411,7 @@
         "category": "A",
         "name": "Premia neocloudów",
         "name_en": "Neocloud funding premium",
-        "value": 1163,
+        "value": 1162,
         "unit": "pb",
         "as_of": "2026-12-02",
         "status": "black2",
@@ -451,8 +419,8 @@
         "max_points": 38.89,
         "preliminary": false,
         "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-        "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%. Rentowność IG 5,87% (10Y 4,92% z 9.12 wg Treasury + spread IG 0,95% z 8.12 wg FRED BAMLC0A0CM) → premia ok. 1163 pb > 1100 pb → ⚫⚫ bez zmian (spadek 10Y podnosi wyliczoną premię, bo brak nowszego odczytu rentowności obligacji CoreWeave). Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb); przy kilku miarach liczy się ostrożniejsza (obligacje niezabezpieczone). Nota: 9.12 przed decyzją Fed CoreWeave i Nebius ponad +5% (Yahoo Finance – wtórne). CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
-        "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5%. IG yield 5.87% (10Y 4.92% on 9 Dec per Treasury + IG spread 0.95% on 8 Dec per FRED BAMLC0A0CM) → premium about 1163 bp > 1100 bp → ⚫⚫ unchanged (the lower 10Y raises the computed premium because there is no newer CoreWeave bond yield reading). CoreWeave's secured loan backed by the Meta contract about 7–7.5% (SOFR+325 bp); with several measures the more cautious one counts (unsecured bonds). Note: on 9 Dec before the Fed decision CoreWeave and Nebius rose more than 5% (Yahoo Finance – secondary). CoreWeave has contracts with Anthropic – potential conflict of interest.",
+        "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%. Rentowność IG 5,88% (10Y 4,93% z 10.12 wg Treasury + spread IG 0,95% z 9.12 wg FRED BAMLC0A0CM) → premia ok. 1162 pb > 1100 pb → ⚫⚫ bez zmian (brak nowszego odczytu rentowności obligacji CoreWeave). Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb); przy kilku miarach liczy się ostrożniejsza (obligacje niezabezpieczone). Nota 10.12: CoreWeave i Nebius spadają w czasie wyprzedaży na Wall Street (Yahoo Finance – wtórne). CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
+        "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5%. IG yield 5.88% (10Y 4.93% on 10 Dec per Treasury + IG spread 0.95% on 9 Dec per FRED BAMLC0A0CM) → premium about 1162 bp > 1100 bp → ⚫⚫ unchanged (no newer CoreWeave bond yield reading). CoreWeave's secured loan backed by the Meta contract about 7–7.5% (SOFR+325 bp); with several measures the more cautious one counts (unsecured bonds). Note 10 Dec: CoreWeave and Nebius fell during the Wall Street sell-off (Yahoo Finance – secondary). CoreWeave has contracts with Anthropic – potential conflict of interest.",
         "conflict_of_interest": true,
         "status_since": "2026-11-26",
         "status_prev": "black"
@@ -511,16 +479,16 @@
         "category": "B",
         "name": "Spółki AI vs rynek (USA, Korea, Japonia)",
         "name_en": "AI stocks vs home market (US, Korea, Japan)",
-        "value": -7.7,
+        "value": -8.3,
         "unit": "pp",
-        "as_of": "2026-12-07",
+        "as_of": "2026-12-10",
         "status": "yellow",
         "points": 12.5,
         "max_points": 25.0,
         "preliminary": false,
-        "source": "https://finance.yahoo.com/quote/MAGS/history/",
-        "note": "USA (zamknięcie 7.12, Yahoo Finance – wtórne): MAGS 64,50 USD wobec 65,96 USD na koniec 2025 r. (−2,2%), S&P 500 ok. 7222,54 pkt wobec 6845,50 pkt (+5,5%) → −7,7 pp. Sesja 7.12: Nvidia −5,72% (130,87 USD) po opóźnieniu raportu 10-Q i ujawnieniu istotnych słabości kontroli wewnętrznej; Oracle −2,79% (94,80 USD, minimum 52 tygodni w ciągu dnia). Korea i Japonia: brak nowego zestawienia od początku roku (ostatnio sesja 4.12: KOSPI −5,0%, SK hynix −6,3%, Samsung −6,1%). Bardziej ryzykowna miara (USA) w przedziale 0–10 pp → 🟡 bez zmian. Nowe 9.12 (nota): sesja w Tokio – Tokyo Electron −8,3% (AP; Reuters: ok. −9% śróddziennie), Kioxia −6,3%, Nikkei −1,1%; Samsung i SK hynix po −2,6% (Reuters) – przy obawach o Nvidię i wydatki na AI. Brak zestawienia od początku roku dla miar Korei i Japonii; status z miary USA. Nowe 10.12 (nota): sesja azjatycka 10.12 – KOSPI ok. +2% (5365,20 pkt), SK hynix +4,4%, Samsung +3,3%, Nikkei +0,9%, SoftBank ok. +6% po złożeniu raportu 10-Q przez Nvidię (Nvidia +2,3% 9.12) i mimo podwyżki Fed (AP za Kotak Neo). Brak zestawienia od początku roku dla miar Korei i Japonii; status z miary USA.",
-        "note_en": "US (7 Dec close, Yahoo Finance – secondary): MAGS USD 64.50 vs USD 65.96 at end-2025 (−2.2%), S&P 500 about 7,222.54 vs 6,845.50 (+5.5%) → −7.7 pp. 7 Dec session: Nvidia −5.72% (USD 130.87) after delaying its 10-Q and disclosing material weaknesses in internal controls; Oracle −2.79% (USD 94.80, intraday 52-week low). Korea and Japan: no new year-to-date tally (last the 4 Dec session: KOSPI −5.0%, SK hynix −6.3%, Samsung −6.1%). The higher-risk measure (US) within 0–10 pp → 🟡 unchanged. New 9 Dec (note): Tokyo session – Tokyo Electron −8.3% (AP; Reuters: about −9% intraday), Kioxia −6.3%, Nikkei −1.1%; Samsung and SK hynix −2.6% each (Reuters) – amid worries over Nvidia and AI spending. No year-to-date figures for the Korea and Japan measures; status from the US measure. New 10 Dec (note): Asian session on 10 Dec – KOSPI about +2% (5,365.20), SK hynix +4.4%, Samsung +3.3%, Nikkei +0.9%, SoftBank about +6% after Nvidia filed its 10-Q (Nvidia +2.3% on 9 Dec) and despite the Fed hike (AP via Kotak Neo). No year-to-date comparison for the Korea and Japan measures; status from the US measure.",
+        "source": "https://finance.yahoo.com/quote/MAGS/",
+        "note": "USA (10.12 ok. 15:55 ET, tuż przed zamknięciem; Yahoo Finance – wtórne): MAGS 62,51 USD (−2,47% w sesji) wobec 65,96 USD na koniec 2025 r. (−5,2%), S&P 500 7053,08 pkt (−2,82%) wobec 6845,50 pkt (+3,0%) → −8,3 pp (7.12: −7,7 pp). Sesja 10.12: Dow ok. −2,9% (ponad 1400 pkt), Nvidia ok. −5% po złożeniu raportu 10-Q (słabości kontroli wewnętrznej, ryzyko finansowania neocloudów), przy inflacji CPI 3,7% r/r i projekcjach Fed z dwiema podwyżkami w 2027 r.; Broadcom +3% po podniesieniu prognozy przychodów z AI. Korea i Japonia: brak zestawienia od początku roku (sesja 10.12: KOSPI ok. +2%, SK hynix +4,4%). Bardziej ryzykowna miara (USA) w przedziale 0–10 pp → 🟡 bez zmian; blisko progu 🔴 (10 pp). Anthropic notowany (wzrost 10.12) – potencjalny konflikt interesów.",
+        "note_en": "US (10 Dec about 15:55 ET, just before the close; Yahoo Finance – secondary): MAGS USD 62.51 (−2.47% on the session) vs USD 65.96 at end-2025 (−5.2%), S&P 500 7,053.08 (−2.82%) vs 6,845.50 (+3.0%) → −8.3 pp (7 Dec: −7.7 pp). 10 Dec session: Dow about −2.9% (more than 1,400 points), Nvidia about −5% after filing its 10-Q (internal-control weaknesses, neocloud financing risk), with CPI inflation at 3.7% y/y and Fed projections showing two hikes in 2027; Broadcom +3% after raising its AI revenue outlook. Korea and Japan: no year-to-date tally (10 Dec session: KOSPI about +2%, SK hynix +4.4%). The higher-risk measure (US) within 0–10 pp → 🟡 unchanged; near the 🔴 threshold (10 pp). Anthropic is listed (up on 10 Dec) – potential conflict of interest.",
         "conflict_of_interest": true,
         "status_since": "2026-10-06",
         "status_prev": "yellow"
@@ -548,16 +516,16 @@
         "category": "B",
         "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
         "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-        "value": 42.8,
+        "value": 42.4,
         "unit": "%",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "status": "red",
         "points": 15.0,
         "max_points": 15.0,
         "preliminary": false,
-        "source": "https://longbridge.com/en/news/308181275",
-        "note": "Hang Seng Tech: zamknięcie 9.12 – 3523,02 pkt (−0,73%; Longbridge – wtórne) → −42,8% od 52-tygodniowego szczytu 6162,47 pkt (8.12: 3548,75 pkt, −42,4%). STAR 50: ostatnie zamknięcie w dostępnych źródłach 4.12 – 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Obie miary w przedziale 30–45% → 🔴 bez zmian. Spadek 9.12 przy ostrożności przed decyzją Fed (Longbridge); Hang Seng −0,49%.",
-        "note_en": "Hang Seng Tech: 9 Dec close – 3523.02 (−0.73%; Longbridge – secondary) → −42.8% from the 52-week high of 6162.47 (8 Dec: 3548.75, −42.4%). STAR 50: last close in available sources 4 Dec – 1361.08 (Yahoo Finance – secondary) → −37.7% from the high of 2185.83 (9 Jul). Both measures within 30–45% → 🔴 unchanged. The 9 Dec fall came amid caution before the Fed decision (Longbridge); Hang Seng −0.49%.",
+        "source": "https://www.lookonchain.com/feeds/85166",
+        "note": "Hang Seng Tech: zamknięcie 10.12 – ok. 3549 pkt (+0,74%; Lookonchain, Longbridge – wtórne) → −42,4% od 52-tygodniowego szczytu 6162,47 pkt (9.12: 3523,02 pkt, −42,8%). STAR 50: ostatnie zamknięcie z poziomem w dostępnych źródłach 4.12 – 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Obie miary w przedziale 30–45% → 🔴 bez zmian. Hang Seng 10.12: 22 424,43 pkt (−0,08%).",
+        "note_en": "Hang Seng Tech: 10 Dec close – about 3549 (+0.74%; Lookonchain, Longbridge – secondary) → −42.4% from the 52-week high of 6162.47 (9 Dec: 3523.02, −42.8%). STAR 50: last close with a level in available sources 4 Dec – 1361.08 (Yahoo Finance – secondary) → −37.7% from the high of 2185.83 (9 Jul). Both measures within 30–45% → 🔴 unchanged. Hang Seng 10 Dec: 22,424.43 (−0.08%).",
         "status_since": "2026-11-30",
         "status_prev": "black"
       },
@@ -815,16 +783,16 @@
         "category": "E",
         "name": "Krzywa 10Y–2Y",
         "name_en": "10Y–2Y yield curve",
-        "value": 0.14,
+        "value": 0.15,
         "unit": "pp",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "status": "red",
         "points": 20.0,
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 9.12: 2Y 4,78%, 10Y 4,92% → 0,14 pp (8.12: 0,18; FRED T10Y2Y 8.12: 0,18). W tydzień (od 2.12: 2Y 4,86%, 10Y 5,07%) 2Y −8 pb, 10Y −15 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); w miesiąc (od 9.11: 2Y 4,56%, 10Y 4,88%) 2Y +22 pb, 10Y +4 pb – spłaszczenie przez wzrost 2Y (zaostrzanie polityki), potwierdzone podwyżką Fed 9.12 i medianą projekcji 4,6% na 2027 r. Dominuje zaostrzanie z ruchu miesięcznego → 🔴 bez zmian; blisko progu 🟡 (obraz mieszany), jeśli spadek 10Y się utrzyma.",
-        "note_en": "Treasury 9 Dec: 2Y 4.78%, 10Y 4.92% → 0.14 pp (8 Dec: 0.18; FRED T10Y2Y 8 Dec: 0.18). Over a week (from 2 Dec: 2Y 4.86%, 10Y 5.07%) 2Y −8 bp, 10Y −15 bp – flattening via a falling 10Y (slowdown expectations); over a month (from 9 Nov: 2Y 4.56%, 10Y 4.88%) 2Y +22 bp, 10Y +4 bp – flattening via a rising 2Y (policy tightening), confirmed by the Fed hike on 9 Dec and the 4.6% median projection for 2027. The monthly tightening dominates → 🔴 unchanged; near the 🟡 threshold (mixed picture) if the 10Y decline persists.",
+        "note": "Treasury 10.12: 2Y 4,78%, 10Y 4,93% → 0,15 pp (9.12: 0,14; FRED T10Y2Y 9.12: 0,14). W tydzień (od 3.12: 2Y 4,86%, 10Y 5,08%) 2Y −8 pb, 10Y −15 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); w miesiąc (od 10.11: 2Y 4,73%, 10Y 4,98%) 2Y +5 pb, 10Y −5 pb – spłaszczenie przez wzrost 2Y (zaostrzanie polityki), potwierdzone podwyżką Fed 9.12 i projekcjami dwóch podwyżek w 2027 r. Dominuje zaostrzanie polityki pieniężnej → 🔴 bez zmian; blisko progu 🟡 (obraz mieszany), bo ruch miesięczny słabnie.",
+        "note_en": "Treasury 10 Dec: 2Y 4.78%, 10Y 4.93% → 0.15 pp (9 Dec: 0.14; FRED T10Y2Y 9 Dec: 0.14). Over a week (from 3 Dec: 2Y 4.86%, 10Y 5.08%) 2Y −8 bp, 10Y −15 bp – flattening via a falling 10Y (slowdown expectations); over a month (from 10 Nov: 2Y 4.73%, 10Y 4.98%) 2Y +5 bp, 10Y −5 bp – flattening via a rising 2Y (policy tightening), confirmed by the Fed hike on 9 Dec and projections of two hikes in 2027. Monetary tightening dominates → 🔴 unchanged; near the 🟡 threshold (mixed picture) as the monthly move weakens.",
         "status_since": "2026-12-01",
         "status_prev": "yellow"
       },
@@ -876,8 +844,9 @@
         "max_points": 50.0,
         "preliminary": false,
         "source": "https://news.ballotpedia.org/?p=52893",
-        "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów.",
-        "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest.",
+        "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian.",
+        "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged.",
+        "conflict_of_interest": true,
         "status_since": "2026-11-20",
         "status_prev": "q150",
         "lasting": [
