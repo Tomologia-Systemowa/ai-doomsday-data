@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "report_type": "short",
-  "score": 633,
+  "score": 648,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": 0,
-  "headline": "Wall Street traci prawie 3% na obawach o inflację i finansowanie AI, kolejny projekt centrum danych wstrzymany; barometr bez zmian na 633/1000.",
-  "headline_en": "Wall Street loses almost 3% on worries about inflation and AI financing, another data-center project paused; the barometer is unchanged at 633/1000.",
-  "summary": "Wynik 633/1000 – bez zmian wobec porannego raportu. S&P 500 spadł dziś o ok. 2,8% przy inflacji 3,7% i zapowiedzi kolejnych podwyżek stóp; Nvidia straciła ok. 5%. Największe spółki technologiczne (MAGS) są od początku roku 8,3 pp za S&P 500, blisko progu 10 pp. Rowan Digital wstrzymał centrum danych 300 MW w Teksasie, a Nscale wg FT rozważa sprzedaż kampusu z braku finansowania. Tego samego dnia Broadcom podniósł prognozę przychodów z chipów AI. Dalej: Korea i Ramp (11.12), Oracle (14.12).",
-  "summary_en": "Score 633/1000 – unchanged from the morning report. The S&P 500 fell about 2.8% today with inflation at 3.7% and further rate hikes signalled; Nvidia lost about 5%. The largest tech stocks (MAGS) are 8.3 pp behind the S&P 500 year to date, close to the 10 pp threshold. Rowan Digital paused a 300 MW data center in Texas, and Nscale, per the FT, is weighing a sale of its campus for lack of financing. On the same day Broadcom raised its AI chip revenue outlook. Next: Korea and Ramp (11 Dec), Oracle (14 Dec).",
-  "report_file": "history/history-10-12-2026.json",
+  "change_vs_previous": 15,
+  "headline": "Firmy płacą mniej za tokeny AI, a ich wydatki na AI przestały rosnąć; barometr rośnie do 648/1000.",
+  "headline_en": "Businesses pay less for AI tokens and their AI spend has stopped growing; the barometer rises to 648/1000.",
+  "summary": "Wynik 648/1000 – o 15 punktów więcej niż wczoraj i o 49 więcej niż tydzień temu. Według Ramp milion tokenów kosztuje firmy 0,43 USD (miesiąc wcześniej 0,48), a typowe wydatki na AI na pracownika po raz pierwszy od pół roku spadły – to presja na przychody dostawców modeli (dotyczy też Anthropic – potencjalny konflikt interesów). KOSPI tracił 4,3%, SK hynix ok. 7% – w dniu, w którym Korea podała rekordowy eksport chipów: +243,8% r/r w pierwszych dziesięciu dniach grudnia.",
+  "summary_en": "Score 648/1000 – 15 points higher than yesterday and 49 higher than a week ago. According to Ramp, a million tokens costs businesses USD 0.43 (a month earlier 0.48), and typical AI spend per employee fell for the first time in half a year – pressure on model providers' revenue (also concerns Anthropic – potential conflict of interest). KOSPI lost 4.3%, SK hynix about 7% – on the day Korea reported record chip exports: +243.8% y/y in the first ten days of December.",
+  "report_file": "history/history-11-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,148 +29,167 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Zamknięcie 10.12: 10Y 4,93%."
+        "result": "unchanged",
+        "note": "Treasury 10.12: 10Y 4,93% (bez nowego zamknięcia przed raportem)."
       },
       "A2": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
         "note": "IG 9.12: 0,95%; brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "FRED 9.12: 3,65% (🟡 bez zmian)."
+        "result": "unchanged",
+        "note": "FRED 9.12: 3,65% (najnowszy); 🟡."
       },
       "A5": {
-        "date": "2026-12-10",
-        "source": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+        "date": "2026-12-11",
+        "source": "https://www.ababnews.com/en/news/9f04a63f-237c-4247-be91-902d4d7a05c4",
         "result": "unchanged",
-        "note": "„CDS record”, „Oracle credit default swaps” grudzień 2026: CDS Oracle wysoko (powyżej spreadu HY wg Yahoo), brak nowych emitentów z rekordem – 4 emitentów bez zmian."
+        "note": "„CDS record”, „SoftBank CDS” grudzień 2026: SoftBank ok. 585 pb 5.12 (najwyżej od 2009 r., nie rekord; wtórne), Oracle 420 pb 8.12 (zerohedge – niepotwierdzone, emitent już liczony); 4 emitentów bez zmian."
       },
       "A6": {
-        "date": "2026-12-10",
-        "source": "https://www.credaily.com/?p=224676",
+        "date": "2026-12-11",
+        "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
         "result": "unchanged",
-        "note": "„data center ABS CMBS spread” grudzień 2026 – brak nowego odczytu spreadów."
+        "note": "„data center financing” grudzień 2026 – brak nowego odczytu spreadów ABS/CMBS."
       },
       "A7": {
-        "date": "2026-12-10",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-        "result": "changed",
-        "note": "Przeliczona premia ok. 1162 pb (10Y 4,93%, IG 0,95%); ⚫⚫ bez zmian."
+        "date": "2026-12-11",
+        "source": "https://www.forbes.com/sites/ronschmelzer/2026/12/10/the-ai-boom-is-running-into-a-neocloud-financing-problem/",
+        "result": "unchanged",
+        "note": "Brak nowszej rentowności obligacji CoreWeave; premia ok. 1162 pb (10Y 4,93%, IG 0,95%) – ⚫⚫ bez zmian."
       },
       "A8": {
-        "date": "2026-12-10",
-        "source": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+        "date": "2026-12-11",
+        "source": "https://hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher",
         "result": "unchanged",
-        "note": "„downgrade”, „refinancing”, „GPU-backed loan” grudzień 2026: Nscale – wygaszanie prac i rozważana sprzedaż Monarch (FT), bez nieudanego refinansowania ani obniżki ratingu; Akamai nadal BB+."
+        "note": "„downgrade”, „refinancing”, „private credit redemptions” grudzień 2026: Nscale wstrzymuje prace w Wirginii Zach. do czasu znalezienia finansowania – wstrzymanie, nie nieudane refinansowanie; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-10",
-        "source": "https://www.marketscreener.com/news/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-ce7851d3da8df526",
+        "date": "2026-12-11",
+        "source": "https://www.nasdaq.com/articles/oracles-638-billion-backlog-meets-its-balance-sheet-thursday",
         "result": "unchanged",
-        "note": "Bez zmian prognoz capeksu; prognoza Oracle 14.12 aktywna."
+        "note": "Bez zmian prognoz capeksu; wyniki Oracle 14.12 (prognoza w punktach aktywna)."
       },
       "B2": {
-        "date": "2026-12-10",
-        "source": "https://finance.yahoo.com/quote/MAGS/",
+        "date": "2026-12-11",
+        "source": "https://finance.yahoo.com/quote/MAGS/history/",
         "result": "changed",
-        "note": "MAGS −5,2% r/r od początku roku vs S&P 500 +3,0% → −8,3 pp (15:55 ET)."
+        "note": "Zamknięcie 10.12: MAGS −5,4% od początku roku vs S&P 500 +2,9% → −8,3 pp; KOSPI 11.12 −4,3%."
       },
       "B4": {
-        "date": "2026-12-10",
-        "source": "https://www.lookonchain.com/feeds/85166",
+        "date": "2026-12-11",
+        "source": "https://longbridge.com/en/news/308426627",
         "result": "changed",
-        "note": "HSTECH 10.12 ok. 3549 (−42,4%)."
+        "note": "HSTECH 11.12 (południe) ok. 3539 pkt, −42,6%."
       },
       "B5": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "https://newsletter.cleanview.co/p/newly-elected-governors-could-pause",
         "result": "unchanged",
-        "note": "Cleanview bez aktualizacji (41%)."
+        "note": "Cleanview bez aktualizacji (41%); pauza TCEQ w Teksasie zakończona 13–16.11 (Newsweek), Teksas liczony przez zapowiedź gubernator-elekt Hinojosy."
+      },
+      "C1": {
+        "date": "2026-12-11",
+        "source": "https://ramp.com/data/ai-index-dec-2026",
+        "result": "changed",
+        "note": "Ramp za XI (9.12): mediana 16,10 USD wobec 16,22 USD – pierwszy spadek; 🟢 blisko progu."
       },
       "C5": {
-        "date": "2026-12-10",
-        "source": "https://news.bloomberglaw.com/us-law-week/data-center-tax-breaks-at-risk-as-states-rethink-cost-and-impact",
+        "date": "2026-12-11",
+        "source": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
         "result": "unchanged",
-        "note": "„data center tax exemption repeal”, „utility commission tariff” grudzień 2026 – brak nowych ustaw w mocy."
+        "note": "„data center tax exemption repeal”, „governor data center pause” grudzień 2026 – brak nowych ustaw w mocy."
       },
       "D1": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ornn 9.12: 2,90 USD/h, −12,1% w 30 dni (bez nowego rozliczenia)."
+        "result": "changed",
+        "note": "Ornn 10.12: −5,5% w 30 dni."
       },
       "D2": {
-        "date": "2026-12-10",
-        "source": "https://www.trendforce.com/presscenter/news",
+        "date": "2026-12-11",
+        "source": "https://www.kucoin.com/news/flash/trendforce-dram-market-to-remain-tight-until-2027",
         "result": "unchanged",
-        "note": "Brak nowych komunikatów TrendForce po raporcie porannym."
+        "note": "TrendForce (9.12, za ME News – wtórne): DRAM ciasny do 2027 r.; serwery obniżają wymagania (mniejsze RDIMM, HBM 8Hi) – brak cięć zamówień."
       },
       "D6": {
-        "date": "2026-12-10",
-        "source": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling",
-        "result": "unchanged",
-        "note": "Dane za 1–10.12 publikowane 11.12."
+        "date": "2026-12-11",
+        "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
+        "result": "changed",
+        "note": "1–10.12: chipy +243,8% r/r (nota)."
       },
       "E2": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "10.12: 0,15 pp."
+        "result": "unchanged",
+        "note": "10.12: 0,15 pp (FRED T10Y2Y 10.12: 0,15)."
       },
       "E3": {
-        "date": "2026-12-10",
-        "source": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+        "date": "2026-12-11",
+        "source": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/",
         "result": "unchanged",
-        "note": "CPI XI: 3,7% r/r, bazowa 2,9%; po podwyżce 9.12 bez nowych decyzji."
+        "note": "Po podwyżce 9.12 bez nowych decyzji; projekcje dwóch podwyżek w 2027 r."
       },
       "E4": {
-        "date": "2026-12-10",
-        "source": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+        "date": "2026-12-11",
+        "source": "https://www.tmgm.com/en-in/analysis/market-news/article/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546",
         "result": "unchanged",
-        "note": "Dolar najsilniejszy od marca 2025 r. (jen słabnie); BoJ 18.12 – podwyżka wyceniana > 50%."
+        "note": "USD/JPY ok. 161,6 (11.12, Azja); ostrzeżenia przed interwencją; BoJ 18.12 – podwyżka oczekiwana."
       },
       "F1": {
-        "date": "2026-12-10",
-        "source": "https://cryptobriefing.com/rowan-pauses-texas-data-center-grid-audit/",
+        "date": "2026-12-11",
+        "source": "https://hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher",
+        "result": "unchanged",
+        "note": "Nscale wstrzymuje prace w Wirginii Zach. (nota); moratoria NY i Oregon nadal w mocy; q100 bez zmian."
+      },
+      "G1": {
+        "date": "2026-12-11",
+        "source": "https://ramp.com/data/ai-index",
         "result": "changed",
-        "note": "Nota: Rowan wstrzymuje Stampede (300 MW, Teksas); Nscale rozważa sprzedaż Monarch; q100 bez zmian."
+        "note": "0,43 USD/mln tokenów (tydzień do 4.12) wobec 0,48; mediana płaska → 🟡."
       },
       "G2": {
-        "date": "2026-12-10",
-        "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
+        "date": "2026-12-11",
+        "source": "https://www.infoworld.com/article/4225637/openai-anthropic-cut-ai-model-costs-as-price-performance-race-intensifies.html",
         "result": "unchanged",
         "note": "„API price cut” grudzień 2026 – brak nowych obniżek."
       },
       "G3": {
-        "date": "2026-12-10",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged",
-        "note": "Brak nowego odczytu Ramp (spodziewany 11.12); sygnał pominięty."
+        "date": "2026-12-11",
+        "source": "https://ramp.com/data/ai-index-dec-2026",
+        "result": "unavailable",
+        "note": "Ramp (9.12) nie podaje odsetka firm używających modeli open-source; podaje tylko ok. 1% wydatków (inna miara) – sygnał nadal pominięty."
       },
       "G4": {
-        "date": "2026-12-10",
-        "source": "https://artificialanalysis.ai/models/open-source",
+        "date": "2026-12-11",
+        "source": "https://artificialanalysis.ai/changelog",
         "result": "unchanged",
-        "note": "Brak nowego modelu open-weight powyżej Kimi K3.1 Pro (47, AA v5.0.2)."
+        "note": "Changelog AA 9.12: Nanbeige4.3-3B (15) – brak modelu open-weight powyżej Kimi K3.1 Pro (47)."
       }
     },
-    "reuters": [],
+    "reuters": [
+      {
+        "date": "2026-12-10",
+        "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+        "url": "https://money.usnews.com/investing/news/articles/2026-12-10/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain",
+        "signal": "B2"
+      }
+    ],
     "trendforce": [],
     "searches": {
       "A": 5,
       "B": 5,
-      "C": 1,
-      "D": 2,
+      "C": 3,
+      "D": 4,
       "E": 2,
       "F": 3,
-      "G": 2
+      "G": 3
     }
   },
   "lasting_events": [
@@ -471,9 +490,9 @@
       "points": 12.5,
       "max_points": 25.0,
       "preliminary": false,
-      "source": "https://finance.yahoo.com/quote/MAGS/",
-      "note": "USA (10.12 ok. 15:55 ET, tuż przed zamknięciem; Yahoo Finance – wtórne): MAGS 62,51 USD (−2,47% w sesji) wobec 65,96 USD na koniec 2025 r. (−5,2%), S&P 500 7053,08 pkt (−2,82%) wobec 6845,50 pkt (+3,0%) → −8,3 pp (7.12: −7,7 pp). Sesja 10.12: Dow ok. −2,9% (ponad 1400 pkt), Nvidia ok. −5% po złożeniu raportu 10-Q (słabości kontroli wewnętrznej, ryzyko finansowania neocloudów), przy inflacji CPI 3,7% r/r i projekcjach Fed z dwiema podwyżkami w 2027 r.; Broadcom +3% po podniesieniu prognozy przychodów z AI. Korea i Japonia: brak zestawienia od początku roku (sesja 10.12: KOSPI ok. +2%, SK hynix +4,4%). Bardziej ryzykowna miara (USA) w przedziale 0–10 pp → 🟡 bez zmian; blisko progu 🔴 (10 pp). Anthropic notowany (wzrost 10.12) – potencjalny konflikt interesów.",
-      "note_en": "US (10 Dec about 15:55 ET, just before the close; Yahoo Finance – secondary): MAGS USD 62.51 (−2.47% on the session) vs USD 65.96 at end-2025 (−5.2%), S&P 500 7,053.08 (−2.82%) vs 6,845.50 (+3.0%) → −8.3 pp (7 Dec: −7.7 pp). 10 Dec session: Dow about −2.9% (more than 1,400 points), Nvidia about −5% after filing its 10-Q (internal-control weaknesses, neocloud financing risk), with CPI inflation at 3.7% y/y and Fed projections showing two hikes in 2027; Broadcom +3% after raising its AI revenue outlook. Korea and Japan: no year-to-date tally (10 Dec session: KOSPI about +2%, SK hynix +4.4%). The higher-risk measure (US) within 0–10 pp → 🟡 unchanged; near the 🔴 threshold (10 pp). Anthropic is listed (up on 10 Dec) – potential conflict of interest.",
+      "source": "https://finance.yahoo.com/quote/MAGS/history/",
+      "note": "USA (zamknięcie 10.12; Yahoo Finance – wtórne): MAGS 62,42 USD wobec 65,96 USD na koniec 2025 r. (−5,4%), S&P 500 ok. 7047 pkt (−2,91% w sesji; Motley Fool) wobec 6845,50 pkt (+2,9%) → −8,3 pp (blisko progu 🔴 10 pp). Korea: 11.12 KOSPI −4,3% śróddziennie (5118,93 pkt o 11:25), SK hynix ok. −7%, Samsung Electronics ok. −5% (NationPress, Finwire – wtórne) – spółki pamięci słabsze od indeksu w sesji; brak zestawienia od początku roku. Japonia: Nikkei −3,2% (HDFC Sky za danymi giełd); brak zestawienia Advantest/Tokyo Electron vs TOPIX od początku roku. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
+      "note_en": "US (10 Dec close; Yahoo Finance – secondary): MAGS USD 62.42 vs USD 65.96 at end-2025 (−5.4%), S&P 500 about 7,047 (−2.91% on the day; Motley Fool) vs 6,845.50 (+2.9%) → −8.3 pp (close to the 🔴 threshold of 10 pp). Korea: on 11 Dec KOSPI −4.3% intraday (5,118.93 at 11:25), SK hynix about −7%, Samsung Electronics about −5% (NationPress, Finwire – secondary) – memory makers weaker than the index on the day; no year-to-date comparison available. Japan: Nikkei −3.2% (HDFC Sky citing exchange data); no year-to-date Advantest/Tokyo Electron vs TOPIX comparison. The riskiest available measure – US → 🟡 unchanged.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -501,16 +520,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 42.4,
+      "value": 42.6,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://www.lookonchain.com/feeds/85166",
-      "note": "Hang Seng Tech: zamknięcie 10.12 – ok. 3549 pkt (+0,74%; Lookonchain, Longbridge – wtórne) → −42,4% od 52-tygodniowego szczytu 6162,47 pkt (9.12: 3523,02 pkt, −42,8%). STAR 50: ostatnie zamknięcie z poziomem w dostępnych źródłach 4.12 – 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Obie miary w przedziale 30–45% → 🔴 bez zmian. Hang Seng 10.12: 22 424,43 pkt (−0,08%).",
-      "note_en": "Hang Seng Tech: 10 Dec close – about 3549 (+0.74%; Lookonchain, Longbridge – secondary) → −42.4% from the 52-week high of 6162.47 (9 Dec: 3523.02, −42.8%). STAR 50: last close with a level in available sources 4 Dec – 1361.08 (Yahoo Finance – secondary) → −37.7% from the high of 2185.83 (9 Jul). Both measures within 30–45% → 🔴 unchanged. Hang Seng 10 Dec: 22,424.43 (−0.08%).",
+      "source": "https://longbridge.com/en/news/308426627",
+      "note": "Hang Seng Tech: 11.12 w przerwie południowej ok. 3539 pkt (−0,27%; otwarcie −2,34% na 3466 pkt; Longbridge – wtórne) → ok. −42,6% od 52-tygodniowego szczytu 6162,47 pkt (10.12: ok. 3549 pkt, −42,4%). STAR 50: ostatnie zamknięcie z poziomem w dostępnych źródłach 4.12 – 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: sesja 11.12 w Azji pod presją obaw o finansowanie AI po wyprzedaży na Wall Street (Nscale wstrzymuje prace w Wirginii Zach.) – przyczyna AI, nie chińska regulacja.",
+      "note_en": "Hang Seng Tech: on 11 Dec at the midday break about 3,539 (−0.27%; opened −2.34% at 3,466; Longbridge – secondary) → about −42.6% from the 52-week high of 6,162.47 (10 Dec: about 3,549, −42.4%). STAR 50: the latest close with a level in available sources 4 Dec – 1,361.08 (Yahoo Finance – secondary) → −37.7% from the high of 2,185.83 (9 Jul). Both measures in the 30–45% range → 🔴 unchanged. Cause: the 11 Dec Asian session under pressure from AI-financing worries after the Wall Street sell-off (Nscale pausing work in West Virginia) – an AI cause, not Chinese regulation.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -536,16 +555,17 @@
       "category": "C",
       "name": "Ramp AI Index",
       "name_en": "Ramp AI Index",
-      "value": 16.32,
+      "value": 16.1,
       "unit": "USD/pracownik/mies.",
-      "as_of": "2026-11-11",
+      "as_of": "2026-12-09",
       "status": "green",
       "points": 0.0,
       "max_points": 58.7,
       "preliminary": false,
       "source": "https://ramp.com/data/ai-index",
-      "note": "Ramp AI Index za październik (publikacja 11.11): mediana wydatków na AI 16,32 USD na pracownika miesięcznie wobec 15,38 USD we wrześniu; odsetek firm płacących 56,8% (rekord, +1,0 pp m/m); top 1% 10 199,20 USD (+ok. 9%); łączne wydatki +1,65% m/m. Mediana rośnie piąty miesiąc z rzędu → 🟢 bez zmian. Dane tygodniowe Ramp (tydzień do 15.11): wydatki na tokeny +12% wobec tego samego tygodnia miesiąc wcześniej. Kolejny odczyt (listopad) ok. 10–11.12.",
-      "note_en": "Ramp AI Index for October (published 11 Nov): median AI spend USD 16.32 per employee per month vs USD 15.38 in September; share of businesses paying 56.8% (record, +1.0 pp m/m); top 1% USD 10,199.20 (+about 9%); total spend +1.65% m/m. The median has risen for five months in a row → 🟢 unchanged. Ramp weekly data (week to 15 Nov): token spend +12% vs the same week a month earlier. Next reading (November) around 10–11 Dec.",
+      "note": "Ramp AI Index za listopad (publikacja 9.12, „Busting myths on business AI spend”): mediana wydatków na AI 16,10 USD na pracownika miesięcznie wobec 16,22 USD w październiku (odczyt X skorygowany z 16,32) – pierwszy spadek po pięciu miesiącach wzrostów (−0,7%). Spadły też top 10% (739,87 wobec 788,38 USD) i top 1% (9656,30 wobec 10 146,11 USD). Odsetek firm płacących za AI 57,8% (+1,0 pp, rekord; FRED RAMPAIALL). Łączne wydatki na AI +0,6% m/m (OpenAI −6,2%, Anthropic +5,5%); Ramp wiąże spadek na pracownika z obniżkami cen i cięciem subskrypcji, częściowo ze Świętem Dziękczynienia. Jeden miesiąc spadku nie spełnia progu 🟡/🔴 (spadek 2+ miesiące = 🔴) → 🟢, blisko progu. Dotyczy także Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Ramp AI Index for November (published 9 Dec, \"Busting myths on business AI spend\"): median AI spend USD 16.10 per employee per month vs USD 16.22 in October (October revised from 16.32) – the first decline after five months of growth (−0.7%). The top 10% (739.87 vs USD 788.38) and top 1% (9,656.30 vs USD 10,146.11) also fell. Share of businesses paying for AI 57.8% (+1.0 pp, a record; FRED RAMPAIALL). Total AI spend +0.6% m/m (OpenAI −6.2%, Anthropic +5.5%); Ramp links the per-employee decline to price cuts and subscription cuts, partly to Thanksgiving. One month of decline does not meet the 🟡/🔴 threshold (falling 2+ months = 🔴) → 🟢, near threshold. Also concerns Anthropic – potential conflict of interest; external sources only.",
+      "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -645,14 +665,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 9.12, sprawdzone 10.12): 2,90 USD/h, −2,7% d/d, −2,7% w 7 dni, −12,1% w 30 dni (8.12: −11,6%). Spadek spot w miesiąc poniżej 15% i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian (stawki nie rosną).",
-      "note_en": "Ornn OCPI H100 (9 Dec settlement, checked 10 Dec): USD 2.90/h, −2.7% d/d, −2.7% over 7 days, −12.1% over 30 days (8 Dec: −11.6%). The monthly spot fall is below 15% and there is no contract (1-year+) rate reading → 🟡 unchanged (rates are not rising).",
+      "note": "Ornn OCPI H100 (rozliczenie 10.12, sprawdzone 11.12): +1,0% d/d, +0,3% w 7 dni, −5,5% w 30 dni (9.12: −12,1%). Spadek spot w miesiąc poniżej 15% i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian (stawki nie rosną).",
+      "note_en": "Ornn OCPI H100 (10 Dec settle, checked 11 Dec): +1.0% d/d, +0.3% over 7 days, −5.5% over 30 days (9 Dec: −12.1%). Spot decline in a month below 15% and no contract (1-year+) reading → 🟡 unchanged (rates are not rising).",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -740,9 +760,9 @@
       "points": 0.0,
       "max_points": 25.0,
       "preliminary": false,
-      "source": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling",
-      "note": "Listopad (MOTIE, 1.12): eksport 121,64 mld USD (+100,2% r/r), chipy 62,98 mld USD (+264,9% r/r, rekord, 51,8% eksportu). Chipy na dzień roboczy ok. +257% r/r (wyliczenie własne; ok. 2% więcej dni roboczych). Wzrost napędzają głównie ceny pamięci i HBM (D2). > +10% → 🟢 bez zmian. Dane za 1–10.12 – 11.12 (nota).",
-      "note_en": "November (MOTIE, 1 Dec): exports USD 121.64bn (+100.2% y/y), chips USD 62.98bn (+264.9% y/y, record, 51.8% of exports). Chips per working day about +257% y/y (own calculation; about 2% more working days). Growth is driven mainly by memory and HBM prices (D2). > +10% → 🟢 unchanged. Data for 1–10 Dec – 11 Dec (note).",
+      "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
+      "note": "Listopad (MOTIE, 1.12): chipy 62,98 mld USD (+264,9% r/r), na dzień roboczy ok. +257% r/r (wyliczenie własne) → 🟢 bez zmian. Nota (1–10.12, Korea Customs Service 11.12; Seoul Economic Daily, Korea JoongAng Daily): eksport 37,7 mld USD (+83,4% r/r, rekord dla tego okresu), chipy 18,1 mld USD (+243,8% r/r, 48,1% eksportu), do Chin +135,7%. Liczba dni roboczych nie podana – zmiana nieskorygowana, tylko nota. Dzienne tempo eksportu chipów (ok. 1,81 mld USD) niższe niż w listopadzie (ok. 2,10 mld USD; VLSI – wyliczenie wtórne). Wzrost napędzają głównie ceny pamięci (D2).",
+      "note_en": "November (MOTIE, 1 Dec): chips USD 62.98bn (+264.9% y/y), per working day about +257% y/y (own calculation) → 🟢 unchanged. Note (1–10 Dec, Korea Customs Service 11 Dec; Seoul Economic Daily, Korea JoongAng Daily): exports USD 37.7bn (+83.4% y/y, a record for the period), chips USD 18.1bn (+243.8% y/y, 48.1% of exports), to China +135.7%. Working-day count not given – unadjusted change, note only. Daily chip export pace (about USD 1.81bn) lower than in November (about USD 2.10bn; VLSI – secondary calculation). Growth is driven mainly by memory prices (D2).",
       "status_since": "2026-10-16"
     },
     {
@@ -844,17 +864,18 @@
       "category": "G",
       "name": "Efektywna cena tokena",
       "name_en": "Effective token price",
-      "value": 0.53,
+      "value": 0.43,
       "unit": "USD/mln tokenów",
-      "as_of": "2026-11-11",
-      "status": "green",
-      "points": 0.0,
+      "as_of": "2026-12-09",
+      "status": "yellow",
+      "points": 15.62,
       "max_points": 31.25,
       "preliminary": false,
       "source": "https://ramp.com/data/ai-index",
-      "note": "Ramp AI Index: łączna cena miliona tokenów OpenAI i Anthropic 0,53 USD w tygodniu do 1.11 wobec 0,62 USD w tygodniu do 4.10 (spadek; średnio −21% m/m wg Ramp); mediana wydatków na pracownika rośnie (C1: 16,32 USD za X). Spadające ceny przy rosnących wydatkach = zdrowa adopcja → 🟢 bez zmian. Kolejny odczyt ok. 10–11.12. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
-      "note_en": "Ramp AI Index: combined price per million OpenAI and Anthropic tokens USD 0.53 in the week to 1 Nov vs USD 0.62 in the week to 4 Oct (a fall; about −21% m/m per Ramp); median spend per employee rising (C1: USD 16.32 for Oct). Falling prices with rising spend = healthy adoption → 🟢 unchanged. Next reading around 10–11 Dec. Concerns Anthropic – potential conflict of interest; external sources only.",
-      "status_since": "2026-10-06",
+      "note": "Ramp AI Index: łączna cena miliona tokenów OpenAI i Anthropic 0,43 USD w tygodniu do 4.12 wobec 0,48 USD w tygodniu do 6.11 (spadek ok. 10%); mediana wydatków na pracownika w listopadzie 16,10 USD wobec 16,22 USD (C1, −0,7% – praktycznie płasko). Spadające ceny przy płaskich wydatkach = presja na przychody dostawców → 🟡 (wcześniej 🟢). Ramp (9.12) sam tłumaczy spadek wydatków na pracownika obniżkami cen modeli. Dotyczy cennika Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Ramp AI Index: combined price per million OpenAI and Anthropic tokens USD 0.43 in the week to 4 Dec vs USD 0.48 in the week to 6 Nov (down about 10%); median spend per employee in November USD 16.10 vs USD 16.22 (C1, −0.7% – practically flat). Falling prices with flat spend = revenue pressure on providers → 🟡 (previously 🟢). Ramp (9 Dec) itself explains the decline in per-employee spend by model price cuts. Concerns Anthropic pricing – potential conflict of interest; external sources only.",
+      "conflict_of_interest": true,
+      "status_since": "2026-12-11",
       "status_prev": "green"
     },
     {
@@ -916,19 +937,29 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-11",
-      "title": "Eksport Korei Płd. za 1–10.12; spodziewany Ramp AI Index (XI)",
-      "title_en": "South Korea exports for 1–10 Dec; Ramp AI Index (Nov) expected"
+      "date": "2026-12-14",
+      "title": "Wyniki Oracle za II kw. FY2027 (B1, A5)",
+      "title_en": "Oracle fiscal Q2 2027 results (B1, A5)"
     },
     {
-      "date": "2026-12-14",
-      "title": "Wyniki Oracle za II kw. FY2027",
-      "title_en": "Oracle fiscal Q2 2027 results"
+      "date": "2026-12-17",
+      "title": "Wygasa niepotwierdzony odczyt WSJ o przychodach OpenAI (C3)",
+      "title_en": "The unconfirmed WSJ reading on OpenAI revenue expires (C3)"
     },
     {
       "date": "2026-12-18",
       "title": "Decyzja BoJ (oczekiwana podwyżka do 1,5%); termin zobowiązań banków w syndykacji STT GDC",
       "title_en": "BoJ decision (hike to 1.5% expected); bank commitment deadline in the STT GDC syndication"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Eksport Korei Płd. za 1–20.12 (D6)",
+      "title_en": "South Korea exports for 1–20 Dec (D6)"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 (F1, C5)",
+      "title_en": "Deadline for the New York governor's decision on bill S10642 (F1, C5)"
     }
   ],
   "disclaimer": "To nie jest porada inwestycyjna.",

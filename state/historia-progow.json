@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -36,7 +36,14 @@
       {
         "period": "2026-10",
         "as_of": "2026-11-11",
-        "value": 16.32,
+        "value": 16.22,
+        "unit": "USD/pracownik/mies.",
+        "source": "https://ramp.com/data/ai-index (wartość skorygowana z 16,32; odczyt 9.12)"
+      },
+      {
+        "period": "2026-11",
+        "as_of": "2026-12-09",
+        "value": 16.1,
         "unit": "USD/pracownik/mies.",
         "source": "https://ramp.com/data/ai-index"
       }
@@ -147,6 +154,14 @@
         "as_of": "2026-12-08",
         "measure": "spot_30d",
         "change_pct": -11.6,
+        "direction": "down",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-10",
+        "as_of": "2026-12-10",
+        "measure": "spot_30d",
+        "change_pct": -5.5,
         "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }
