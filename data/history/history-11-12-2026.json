@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T08:00:16+01:00",
+  "updated_at": "2026-12-11T21:58:12+01:00",
   "entry": {
     "kind": "short",
-    "score": 648,
+    "score": 638,
     "band": "Korekta",
     "band_en": "Correction",
     "categories": {
@@ -12,12 +12,12 @@
       "B": 102.5,
       "C": 66.8,
       "D": 32.5,
-      "E": 80.0,
+      "E": 70.0,
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Firmy płacą mniej za tokeny AI, a ich wydatki na AI przestały rosnąć; barometr rośnie do 648/1000.",
-    "headline_en": "Businesses pay less for AI tokens and their AI spend has stopped growing; the barometer rises to 648/1000."
+    "headline": "Wall Street odbija po czwartkowej wyprzedaży, a krzywa rentowności przestała sygnalizować zaostrzanie; barometr spada do 638/1000.",
+    "headline_en": "Wall Street rebounds after Thursday's sell-off and the yield curve no longer signals tightening; the barometer falls to 638/1000."
   },
   "events": [
     {
@@ -29,11 +29,21 @@
       "title_en": "G1 Effective token price: status change 🟢 → 🟡",
       "source": "https://ramp.com/data/ai-index",
       "duration": "transient"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "threshold_cross",
+      "signal": "E2",
+      "severity": "info",
+      "title": "E2 Krzywa 10Y–2Y: zmiana statusu 🔴 → 🟡",
+      "title_en": "E2 10Y–2Y yield curve: status change 🔴 → 🟡",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "duration": "transient"
     }
   ],
   "report": {
-    "summary": "Wynik 648/1000 – o 15 punktów więcej niż wczoraj i o 49 więcej niż tydzień temu. Według Ramp milion tokenów kosztuje firmy 0,43 USD (miesiąc wcześniej 0,48), a typowe wydatki na AI na pracownika po raz pierwszy od pół roku spadły – to presja na przychody dostawców modeli (dotyczy też Anthropic – potencjalny konflikt interesów). KOSPI tracił 4,3%, SK hynix ok. 7% – w dniu, w którym Korea podała rekordowy eksport chipów: +243,8% r/r w pierwszych dziesięciu dniach grudnia.",
-    "summary_en": "Score 648/1000 – 15 points higher than yesterday and 49 higher than a week ago. According to Ramp, a million tokens costs businesses USD 0.43 (a month earlier 0.48), and typical AI spend per employee fell for the first time in half a year – pressure on model providers' revenue (also concerns Anthropic – potential conflict of interest). KOSPI lost 4.3%, SK hynix about 7% – on the day Korea reported record chip exports: +243.8% y/y in the first ten days of December.",
+    "summary": "Wynik 638/1000 – o 10 punktów mniej niż rano, o 5 więcej niż wczoraj i o 39 więcej niż tydzień temu. Rentowność 10-letnich obligacji USA spadła do 4,88%, a 2-letnich przestała rosnąć – rynek wycenia raczej spowolnienie niż dalsze zaostrzanie. Akcje odbiły po czwartkowej wyprzedaży. Operator sieci w Teksasie (ERCOT) podał, że dwie trzecie z 429 planowanych tam centrów danych nie ma klienta z umową. Tego samego dnia akcje Broadcomu, dostawcy chipów do takich centrów, wzrosły o ok. 7–9%.",
+    "summary_en": "Score 638/1000 – 10 points lower than this morning, 5 higher than yesterday and 39 higher than a week ago. The 10-year US Treasury yield fell to 4.88% and the 2-year yield stopped rising – the market is pricing a slowdown rather than further tightening. Stocks rebounded after Thursday's sell-off. The Texas grid operator (ERCOT) reported that two thirds of the 429 data centers planned there have no customer under contract. On the same day shares of Broadcom, a supplier of chips for such data centers, rose by about 7–9%.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -43,8 +53,8 @@
       "C5"
     ],
     "near_boundary": false,
-    "weekly_analysis": "Tydzień 7–11 grudnia podniósł wynik z 599 do 648 punktów. Złożyły się na to trzy łańcuchy przyczynowo-skutkowe.\n\nPierwszy łańcuch prowadzi od kosztu pieniądza do budowy mocy. Fed podniósł 9 grudnia stopę o 25 pb do 4,00–4,25% i w projekcjach zapowiedział dwie kolejne podwyżki w 2027 r.; dzień później inflacja CPI za listopad wyniosła 3,7% r/r. Efekt pierwszego rzędu to droższe finansowanie dłużne: niezabezpieczone obligacje CoreWeave rentują ok. 17,5% (Reuters, dane LSEG), a premia neocloudów nad długiem inwestycyjnym przekracza 1100 pb. Efekt drugiego rzędu to wstrzymywanie projektów: Nscale wstrzymał prace przy kampusie w Wirginii Zachodniej do czasu znalezienia finansowania, a Rowan Digital wstrzymał centrum danych 300 MW w Teksasie. Efekt trzeciego rzędu to ryzyko po stronie gwarantów i najemców: w raporcie 10-Q Nvidia wykazała do 118 mld USD gwarancji związanych z infrastrukturą, a kampus Nscale ma zapewnić moc Anthropic (potencjalny konflikt interesów). Horyzont: tygodnie. Łańcuch potwierdziłoby nieudane refinansowanie lub wezwanie do realizacji gwarancji (A8), obniżka capeksu przez Oracle 14 grudnia (B1) albo brak zobowiązań banków w syndykacji STT GDC do 18 grudnia; obaliłoby go domknięcie finansowania Nscale.\n\nDrugi łańcuch dotyczy cen i przychodów. Według Ramp (9 grudnia) średnia cena miliona tokenów spadła do 0,43 USD z 0,48 USD, a mediana wydatków na AI na pracownika – do 16,10 USD z 16,22 USD, przy rekordowym odsetku firm płacących za AI (57,8%). Pierwszy rząd: tańsze tokeny nie zwiększają już wydatków. Drugi rząd: wolniejszy wzrost przychodów laboratoriów – niepotwierdzony raport WSJ mówi o stagnacji run-rate OpenAI na poziomie ok. 50 mld USD. Trzeci rząd: mniejsza zdolność laboratoriów do płacenia za zakontraktowane moce, czyli presja na przychody neocloudów z pierwszego łańcucha. Horyzont: miesiące. Rozstrzygnie to kolejny odczyt Ramp (13 stycznia): drugi miesiąc spadku mediany dałby 🔴 w C1 i sygnał ostrzegawczy w G1.\n\nTrzeci łańcuch biegnie przez Azję. Eksport chipów z Korei rośnie głównie dzięki cenom pamięci (1–10 grudnia +243,8% r/r), a mimo to KOSPI tracił 11 grudnia 4,3%, a Hang Seng Tech jest ok. 42,6% poniżej szczytu. Pierwszy rząd: rynki wyceniają nie bieżące zamówienia, lecz trwałość finansowania odbiorców. Drugi rząd: Bank Japonii prawdopodobnie podniesie stopy 18 grudnia przy kursie ok. 161,6 jena za dolara; gwałtowne umocnienie jena wymusiłoby zamykanie pozycji finansowanych w jenach. Trzeci rząd: sprzedaż ryzykownych aktywów, w tym spółek AI. Potwierdzeniem byłoby umocnienie jena o ponad 3% w pięć sesji (E4) i cięcia zamówień na pamięci (D2).\n\nNajmocniejszy argument przeciw: popyt na sprzęt i usługi AI nadal rośnie. Korea notuje rekordowy eksport, Broadcom podniósł prognozę przychodów z chipów AI, TrendForce widzi napięty rynek DRAM do 2027 r., a odsetek firm płacących za AI jest rekordowy. Stres dotyczy głównie zadłużonych neocloudów i może wynikać bardziej z inflacji i polityki Fed niż z załamania popytu.\n\nPrzegląd kalibracji: skrypt wskazał C5 na 🔴 od 27 maja (198 dni). Korekta w tym czasie nastąpiła częściowo: Nvidia straciła prawie połowę wartości od października, stawki najmu H100 spadały, wstrzymywane są projekty, ale żaden hiperskaler nie obciął capeksu. Próg C5 przestał oddzielać wyjątek od normy: pięć stanowych ograniczeń ulg w mocy utrzymuje sygnał na 200% punktów, a te same decyzje polityczne ważą też w B5 i F1. Propozycja: 🔴 w C5 tylko wtedy, gdy środki w mocy dotyczą stanów z co najmniej 10% planowanych mocy (według jednego trackera, np. Cleanview); uchylenie ulg w pojedynczym stanie – 🟡. To propozycja do zatwierdzenia przez użytkownika; progi pozostają bez zmian.\n\nTydzień przybliżył scenariusz korekty: podwyżka Fed, wstrzymane projekty z braku finansowania i pierwszy spadek wydatków firm na AI wskazują ten sam kierunek, choć dane o popycie na sprzęt wciąż mu przeczą.",
-    "weekly_analysis_en": "The week of 7–11 December lifted the score from 599 to 648 points. Three cause-and-effect chains account for it.\n\nThe first chain runs from the cost of money to capacity build-out. On 9 December the Fed raised its rate by 25 bp to 4.00–4.25% and projected two more hikes in 2027; a day later November CPI inflation came in at 3.7% y/y. The first-order effect is costlier debt funding: CoreWeave's unsecured bonds yield about 17.5% (Reuters, LSEG data), and the neocloud premium over investment-grade debt exceeds 1,100 bp. The second-order effect is paused projects: Nscale paused work on its West Virginia campus until it finds financing, and Rowan Digital paused a 300 MW data center in Texas. The third-order effect is risk for guarantors and tenants: in its 10-Q Nvidia disclosed up to USD 118bn of infrastructure-related guarantees, and the Nscale campus is meant to supply capacity to Anthropic (potential conflict of interest). Horizon: weeks. The chain would be confirmed by a failed refinancing or a guarantee being called (A8), an Oracle capex cut on 14 December (B1), or banks failing to commit to the STT GDC syndication by 18 December; Nscale closing its financing would refute it.\n\nThe second chain concerns prices and revenue. According to Ramp (9 December) the average price per million tokens fell to USD 0.43 from USD 0.48, and median AI spend per employee to USD 16.10 from USD 16.22, while the share of businesses paying for AI hit a record (57.8%). First order: cheaper tokens no longer raise spend. Second order: slower lab revenue growth – an unconfirmed WSJ report speaks of OpenAI's run-rate stalling at about USD 50bn. Third order: a weaker ability of labs to pay for contracted capacity, i.e. pressure on the neocloud revenue from the first chain. Horizon: months. The next Ramp reading (13 January) will decide it: a second month of falling median spend would give 🔴 in C1 and a warning sign in G1.\n\nThe third chain runs through Asia. Korea's chip exports grow mainly on memory prices (1–10 December +243.8% y/y), yet KOSPI lost 4.3% on 11 December and Hang Seng Tech is about 42.6% below its high. First order: markets price not current orders but the durability of buyers' financing. Second order: the Bank of Japan will probably hike on 18 December with the rate at about 161.6 yen per dollar; a sharp yen rally would force the closing of yen-funded positions. Third order: sales of risk assets, AI stocks included. Confirmation would be a yen rally of more than 3% in five sessions (E4) and memory order cuts (D2).\n\nThe strongest argument against: demand for AI hardware and services is still growing. Korea reports record exports, Broadcom raised its AI chip revenue outlook, TrendForce sees a tight DRAM market through 2027, and the share of businesses paying for AI is a record. The stress sits mainly with leveraged neoclouds and may stem more from inflation and Fed policy than from a collapse in demand.\n\nCalibration review: the script flagged C5 at 🔴 since 27 May (198 days). A correction has partly happened in that time: Nvidia has lost almost half its value since October, H100 rental rates fell, projects are being paused, but no hyperscaler has cut capex. The C5 threshold no longer separates an exception from the norm: five state tax-break restrictions in force keep the signal at 200% of its points, and the same political decisions also weigh in B5 and F1. Proposal: 🔴 in C5 only when measures in force cover states with at least 10% of planned capacity (per one tracker, e.g. Cleanview); a tax-break repeal in a single state – 🟡. This is a proposal for the user to approve; thresholds stay unchanged.\n\nThe week brought the correction scenario closer: the Fed hike, projects paused for lack of financing and the first decline in business AI spend point the same way, although hardware demand data still contradict it.",
+    "weekly_analysis": "Tydzień 7–11 grudnia podniósł wynik z 599 do 638 punktów (rano 648; wieczorem krzywa rentowności przestała wskazywać zaostrzanie). Złożyły się na to trzy łańcuchy przyczynowo-skutkowe.\n\nPierwszy łańcuch prowadzi od kosztu pieniądza do budowy mocy. Fed podniósł 9 grudnia stopę o 25 pb do 4,00–4,25% i w projekcjach zapowiedział dwie kolejne podwyżki w 2027 r.; dzień później inflacja CPI za listopad wyniosła 3,7% r/r. Efekt pierwszego rzędu to droższe finansowanie dłużne: niezabezpieczone obligacje CoreWeave rentują ok. 17,5% (Reuters, dane LSEG), a premia neocloudów nad długiem inwestycyjnym przekracza 1100 pb. Efekt drugiego rzędu to wstrzymywanie projektów: Nscale wstrzymał prace przy kampusie w Wirginii Zachodniej do czasu znalezienia finansowania, a Rowan Digital wstrzymał centrum danych 300 MW w Teksasie. ERCOT podał 10–11 grudnia, że dwie trzecie z 429 proponowanych centrów danych w Teksasie nie ma klienta końcowego z umową, co wskazuje, że część planowanego rurociągu ma charakter spekulacyjny. Efekt trzeciego rzędu to ryzyko po stronie gwarantów i najemców: w raporcie 10-Q Nvidia wykazała do 118 mld USD gwarancji związanych z infrastrukturą, a kampus Nscale ma zapewnić moc Anthropic (potencjalny konflikt interesów). Horyzont: tygodnie. Łańcuch potwierdziłoby nieudane refinansowanie lub wezwanie do realizacji gwarancji (A8), obniżka capeksu przez Oracle 14 grudnia (B1) albo brak zobowiązań banków w syndykacji STT GDC do 18 grudnia; obaliłoby go domknięcie finansowania Nscale.\n\nDrugi łańcuch dotyczy cen i przychodów. Według Ramp (9 grudnia) średnia cena miliona tokenów spadła do 0,43 USD z 0,48 USD, a mediana wydatków na AI na pracownika – do 16,10 USD z 16,22 USD, przy rekordowym odsetku firm płacących za AI (57,8%). Pierwszy rząd: tańsze tokeny nie zwiększają już wydatków. Drugi rząd: wolniejszy wzrost przychodów laboratoriów – niepotwierdzony raport WSJ mówi o stagnacji run-rate OpenAI na poziomie ok. 50 mld USD. Trzeci rząd: mniejsza zdolność laboratoriów do płacenia za zakontraktowane moce, czyli presja na przychody neocloudów z pierwszego łańcucha. Horyzont: miesiące. Rozstrzygnie to kolejny odczyt Ramp (13 stycznia): drugi miesiąc spadku mediany dałby 🔴 w C1 i sygnał ostrzegawczy w G1.\n\nTrzeci łańcuch biegnie przez Azję. Eksport chipów z Korei rośnie głównie dzięki cenom pamięci (1–10 grudnia +243,8% r/r), a mimo to KOSPI tracił 11 grudnia 4,3%, a Hang Seng Tech jest ok. 42,6% poniżej szczytu. Pierwszy rząd: rynki wyceniają nie bieżące zamówienia, lecz trwałość finansowania odbiorców. Drugi rząd: Bank Japonii prawdopodobnie podniesie stopy 18 grudnia przy kursie ok. 161,6 jena za dolara; gwałtowne umocnienie jena wymusiłoby zamykanie pozycji finansowanych w jenach. Trzeci rząd: sprzedaż ryzykownych aktywów, w tym spółek AI. Potwierdzeniem byłoby umocnienie jena o ponad 3% w pięć sesji (E4) i cięcia zamówień na pamięci (D2).\n\nNajmocniejszy argument przeciw: popyt na sprzęt i usługi AI nadal rośnie. Korea notuje rekordowy eksport, Broadcom podniósł prognozę przychodów z chipów AI, TrendForce widzi napięty rynek DRAM do 2027 r., a odsetek firm płacących za AI jest rekordowy. Stres dotyczy głównie zadłużonych neocloudów i może wynikać bardziej z inflacji i polityki Fed niż z załamania popytu.\n\nPrzegląd kalibracji: skrypt wskazał C5 na 🔴 od 27 maja (198 dni). Korekta w tym czasie nastąpiła częściowo: Nvidia straciła prawie połowę wartości od października, stawki najmu H100 spadały, wstrzymywane są projekty, ale żaden hiperskaler nie obciął capeksu. Próg C5 przestał oddzielać wyjątek od normy: pięć stanowych ograniczeń ulg w mocy utrzymuje sygnał na 200% punktów, a te same decyzje polityczne ważą też w B5 i F1. Propozycja: 🔴 w C5 tylko wtedy, gdy środki w mocy dotyczą stanów z co najmniej 10% planowanych mocy (według jednego trackera, np. Cleanview); uchylenie ulg w pojedynczym stanie – 🟡. To propozycja do zatwierdzenia przez użytkownika; progi pozostają bez zmian.\n\nTydzień przybliżył scenariusz korekty: podwyżka Fed, wstrzymane projekty z braku finansowania i pierwszy spadek wydatków firm na AI wskazują ten sam kierunek, choć dane o popycie na sprzęt wciąż mu przeczą.",
+    "weekly_analysis_en": "The week of 7–11 December lifted the score from 599 to 638 points (648 in the morning; in the evening the yield curve stopped signalling tightening). Three cause-and-effect chains account for it.\n\nThe first chain runs from the cost of money to capacity build-out. On 9 December the Fed raised its rate by 25 bp to 4.00–4.25% and projected two more hikes in 2027; a day later November CPI inflation came in at 3.7% y/y. The first-order effect is costlier debt funding: CoreWeave's unsecured bonds yield about 17.5% (Reuters, LSEG data), and the neocloud premium over investment-grade debt exceeds 1,100 bp. The second-order effect is paused projects: Nscale paused work on its West Virginia campus until it finds financing, and Rowan Digital paused a 300 MW data center in Texas. On 10–11 December ERCOT reported that two thirds of the 429 proposed data centers in Texas have no end-use customer under contract, which suggests that part of the planned pipeline is speculative. The third-order effect is risk for guarantors and tenants: in its 10-Q Nvidia disclosed up to USD 118bn of infrastructure-related guarantees, and the Nscale campus is meant to supply capacity to Anthropic (potential conflict of interest). Horizon: weeks. The chain would be confirmed by a failed refinancing or a guarantee being called (A8), an Oracle capex cut on 14 December (B1), or banks failing to commit to the STT GDC syndication by 18 December; Nscale closing its financing would refute it.\n\nThe second chain concerns prices and revenue. According to Ramp (9 December) the average price per million tokens fell to USD 0.43 from USD 0.48, and median AI spend per employee to USD 16.10 from USD 16.22, while the share of businesses paying for AI hit a record (57.8%). First order: cheaper tokens no longer raise spend. Second order: slower lab revenue growth – an unconfirmed WSJ report speaks of OpenAI's run-rate stalling at about USD 50bn. Third order: a weaker ability of labs to pay for contracted capacity, i.e. pressure on the neocloud revenue from the first chain. Horizon: months. The next Ramp reading (13 January) will decide it: a second month of falling median spend would give 🔴 in C1 and a warning sign in G1.\n\nThe third chain runs through Asia. Korea's chip exports grow mainly on memory prices (1–10 December +243.8% y/y), yet KOSPI lost 4.3% on 11 December and Hang Seng Tech is about 42.6% below its high. First order: markets price not current orders but the durability of buyers' financing. Second order: the Bank of Japan will probably hike on 18 December with the rate at about 161.6 yen per dollar; a sharp yen rally would force the closing of yen-funded positions. Third order: sales of risk assets, AI stocks included. Confirmation would be a yen rally of more than 3% in five sessions (E4) and memory order cuts (D2).\n\nThe strongest argument against: demand for AI hardware and services is still growing. Korea reports record exports, Broadcom raised its AI chip revenue outlook, TrendForce sees a tight DRAM market through 2027, and the share of businesses paying for AI is a record. The stress sits mainly with leveraged neoclouds and may stem more from inflation and Fed policy than from a collapse in demand.\n\nCalibration review: the script flagged C5 at 🔴 since 27 May (198 days). A correction has partly happened in that time: Nvidia has lost almost half its value since October, H100 rental rates fell, projects are being paused, but no hyperscaler has cut capex. The C5 threshold no longer separates an exception from the norm: five state tax-break restrictions in force keep the signal at 200% of its points, and the same political decisions also weigh in B5 and F1. Proposal: 🔴 in C5 only when measures in force cover states with at least 10% of planned capacity (per one tracker, e.g. Cleanview); a tax-break repeal in a single state – 🟡. This is a proposal for the user to approve; thresholds stay unchanged.\n\nThe week brought the correction scenario closer: the Fed hike, projects paused for lack of financing and the first decline in business AI spend point the same way, although hardware demand data still contradict it.",
     "adjustments": [],
     "correlated_moves": [],
     "overflow": {
@@ -57,26 +67,26 @@
         "A1": {
           "date": "2026-12-11",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Treasury 10.12: 10Y 4,93% (bez nowego zamknięcia przed raportem)."
+          "result": "changed",
+          "note": "Treasury 11.12: 10Y 4,88%."
         },
         "A2": {
           "date": "2026-12-11",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "IG 9.12: 0,95%; brak nowego odczytu premii AI."
+          "note": "IG 10.12: 0,97%; brak nowego odczytu premii AI (wyszukiwanie wieczorne)."
         },
         "A3": {
           "date": "2026-12-11",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged",
-          "note": "FRED 9.12: 3,65% (najnowszy); 🟡."
+          "result": "changed",
+          "note": "FRED 10.12: 3,76%; 🟡."
         },
         "A5": {
           "date": "2026-12-11",
-          "source": "https://www.ababnews.com/en/news/9f04a63f-237c-4247-be91-902d4d7a05c4",
+          "source": "https://finimize.com/content/credit-markets-start-questioning-the-ai-borrowing-boom",
           "result": "unchanged",
-          "note": "„CDS record”, „SoftBank CDS” grudzień 2026: SoftBank ok. 585 pb 5.12 (najwyżej od 2009 r., nie rekord; wtórne), Oracle 420 pb 8.12 (zerohedge – niepotwierdzone, emitent już liczony); 4 emitentów bez zmian."
+          "note": "Wyszukiwanie wieczorne „credit default swaps record” grudzień 2026 – brak nowego rekordu; 4 emitentów."
         },
         "A6": {
           "date": "2026-12-11",
@@ -86,15 +96,15 @@
         },
         "A7": {
           "date": "2026-12-11",
-          "source": "https://www.forbes.com/sites/ronschmelzer/2026/12/10/the-ai-boom-is-running-into-a-neocloud-financing-problem/",
-          "result": "unchanged",
-          "note": "Brak nowszej rentowności obligacji CoreWeave; premia ok. 1162 pb (10Y 4,93%, IG 0,95%) – ⚫⚫ bez zmian."
+          "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+          "result": "changed",
+          "note": "Premia ok. 1165 pb (10Y 4,88%, IG 0,97%) – ⚫⚫ bez zmian."
         },
         "A8": {
           "date": "2026-12-11",
-          "source": "https://hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher",
+          "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
           "result": "unchanged",
-          "note": "„downgrade”, „refinancing”, „private credit redemptions” grudzień 2026: Nscale wstrzymuje prace w Wirginii Zach. do czasu znalezienia finansowania – wstrzymanie, nie nieudane refinansowanie; Akamai nadal BB+."
+          "note": "Wieczorem „downgrade”, „private credit redemptions” – brak nowych zdarzeń po raporcie porannym; Akamai nadal BB+."
         },
         "B1": {
           "date": "2026-12-11",
@@ -106,13 +116,13 @@
           "date": "2026-12-11",
           "source": "https://finance.yahoo.com/quote/MAGS/history/",
           "result": "changed",
-          "note": "Zamknięcie 10.12: MAGS −5,4% od początku roku vs S&P 500 +2,9% → −8,3 pp; KOSPI 11.12 −4,3%."
+          "note": "11.12: MAGS 63,03 USD (−4,4% od początku roku) vs S&P 500 ok. +3,3% → ok. −7,7 pp."
         },
         "B4": {
           "date": "2026-12-11",
-          "source": "https://longbridge.com/en/news/308426627",
-          "result": "changed",
-          "note": "HSTECH 11.12 (południe) ok. 3539 pkt, −42,6%."
+          "source": "https://tradingeconomics.com/hong-kong/stock-market",
+          "result": "unchanged",
+          "note": "Hang Seng 11.12 −0,88% (22 227 pkt); HSTECH bez zamknięcia w dostępnych źródłach – odczyt z południa (−42,6%) bez zmiany statusu."
         },
         "B5": {
           "date": "2026-12-11",
@@ -128,21 +138,21 @@
         },
         "C5": {
           "date": "2026-12-11",
-          "source": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+          "source": "https://www.wbng.com/2026/12/10/advocates-urge-hochul-strengthen-data-center-protections-expand-moratorium/",
           "result": "unchanged",
-          "note": "„data center tax exemption repeal”, „governor data center pause” grudzień 2026 – brak nowych ustaw w mocy."
+          "note": "S10642 nadal bez decyzji gubernator Hochul (10–11.12); brak nowych ustaw w mocy."
         },
         "D1": {
           "date": "2026-12-11",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Ornn 10.12: −5,5% w 30 dni."
+          "result": "unchanged",
+          "note": "Ornn: ostatnie rozliczenie 10.12 (−5,5% w 30 dni); brak nowego."
         },
         "D2": {
           "date": "2026-12-11",
-          "source": "https://www.kucoin.com/news/flash/trendforce-dram-market-to-remain-tight-until-2027",
+          "source": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
           "result": "unchanged",
-          "note": "TrendForce (9.12, za ME News – wtórne): DRAM ciasny do 2027 r.; serwery obniżają wymagania (mniejsze RDIMM, HBM 8Hi) – brak cięć zamówień."
+          "note": "Brak nowego komunikatu TrendForce po raporcie porannym."
         },
         "D6": {
           "date": "2026-12-11",
@@ -153,8 +163,8 @@
         "E2": {
           "date": "2026-12-11",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "10.12: 0,15 pp (FRED T10Y2Y 10.12: 0,15)."
+          "result": "changed",
+          "note": "11.12: 0,14 pp; spłaszczenie przez spadek 10Y w tydzień i miesiąc → 🟡."
         },
         "E3": {
           "date": "2026-12-11",
@@ -164,15 +174,15 @@
         },
         "E4": {
           "date": "2026-12-11",
-          "source": "https://www.tmgm.com/en-in/analysis/market-news/article/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546",
-          "result": "unchanged",
-          "note": "USD/JPY ok. 161,6 (11.12, Azja); ostrzeżenia przed interwencją; BoJ 18.12 – podwyżka oczekiwana."
+          "source": "https://tradingeconomics.com/japan/currency",
+          "result": "changed",
+          "note": "USD/JPY ok. 161,4 (11.12); BoJ 18.12."
         },
         "F1": {
           "date": "2026-12-11",
-          "source": "https://hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher",
+          "source": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
           "result": "unchanged",
-          "note": "Nscale wstrzymuje prace w Wirginii Zach. (nota); moratoria NY i Oregon nadal w mocy; q100 bez zmian."
+          "note": "ERCOT: dwie trzecie proponowanych centrów danych w Teksasie bez klienta; 18 projektów zdyskwalifikowanych – nota; q100."
         },
         "G1": {
           "date": "2026-12-11",
@@ -184,7 +194,7 @@
           "date": "2026-12-11",
           "source": "https://www.infoworld.com/article/4225637/openai-anthropic-cut-ai-model-costs-as-price-performance-race-intensifies.html",
           "result": "unchanged",
-          "note": "„API price cut” grudzień 2026 – brak nowych obniżek."
+          "note": "Wieczorem brak nowych zmian cenników."
         },
         "G3": {
           "date": "2026-12-11",
@@ -196,7 +206,7 @@
           "date": "2026-12-11",
           "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "Changelog AA 9.12: Nanbeige4.3-3B (15) – brak modelu open-weight powyżej Kimi K3.1 Pro (47)."
+          "note": "Brak nowego modelu open-weight powyżej Kimi K3.1 Pro (wyszukiwanie wieczorne)."
         }
       },
       "reuters": [
@@ -209,13 +219,13 @@
       ],
       "trendforce": [],
       "searches": {
-        "A": 5,
-        "B": 5,
-        "C": 3,
-        "D": 4,
-        "E": 2,
-        "F": 3,
-        "G": 3
+        "A": 9,
+        "B": 9,
+        "C": 4,
+        "D": 6,
+        "E": 4,
+        "F": 6,
+        "G": 4
       }
     },
     "lasting_events": [
@@ -331,16 +341,16 @@
         "category": "A",
         "name": "Rentowność 10Y USA",
         "name_en": "US 10Y Treasury yield",
-        "value": 4.93,
+        "value": 4.88,
         "unit": "%",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 10.12): 10Y 4,93% (9.12: 4,92%; 8.12: 5,01%); FRED DGS10 do 8.12: 5,01% (opóźnienie). W przedziale 4,5–5,25% → 🟡 bez zmian.",
-        "note_en": "Treasury (10 Dec close): 10Y 4.93% (9 Dec: 4.92%; 8 Dec: 5.01%); FRED DGS10 through 8 Dec: 5.01% (lag). Within 4.5–5.25% → 🟡 unchanged.",
+        "note": "Treasury (zamknięcie 11.12): 10Y 4,88% (10.12: 4,93%; 9.12: 4,92%); FRED DGS10 do 9.12: 4,92% (opóźnienie). W przedziale 4,5–5,25% → 🟡 bez zmian.",
+        "note_en": "Treasury (close 11 Dec): 10Y 4.88% (10 Dec: 4.93%; 9 Dec: 4.92%); FRED DGS10 through 9 Dec: 4.92% (lag). Within 4.5–5.25% → 🟡 unchanged.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -369,14 +379,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 9.12: 3,65% (8.12: 3,60%; 7.12: 3,63%). W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 9.12: 0,95%. Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads. Nota 10.12: wg bloga Yahoo Finance koszt ubezpieczenia długu Oracle przekracza dodatkową rentowność przeciętnej obligacji śmieciowej.",
-        "note_en": "FRED BAMLH0A0HYM2 9 Dec: 3.65% (8 Dec: 3.60%; 7 Dec: 3.63%). Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 9 Dec: 0.95%. A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move. Note 10 Dec: per the Yahoo Finance live blog, the cost of insuring Oracle's debt exceeds the extra yield paid by the average junk bond.",
+        "note": "FRED BAMLH0A0HYM2 10.12: 3,76% (9.12: 3,65%; 8.12: 3,60%) – wzrost o 11 pb w dniu wyprzedaży na Wall Street. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 10.12: 0,97% (9.12: 0,95%). Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads.",
+        "note_en": "FRED BAMLH0A0HYM2 10 Dec: 3.76% (9 Dec: 3.65%; 8 Dec: 3.60%) – up 11 bp on the day of the Wall Street sell-off. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 10 Dec: 0.97% (9 Dec: 0.95%). A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move.",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -441,7 +451,7 @@
         "category": "A",
         "name": "Premia neocloudów",
         "name_en": "Neocloud funding premium",
-        "value": 1162,
+        "value": 1165,
         "unit": "pb",
         "as_of": "2026-12-02",
         "status": "black2",
@@ -449,8 +459,8 @@
         "max_points": 38.89,
         "preliminary": false,
         "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-        "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%. Rentowność IG 5,88% (10Y 4,93% z 10.12 wg Treasury + spread IG 0,95% z 9.12 wg FRED BAMLC0A0CM) → premia ok. 1162 pb > 1100 pb → ⚫⚫ bez zmian (brak nowszego odczytu rentowności obligacji CoreWeave). Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb); przy kilku miarach liczy się ostrożniejsza (obligacje niezabezpieczone). Nota 10.12: CoreWeave i Nebius spadają w czasie wyprzedaży na Wall Street (Yahoo Finance – wtórne). CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
-        "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5%. IG yield 5.88% (10Y 4.93% on 10 Dec per Treasury + IG spread 0.95% on 9 Dec per FRED BAMLC0A0CM) → premium about 1162 bp > 1100 bp → ⚫⚫ unchanged (no newer CoreWeave bond yield reading). CoreWeave's secured loan backed by the Meta contract about 7–7.5% (SOFR+325 bp); with several measures the more cautious one counts (unsecured bonds). Note 10 Dec: CoreWeave and Nebius fell during the Wall Street sell-off (Yahoo Finance – secondary). CoreWeave has contracts with Anthropic – potential conflict of interest.",
+        "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%. Rentowność IG 5,85% (10Y 4,88% z 11.12 wg Treasury + spread IG 0,97% z 10.12 wg FRED BAMLC0A0CM) → premia ok. 1165 pb > 1100 pb → ⚫⚫ bez zmian (brak nowszego odczytu rentowności obligacji CoreWeave; wyszukiwanie 11.12 wieczorem bez nowego poziomu). Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb); przy kilku miarach liczy się ostrożniejsza (obligacje niezabezpieczone). CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
+        "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5%. IG yield 5.85% (10Y 4.88% on 11 Dec per Treasury + IG spread 0.97% on 10 Dec per FRED BAMLC0A0CM) → premium about 1165 bp > 1100 bp → ⚫⚫ unchanged (no newer CoreWeave bond yield reading; the evening search on 11 Dec found no new level). CoreWeave's secured loan backed by the Meta contract about 7–7.5% (SOFR+325 bp); with several measures the more cautious one counts (unsecured bonds). CoreWeave has contracts with Anthropic – potential conflict of interest.",
         "conflict_of_interest": true,
         "status_since": "2026-11-26",
         "status_prev": "black"
@@ -509,16 +519,16 @@
         "category": "B",
         "name": "Spółki AI vs rynek (USA, Korea, Japonia)",
         "name_en": "AI stocks vs home market (US, Korea, Japan)",
-        "value": -8.3,
+        "value": -7.7,
         "unit": "pp",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "status": "yellow",
         "points": 12.5,
         "max_points": 25.0,
         "preliminary": false,
         "source": "https://finance.yahoo.com/quote/MAGS/history/",
-        "note": "USA (zamknięcie 10.12; Yahoo Finance – wtórne): MAGS 62,42 USD wobec 65,96 USD na koniec 2025 r. (−5,4%), S&P 500 ok. 7047 pkt (−2,91% w sesji; Motley Fool) wobec 6845,50 pkt (+2,9%) → −8,3 pp (blisko progu 🔴 10 pp). Korea: 11.12 KOSPI −4,3% śróddziennie (5118,93 pkt o 11:25), SK hynix ok. −7%, Samsung Electronics ok. −5% (NationPress, Finwire – wtórne) – spółki pamięci słabsze od indeksu w sesji; brak zestawienia od początku roku. Japonia: Nikkei −3,2% (HDFC Sky za danymi giełd); brak zestawienia Advantest/Tokyo Electron vs TOPIX od początku roku. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
-        "note_en": "US (10 Dec close; Yahoo Finance – secondary): MAGS USD 62.42 vs USD 65.96 at end-2025 (−5.4%), S&P 500 about 7,047 (−2.91% on the day; Motley Fool) vs 6,845.50 (+2.9%) → −8.3 pp (close to the 🔴 threshold of 10 pp). Korea: on 11 Dec KOSPI −4.3% intraday (5,118.93 at 11:25), SK hynix about −7%, Samsung Electronics about −5% (NationPress, Finwire – secondary) – memory makers weaker than the index on the day; no year-to-date comparison available. Japan: Nikkei −3.2% (HDFC Sky citing exchange data); no year-to-date Advantest/Tokyo Electron vs TOPIX comparison. The riskiest available measure – US → 🟡 unchanged.",
+        "note": "USA (11.12, kurs z końca sesji; Yahoo Finance – wtórne): MAGS 63,03 USD wobec 65,96 USD na koniec 2025 r. (−4,4%), S&P 500 ok. 7068 pkt (+0,3% w sesji; Trading Economics – wtórne) wobec 6845,50 pkt (+3,3%) → ok. −7,7 pp (10.12: −8,3 pp). Odbicie po czwartkowej wyprzedaży: Broadcom ok. +7–9%, Micron ok. +7%, Meta ok. +5%. Korea: 11.12 KOSPI −4,3% śróddziennie, SK hynix ok. −7%, Samsung Electronics ok. −5% (wtórne); brak zestawienia od początku roku. Japonia: brak zestawienia Advantest/Tokyo Electron vs TOPIX od początku roku. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
+        "note_en": "US (11 Dec, end-of-session price; Yahoo Finance – secondary): MAGS USD 63.03 vs USD 65.96 at end-2025 (−4.4%), S&P 500 about 7,068 (+0.3% on the day; Trading Economics – secondary) vs 6,845.50 (+3.3%) → about −7.7 pp (10 Dec: −8.3 pp). Rebound after Thursday's sell-off: Broadcom about +7–9%, Micron about +7%, Meta about +5%. Korea: on 11 Dec KOSPI −4.3% intraday, SK hynix about −7%, Samsung Electronics about −5% (secondary); no year-to-date comparison available. Japan: no year-to-date Advantest/Tokyo Electron vs TOPIX comparison. The riskiest available measure – US → 🟡 unchanged.",
         "conflict_of_interest": true,
         "status_since": "2026-10-06",
         "status_prev": "yellow"
@@ -814,18 +824,18 @@
         "category": "E",
         "name": "Krzywa 10Y–2Y",
         "name_en": "10Y–2Y yield curve",
-        "value": 0.15,
+        "value": 0.14,
         "unit": "pp",
-        "as_of": "2026-12-10",
-        "status": "red",
-        "points": 20.0,
+        "as_of": "2026-12-11",
+        "status": "yellow",
+        "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 10.12: 2Y 4,78%, 10Y 4,93% → 0,15 pp (9.12: 0,14; FRED T10Y2Y 9.12: 0,14). W tydzień (od 3.12: 2Y 4,86%, 10Y 5,08%) 2Y −8 pb, 10Y −15 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); w miesiąc (od 10.11: 2Y 4,73%, 10Y 4,98%) 2Y +5 pb, 10Y −5 pb – spłaszczenie przez wzrost 2Y (zaostrzanie polityki), potwierdzone podwyżką Fed 9.12 i projekcjami dwóch podwyżek w 2027 r. Dominuje zaostrzanie polityki pieniężnej → 🔴 bez zmian; blisko progu 🟡 (obraz mieszany), bo ruch miesięczny słabnie.",
-        "note_en": "Treasury 10 Dec: 2Y 4.78%, 10Y 4.93% → 0.15 pp (9 Dec: 0.14; FRED T10Y2Y 9 Dec: 0.14). Over a week (from 3 Dec: 2Y 4.86%, 10Y 5.08%) 2Y −8 bp, 10Y −15 bp – flattening via a falling 10Y (slowdown expectations); over a month (from 10 Nov: 2Y 4.73%, 10Y 4.98%) 2Y +5 bp, 10Y −5 bp – flattening via a rising 2Y (policy tightening), confirmed by the Fed hike on 9 Dec and projections of two hikes in 2027. Monetary tightening dominates → 🔴 unchanged; near the 🟡 threshold (mixed picture) as the monthly move weakens.",
-        "status_since": "2026-12-01",
-        "status_prev": "yellow"
+        "note": "Treasury 11.12: 2Y 4,74%, 10Y 4,88% → 0,14 pp (10.12: 0,15; FRED T10Y2Y 10.12: 0,15). W tydzień (od 4.12: 2Y 4,79%, 10Y 5,01%) 2Y −5 pb, 10Y −13 pb; w miesiąc (od 10.11: 2Y 4,73%, 10Y 4,98%) 2Y +1 pb, 10Y −10 pb. W obu okresach spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); wzrost 2Y, który wskazywał zaostrzanie polityki, wygasł (miesięcznie +1 pb). Obraz mieszany bez zaostrzania przez krzywą – jak 26.11 → 🟡 (wcześniej 🔴). Podwyżka Fed z 9.12 liczy się w E3.",
+        "note_en": "Treasury 11 Dec: 2Y 4.74%, 10Y 4.88% → 0.14 pp (10 Dec: 0.15; FRED T10Y2Y 10 Dec: 0.15). Over a week (from 4 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −5 bp, 10Y −13 bp; over a month (from 10 Nov: 2Y 4.73%, 10Y 4.98%) 2Y +1 bp, 10Y −10 bp. In both periods flattening via a falling 10Y (slowdown expectations); the 2Y rise that signalled policy tightening has faded (+1 bp over the month). Mixed picture with no tightening via the curve – as on 26 Nov → 🟡 (previously 🔴). The Fed hike of 9 Dec counts in E3.",
+        "status_since": "2026-12-11",
+        "status_prev": "red"
       },
       {
         "id": "E3",
@@ -850,16 +860,16 @@
         "category": "E",
         "name": "Bank Japonii i carry trade na jenie",
         "name_en": "Bank of Japan and the yen carry trade",
-        "value": 160.8,
+        "value": 161.4,
         "unit": "JPY/USD",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-11",
         "status": "yellow",
         "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
-        "source": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
-        "note": "BoJ: posiedzenie 17–18.12; Kyodo (8.12, za FXStreet – wtórne): BoJ planuje podwyżkę o 25 pb do 1,5% 18.12; swapy OIS wyceniały ją na ok. 86–93% (Reuters, ok. 1.12) → > 50% → 🟡 bez zmian. USD/JPY 160,8 w sesji azjatyckiej 9.12 (Reuters), tuż pod czteromiesięcznym szczytem 161,475 z ubiegłego tygodnia – w miesiąc w przedziale ±3%, jen się nie umacnia. Podwyżka BoJ utrzyma 🟡, więc bez prognozy w punktach; 🔴 wymagałby umocnienia jena o > 3% w 5 sesji przy podwyżce.",
-        "note_en": "BoJ: meeting 17–18 Dec; Kyodo (8 Dec, via FXStreet – secondary): the BoJ plans a 25 bp hike to 1.5% on 18 Dec; OIS swaps priced it at about 86–93% (Reuters, around 1 Dec) → > 50% → 🟡 unchanged. USD/JPY 160.8 in the Asian session on 9 Dec (Reuters), just below last week's four-month high of 161.475 – within ±3% over the month, the yen is not strengthening. A BoJ hike would keep 🟡, so no outlook in points; 🔴 would need the yen to strengthen by > 3% within 5 sessions alongside a hike.",
+        "source": "https://tradingeconomics.com/japan/currency",
+        "note": "BoJ: posiedzenie 17–18.12; Kyodo (8.12, za FXStreet – wtórne): BoJ planuje podwyżkę o 25 pb do 1,5% 18.12; swapy OIS wyceniały ją na ok. 86–93% (Reuters, ok. 1.12) → > 50% → 🟡 bez zmian. USD/JPY ok. 161,4 (11.12; Trading Economics – wtórne), ponad czteromiesięczne minimum jena; w miesiąc jen słabszy o ok. 1% – bez umocnienia. 🔴 wymagałby umocnienia jena o > 3% w 5 sesji przy podwyżce.",
+        "note_en": "BoJ: meeting 17–18 Dec; Kyodo (8 Dec, via FXStreet – secondary): the BoJ plans a 25 bp hike to 1.5% on 18 Dec; OIS priced it at about 86–93% (Reuters, around 1 Dec) → > 50% → 🟡 unchanged. USD/JPY about 161.4 (11 Dec; Trading Economics – secondary), the yen at a more than four-month low; over a month the yen is about 1% weaker – no strengthening. 🔴 would need the yen to strengthen by > 3% within 5 sessions alongside a hike.",
         "status_since": "2026-10-16"
       },
       {
@@ -875,8 +885,8 @@
         "max_points": 50.0,
         "preliminary": false,
         "source": "https://news.ballotpedia.org/?p=52893",
-        "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian.",
-        "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged.",
+        "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian.",
+        "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged.",
         "conflict_of_interest": true,
         "status_since": "2026-11-20",
         "status_prev": "q150",
