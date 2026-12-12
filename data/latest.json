@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "report_type": "short",
   "score": 638,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": 5,
-  "headline": "Wall Street odbija po czwartkowej wyprzedaży, a krzywa rentowności przestała sygnalizować zaostrzanie; barometr spada do 638/1000.",
-  "headline_en": "Wall Street rebounds after Thursday's sell-off and the yield curve no longer signals tightening; the barometer falls to 638/1000.",
-  "summary": "Wynik 638/1000 – o 10 punktów mniej niż rano, o 5 więcej niż wczoraj i o 39 więcej niż tydzień temu. Rentowność 10-letnich obligacji USA spadła do 4,88%, a 2-letnich przestała rosnąć – rynek wycenia raczej spowolnienie niż dalsze zaostrzanie. Akcje odbiły po czwartkowej wyprzedaży. Operator sieci w Teksasie (ERCOT) podał, że dwie trzecie z 429 planowanych tam centrów danych nie ma klienta z umową. Tego samego dnia akcje Broadcomu, dostawcy chipów do takich centrów, wzrosły o ok. 7–9%.",
-  "summary_en": "Score 638/1000 – 10 points lower than this morning, 5 higher than yesterday and 39 higher than a week ago. The 10-year US Treasury yield fell to 4.88% and the 2-year yield stopped rising – the market is pricing a slowdown rather than further tightening. Stocks rebounded after Thursday's sell-off. The Texas grid operator (ERCOT) reported that two thirds of the 429 data centers planned there have no customer under contract. On the same day shares of Broadcom, a supplier of chips for such data centers, rose by about 7–9%.",
-  "report_file": "history/history-11-12-2026.json",
+  "change_vs_previous": 0,
+  "headline": "Sobota bez sesji giełdowych; ceny wynajmu chipów H100 spadły w miesiąc o 13,8%, a barometr stoi na 638/1000.",
+  "headline_en": "A Saturday without trading sessions; H100 chip rental prices fell 13.8% in a month, and the barometer stands at 638/1000.",
+  "summary": "Wynik 638/1000 – bez zmian wobec wczorajszego wieczornego raportu. W sobotę rynki są zamknięte, więc nowych odczytów rentowności i kursów nie ma. Indeks Ornn pokazuje, że godzinowa stawka wynajmu chipu Nvidia H100 na rynku natychmiastowym spadła w ciągu 30 dni o 13,8% (dzień wcześniej −5,5%). OpenAI wypuściło GPT-6.3 Astra w cenie poprzednika. W poniedziałek 14.12 wyniki Oracle i ewentualna zmiana planów inwestycyjnych.",
+  "summary_en": "Score 638/1000 – unchanged from yesterday evening's report. Markets are closed on Saturday, so there are no new yield or price readings. The Ornn index shows that the hourly spot rental rate for an Nvidia H100 chip fell 13.8% over 30 days (a day earlier −5.5%). OpenAI released GPT-6.3 Astra at its predecessor's price. On Monday 14 Dec Oracle reports results and a possible change to its investment plans.",
+  "report_file": "history/history-12-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,166 +29,167 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Treasury 11.12: 10Y 4,88%."
+        "result": "unchanged",
+        "note": "Brak nowej sesji (sobota); ostatnie zamknięcie 11.12: 10Y 4,88%."
       },
       "A2": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "IG 10.12: 0,97%; brak nowego odczytu premii AI (wyszukiwanie wieczorne)."
+        "note": "IG 10.12: 0,97% (ostatni odczyt FRED); brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "FRED 10.12: 3,76%; 🟡."
+        "result": "unchanged",
+        "note": "HY 10.12: 3,76% (ostatni odczyt FRED)."
       },
       "A5": {
-        "date": "2026-12-11",
-        "source": "https://finimize.com/content/credit-markets-start-questioning-the-ai-borrowing-boom",
+        "date": "2026-12-12",
+        "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
         "result": "unchanged",
-        "note": "Wyszukiwanie wieczorne „credit default swaps record” grudzień 2026 – brak nowego rekordu; 4 emitentów."
+        "note": "Wyszukiwanie 'CDS record' XII 2026 – brak nowych rekordów po 25.11."
       },
       "A6": {
-        "date": "2026-12-11",
-        "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+        "date": "2026-12-12",
+        "source": "https://www.moodys.com/web/en/us/insights/banking/when-the-workers-are-the-gpus-a-new-lens-on-data-center-lending.html",
         "result": "unchanged",
-        "note": "„data center financing” grudzień 2026 – brak nowego odczytu spreadów ABS/CMBS."
+        "note": "Wyszukiwanie 'data center financing', 'GPU-backed loan' – brak nowych zdarzeń."
       },
       "A7": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-        "result": "changed",
-        "note": "Premia ok. 1165 pb (10Y 4,88%, IG 0,97%) – ⚫⚫ bez zmian."
+        "result": "unchanged",
+        "note": "Brak nowszego odczytu rentowności obligacji CoreWeave; IG bez nowego odczytu."
       },
       "A8": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
         "result": "unchanged",
-        "note": "Wieczorem „downgrade”, „private credit redemptions” – brak nowych zdarzeń po raporcie porannym; Akamai nadal BB+."
+        "note": "Wyszukiwanie 'downgrade', 'refinancing', 'private credit redemptions' – brak nowych zdarzeń po 11.12."
       },
       "B1": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://www.nasdaq.com/articles/oracles-638-billion-backlog-meets-its-balance-sheet-thursday",
         "result": "unchanged",
-        "note": "Bez zmian prognoz capeksu; wyniki Oracle 14.12 (prognoza w punktach aktywna)."
+        "note": "Bez zmian prognoz capeksu; wyniki Oracle 14.12."
       },
       "B2": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://finance.yahoo.com/quote/MAGS/history/",
-        "result": "changed",
-        "note": "11.12: MAGS 63,03 USD (−4,4% od początku roku) vs S&P 500 ok. +3,3% → ok. −7,7 pp."
+        "result": "unchanged",
+        "note": "Brak nowej sesji (sobota); ostatni odczyt 11.12."
       },
       "B4": {
-        "date": "2026-12-11",
-        "source": "https://tradingeconomics.com/hong-kong/stock-market",
+        "date": "2026-12-12",
+        "source": "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
         "result": "unchanged",
-        "note": "Hang Seng 11.12 −0,88% (22 227 pkt); HSTECH bez zamknięcia w dostępnych źródłach – odczyt z południa (−42,6%) bez zmiany statusu."
+        "note": "Brak potwierdzonego zamknięcia HSTECH/STAR 50 z 11.12 z datą; status 🔴 bez zmian."
       },
       "B5": {
-        "date": "2026-12-11",
-        "source": "https://newsletter.cleanview.co/p/newly-elected-governors-could-pause",
+        "date": "2026-12-12",
+        "source": "https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/",
         "result": "unchanged",
-        "note": "Cleanview bez aktualizacji (41%); pauza TCEQ w Teksasie zakończona 13–16.11 (Newsweek), Teksas liczony przez zapowiedź gubernator-elekt Hinojosy."
-      },
-      "C1": {
-        "date": "2026-12-11",
-        "source": "https://ramp.com/data/ai-index-dec-2026",
-        "result": "changed",
-        "note": "Ramp za XI (9.12): mediana 16,10 USD wobec 16,22 USD – pierwszy spadek; 🟢 blisko progu."
+        "note": "Brak nowych pauz gubernatorów."
       },
       "C5": {
-        "date": "2026-12-11",
-        "source": "https://www.wbng.com/2026/12/10/advocates-urge-hochul-strengthen-data-center-protections-expand-moratorium/",
+        "date": "2026-12-12",
+        "source": "https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/",
         "result": "unchanged",
-        "note": "S10642 nadal bez decyzji gubernator Hochul (10–11.12); brak nowych ustaw w mocy."
+        "note": "Brak nowych zmian ulg i taryf; głosowanie w Mandan (ND) 15.12."
       },
       "D1": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ornn: ostatnie rozliczenie 10.12 (−5,5% w 30 dni); brak nowego."
+        "result": "changed",
+        "note": "Ornn OCPI H100 rozliczenie 11.12: −4,4% d/d, −7,6% w 7 dni, −13,8% w 30 dni."
       },
       "D2": {
-        "date": "2026-12-11",
-        "source": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+        "date": "2026-12-12",
+        "source": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
         "result": "unchanged",
-        "note": "Brak nowego komunikatu TrendForce po raporcie porannym."
+        "note": "Komunikaty TrendForce 11.12 bez rewizji zamówień."
+      },
+      "D4": {
+        "date": "2026-12-12",
+        "source": "https://money.usnews.com/investing/news/articles/2026-12-11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+        "result": "unchanged",
+        "note": "Reuters (analiza 11.12) o wynajmie chipów przez Nvidię i ryzyku starzejącego się sprzętu – bez nowych cen używanych H100/A100."
       },
       "D6": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
-        "result": "changed",
-        "note": "1–10.12: chipy +243,8% r/r (nota)."
+        "result": "unchanged",
+        "note": "Następny odczyt 21.12."
       },
       "E2": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "11.12: 0,14 pp; spłaszczenie przez spadek 10Y w tydzień i miesiąc → 🟡."
+        "result": "unchanged",
+        "note": "Brak nowej sesji; 11.12: 2Y 4,74%, 10Y 4,88%."
       },
       "E3": {
-        "date": "2026-12-11",
-        "source": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/",
+        "date": "2026-12-12",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
         "result": "unchanged",
-        "note": "Po podwyżce 9.12 bez nowych decyzji; projekcje dwóch podwyżek w 2027 r."
+        "note": "Brak nowych decyzji Fed po 9.12."
       },
       "E4": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://tradingeconomics.com/japan/currency",
-        "result": "changed",
-        "note": "USD/JPY ok. 161,4 (11.12); BoJ 18.12."
+        "result": "unchanged",
+        "note": "Brak nowej sesji; posiedzenie BoJ 17–18.12."
       },
       "F1": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
         "result": "unchanged",
-        "note": "ERCOT: dwie trzecie proponowanych centrów danych w Teksasie bez klienta; 18 projektów zdyskwalifikowanych – nota; q100."
-      },
-      "G1": {
-        "date": "2026-12-11",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "changed",
-        "note": "0,43 USD/mln tokenów (tydzień do 4.12) wobec 0,48; mediana płaska → 🟡."
+        "note": "Brak nowych wstrzymań projektów po 11.12."
       },
       "G2": {
-        "date": "2026-12-11",
-        "source": "https://www.infoworld.com/article/4225637/openai-anthropic-cut-ai-model-costs-as-price-performance-race-intensifies.html",
+        "date": "2026-12-12",
+        "source": "https://developers.openai.com/api/docs/pricing",
         "result": "unchanged",
-        "note": "Wieczorem brak nowych zmian cenników."
+        "note": "GPT-6.3 Astra (11.12) w cenie GPT-6.2 Astra: 8/40 USD za mln tokenów – bez zmiany cen."
       },
       "G3": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://ramp.com/data/ai-index-dec-2026",
         "result": "unavailable",
-        "note": "Ramp (9.12) nie podaje odsetka firm używających modeli open-source; podaje tylko ok. 1% wydatków (inna miara) – sygnał nadal pominięty."
+        "note": "Ramp nie podaje odsetka firm używających modeli open-source – sygnał nadal pominięty."
       },
       "G4": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "source": "https://artificialanalysis.ai/changelog",
-        "result": "unchanged",
-        "note": "Brak nowego modelu open-weight powyżej Kimi K3.1 Pro (wyszukiwanie wieczorne)."
+        "result": "changed",
+        "note": "GPT-6.3 Astra (max) 64 w AA v5.0.2 (11.12)."
       }
     },
     "reuters": [
       {
-        "date": "2026-12-10",
-        "title": "Stocks slide on AI financing worries; bonds and dollar gain",
-        "url": "https://money.usnews.com/investing/news/articles/2026-12-10/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain",
-        "signal": "B2"
+        "date": "2026-12-11",
+        "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+        "url": "https://money.usnews.com/investing/news/articles/2026-12-11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+        "signal": "D4"
       }
     ],
-    "trendforce": [],
+    "trendforce": [
+      {
+        "date": "2026-12-11",
+        "title": "Accelerated U.S. Transition to Post-Quantum Cryptography to Drive Global Networking and Memory Upgrades",
+        "url": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
+        "signal": null
+      }
+    ],
     "searches": {
-      "A": 9,
-      "B": 9,
-      "C": 4,
-      "D": 6,
-      "E": 4,
-      "F": 6,
+      "A": 5,
+      "B": 5,
+      "C": 2,
+      "D": 5,
+      "E": 3,
+      "F": 3,
       "G": 4
     }
   },
@@ -665,14 +666,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 10.12, sprawdzone 11.12): +1,0% d/d, +0,3% w 7 dni, −5,5% w 30 dni (9.12: −12,1%). Spadek spot w miesiąc poniżej 15% i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian (stawki nie rosną).",
-      "note_en": "Ornn OCPI H100 (10 Dec settle, checked 11 Dec): +1.0% d/d, +0.3% over 7 days, −5.5% over 30 days (9 Dec: −12.1%). Spot decline in a month below 15% and no contract (1-year+) reading → 🟡 unchanged (rates are not rising).",
+      "note": "Ornn OCPI H100 (rozliczenie 11.12, sprawdzone 12.12): −4,4% d/d, −7,6% w 7 dni, −13,8% w 30 dni (10.12: −5,5%). Spadek spot w miesiąc poniżej 15% – blisko progu – i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (11 Dec settle, checked 12 Dec): −4.4% d/d, −7.6% over 7 days, −13.8% over 30 days (10 Dec: −5.5%). Spot decline in a month below 15% – near threshold – and no contract (1-year+) reading → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -922,14 +923,14 @@
       "name_en": "Open-weight vs closed quality gap",
       "value": 27.7,
       "unit": "% (AA v5.0.2)",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-11",
       "status": "yellow",
       "points": 18.75,
       "max_points": 37.5,
       "preliminary": false,
-      "source": "https://artificialanalysis.ai/models/open-source",
-      "note": "Artificial Analysis Intelligence Index v5.0.2 (sprawdzone 7.12): najlepszy zamknięty Claude Fable 5.2 (max) 65; najlepszy spoza Anthropic GPT-6.2 Astra (max) i Gemini 4 Neon (xhigh) po 62; najlepszy open-weight Kimi K3.1 Pro 47 (dalej Amazon Ergo 38, Tencent Hy4 35, DeepSeek V4.1 Flash 1017 (max) 32, Qwen4 35B A3B (xhigh) 25) → luka 18 pkt (27,7%), wobec najlepszego modelu spoza Anthropic 15 pkt (24,2%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
-      "note_en": "Artificial Analysis Intelligence Index v5.0.2 (checked 7 Dec): best closed Claude Fable 5.2 (max) 65; best non-Anthropic GPT-6.2 Astra (max) and Gemini 4 Neon (xhigh) at 62 each; best open-weight Kimi K3.1 Pro 47 (then Amazon Ergo 38, Tencent Hy4 35, DeepSeek V4.1 Flash 1017 (max) 32, Qwen4 35B A3B (xhigh) 25) → gap 18 pts (27.7%), vs the best non-Anthropic model 15 pts (24.2%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The best closed model is Anthropic's – potential conflict of interest; external sources only.",
+      "source": "https://artificialanalysis.ai/changelog",
+      "note": "Artificial Analysis Intelligence Index v5.0.2 (sprawdzone 12.12): nowy GPT-6.3 Astra (max) 64 (11.12) – drugi po Claude Fable 5.2 (max) 65; najlepszy open-weight nadal Kimi K3.1 Pro 47 → luka 18 pkt (27,7%), wobec najlepszego modelu spoza Anthropic 17 pkt (26,6%; wcześniej 24,2%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Artificial Analysis Intelligence Index v5.0.2 (checked 12 Dec): the new GPT-6.3 Astra (max) 64 (11 Dec) – second after Claude Fable 5.2 (max) 65; best open-weight still Kimi K3.1 Pro 47 → gap 18 pts (27.7%), vs the best non-Anthropic model 17 pts (26.6%; previously 24.2%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The best closed model is Anthropic's – potential conflict of interest; external sources only.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -940,6 +941,11 @@
       "date": "2026-12-14",
       "title": "Wyniki Oracle za II kw. FY2027 (B1, A5)",
       "title_en": "Oracle fiscal Q2 2027 results (B1, A5)"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Głosowanie w Mandan (Dakota Płn.) w sprawie centrum danych (C5, F1)",
+      "title_en": "Mandan (North Dakota) vote on a data center (C5, F1)"
     },
     {
       "date": "2026-12-17",
