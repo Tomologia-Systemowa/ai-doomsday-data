@@ -6,10 +6,10 @@
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Sobota bez sesji giełdowych; ceny wynajmu chipów H100 spadły w miesiąc o 13,8%, a barometr stoi na 638/1000.",
-  "headline_en": "A Saturday without trading sessions; H100 chip rental prices fell 13.8% in a month, and the barometer stands at 638/1000.",
-  "summary": "Wynik 638/1000 – bez zmian wobec wczorajszego wieczornego raportu. W sobotę rynki są zamknięte, więc nowych odczytów rentowności i kursów nie ma. Indeks Ornn pokazuje, że godzinowa stawka wynajmu chipu Nvidia H100 na rynku natychmiastowym spadła w ciągu 30 dni o 13,8% (dzień wcześniej −5,5%). OpenAI wypuściło GPT-6.3 Astra w cenie poprzednika. W poniedziałek 14.12 wyniki Oracle i ewentualna zmiana planów inwestycyjnych.",
-  "summary_en": "Score 638/1000 – unchanged from yesterday evening's report. Markets are closed on Saturday, so there are no new yield or price readings. The Ornn index shows that the hourly spot rental rate for an Nvidia H100 chip fell 13.8% over 30 days (a day earlier −5.5%). OpenAI released GPT-6.3 Astra at its predecessor's price. On Monday 14 Dec Oracle reports results and a possible change to its investment plans.",
+  "headline": "Wieczorny przegląd soboty bez nowych zdarzeń; barometr stoi na 638/1000 przed poniedziałkowymi wynikami Oracle.",
+  "headline_en": "Saturday evening review finds no new events; the barometer stands at 638/1000 ahead of Oracle's results on Monday.",
+  "summary": "Wynik 638/1000 – bez zmian wobec porannego raportu. Wieczorny przegląd nie przyniósł nowych zdarzeń kredytowych, obniżek ratingów ani zmian planów inwestycyjnych. Potwierdziły się piątkowe zamknięcia: indeks technologiczny Hongkongu jest 42% poniżej rocznego szczytu, szanghajski indeks chipowy STAR 50 – 38%. W poniedziałek po sesji wyniki Oracle i ewentualna zmiana planów inwestycyjnych, w czwartek wyniki Microna, a 17–18 grudnia decyzja Banku Japonii, który ma podnieść stopy.",
+  "summary_en": "Score 638/1000 – unchanged from the morning report. The evening review found no new credit events, rating downgrades or changes to investment plans. Friday's closes are confirmed: Hong Kong's technology index is 42% below its one-year high, Shanghai's STAR 50 chip index 38%. Oracle reports after the close on Monday, with a possible change to its investment plans, Micron reports on Thursday, and on 17–18 December the Bank of Japan decides, with a rate hike expected.",
   "report_file": "history/history-12-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -32,165 +32,158 @@
         "date": "2026-12-12",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Brak nowej sesji (sobota); ostatnie zamknięcie 11.12: 10Y 4,88%."
+        "note": "Wieczór 12.12: brak nowej sesji (sobota); ostatnie zamknięcie 11.12: 10Y 4,88%."
       },
       "A2": {
         "date": "2026-12-12",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "IG 10.12: 0,97% (ostatni odczyt FRED); brak nowego odczytu premii AI."
+        "note": "Wieczór 12.12: brak nowego odczytu premii AI; IG 10.12: 0,97%."
       },
       "A3": {
         "date": "2026-12-12",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "HY 10.12: 3,76% (ostatni odczyt FRED)."
+        "note": "Wieczór 12.12: HY 10.12: 3,76% (ostatni odczyt FRED)."
       },
       "A5": {
         "date": "2026-12-12",
         "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
         "result": "unchanged",
-        "note": "Wyszukiwanie 'CDS record' XII 2026 – brak nowych rekordów po 25.11."
+        "note": "Wieczór 12.12: „CDS record”, „Oracle credit rating” XII 2026 – brak nowych rekordów ani emitentów; Oracle BBB-/Baa2 (perspektywa Moody’s negatywna) bez zmian."
       },
       "A6": {
         "date": "2026-12-12",
         "source": "https://www.moodys.com/web/en/us/insights/banking/when-the-workers-are-the-gpus-a-new-lens-on-data-center-lending.html",
         "result": "unchanged",
-        "note": "Wyszukiwanie 'data center financing', 'GPU-backed loan' – brak nowych zdarzeń."
+        "note": "Wieczór 12.12: „data center financing” – brak nowego odczytu spreadów ABS/CMBS; Fitch (Bloomberg 10.12) ostrzega przed ryzykiem zarażenia przez złożone finansowanie AI – komentarz, nie odczyt."
       },
       "A7": {
         "date": "2026-12-12",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak nowszego odczytu rentowności obligacji CoreWeave; IG bez nowego odczytu."
+        "note": "Wieczór 12.12: brak nowszego odczytu rentowności obligacji CoreWeave."
       },
       "A8": {
         "date": "2026-12-12",
         "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
         "result": "unchanged",
-        "note": "Wyszukiwanie 'downgrade', 'refinancing', 'private credit redemptions' – brak nowych zdarzeń po 11.12."
+        "note": "Wieczór 12.12: „downgrade”, „refinancing”, „GPU-backed loan”, „margin loan SoftBank” – brak nowych zdarzeń 🔴; Nscale (rezygnacja z przejęcia Anyscale za 1,65 mld USD, Bloomberg 9–10.12) – nota, bez zdarzenia A8."
       },
       "B1": {
         "date": "2026-12-12",
         "source": "https://www.nasdaq.com/articles/oracles-638-billion-backlog-meets-its-balance-sheet-thursday",
         "result": "unchanged",
-        "note": "Bez zmian prognoz capeksu; wyniki Oracle 14.12."
+        "note": "Wieczór 12.12: bez zmian prognoz capeksu; wyniki Oracle 14.12 po sesji (opcje wyceniają ruch ok. 13–15%)."
       },
       "B2": {
         "date": "2026-12-12",
         "source": "https://finance.yahoo.com/quote/MAGS/history/",
         "result": "unchanged",
-        "note": "Brak nowej sesji (sobota); ostatni odczyt 11.12."
+        "note": "Wieczór 12.12: brak nowej sesji; ostatni odczyt 11.12."
       },
       "B4": {
         "date": "2026-12-12",
-        "source": "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
-        "result": "unchanged",
-        "note": "Brak potwierdzonego zamknięcia HSTECH/STAR 50 z 11.12 z datą; status 🔴 bez zmian."
+        "source": "https://longbridge.com/en/news/308452582",
+        "result": "changed",
+        "note": "Wieczór 12.12: potwierdzone zamknięcia 11.12 – HSTECH 3560,25 (Longbridge, The Library), STAR 50 1347,97 (Investing.com)."
       },
       "B5": {
         "date": "2026-12-12",
         "source": "https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/",
         "result": "unchanged",
-        "note": "Brak nowych pauz gubernatorów."
+        "note": "Wieczór 12.12: brak aktualizacji Cleanview."
       },
       "C5": {
         "date": "2026-12-12",
         "source": "https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/",
         "result": "unchanged",
-        "note": "Brak nowych zmian ulg i taryf; głosowanie w Mandan (ND) 15.12."
+        "note": "Wieczór 12.12: Arizona Corporation Commission głosuje 17.12 nad taryfą APS (do +45% dla bardzo dużych odbiorców) – C5 już na maksimum skali."
       },
       "D1": {
         "date": "2026-12-12",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "changed",
-        "note": "Ornn OCPI H100 rozliczenie 11.12: −4,4% d/d, −7,6% w 7 dni, −13,8% w 30 dni."
+        "result": "unchanged",
+        "note": "Wieczór 12.12: Ornn OCPI – ostatnie rozliczenie 11.12 (−13,8% w 30 dni); brak stawek kontraktowych."
       },
       "D2": {
         "date": "2026-12-12",
         "source": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
         "result": "unchanged",
-        "note": "Komunikaty TrendForce 11.12 bez rewizji zamówień."
-      },
-      "D4": {
-        "date": "2026-12-12",
-        "source": "https://money.usnews.com/investing/news/articles/2026-12-11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
-        "result": "unchanged",
-        "note": "Reuters (analiza 11.12) o wynajmie chipów przez Nvidię i ryzyku starzejącego się sprzętu – bez nowych cen używanych H100/A100."
+        "note": "Wieczór 12.12: brak nowych komunikatów TrendForce o zamówieniach DRAM po 11.12."
       },
       "D6": {
         "date": "2026-12-12",
         "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
         "result": "unchanged",
-        "note": "Następny odczyt 21.12."
+        "note": "Wieczór 12.12: kolejny odczyt (1–20.12) 21.12."
       },
       "E2": {
         "date": "2026-12-12",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Brak nowej sesji; 11.12: 2Y 4,74%, 10Y 4,88%."
+        "note": "Wieczór 12.12: brak nowej sesji; 2Y 4,74%, 10Y 4,88% (11.12)."
       },
       "E3": {
         "date": "2026-12-12",
-        "source": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+        "source": "https://unusualwhales.com/news/fed-january-hold-odds-fall-kalshi-2026-12-10",
         "result": "unchanged",
-        "note": "Brak nowych decyzji Fed po 9.12."
+        "note": "Wieczór 12.12: Kalshi – szansa utrzymania stóp w styczniu 30% (ok. 70% na podwyżkę; unusualwhales 10.12 – wtórne); 🔴 bez zmian."
       },
       "E4": {
         "date": "2026-12-12",
         "source": "https://tradingeconomics.com/japan/currency",
         "result": "unchanged",
-        "note": "Brak nowej sesji; posiedzenie BoJ 17–18.12."
+        "note": "Wieczór 12.12: posiedzenie BoJ 17–18.12; brak nowej sesji walutowej."
       },
       "F1": {
         "date": "2026-12-12",
         "source": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
         "result": "unchanged",
-        "note": "Brak nowych wstrzymań projektów po 11.12."
+        "note": "Wieczór 12.12: brak nowych moratoriów w mocy; FT (wtórne) – Nscale rozważa sprzedaż Monarch, brak komentarza spółki."
       },
       "G2": {
         "date": "2026-12-12",
-        "source": "https://developers.openai.com/api/docs/pricing",
+        "source": "https://www.aol.com/articles/openai-unveils-gpt-6-3-190040000.html",
         "result": "unchanged",
-        "note": "GPT-6.3 Astra (11.12) w cenie GPT-6.2 Astra: 8/40 USD za mln tokenów – bez zmiany cen."
+        "note": "Wieczór 12.12: „API price cut” XII 2026 – brak obniżek cen modeli frontier; GPT-6.3 Astra w cenie poprzednika (8/40 USD)."
       },
       "G3": {
         "date": "2026-12-12",
         "source": "https://ramp.com/data/ai-index-dec-2026",
-        "result": "unavailable",
-        "note": "Ramp nie podaje odsetka firm używających modeli open-source – sygnał nadal pominięty."
+        "result": "unchanged",
+        "note": "Wieczór 12.12: brak nowego odczytu Ramp (open source) – sygnał nadal pominięty."
       },
       "G4": {
         "date": "2026-12-12",
         "source": "https://artificialanalysis.ai/changelog",
-        "result": "changed",
-        "note": "GPT-6.3 Astra (max) 64 w AA v5.0.2 (11.12)."
+        "result": "unchanged",
+        "note": "Wieczór 12.12: brak nowych wydań open-weight zmieniających lukę; Qwen4-35B-A3B (3–4.12) – model mały."
       }
     },
     "reuters": [
       {
         "date": "2026-12-11",
-        "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware",
-        "url": "https://money.usnews.com/investing/news/articles/2026-12-11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
-        "signal": "D4"
-      }
-    ],
-    "trendforce": [
+        "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+        "url": "https://www.aol.com/articles/openai-unveils-gpt-6-3-190040000.html",
+        "signal": "G4"
+      },
       {
         "date": "2026-12-11",
-        "title": "Accelerated U.S. Transition to Post-Quantum Cryptography to Drive Global Networking and Memory Upgrades",
-        "url": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
+        "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
+        "url": "https://money.usnews.com/investing/news/articles/2026-12-11/anthropic-openai-filed-replies-to-eus-questions-commission-spokesperson-says",
         "signal": null
       }
     ],
+    "trendforce": [],
     "searches": {
       "A": 5,
-      "B": 5,
+      "B": 4,
       "C": 2,
-      "D": 5,
-      "E": 3,
+      "D": 3,
+      "E": 2,
       "F": 3,
-      "G": 4
+      "G": 3
     }
   },
   "lasting_events": [
@@ -521,16 +514,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 42.6,
+      "value": 42.2,
       "unit": "%",
       "as_of": "2026-12-11",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://longbridge.com/en/news/308426627",
-      "note": "Hang Seng Tech: 11.12 w przerwie południowej ok. 3539 pkt (−0,27%; otwarcie −2,34% na 3466 pkt; Longbridge – wtórne) → ok. −42,6% od 52-tygodniowego szczytu 6162,47 pkt (10.12: ok. 3549 pkt, −42,4%). STAR 50: ostatnie zamknięcie z poziomem w dostępnych źródłach 4.12 – 1361,08 pkt (Yahoo Finance – wtórne) → −37,7% od szczytu 2185,83 pkt (9.07). Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: sesja 11.12 w Azji pod presją obaw o finansowanie AI po wyprzedaży na Wall Street (Nscale wstrzymuje prace w Wirginii Zach.) – przyczyna AI, nie chińska regulacja.",
-      "note_en": "Hang Seng Tech: on 11 Dec at the midday break about 3,539 (−0.27%; opened −2.34% at 3,466; Longbridge – secondary) → about −42.6% from the 52-week high of 6,162.47 (10 Dec: about 3,549, −42.4%). STAR 50: the latest close with a level in available sources 4 Dec – 1,361.08 (Yahoo Finance – secondary) → −37.7% from the high of 2,185.83 (9 Jul). Both measures in the 30–45% range → 🔴 unchanged. Cause: the 11 Dec Asian session under pressure from AI-financing worries after the Wall Street sell-off (Nscale pausing work in West Virginia) – an AI cause, not Chinese regulation.",
+      "source": "https://longbridge.com/en/news/308452582",
+      "note": "Hang Seng Tech: zamknięcie 11.12 – 3560,25 pkt (+0,31%; Longbridge i The Library – wtórne, zgodne) → −42,2% od 52-tygodniowego szczytu 6162,47 pkt (w tygodniu +2,63%). STAR 50: zamknięcie 11.12 – 1347,97 pkt (−2,82%; Investing.com, potwierdza Orient Ink – wtórne) → −38,3% od szczytu 2185,83 pkt (9.07); po sesji kwartalna zmiana składu (m.in. CXMT dodany). Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: obawy o finansowanie AI po wyprzedaży na Wall Street – przyczyna AI, nie chińska regulacja; w Hongkongu wsparcie kupujących z kontynentu (Southbound) – nota.",
+      "note_en": "Hang Seng Tech: 11 Dec close 3,560.25 (+0.31%; Longbridge and The Library – secondary, consistent) → −42.2% from the 52-week high of 6,162.47 (+2.63% on the week). STAR 50: 11 Dec close 1,347.97 (−2.82%; Investing.com, confirmed by Orient Ink – secondary) → −38.3% from the 2,185.83 high (9 Jul); quarterly constituent change after the close (CXMT added, among others). Both measures in the 30–45% range → 🔴 unchanged. Cause: AI funding worries after the Wall Street sell-off – an AI cause, not Chinese regulation; in Hong Kong mainland (Southbound) buyers stepped in – note.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -944,13 +937,13 @@
     },
     {
       "date": "2026-12-15",
-      "title": "Głosowanie w Mandan (Dakota Płn.) w sprawie centrum danych (C5, F1)",
-      "title_en": "Mandan (North Dakota) vote on a data center (C5, F1)"
+      "title": "Głosowanie w Mandan (Dakota Płn.) w sprawie centrum danych (C5, F1); PPI w USA",
+      "title_en": "Mandan (North Dakota) vote on a data center (C5, F1); US PPI"
     },
     {
       "date": "2026-12-17",
-      "title": "Wygasa niepotwierdzony odczyt WSJ o przychodach OpenAI (C3)",
-      "title_en": "The unconfirmed WSJ reading on OpenAI revenue expires (C3)"
+      "title": "Wyniki Micron (D2, D3); Arizona Corporation Commission – taryfa APS dla dużych odbiorców (C5); wygasa niepotwierdzony odczyt WSJ o przychodach OpenAI (C3)",
+      "title_en": "Micron results (D2, D3); Arizona Corporation Commission – APS tariff for large users (C5); the unconfirmed WSJ reading on OpenAI revenue expires (C3)"
     },
     {
       "date": "2026-12-18",
