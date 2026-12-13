@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "report_type": "short",
   "score": 638,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Wieczorny przegląd soboty bez nowych zdarzeń; barometr stoi na 638/1000 przed poniedziałkowymi wynikami Oracle.",
-  "headline_en": "Saturday evening review finds no new events; the barometer stands at 638/1000 ahead of Oracle's results on Monday.",
-  "summary": "Wynik 638/1000 – bez zmian wobec porannego raportu. Wieczorny przegląd nie przyniósł nowych zdarzeń kredytowych, obniżek ratingów ani zmian planów inwestycyjnych. Potwierdziły się piątkowe zamknięcia: indeks technologiczny Hongkongu jest 42% poniżej rocznego szczytu, szanghajski indeks chipowy STAR 50 – 38%. W poniedziałek po sesji wyniki Oracle i ewentualna zmiana planów inwestycyjnych, w czwartek wyniki Microna, a 17–18 grudnia decyzja Banku Japonii, który ma podnieść stopy.",
-  "summary_en": "Score 638/1000 – unchanged from the morning report. The evening review found no new credit events, rating downgrades or changes to investment plans. Friday's closes are confirmed: Hong Kong's technology index is 42% below its one-year high, Shanghai's STAR 50 chip index 38%. Oracle reports after the close on Monday, with a possible change to its investment plans, Micron reports on Thursday, and on 17–18 December the Bank of Japan decides, with a rate hike expected.",
-  "report_file": "history/history-12-12-2026.json",
+  "headline": "Spokojny weekend przed wynikami Oracle; barometr bez zmian na 638/1000.",
+  "headline_en": "A quiet weekend ahead of Oracle's results; the barometer is unchanged at 638/1000.",
+  "summary": "Wynik 638/1000 – bez zmian wobec poprzedniego raportu. Weekend nie przyniósł zdarzeń kredytowych, obniżek ratingów ani zmian planów inwestycyjnych. Indeks cen wynajmu procesorów H100 odbił w sobotę o prawie 8%, ale w skali miesiąca wciąż jest 11% niżej. Orange County na Florydzie wstrzymało na rok zatwierdzenia dużych centrów danych – to kolejna pauza lokalna, nie stanowa. W poniedziałek po sesji wyniki Oracle, w czwartek Micron, 18 grudnia decyzja Banku Japonii.",
+  "summary_en": "Score 638/1000 – unchanged from the previous report. The weekend brought no credit events, rating downgrades or changes to investment plans. The H100 GPU rental price index rebounded by almost 8% on Saturday but is still 11% lower over the month. Orange County, Florida, paused approvals of large data centers for a year – another local pause, not a state one. Oracle reports on Monday after the close, Micron on Thursday, and the Bank of Japan decides on 18 December.",
+  "report_file": "history/history-13-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,159 +29,146 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-12",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "date": "2026-12-13",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowej sesji (sobota); ostatnie zamknięcie 11.12: 10Y 4,88%."
+        "note": "Niedziela – brak nowej sesji; Treasury: ostatnie zamknięcie 11.12 (10Y 4,88%)."
       },
       "A2": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowego odczytu premii AI; IG 10.12: 0,97%."
+        "note": "Brak nowego odczytu premii AI; weekend bez publikacji FRED."
       },
       "A3": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "Wieczór 12.12: HY 10.12: 3,76% (ostatni odczyt FRED)."
+        "note": "Weekend – ostatni odczyt FRED 10.12: 3,76%."
       },
       "A5": {
-        "date": "2026-12-12",
-        "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
+        "date": "2026-12-13",
+        "source": "https://en.coinotag.com/softbank-cds-spread-585-basis-points-17-year-high",
         "result": "unchanged",
-        "note": "Wieczór 12.12: „CDS record”, „Oracle credit rating” XII 2026 – brak nowych rekordów ani emitentów; Oracle BBB-/Baa2 (perspektywa Moody’s negatywna) bez zmian."
+        "note": "„CDS record”, „SoftBank CDS” XII 2026: SoftBank ok. 585 pb (5.12, za Bloombergiem – wtórne) – najwyżej od 2009 r., nie rekord; BIS (7.12) – szersze CDS AI; brak nowych emitentów z rekordem."
       },
       "A6": {
-        "date": "2026-12-12",
-        "source": "https://www.moodys.com/web/en/us/insights/banking/when-the-workers-are-the-gpus-a-new-lens-on-data-center-lending.html",
+        "date": "2026-12-13",
+        "source": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/private-credit-funds-test-liquidity-limits-as-redemptions-surge-s-p-webinar-108416033",
         "result": "unchanged",
-        "note": "Wieczór 12.12: „data center financing” – brak nowego odczytu spreadów ABS/CMBS; Fitch (Bloomberg 10.12) ostrzega przed ryzykiem zarażenia przez złożone finansowanie AI – komentarz, nie odczyt."
+        "note": "„data center financing” XII 2026 – brak nowego odczytu spreadów ABS/CMBS ani nowych wyłączeń."
       },
       "A7": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowszego odczytu rentowności obligacji CoreWeave."
+        "note": "„neocloud GPU-backed loan refinancing” XII 2026 – brak nowszej rentowności obligacji CoreWeave."
       },
       "A8": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
         "result": "unchanged",
-        "note": "Wieczór 12.12: „downgrade”, „refinancing”, „GPU-backed loan”, „margin loan SoftBank” – brak nowych zdarzeń 🔴; Nscale (rezygnacja z przejęcia Anyscale za 1,65 mld USD, Bloomberg 9–10.12) – nota, bez zdarzenia A8."
+        "note": "„downgrade”, „refinancing”, „private credit redemptions” XII 2026 – brak nowych zdarzeń 🔴; Cliffwater i BCRED (Q4) bez wskazanej ekspozycji na AI."
       },
       "B1": {
-        "date": "2026-12-12",
-        "source": "https://www.nasdaq.com/articles/oracles-638-billion-backlog-meets-its-balance-sheet-thursday",
+        "date": "2026-12-13",
+        "source": "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline",
         "result": "unchanged",
-        "note": "Wieczór 12.12: bez zmian prognoz capeksu; wyniki Oracle 14.12 po sesji (opcje wyceniają ruch ok. 13–15%)."
+        "note": "Bez zmian prognoz capeksu w weekend; wyniki Oracle 14.12 po sesji (plan capeksu 90–95 mld USD)."
       },
       "B2": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://finance.yahoo.com/quote/MAGS/history/",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowej sesji; ostatni odczyt 11.12."
+        "note": "Niedziela – brak nowej sesji; ostatni odczyt 11.12."
       },
       "B4": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://longbridge.com/en/news/308452582",
-        "result": "changed",
-        "note": "Wieczór 12.12: potwierdzone zamknięcia 11.12 – HSTECH 3560,25 (Longbridge, The Library), STAR 50 1347,97 (Investing.com)."
+        "result": "unchanged",
+        "note": "Weekend – rynki w Szanghaju i Hongkongu zamknięte; ostatnie zamknięcia 11.12."
       },
       "B5": {
-        "date": "2026-12-12",
-        "source": "https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/",
+        "date": "2026-12-13",
+        "source": "https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak aktualizacji Cleanview."
+        "note": "„Cleanview data center pipeline moratorium” – brak aktualizacji Cleanview."
       },
       "C5": {
-        "date": "2026-12-12",
-        "source": "https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/",
+        "date": "2026-12-13",
+        "source": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/",
         "result": "unchanged",
-        "note": "Wieczór 12.12: Arizona Corporation Commission głosuje 17.12 nad taryfą APS (do +45% dla bardzo dużych odbiorców) – C5 już na maksimum skali."
+        "note": "Brak nowych ustaw stanowych lub reguł w mocy; głosowania 15.12 (Mandan) i 17.12 (ACC/APS) w kalendarzu."
       },
       "D1": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Wieczór 12.12: Ornn OCPI – ostatnie rozliczenie 11.12 (−13,8% w 30 dni); brak stawek kontraktowych."
+        "result": "changed",
+        "note": "Rozliczenie 12.12: +7,9% d/d, −10,9% w 30 dni."
       },
       "D2": {
-        "date": "2026-12-12",
-        "source": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
+        "date": "2026-12-13",
+        "source": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowych komunikatów TrendForce o zamówieniach DRAM po 11.12."
+        "note": "Brak nowych komunikatów TrendForce o zamówieniach DRAM po 11.12."
       },
       "D6": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
         "result": "unchanged",
-        "note": "Wieczór 12.12: kolejny odczyt (1–20.12) 21.12."
+        "note": "Kolejny odczyt (1–20.12) 21.12."
       },
       "E2": {
-        "date": "2026-12-12",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "date": "2026-12-13",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowej sesji; 2Y 4,74%, 10Y 4,88% (11.12)."
+        "note": "Brak nowej sesji; 2Y 4,74%, 10Y 4,88% (11.12)."
       },
       "E3": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://unusualwhales.com/news/fed-january-hold-odds-fall-kalshi-2026-12-10",
         "result": "unchanged",
-        "note": "Wieczór 12.12: Kalshi – szansa utrzymania stóp w styczniu 30% (ok. 70% na podwyżkę; unusualwhales 10.12 – wtórne); 🔴 bez zmian."
+        "note": "Weekend bez wypowiedzi Fed zmieniających wycenę; podwyżka 9.12 w oknie 3 mies."
       },
       "E4": {
-        "date": "2026-12-12",
-        "source": "https://tradingeconomics.com/japan/currency",
+        "date": "2026-12-13",
+        "source": "https://kalshi.com/perps/kxusdjpyperp",
         "result": "unchanged",
-        "note": "Wieczór 12.12: posiedzenie BoJ 17–18.12; brak nowej sesji walutowej."
+        "note": "Posiedzenie BoJ 17–18.12 (oczekiwana podwyżka do 1,5%); brak sesji walutowej."
       },
       "F1": {
-        "date": "2026-12-12",
-        "source": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-        "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowych moratoriów w mocy; FT (wtórne) – Nscale rozważa sprzedaż Monarch, brak komentarza spółki."
+        "date": "2026-12-13",
+        "source": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/",
+        "result": "changed",
+        "note": "Nowa lokalna pauza w nocie (Orange County, Floryda, 1.12); moratoria stanowe bez zmian."
       },
       "G2": {
-        "date": "2026-12-12",
-        "source": "https://www.aol.com/articles/openai-unveils-gpt-6-3-190040000.html",
+        "date": "2026-12-13",
+        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-companies-are-now-racing-to-the-bottom-crashing-token-prices-and-competitive-models-push-companies-to-cut-costs",
         "result": "unchanged",
-        "note": "Wieczór 12.12: „API price cut” XII 2026 – brak obniżek cen modeli frontier; GPT-6.3 Astra w cenie poprzednika (8/40 USD)."
+        "note": "„API price cut” XII 2026 – brak nowych obniżek cen modeli frontier."
       },
       "G3": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://ramp.com/data/ai-index-dec-2026",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowego odczytu Ramp (open source) – sygnał nadal pominięty."
+        "note": "Brak nowego odczytu Ramp (open source) – sygnał nadal pominięty."
       },
       "G4": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "https://artificialanalysis.ai/changelog",
         "result": "unchanged",
-        "note": "Wieczór 12.12: brak nowych wydań open-weight zmieniających lukę; Qwen4-35B-A3B (3–4.12) – model mały."
+        "note": "Changelog: brak wpisów 12–13.12; nowe 11.12 (Beam 2.0 pre-RL 31, Nex N3-Flash-Preview 30) daleko poniżej Kimi K3.1 Pro 47."
       }
     },
-    "reuters": [
-      {
-        "date": "2026-12-11",
-        "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-        "url": "https://www.aol.com/articles/openai-unveils-gpt-6-3-190040000.html",
-        "signal": "G4"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
-        "url": "https://money.usnews.com/investing/news/articles/2026-12-11/anthropic-openai-filed-replies-to-eus-questions-commission-spokesperson-says",
-        "signal": null
-      }
-    ],
+    "reuters": [],
     "trendforce": [],
     "searches": {
       "A": 5,
-      "B": 4,
+      "B": 2,
       "C": 2,
       "D": 3,
-      "E": 2,
+      "E": 1,
       "F": 3,
       "G": 3
     }
@@ -659,14 +646,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 11.12, sprawdzone 12.12): −4,4% d/d, −7,6% w 7 dni, −13,8% w 30 dni (10.12: −5,5%). Spadek spot w miesiąc poniżej 15% – blisko progu – i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (11 Dec settle, checked 12 Dec): −4.4% d/d, −7.6% over 7 days, −13.8% over 30 days (10 Dec: −5.5%). Spot decline in a month below 15% – near threshold – and no contract (1-year+) reading → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 12.12, sprawdzone 13.12): +7,9% d/d, +6,3% w 7 dni, −10,9% w 30 dni (11.12: −13,8%). Spadek spot w miesiąc poniżej 15% i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian; sobotnie odbicie oddala próg wczesnego ostrzeżenia.",
+      "note_en": "Ornn OCPI H100 (12 Dec settle, checked 13 Dec): +7.9% d/d, +6.3% over 7 days, −10.9% over 30 days (11 Dec: −13.8%). Spot decline in a month below 15% and no contract (1-year+) reading → 🟡 unchanged; Saturday's rebound moves the early-warning threshold further away.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -843,8 +830,8 @@
       "max_points": 50.0,
       "preliminary": false,
       "source": "https://news.ballotpedia.org/?p=52893",
-      "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian.",
-      "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged.",
+      "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian. Nowe 13.12 (nota, lokalne): Orange County (Floryda) – 12-miesięczne moratorium na zatwierdzenia centrów danych o szczytowym poborze ≥ 20 MW, przyjęte 1.12 (Orlando Weekly, 2.12); lokalna pauza bez zmiany warunku q150 → q100 bez zmian.",
+      "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged. New 13 Dec (note, local): Orange County (Florida) – a 12-month moratorium on approvals of data centers with a peak load ≥ 20 MW, adopted on 1 Dec (Orlando Weekly, 2 Dec); a local pause that does not change the q150 condition → q100 unchanged.",
       "conflict_of_interest": true,
       "status_since": "2026-11-20",
       "status_prev": "q150",
@@ -949,16 +936,6 @@
       "date": "2026-12-18",
       "title": "Decyzja BoJ (oczekiwana podwyżka do 1,5%); termin zobowiązań banków w syndykacji STT GDC",
       "title_en": "BoJ decision (hike to 1.5% expected); bank commitment deadline in the STT GDC syndication"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Eksport Korei Płd. za 1–20.12 (D6)",
-      "title_en": "South Korea exports for 1–20 Dec (D6)"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 (F1, C5)",
-      "title_en": "Deadline for the New York governor's decision on bill S10642 (F1, C5)"
     }
   ],
   "disclaimer": "To nie jest porada inwestycyjna.",
