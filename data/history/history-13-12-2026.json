@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T07:55:50+01:00",
+  "updated_at": "2026-12-13T21:54:55+01:00",
   "entry": {
     "kind": "short",
     "score": 638,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Spokojny weekend przed wynikami Oracle; barometr bez zmian na 638/1000.",
-    "headline_en": "A quiet weekend ahead of Oracle's results; the barometer is unchanged at 638/1000."
+    "headline": "Wieczór przed wynikami Oracle: bez nowych zdarzeń, barometr na 638/1000.",
+    "headline_en": "Evening before Oracle's results: no new events, the barometer at 638/1000."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 638/1000 – bez zmian wobec poprzedniego raportu. Weekend nie przyniósł zdarzeń kredytowych, obniżek ratingów ani zmian planów inwestycyjnych. Indeks cen wynajmu procesorów H100 odbił w sobotę o prawie 8%, ale w skali miesiąca wciąż jest 11% niżej. Orange County na Florydzie wstrzymało na rok zatwierdzenia dużych centrów danych – to kolejna pauza lokalna, nie stanowa. W poniedziałek po sesji wyniki Oracle, w czwartek Micron, 18 grudnia decyzja Banku Japonii.",
-    "summary_en": "Score 638/1000 – unchanged from the previous report. The weekend brought no credit events, rating downgrades or changes to investment plans. The H100 GPU rental price index rebounded by almost 8% on Saturday but is still 11% lower over the month. Orange County, Florida, paused approvals of large data centers for a year – another local pause, not a state one. Oracle reports on Monday after the close, Micron on Thursday, and the Bank of Japan decides on 18 December.",
+    "summary": "Wynik 638/1000 – bez zmian wobec porannego raportu. Niedzielny wieczór nie przyniósł zdarzeń kredytowych, obniżek ratingów, zmian planów inwestycyjnych ani nowych stanowych moratoriów. Do noty dopisano federalny projekt rocznej pauzy w budowie centrów danych AI złożony 9 grudnia przez senatora Hawleya – bez współsponsorów i przed przerwą świąteczną Kongresu, więc na razie bez wpływu na wynik. W poniedziałek po sesji wyniki Oracle i jego plan capeksu 90–95 mld USD, w czwartek Micron, 18 grudnia decyzja Banku Japonii.",
+    "summary_en": "Score 638/1000 – unchanged from the morning report. Sunday evening brought no credit events, rating downgrades, changes to investment plans or new state moratoria. A note now records the federal bill for a one-year pause on building AI data centers, introduced on 9 December by Senator Hawley – with no cosponsors and Congress heading into its holiday recess, it has no effect on the score for now. Oracle reports after Monday's session, with its USD 90–95bn capex plan in focus; Micron reports on Thursday, and the Bank of Japan decides on 18 December.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -47,145 +47,145 @@
           "date": "2026-12-13",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
           "result": "unchanged",
-          "note": "Niedziela – brak nowej sesji; Treasury: ostatnie zamknięcie 11.12 (10Y 4,88%)."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Niedziela – brak nowej sesji; Treasury: ostatnie zamknięcie 11.12 (10Y 4,88%)."
         },
         "A2": {
           "date": "2026-12-13",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "Brak nowego odczytu premii AI; weekend bez publikacji FRED."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Brak nowego odczytu premii AI; weekend bez publikacji FRED."
         },
         "A3": {
           "date": "2026-12-13",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
           "result": "unchanged",
-          "note": "Weekend – ostatni odczyt FRED 10.12: 3,76%."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Weekend – ostatni odczyt FRED 10.12: 3,76%."
         },
         "A5": {
           "date": "2026-12-13",
           "source": "https://en.coinotag.com/softbank-cds-spread-585-basis-points-17-year-high",
           "result": "unchanged",
-          "note": "„CDS record”, „SoftBank CDS” XII 2026: SoftBank ok. 585 pb (5.12, za Bloombergiem – wtórne) – najwyżej od 2009 r., nie rekord; BIS (7.12) – szersze CDS AI; brak nowych emitentów z rekordem."
+          "note": "Aktualizacja wieczorna 13.12: „SoftBank CDS”, „CDS record” XII 2026 – brak odczytu CDS SoftBank po 5.12 (585 pb, najwyżej od 2009 r., nie rekord); brak nowych emitentów z rekordem."
         },
         "A6": {
           "date": "2026-12-13",
           "source": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/private-credit-funds-test-liquidity-limits-as-redemptions-surge-s-p-webinar-108416033",
           "result": "unchanged",
-          "note": "„data center financing” XII 2026 – brak nowego odczytu spreadów ABS/CMBS ani nowych wyłączeń."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. „data center financing” XII 2026 – brak nowego odczytu spreadów ABS/CMBS ani nowych wyłączeń."
         },
         "A7": {
           "date": "2026-12-13",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "„neocloud GPU-backed loan refinancing” XII 2026 – brak nowszej rentowności obligacji CoreWeave."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. „neocloud GPU-backed loan refinancing” XII 2026 – brak nowszej rentowności obligacji CoreWeave."
         },
         "A8": {
           "date": "2026-12-13",
-          "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+          "source": "https://jamaica-gleaner.com/article/business/20261206/blackstones-75-billion-private-credit-fund-sees-redemption-requests-dip",
           "result": "unchanged",
-          "note": "„downgrade”, „refinancing”, „private credit redemptions” XII 2026 – brak nowych zdarzeń 🔴; Cliffwater i BCRED (Q4) bez wskazanej ekspozycji na AI."
+          "note": "Aktualizacja wieczorna 13.12: „private credit redemptions data center loan” XII 2026 – brak nowych zdarzeń 🔴 (BCRED, North Haven: mniej wniosków o wypłaty)."
         },
         "B1": {
           "date": "2026-12-13",
-          "source": "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline",
+          "source": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
           "result": "unchanged",
-          "note": "Bez zmian prognoz capeksu w weekend; wyniki Oracle 14.12 po sesji (plan capeksu 90–95 mld USD)."
+          "note": "Aktualizacja wieczorna 13.12: Zapowiedzi wyników Oracle (14.12): plan capeksu 90–95 mld USD bez zmian przed publikacją."
         },
         "B2": {
           "date": "2026-12-13",
           "source": "https://finance.yahoo.com/quote/MAGS/history/",
           "result": "unchanged",
-          "note": "Niedziela – brak nowej sesji; ostatni odczyt 11.12."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Niedziela – brak nowej sesji; ostatni odczyt 11.12."
         },
         "B4": {
           "date": "2026-12-13",
           "source": "https://longbridge.com/en/news/308452582",
           "result": "unchanged",
-          "note": "Weekend – rynki w Szanghaju i Hongkongu zamknięte; ostatnie zamknięcia 11.12."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Weekend – rynki w Szanghaju i Hongkongu zamknięte; ostatnie zamknięcia 11.12."
         },
         "B5": {
           "date": "2026-12-13",
           "source": "https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums",
           "result": "unchanged",
-          "note": "„Cleanview data center pipeline moratorium” – brak aktualizacji Cleanview."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. „Cleanview data center pipeline moratorium” – brak aktualizacji Cleanview."
         },
         "C5": {
           "date": "2026-12-13",
-          "source": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/",
-          "result": "unchanged",
-          "note": "Brak nowych ustaw stanowych lub reguł w mocy; głosowania 15.12 (Mandan) i 17.12 (ACC/APS) w kalendarzu."
+          "source": "https://www.newstribune.com/news/2026/dec/11/hawley-proposes-nationwide-data-center-moratorium/",
+          "result": "changed",
+          "note": "Aktualizacja wieczorna 13.12: Projekt ustawy Hawleya (9.12) – nota; brak nowych praw w mocy."
         },
         "D1": {
           "date": "2026-12-13",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Rozliczenie 12.12: +7,9% d/d, −10,9% w 30 dni."
+          "result": "unchanged",
+          "note": "Aktualizacja wieczorna 13.12: Brak nowego rozliczenia po 12.12 (+7,9% d/d, −10,9% w 30 dni)."
         },
         "D2": {
           "date": "2026-12-13",
           "source": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
           "result": "unchanged",
-          "note": "Brak nowych komunikatów TrendForce o zamówieniach DRAM po 11.12."
+          "note": "Aktualizacja wieczorna 13.12: Brak nowych komunikatów TrendForce po 1.12 dotyczących zamówień."
         },
         "D6": {
           "date": "2026-12-13",
           "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
           "result": "unchanged",
-          "note": "Kolejny odczyt (1–20.12) 21.12."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Kolejny odczyt (1–20.12) 21.12."
         },
         "E2": {
           "date": "2026-12-13",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
           "result": "unchanged",
-          "note": "Brak nowej sesji; 2Y 4,74%, 10Y 4,88% (11.12)."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Brak nowej sesji; 2Y 4,74%, 10Y 4,88% (11.12)."
         },
         "E3": {
           "date": "2026-12-13",
           "source": "https://unusualwhales.com/news/fed-january-hold-odds-fall-kalshi-2026-12-10",
           "result": "unchanged",
-          "note": "Weekend bez wypowiedzi Fed zmieniających wycenę; podwyżka 9.12 w oknie 3 mies."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Weekend bez wypowiedzi Fed zmieniających wycenę; podwyżka 9.12 w oknie 3 mies."
         },
         "E4": {
           "date": "2026-12-13",
-          "source": "https://kalshi.com/perps/kxusdjpyperp",
+          "source": "https://en.coinotag.com/softbank-cds-spread-585-basis-points-17-year-high",
           "result": "unchanged",
-          "note": "Posiedzenie BoJ 17–18.12 (oczekiwana podwyżka do 1,5%); brak sesji walutowej."
+          "note": "Aktualizacja wieczorna 13.12: Brak sesji walutowej; posiedzenie BoJ 17–18.12."
         },
         "F1": {
           "date": "2026-12-13",
-          "source": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/",
-          "result": "changed",
-          "note": "Nowa lokalna pauza w nocie (Orange County, Floryda, 1.12); moratoria stanowe bez zmian."
+          "source": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+          "result": "unchanged",
+          "note": "Aktualizacja wieczorna 13.12: „data center moratorium” 13.12 – brak nowych moratoriów stanowych w mocy."
         },
         "G2": {
           "date": "2026-12-13",
-          "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-companies-are-now-racing-to-the-bottom-crashing-token-prices-and-competitive-models-push-companies-to-cut-costs",
+          "source": "https://thenewstack.io/gpt-5-6-api-price-cuts/",
           "result": "unchanged",
-          "note": "„API price cut” XII 2026 – brak nowych obniżek cen modeli frontier."
+          "note": "Aktualizacja wieczorna 13.12: „API price cut” XII 2026 – brak nowych obniżek cen modeli frontier."
         },
         "G3": {
           "date": "2026-12-13",
           "source": "https://ramp.com/data/ai-index-dec-2026",
           "result": "unchanged",
-          "note": "Brak nowego odczytu Ramp (open source) – sygnał nadal pominięty."
+          "note": "Aktualizacja wieczorna 13.12: bez nowej sesji/odczytu od raportu porannego. Brak nowego odczytu Ramp (open source) – sygnał nadal pominięty."
         },
         "G4": {
           "date": "2026-12-13",
           "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "Changelog: brak wpisów 12–13.12; nowe 11.12 (Beam 2.0 pre-RL 31, Nex N3-Flash-Preview 30) daleko poniżej Kimi K3.1 Pro 47."
+          "note": "Aktualizacja wieczorna 13.12: Changelog: brak wpisów 12–13.12."
         }
       },
       "reuters": [],
       "trendforce": [],
       "searches": {
-        "A": 5,
+        "A": 3,
         "B": 2,
         "C": 2,
         "D": 3,
         "E": 1,
-        "F": 3,
-        "G": 3
+        "F": 2,
+        "G": 2
       }
     },
     "lasting_events": [
@@ -640,9 +640,9 @@
         "points": 52.18,
         "max_points": 26.09,
         "preliminary": false,
-        "source": "https://www.stlpr.org/government-politics-issues/2026-12-03/data-center-inaction-illinois-power-act-negotiations-continue-after-veto-session",
-        "note": "Trwałe zdarzenia 🔴 (prawo lub decyzja w mocy): Ohio (wstrzymanie nowych zwolnień podatkowych, 27.05), Arizona (brak nowych certyfikacji do zwolnienia 1.07.2026–30.06.2029), Illinois (wstrzymanie umów DCIP od 1.07), Waszyngton (koniec zwolnienia dla sprzętu zastępczego od 1.07), Karolina Płn. (uchylenie zwolnienia energii elektrycznej, SB 257). Kontrola 7.12: żaden warunek końca niespełniony (Ballotpedia 2.12: sześć z siedmiu częściowych moratoriów stanowych nadal aktywnych). Pięć zdarzeń aktywnych (cztery dodatkowe) – skala na maksimum 200%. Noty: federalna ustawa BAAJA (3.12) przenosi koszty rozbudowy sieci na duże centra danych, a jednocześnie przyspiesza pozwolenia; Illinois – POWER Act nie przeszedł w sesji weta (1–3.12), negocjacje przeniesione na sesję lame duck w styczniu (NPR Illinois, St. Louis Public Radio); Massachusetts wstrzymało ulgi dla centrów danych (Bloomberg Government) – skala i tak na maksimum. Nowe (nota): ustawa Nowego Jorku S10642 (Responsible Data Center Development Act; obie izby w VI 2026) – roczne moratorium na pozwolenia dla centrów > 20 MW i oddzielne taryfy prądu dla centrów danych; gubernator Hochul ma czas do końca 2026 r. na decyzję, nie zadeklarowała podpisu (Inside Climate News 2.12). Podpis nie zmieni punktów – C5 już na maksimum skali.",
-        "note_en": "Lasting 🔴 events (law or decision in force): Ohio (pause on new tax exemptions, 27 May), Arizona (no new exemption certifications 1 Jul 2026–30 Jun 2029), Illinois (DCIP agreements paused from 1 Jul), Washington (end of the replacement-equipment exemption from 1 Jul), North Carolina (repeal of the electricity exemption, SB 257). Check on 7 Dec: no end condition met (Ballotpedia 2 Dec: six of seven partial state moratoria still active). Five active events (four additional) – scale at the 200% maximum. Notes: the federal BAAJA law (3 Dec) shifts grid-expansion costs onto large data centers while speeding up permits; Illinois – the POWER Act did not pass in the veto session (1–3 Dec), talks moved to the January lame-duck session (NPR Illinois, St. Louis Public Radio); Massachusetts paused data-center incentives (Bloomberg Government) – scale already at maximum. New (note): New York bill S10642 (Responsible Data Center Development Act; both chambers in June 2026) – a one-year moratorium on permits for data centers > 20 MW and separate electricity rates for data centers; Governor Hochul has until the end of 2026 to act and has not committed to signing (Inside Climate News, 2 Dec). Signing would not change the points – C5 is already at the scale maximum.",
+        "source": "https://www.newstribune.com/news/2026/dec/11/hawley-proposes-nationwide-data-center-moratorium/",
+        "note": "Trwałe zdarzenia 🔴 (prawo lub decyzja w mocy): Ohio (wstrzymanie nowych zwolnień podatkowych, 27.05), Arizona (brak nowych certyfikacji do zwolnienia 1.07.2026–30.06.2029), Illinois (wstrzymanie umów DCIP od 1.07), Waszyngton (koniec zwolnienia dla sprzętu zastępczego od 1.07), Karolina Płn. (uchylenie zwolnienia energii elektrycznej, SB 257). Kontrola 7.12: żaden warunek końca niespełniony (Ballotpedia 2.12: sześć z siedmiu częściowych moratoriów stanowych nadal aktywnych). Pięć zdarzeń aktywnych (cztery dodatkowe) – skala na maksimum 200%. Noty: federalna ustawa BAAJA (3.12) przenosi koszty rozbudowy sieci na duże centra danych, a jednocześnie przyspiesza pozwolenia; Illinois – POWER Act nie przeszedł w sesji weta (1–3.12), negocjacje przeniesione na sesję lame duck w styczniu (NPR Illinois, St. Louis Public Radio); Massachusetts wstrzymało ulgi dla centrów danych (Bloomberg Government) – skala i tak na maksimum. Nowe (nota): ustawa Nowego Jorku S10642 (Responsible Data Center Development Act; obie izby w VI 2026) – roczne moratorium na pozwolenia dla centrów > 20 MW i oddzielne taryfy prądu dla centrów danych; gubernator Hochul ma czas do końca 2026 r. na decyzję, nie zadeklarowała podpisu (Inside Climate News 2.12). Podpis nie zmieni punktów – C5 już na maksimum skali. Nowe (nota): sen. Josh Hawley złożył 9.12 projekt Moratorium on AI Data Centers Act – roczna pauza w budowie i modernizacji centrów danych AI w całym kraju, z wyjątkami dla projektów spełniających pięć warunków (News Tribune 11.12, Decrypt); brak współsponsorów, Kongres przed przerwą świąteczną – projekt, nie prawo, bez wpływu na status.",
+        "note_en": "Lasting 🔴 events (law or decision in force): Ohio (pause on new tax exemptions, 27 May), Arizona (no new exemption certifications 1 Jul 2026–30 Jun 2029), Illinois (DCIP agreements paused from 1 Jul), Washington (end of the replacement-equipment exemption from 1 Jul), North Carolina (repeal of the electricity exemption, SB 257). Check on 7 Dec: no end condition met (Ballotpedia 2 Dec: six of seven partial state moratoria still active). Five active events (four additional) – scale at the 200% maximum. Notes: the federal BAAJA law (3 Dec) shifts grid-expansion costs onto large data centers while speeding up permits; Illinois – the POWER Act did not pass in the veto session (1–3 Dec), talks moved to the January lame-duck session (NPR Illinois, St. Louis Public Radio); Massachusetts paused data-center incentives (Bloomberg Government) – scale already at maximum. New (note): New York bill S10642 (Responsible Data Center Development Act; both chambers in June 2026) – a one-year moratorium on permits for data centers > 20 MW and separate electricity rates for data centers; Governor Hochul has until the end of 2026 to act and has not committed to signing (Inside Climate News, 2 Dec). Signing would not change the points – C5 is already at the scale maximum. New (note): Sen. Josh Hawley introduced on 9 Dec the Moratorium on AI Data Centers Act – a one-year nationwide pause on building and upgrading AI data centers, with exemptions for projects meeting five conditions (News Tribune 11 Dec, Decrypt); no cosponsors, Congress heading into its holiday recess – a bill, not a law, no effect on the status.",
         "status_since": "2026-05-27",
         "stacked_events": 4,
         "stacked_points": 26.09,
