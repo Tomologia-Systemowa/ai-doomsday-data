@@ -6,10 +6,10 @@
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 7,
-  "headline": "Barometr 645/1000: dwie niepotwierdzone informacje – o popycie na pamięć i przychodach OpenAI – dodają 7 pkt przed wynikami Oracle.",
-  "headline_en": "Barometer at 645/1000: two unconfirmed reports – on memory demand and OpenAI revenue – add 7 points ahead of Oracle results.",
-  "summary": "Wynik 645/1000 – o 7 pkt więcej niż w niedzielę, w paśmie korekty. Wzrost dają dwie niepotwierdzone informacje: Deutsche Bank obniżył 9 grudnia prognozę popytu na pamięć DRAM dla centrów danych, a WSJ podał 11 grudnia, że przychody OpenAI od firm były w listopadzie 42% poniżej celu – każda ma jedno źródło (informacja o OpenAI dotyczy też Anthropic – potencjalny konflikt interesów). Główny stres pozostaje w długu: obligacje CoreWeave płacą ok. 11,7 pkt proc. więcej niż firmy z ratingiem inwestycyjnym (CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów), a łączny wolny przepływ gotówki czterech największych chmur jest ujemny. W poniedziałek akcje chipowe w Azji odbiły (SK hynix ok. +3–4%). Kluczowe dni: wyniki Oracle dziś po sesji (czy utrzyma plan 90–95 mld USD inwestycji), Micron w czwartek, Bank Japonii w piątek. Bank tnie prognozę popytu na pamięć i cenę docelową Micronu o 35%, a rekomendację „kupuj” zostawia bez zmian.",
-  "summary_en": "Score 645/1000 – 7 points higher than on Sunday, in the correction band. The rise comes from two unconfirmed reports: Deutsche Bank lowered its forecast of DRAM memory demand from data centers on 9 December, and the WSJ reported on 11 December that OpenAI's revenue from businesses was 42% below target in November – each has only one source (the OpenAI report also touches Anthropic – potential conflict of interest). The main stress remains in debt: CoreWeave bonds pay about 11.7 percentage points more than investment-grade companies (CoreWeave has contracts with Anthropic – potential conflict of interest), and the combined free cash flow of the four largest clouds is negative. On Monday chip stocks in Asia rebounded (SK hynix about +3–4%). Key days: Oracle results today after the session (whether it keeps its USD 90–95bn investment plan), Micron on Thursday, the Bank of Japan on Friday. The bank cuts its memory demand forecast and its Micron price target by 35%, and leaves its \"buy\" rating unchanged.",
+  "headline": "Barometr bez zmian na 645/1000: obligacje CoreWeave po 78 centów za dolara, a wyniki Oracle dopiero po zamknięciu sesji.",
+  "headline_en": "Barometer unchanged at 645/1000: CoreWeave bonds at 78 cents on the dollar, with Oracle results due only after the close.",
+  "summary": "Wynik 645/1000 – bez zmian wobec porannego raportu, w paśmie korekty. Wieczorem nie zmienił się żaden status. Reuters podał 14 grudnia, że obligacje CoreWeave z czerwca (kupon 9,625%) kosztują ok. 78 centów za dolara, czyli dają ok. 15,7% rocznie – to wciąż bardzo wysoka cena długu, choć nieco niższa niż na początku grudnia (CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów). Spread obligacji śmieciowych (dodatkowe oprocentowanie firm o słabym ratingu) wzrósł trzeci dzień z rzędu, do 3,80%. Hang Seng Tech odbił o 2%. Wyniki Oracle pojawią się po zamknięciu sesji w USA – kluczowe, czy spółka utrzyma plan 90–95 mld USD inwestycji; dalej Micron w czwartek i Bank Japonii w piątek. Barclays szacuje, że sześć największych firm technologicznych wyda w przyszłym roku na infrastrukturę AI ponad 1,3 bln USD, a dolar długu CoreWeave, który tę infrastrukturę buduje i wynajmuje, jest wyceniany na 78 centów.",
+  "summary_en": "Score 645/1000 – unchanged from the morning report, in the correction band. No status changed in the evening. Reuters reported on 14 December that CoreWeave's June bonds (9.625% coupon) trade at about 78 cents on the dollar, i.e. yield about 15.7% a year – still a very high price for debt, though somewhat lower than in early December (CoreWeave has contracts with Anthropic – potential conflict of interest). The junk-bond spread (the extra interest paid by weakly rated companies) rose for a third day in a row, to 3.80%. Hang Seng Tech rebounded 2%. Oracle results come after the US close – the key question is whether the company keeps its USD 90–95bn investment plan; then Micron on Thursday and the Bank of Japan on Friday. Barclays estimates that the six largest tech companies will spend more than USD 1.3tn on AI infrastructure next year, and a dollar of debt of CoreWeave, which builds and rents out that infrastructure, is priced at 78 cents.",
   "report_file": "history/history-14-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -61,7 +61,7 @@
       },
       "A7": {
         "date": "2026-12-14",
-        "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+        "source": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298",
         "result": "unchanged"
       },
       "A8": {
@@ -71,7 +71,7 @@
       },
       "B1": {
         "date": "2026-12-14",
-        "source": "https://www.nasdaq.com/articles/oracles-638-billion-backlog-meets-its-balance-sheet-thursday",
+        "source": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
         "result": "unchanged"
       },
       "B2": {
@@ -86,7 +86,7 @@
       },
       "B4": {
         "date": "2026-12-14",
-        "source": "https://www.jiemian.com/article/15443785.html",
+        "source": "https://news.futunn.com/en/post/1007280814/hong-kong-stock-market-close-three-major-indices-close-higher",
         "result": "unchanged"
       },
       "B5": {
@@ -198,6 +198,12 @@
     "reuters": [
       {
         "date": "2026-12-14",
+        "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+        "url": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298",
+        "signal": "A7"
+      },
+      {
+        "date": "2026-12-14",
         "title": "Omantel-led consortium to build $1.5 billion AI data centre designed for Nvidia chips",
         "url": "https://thedailyguardian.com/world/omantel-led-consortium-to-build-1-5-billion-ai-data-center-designed-for-nvidia-chips-783489/",
         "signal": null
@@ -217,13 +223,13 @@
     ],
     "trendforce": [],
     "searches": {
-      "A": 6,
-      "B": 6,
-      "C": 5,
-      "D": 7,
-      "E": 3,
-      "F": 2,
-      "G": 4
+      "A": 9,
+      "B": 10,
+      "C": 6,
+      "D": 10,
+      "E": 5,
+      "F": 3,
+      "G": 5
     }
   },
   "lasting_events": [
@@ -347,8 +353,8 @@
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "note": "Treasury (zamknięcie 11.12): 10Y 4,88% (10.12: 4,93%; 9.12: 4,92%); FRED DGS10 do 9.12: 4,92% (opóźnienie). W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 14.12: brak nowej sesji od 11.12 (Treasury, FRED DGS10 do 10.12: 4,93%) → 🟡 bez zmian.",
-      "note_en": "Treasury (close 11 Dec): 10Y 4.88% (10 Dec: 4.93%; 9 Dec: 4.92%); FRED DGS10 through 9 Dec: 4.92% (lag). Within 4.5–5.25% → 🟡 unchanged. Check 14 Dec: no new session since 11 Dec (Treasury; FRED DGS10 to 10 Dec: 4.93%) → 🟡 unchanged.",
+      "note": "Treasury (zamknięcie 11.12): 10Y 4,88% (10.12: 4,93%; 9.12: 4,92%); FRED DGS10 do 9.12: 4,92% (opóźnienie). W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 14.12: brak nowej sesji od 11.12 (Treasury, FRED DGS10 do 10.12: 4,93%) → 🟡 bez zmian. Kontrola 14.12 wieczorem: sesja poniedziałkowa trwa, Treasury bez zamknięcia; śródsesyjnie 10Y ok. 4,85% (AP za BNN Bloomberg) → 🟡 bez zmian.",
+      "note_en": "Treasury (close 11 Dec): 10Y 4.88% (10 Dec: 4.93%; 9 Dec: 4.92%); FRED DGS10 through 9 Dec: 4.92% (lag). Within 4.5–5.25% → 🟡 unchanged. Check 14 Dec: no new session since 11 Dec (Treasury; FRED DGS10 to 10 Dec: 4.93%) → 🟡 unchanged. Evening check 14 Dec: the Monday session is still open, no Treasury close; intraday 10Y about 4.85% (AP via BNN Bloomberg) → 🟡 unchanged.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -377,14 +383,14 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "status": "yellow",
       "points": 22.22,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 10.12: 3,76% (9.12: 3,65%; 8.12: 3,60%) – wzrost o 11 pb w dniu wyprzedaży na Wall Street. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 10.12: 0,97% (9.12: 0,95%). Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads. Kontrola 14.12: FRED bez odczytu za 11.12; ostatni 10.12: 3,76% → 🟡 bez zmian.",
-      "note_en": "FRED BAMLH0A0HYM2 10 Dec: 3.76% (9 Dec: 3.65%; 8 Dec: 3.60%) – up 11 bp on the day of the Wall Street sell-off. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 10 Dec: 0.97% (9 Dec: 0.95%). A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move. Check 14 Dec: FRED has no 11 Dec reading yet; last 10 Dec: 3.76% → 🟡 unchanged.",
+      "note": "FRED BAMLH0A0HYM2 11.12: 3,80% (10.12: 3,76%; 9.12: 3,65%) – trzeci kolejny wzrost. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 11.12: 0,99% (10.12: 0,97%). Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads. Kontrola 14.12 wieczorem: nowy odczyt FRED za 11.12 → 🟡 bez zmian.",
+      "note_en": "FRED BAMLH0A0HYM2 11 Dec: 3.80% (10 Dec: 3.76%; 9 Dec: 3.65%) – a third consecutive rise. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 11 Dec: 0.99% (10 Dec: 0.97%). A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move. Evening check 14 Dec: new FRED reading for 11 Dec → 🟡 unchanged.",
       "status_since": "2026-12-07",
       "status_prev": "green"
     },
@@ -449,7 +455,7 @@
       "category": "A",
       "name": "Premia neocloudów",
       "name_en": "Neocloud funding premium",
-      "value": 1165,
+      "value": 1163,
       "unit": "pb",
       "as_of": "2026-12-02",
       "status": "black2",
@@ -457,8 +463,8 @@
       "max_points": 38.89,
       "preliminary": false,
       "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
-      "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%. Rentowność IG 5,85% (10Y 4,88% z 11.12 wg Treasury + spread IG 0,97% z 10.12 wg FRED BAMLC0A0CM) → premia ok. 1165 pb > 1100 pb → ⚫⚫ bez zmian (brak nowszego odczytu rentowności obligacji CoreWeave; wyszukiwanie 11.12 wieczorem bez nowego poziomu). Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb); przy kilku miarach liczy się ostrożniejsza (obligacje niezabezpieczone). CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów. Kontrola 14.12: brak nowszej rentowności obligacji CoreWeave; rentowność IG nadal 5,85% → ok. 1165 pb, ⚫⚫ bez zmian.",
-      "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5%. IG yield 5.85% (10Y 4.88% on 11 Dec per Treasury + IG spread 0.97% on 10 Dec per FRED BAMLC0A0CM) → premium about 1165 bp > 1100 bp → ⚫⚫ unchanged (no newer CoreWeave bond yield reading; the evening search on 11 Dec found no new level). CoreWeave's secured loan backed by the Meta contract about 7–7.5% (SOFR+325 bp); with several measures the more cautious one counts (unsecured bonds). CoreWeave has contracts with Anthropic – potential conflict of interest. Check 14 Dec: no newer CoreWeave bond yield; IG yield still 5.85% → about 1165 bp, ⚫⚫ unchanged.",
+      "note": "Reuters (analiza 2.12, dane LSEG): cztery niezabezpieczone obligacje CoreWeave z rentownością ok. 17,5%. Rentowność IG 5,87% (10Y 4,88% z 11.12 wg Treasury + spread IG 0,99% z 11.12 wg FRED BAMLC0A0CM) → premia ok. 1163 pb > 1100 pb → ⚫⚫. Nowy odczyt (Reuters 14.12, „With markets reeling and investors in limbo over Nvidia…”): obligacje CoreWeave z czerwca z kuponem 9,625% ostatnio z rentownością 15,7% (ok. 78 centów za dolara) → premia ok. 983 pb, czyli ⚫; dług CoreWeave 47 mld USD (LSEG) przy kapitalizacji ok. 25 mld USD. Oba odczyty potwierdzone i młodsze niż 90 dni, ale dotyczą różnych zestawów obligacji – przy kilku miarach liczy się ostrożniejsza (cztery obligacje, 2.12) → ⚫⚫ bez zmian, blisko progu ⚫: nowy odczyt całej czwórki poniżej ok. 16,97% obniży status do ⚫. Zabezpieczony kredyt CoreWeave pod kontrakt z Metą ok. 7–7,5% (SOFR+325 pb). CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Reuters (analysis 2 Dec, LSEG data): four unsecured CoreWeave bonds yielding about 17.5%. IG yield 5.87% (10Y 4.88% on 11 Dec per Treasury + IG spread 0.99% on 11 Dec per FRED BAMLC0A0CM) → premium about 1163 bp > 1100 bp → ⚫⚫. New reading (Reuters 14 Dec, \"With markets reeling and investors in limbo over Nvidia…\"): CoreWeave's June bonds with a 9.625% coupon recently yielded 15.7% (about 78 cents on the dollar) → premium about 983 bp, i.e. ⚫; CoreWeave debt USD 47bn (LSEG) against a market value of about USD 25bn. Both readings are confirmed and younger than 90 days but cover different sets of bonds – with several measures the more cautious one counts (four bonds, 2 Dec) → ⚫⚫ unchanged, near the ⚫ threshold: a new reading for all four below about 16.97% would lower the status to ⚫. CoreWeave's secured loan backed by the Meta contract about 7–7.5% (SOFR+325 bp). CoreWeave has contracts with Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-11-26",
       "status_prev": "black"
@@ -497,8 +503,8 @@
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
-      "note": "Bez zmian prognoz capeksu od wyników z 29–30.10 (Amazon ok. 220 mld USD w 2026 r. i „znacząco więcej” w 2027 r.; pozostali podnieśli lub utrzymali plany) → 🟢. Oracle ogłosił 7.12 termin wyników za II kw. FY2027: 14.12 po sesji (ostatnia prognoza FY2027: 90–95 mld USD capeksu, wrzesień; I kw. capex 28,5 mld USD, FCF −5 mld USD). TrendForce (4.12) oczekuje, że Oracle „bardziej znacząco” obniży capex – szacunek analityków, nie zmiana prognozy. Prognoza w punktach: obniżka capeksu Oracle 14.12 → 🔴, prawdopodobieństwo 0,25 (ocena własna). Nota: Bloomberg Intelligence (7.12) obniżył o ok. 40% prognozę capeksu neocloudów i deweloperów centrów danych na lata 2027–2030 (do 754,8 mld USD) – szacunek analityków, nie hiperskalerów. Kontrola 14.12: zapowiedzi wyników Oracle (po sesji 14.12) bez zmiany planu; Zacks podaje prognozę FY2027 jako ok. 70 mld USD capeksu netto bez 20–25 mld USD przedpłat klientów (łącznie 90–95 mld USD). Chińskie platformy (nota, Reuters 2.12): Tencent, Alibaba i ByteDance przesuwają budżety z Nvidii na chipy krajowe; trzy źródła oczekują wolniejszego wzrostu inwestycji chińskich chmur – bez ogłoszonej obniżki planów, wpływ na D2 (zamówienia DRAM chińskich CSP).",
-      "note_en": "No change in capex guidance since the 29–30 Oct results (Amazon about USD 220bn in 2026 and \"significantly more\" in 2027; the others raised or kept plans) → 🟢. On 7 Dec Oracle set its fiscal Q2 2027 results for 14 Dec after the close (latest FY2027 guidance: USD 90–95bn capex, September; Q1 capex USD 28.5bn, FCF −USD 5bn). TrendForce (4 Dec) expects Oracle to revise capex down \"more substantially\" – an analyst estimate, not a guidance change. Outlook in points: an Oracle capex cut on 14 Dec → 🔴, probability 0.25 (own estimate). Note: Bloomberg Intelligence (7 Dec) cut its 2027–2030 capex forecast for neoclouds and data-center developers by about 40% (to USD 754.8bn) – an analyst estimate, not hyperscalers'. Check 14 Dec: previews of Oracle results (after the 14 Dec session) show no plan change; Zacks gives FY2027 guidance as about USD 70bn net capex excluding USD 20–25bn of customer prepayments (USD 90–95bn in total). Chinese platforms (note, Reuters 2 Dec): Tencent, Alibaba and ByteDance shift budgets from Nvidia to domestic chips; three sources expect slower growth in Chinese cloud investment – no announced cut, relevant to D2 (Chinese CSP DRAM orders).",
+      "note": "Bez zmian prognoz capeksu od wyników z 29–30.10 (Amazon ok. 220 mld USD w 2026 r. i „znacząco więcej” w 2027 r.; pozostali podnieśli lub utrzymali plany) → 🟢. Oracle ogłosił 7.12 termin wyników za II kw. FY2027: 14.12 po sesji (ostatnia prognoza FY2027: 90–95 mld USD capeksu, wrzesień; I kw. capex 28,5 mld USD, FCF −5 mld USD). TrendForce (4.12) oczekuje, że Oracle „bardziej znacząco” obniży capex – szacunek analityków, nie zmiana prognozy. Prognoza w punktach: obniżka capeksu Oracle 14.12 → 🔴, prawdopodobieństwo 0,25 (ocena własna). Nota: Bloomberg Intelligence (7.12) obniżył o ok. 40% prognozę capeksu neocloudów i deweloperów centrów danych na lata 2027–2030 (do 754,8 mld USD) – szacunek analityków, nie hiperskalerów. Kontrola 14.12: zapowiedzi wyników Oracle (po sesji 14.12) bez zmiany planu; Zacks podaje prognozę FY2027 jako ok. 70 mld USD capeksu netto bez 20–25 mld USD przedpłat klientów (łącznie 90–95 mld USD). Chińskie platformy (nota, Reuters 2.12): Tencent, Alibaba i ByteDance przesuwają budżety z Nvidii na chipy krajowe; trzy źródła oczekują wolniejszego wzrostu inwestycji chińskich chmur – bez ogłoszonej obniżki planów, wpływ na D2 (zamówienia DRAM chińskich CSP). Kontrola 14.12 wieczorem (ok. 22:00): wyniki Oracle jeszcze nieopublikowane (po sesji, telekonferencja 17:00 ET); akcje Oracle ok. +3,3% w trakcie sesji (AP za BNN Bloomberg) → 🟢 bez zmian, prognoza w punktach utrzymana do publikacji. Nota (Reuters 14.12): Barclays szacuje wydatki sześciu największych firm technologicznych na infrastrukturę AI na 767 mld USD w tym roku i ponad 1,3 bln USD w przyszłym – szacunek analityków, nie prognoza spółek.",
+      "note_en": "No change in capex guidance since the 29–30 Oct results (Amazon about USD 220bn in 2026 and \"significantly more\" in 2027; the others raised or kept plans) → 🟢. On 7 Dec Oracle set its fiscal Q2 2027 results for 14 Dec after the close (latest FY2027 guidance: USD 90–95bn capex, September; Q1 capex USD 28.5bn, FCF −USD 5bn). TrendForce (4 Dec) expects Oracle to revise capex down \"more substantially\" – an analyst estimate, not a guidance change. Outlook in points: an Oracle capex cut on 14 Dec → 🔴, probability 0.25 (own estimate). Note: Bloomberg Intelligence (7 Dec) cut its 2027–2030 capex forecast for neoclouds and data-center developers by about 40% (to USD 754.8bn) – an analyst estimate, not hyperscalers'. Check 14 Dec: previews of Oracle results (after the 14 Dec session) show no plan change; Zacks gives FY2027 guidance as about USD 70bn net capex excluding USD 20–25bn of customer prepayments (USD 90–95bn in total). Chinese platforms (note, Reuters 2 Dec): Tencent, Alibaba and ByteDance shift budgets from Nvidia to domestic chips; three sources expect slower growth in Chinese cloud investment – no announced cut, relevant to D2 (Chinese CSP DRAM orders). Evening check 14 Dec (about 22:00 CET): Oracle results not yet published (after the close, call at 5 p.m. ET); Oracle shares about +3.3% intraday (AP via BNN Bloomberg) → 🟢 unchanged, outlook kept until publication. Note (Reuters 14 Dec): Barclays estimates the six largest tech companies' AI infrastructure spending at USD 767bn this year and over USD 1.3tn next year – an analyst estimate, not company guidance.",
       "status_since": "2026-10-06",
       "status_prev": "green",
       "outlook": {
@@ -554,16 +560,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 42.2,
+      "value": 41.1,
       "unit": "%",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://longbridge.com/en/news/308452582",
-      "note": "Hang Seng Tech: zamknięcie 11.12 – 3560,25 pkt (+0,31%; Longbridge i The Library – wtórne, zgodne) → −42,2% od 52-tygodniowego szczytu 6162,47 pkt (w tygodniu +2,63%). STAR 50: zamknięcie 11.12 – 1347,97 pkt (−2,82%; Investing.com, potwierdza Orient Ink – wtórne) → −38,3% od szczytu 2185,83 pkt (9.07); po sesji kwartalna zmiana składu (m.in. CXMT dodany). Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: obawy o finansowanie AI po wyprzedaży na Wall Street – przyczyna AI, nie chińska regulacja; w Hongkongu wsparcie kupujących z kontynentu (Southbound) – nota. Kontrola 14.12 (śródsesyjnie, zamknięcia jeszcze niepotwierdzone): Hang Seng Tech w południe 3611,1 pkt (+1,43%; Sina, Jiemian – wtórne) → ok. −41,4% od szczytu; STAR 50 ok. 13:40 ok. 1321 pkt (−2%; 10jqka – wtórne) → ok. −39,6%. Obie miary nadal 30–45% → 🔴 bez zmian. Nota (Reuters 10.12): DeepSeek rozważa wycenę ok. 250 mld USD w IPO na STAR Market (dokumenty do początku II 2027).",
-      "note_en": "Hang Seng Tech: 11 Dec close 3,560.25 (+0.31%; Longbridge and The Library – secondary, consistent) → −42.2% from the 52-week high of 6,162.47 (+2.63% on the week). STAR 50: 11 Dec close 1,347.97 (−2.82%; Investing.com, confirmed by Orient Ink – secondary) → −38.3% from the 2,185.83 high (9 Jul); quarterly constituent change after the close (CXMT added, among others). Both measures in the 30–45% range → 🔴 unchanged. Cause: AI funding worries after the Wall Street sell-off – an AI cause, not Chinese regulation; in Hong Kong mainland (Southbound) buyers stepped in – note. Check 14 Dec (intraday, closes not yet confirmed): Hang Seng Tech at midday 3611.1 (+1.43%; Sina, Jiemian – secondary) → about −41.4% from the high; STAR 50 at about 13:40 about 1321 (−2%; 10jqka – secondary) → about −39.6%. Both still 30–45% → 🔴 unchanged. Note (Reuters 10 Dec): DeepSeek weighs a valuation of about USD 250bn in a STAR Market IPO (filing by early Feb 2027).",
+      "source": "https://news.futunn.com/en/post/1007280814/hong-kong-stock-market-close-three-major-indices-close-higher",
+      "note": "Hang Seng Tech: zamknięcie 14.12 – 3632,82 pkt (+2,04%; Futu/Cailian, Longbridge, The Standard – wtórne, zgodne) → −41,1% od 52-tygodniowego szczytu 6162,47 pkt. STAR 50: ostatnie potwierdzone zamknięcie 11.12 – 1347,97 pkt (−2,82%; cnfin, Investing.com) → −38,3% od szczytu 2185,83 pkt (9.07); zamknięcia z 14.12 nie znaleziono (śródsesyjnie ok. 1321 pkt, −2%; 10jqka – wtórne). Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: obawy o finansowanie AI po wyprzedaży na Wall Street – przyczyna AI, nie chińska regulacja; w Hongkongu wsparcie kupujących z kontynentu (Southbound) – nota. Nota (Reuters 10.12): DeepSeek rozważa wycenę ok. 250 mld USD w IPO na STAR Market.",
+      "note_en": "Hang Seng Tech: 14 Dec close 3,632.82 (+2.04%; Futu/Cailian, Longbridge, The Standard – secondary, consistent) → −41.1% from the 52-week high of 6,162.47. STAR 50: last confirmed close 11 Dec – 1,347.97 (−2.82%; cnfin, Investing.com) → −38.3% from the 2,185.83 high (9 Jul); no 14 Dec close found (intraday about 1,321, −2%; 10jqka – secondary). Both measures in the 30–45% range → 🔴 unchanged. Cause: AI funding worries after the Wall Street sell-off – an AI cause, not Chinese regulation; in Hong Kong mainland (Southbound) buyers stepped in – note. Note (Reuters 10 Dec): DeepSeek weighs a valuation of about USD 250bn in a STAR Market IPO.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
