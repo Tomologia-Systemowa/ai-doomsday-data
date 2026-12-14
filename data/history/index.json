@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "updated_at": "2026-12-13T21:54:55+01:00",
+  "updated_at": "2026-12-14T08:00:27+01:00",
   "files": [
     {
       "date": "2026-10-04",
@@ -497,6 +497,13 @@
       "file": "history-13-12-2026.json",
       "kind": "short",
       "score": 638,
+      "band": "Korekta"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "history-14-12-2026.json",
+      "kind": "full",
+      "score": 645,
       "band": "Korekta"
     }
   ]
