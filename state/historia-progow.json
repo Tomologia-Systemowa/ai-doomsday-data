@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -94,14 +94,6 @@
     ],
     "D1": [
       {
-        "period": "30d do 2026-11-30",
-        "as_of": "2026-11-30",
-        "measure": "spot_30d",
-        "change_pct": 4.3,
-        "direction": "up",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
         "period": "30d do 2026-12-01",
         "as_of": "2026-12-01",
         "measure": "spot_30d",
@@ -170,6 +162,14 @@
         "as_of": "2026-12-12",
         "measure": "spot_30d",
         "change_pct": -10.9,
+        "direction": "down",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-14",
+        "as_of": "2026-12-14",
+        "measure": "spot_30d",
+        "change_pct": -15.0,
         "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }

@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-14",
-  "report_type": "full",
-  "score": 645,
+  "date": "2026-12-15",
+  "report_type": "short",
+  "score": 640,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": 7,
-  "headline": "Barometr bez zmian na 645/1000: obligacje CoreWeave po 78 centów za dolara, a wyniki Oracle dopiero po zamknięciu sesji.",
-  "headline_en": "Barometer unchanged at 645/1000: CoreWeave bonds at 78 cents on the dollar, with Oracle results due only after the close.",
-  "summary": "Wynik 645/1000 – bez zmian wobec porannego raportu, w paśmie korekty. Wieczorem nie zmienił się żaden status. Reuters podał 14 grudnia, że obligacje CoreWeave z czerwca (kupon 9,625%) kosztują ok. 78 centów za dolara, czyli dają ok. 15,7% rocznie – to wciąż bardzo wysoka cena długu, choć nieco niższa niż na początku grudnia (CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów). Spread obligacji śmieciowych (dodatkowe oprocentowanie firm o słabym ratingu) wzrósł trzeci dzień z rzędu, do 3,80%. Hang Seng Tech odbił o 2%. Wyniki Oracle pojawią się po zamknięciu sesji w USA – kluczowe, czy spółka utrzyma plan 90–95 mld USD inwestycji; dalej Micron w czwartek i Bank Japonii w piątek. Barclays szacuje, że sześć największych firm technologicznych wyda w przyszłym roku na infrastrukturę AI ponad 1,3 bln USD, a dolar długu CoreWeave, który tę infrastrukturę buduje i wynajmuje, jest wyceniany na 78 centów.",
-  "summary_en": "Score 645/1000 – unchanged from the morning report, in the correction band. No status changed in the evening. Reuters reported on 14 December that CoreWeave's June bonds (9.625% coupon) trade at about 78 cents on the dollar, i.e. yield about 15.7% a year – still a very high price for debt, though somewhat lower than in early December (CoreWeave has contracts with Anthropic – potential conflict of interest). The junk-bond spread (the extra interest paid by weakly rated companies) rose for a third day in a row, to 3.80%. Hang Seng Tech rebounded 2%. Oracle results come after the US close – the key question is whether the company keeps its USD 90–95bn investment plan; then Micron on Thursday and the Bank of Japan on Friday. Barclays estimates that the six largest tech companies will spend more than USD 1.3tn on AI infrastructure next year, and a dollar of debt of CoreWeave, which builds and rents out that infrastructure, is priced at 78 cents.",
-  "report_file": "history/history-14-12-2026.json",
+  "change_vs_previous": -5,
+  "headline": "Barometr 640/1000 (−5): Oracle utrzymał plan inwestycji 90–95 mld USD, ale cena wynajmu GPU H100 spadła o 15% w miesiąc.",
+  "headline_en": "Barometer at 640/1000 (−5): Oracle kept its USD 90–95bn investment plan, but the H100 GPU rental price fell 15% in a month.",
+  "summary": "Wynik 640/1000 – o 5 punktów mniej niż w poprzednim raporcie, nadal w paśmie korekty. Oracle nie obniżył planu inwestycji: potwierdził 90–95 mld USD i pełne finansowanie do 2030 r., choć w kwartale wydał o 24,4 mld USD więcej gotówki, niż zarobił. Wall Street spadła o ok. 1,2%, KOSPI o 3–4%. Dalej Micron (czwartek) i Bank Japonii (piątek). Oracle potwierdza 90–95 mld USD na nowe moce obliczeniowe, a godzina wynajmu karty H100 jest o 15% tańsza niż miesiąc temu.",
+  "summary_en": "Score 640/1000 – 5 points lower than in the previous report, still in the correction band. Oracle did not cut its investment plan: it reaffirmed USD 90–95bn and full funding through 2030, even though in the quarter it spent USD 24.4bn more cash than it earned. Wall Street fell about 1.2%, KOSPI 3–4%. Next come Micron (Thursday) and the Bank of Japan (Friday). Oracle confirms USD 90–95bn for new computing capacity, while an hour of H100 card rental is 15% cheaper than a month ago.",
+  "report_file": "history/history-15-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -25,211 +25,154 @@
     "categories": [],
     "score": false
   },
-  "outlook_total": 5.0,
+  "outlook_total": 0,
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-14",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "result": "changed"
       },
       "A2": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "IG 0,99% (11.12); brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "unchanged"
-      },
-      "A4": {
-        "date": "2026-12-14",
-        "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
-        "result": "unavailable",
-        "note": "Brak nowego odczytu udziału długu (FactSet) – ostatni z 23.07."
+        "result": "unchanged",
+        "note": "FRED 11.12: 3,80% – bez nowego odczytu."
       },
       "A5": {
-        "date": "2026-12-14",
-        "source": "https://cryptobriefing.com/softbank-default-insurance-2009-high/",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://www.securitasglobal.com/risk-perspectives/oracle-cds-record-288-basis-points-ai-debt/",
+        "result": "unchanged",
+        "note": "Wyszukiwania CDS record / SoftBank CDS XII 2026 – brak nowych rekordów."
       },
       "A6": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowego odczytu spreadów ABS/CMBS."
       },
       "A7": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowych notowań obligacji neocloudów po 14.12."
       },
       "A8": {
-        "date": "2026-12-14",
-        "source": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://usd.ai/blog/gpu-private-credit",
+        "result": "unchanged",
+        "note": "Wyszukiwania downgrade/force majeure/GPU-backed loan/private credit redemptions – brak nowych zdarzeń."
       },
       "B1": {
-        "date": "2026-12-14",
-        "source": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+        "result": "unchanged",
+        "note": "Oracle potwierdził 90–95 mld USD; prognoza w punktach wygasa."
       },
       "B2": {
-        "date": "2026-12-14",
-        "source": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims",
-        "result": "unchanged"
-      },
-      "B3": {
-        "date": "2026-12-14",
-        "source": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+        "date": "2026-12-15",
+        "source": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
         "result": "unchanged"
       },
       "B4": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://news.futunn.com/en/post/1007280814/hong-kong-stock-market-close-three-major-indices-close-higher",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Zamknięcie HSTECH 14.12 bez zmian; sesja 15.12 w toku (Hang Seng −1,1 do −1,3% śróddziennie); zamknięcia STAR 50 z 14.12 nie znaleziono."
       },
       "B5": {
-        "date": "2026-12-14",
-        "source": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
-        "result": "unchanged"
-      },
-      "C1": {
-        "date": "2026-12-14",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged"
-      },
-      "C2": {
-        "date": "2026-12-14",
-        "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx",
-        "result": "unchanged"
-      },
-      "C3": {
-        "date": "2026-12-14",
-        "source": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-        "result": "changed"
-      },
-      "C4": {
-        "date": "2026-12-14",
-        "source": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned",
+        "result": "unchanged",
+        "note": "Cleanview bez aktualizacji udziału."
       },
       "C5": {
-        "date": "2026-12-14",
-        "source": "https://stateline.org/2026/12/11/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned",
+        "result": "unchanged",
+        "note": "NY S10642 nadal niepodpisana; Beaufort County (SC) – druga lektura pauzy 2-letniej; skala i tak na maksimum."
       },
       "D1": {
-        "date": "2026-12-14",
-        "source": "https://data.ornn.com/gpu-cloud-price-comparison",
+        "date": "2026-12-15",
+        "source": "https://data.ornn.com/markets/h100-sxm",
         "result": "changed"
       },
       "D2": {
-        "date": "2026-12-14",
-        "source": "https://www.btcc.com/en-US/news/deep-article/16253",
-        "result": "changed"
-      },
-      "D3": {
-        "date": "2026-12-14",
-        "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-        "result": "unchanged"
-      },
-      "D4": {
-        "date": "2026-12-14",
-        "source": "https://www.spheron.network/blog/h100-gpu-buyback-2026/",
-        "result": "unchanged"
-      },
-      "D5": {
-        "date": "2026-12-14",
-        "source": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://www.trendforce.com/presscenter/news",
+        "result": "unchanged",
+        "note": "Brak nowych komunikatów TrendForce od 11.12; Digitimes 14.12 o udziałach HBM – bez zmian zamówień."
       },
       "D6": {
-        "date": "2026-12-14",
-        "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
-        "result": "unchanged"
-      },
-      "E1": {
-        "date": "2026-12-14",
-        "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-bil",
+        "result": "unchanged",
+        "note": "Następny odczyt 21.12."
       },
       "E2": {
-        "date": "2026-12-14",
-        "source": "https://fred.stlouisfed.org/series/T10Y2Y",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "result": "changed"
       },
       "E3": {
-        "date": "2026-12-14",
-        "source": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
+        "result": "unchanged",
+        "note": "Musalem i Kashkari (AFP 15.12) – kolejne podwyżki możliwe; bez nowej decyzji."
       },
       "E4": {
-        "date": "2026-12-14",
-        "source": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims",
+        "date": "2026-12-15",
+        "source": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
         "result": "changed"
       },
       "F1": {
-        "date": "2026-12-14",
-        "source": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
-        "result": "unchanged"
-      },
-      "G1": {
-        "date": "2026-12-14",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged"
+        "date": "2026-12-15",
+        "source": "https://www.actionnews5.com/2026/12/15/panola-county-supervisors-vote-down-data-center-moratorium-request/",
+        "result": "unchanged",
+        "note": "Lokalne decyzje 14.12 (Panola – odrzucone, Chelan – odrzucone, Beaufort – druga lektura, Butte County SD – 5-letnie moratorium, jedno źródło); bez nowego moratorium stanowego."
       },
       "G2": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowych obniżek cen modeli frontier w XII."
       },
       "G3": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://cryptobriefing.com/openrouter-open-weight-models-token-share-2026/",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowego odczytu Ramp – nadal pominięty."
       },
       "G4": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowych premier open-weight o wyższym wyniku (Qwen4-35B-A3B z 3–4.12 – model mały)."
       }
     },
     "reuters": [
       {
         "date": "2026-12-14",
-        "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
-        "url": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298",
-        "signal": "A7"
-      },
-      {
-        "date": "2026-12-14",
-        "title": "Omantel-led consortium to build $1.5 billion AI data centre designed for Nvidia chips",
-        "url": "https://thedailyguardian.com/world/omantel-led-consortium-to-build-1-5-billion-ai-data-center-designed-for-nvidia-chips-783489/",
-        "signal": null
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware",
-        "url": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576",
-        "signal": "D5"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "DeepSeek seeks to nearly triple valuation to $250B in 2027 Shanghai IPO",
-        "url": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/",
-        "signal": "B4"
+        "title": "Wall Street falls with chip stocks; AI concerns linger",
+        "url": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
+        "signal": "B2"
       }
     ],
     "trendforce": [],
     "searches": {
-      "A": 9,
-      "B": 10,
-      "C": 6,
-      "D": 10,
-      "E": 5,
-      "F": 3,
-      "G": 5
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 3,
+      "F": 2,
+      "G": 2
     }
   },
   "lasting_events": [
@@ -345,16 +288,16 @@
       "category": "A",
       "name": "Rentowność 10Y USA",
       "name_en": "US 10Y Treasury yield",
-      "value": 4.88,
+      "value": 4.86,
       "unit": "%",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "status": "yellow",
       "points": 27.78,
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "note": "Treasury (zamknięcie 11.12): 10Y 4,88% (10.12: 4,93%; 9.12: 4,92%); FRED DGS10 do 9.12: 4,92% (opóźnienie). W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 14.12: brak nowej sesji od 11.12 (Treasury, FRED DGS10 do 10.12: 4,93%) → 🟡 bez zmian. Kontrola 14.12 wieczorem: sesja poniedziałkowa trwa, Treasury bez zamknięcia; śródsesyjnie 10Y ok. 4,85% (AP za BNN Bloomberg) → 🟡 bez zmian.",
-      "note_en": "Treasury (close 11 Dec): 10Y 4.88% (10 Dec: 4.93%; 9 Dec: 4.92%); FRED DGS10 through 9 Dec: 4.92% (lag). Within 4.5–5.25% → 🟡 unchanged. Check 14 Dec: no new session since 11 Dec (Treasury; FRED DGS10 to 10 Dec: 4.93%) → 🟡 unchanged. Evening check 14 Dec: the Monday session is still open, no Treasury close; intraday 10Y about 4.85% (AP via BNN Bloomberg) → 🟡 unchanged.",
+      "note": "Treasury (zamknięcie 14.12): 10Y 4,86% (11.12: 4,88%; 10.12: 4,93%). FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
+      "note_en": "Treasury (14 Dec close): 10Y 4.86% (11 Dec: 4.88%; 10 Dec: 4.93%). FRED DGS10 – lagged confirmation. Within 4.5–5.25% → 🟡 unchanged.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -497,26 +440,16 @@
       "name_en": "Hyperscaler capex guidance",
       "value": null,
       "unit": null,
-      "as_of": "2026-10-29",
+      "as_of": "2026-12-14",
       "status": "green",
-      "points": 5.0,
+      "points": 0.0,
       "max_points": 40.0,
       "preliminary": false,
-      "source": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
-      "note": "Bez zmian prognoz capeksu od wyników z 29–30.10 (Amazon ok. 220 mld USD w 2026 r. i „znacząco więcej” w 2027 r.; pozostali podnieśli lub utrzymali plany) → 🟢. Oracle ogłosił 7.12 termin wyników za II kw. FY2027: 14.12 po sesji (ostatnia prognoza FY2027: 90–95 mld USD capeksu, wrzesień; I kw. capex 28,5 mld USD, FCF −5 mld USD). TrendForce (4.12) oczekuje, że Oracle „bardziej znacząco” obniży capex – szacunek analityków, nie zmiana prognozy. Prognoza w punktach: obniżka capeksu Oracle 14.12 → 🔴, prawdopodobieństwo 0,25 (ocena własna). Nota: Bloomberg Intelligence (7.12) obniżył o ok. 40% prognozę capeksu neocloudów i deweloperów centrów danych na lata 2027–2030 (do 754,8 mld USD) – szacunek analityków, nie hiperskalerów. Kontrola 14.12: zapowiedzi wyników Oracle (po sesji 14.12) bez zmiany planu; Zacks podaje prognozę FY2027 jako ok. 70 mld USD capeksu netto bez 20–25 mld USD przedpłat klientów (łącznie 90–95 mld USD). Chińskie platformy (nota, Reuters 2.12): Tencent, Alibaba i ByteDance przesuwają budżety z Nvidii na chipy krajowe; trzy źródła oczekują wolniejszego wzrostu inwestycji chińskich chmur – bez ogłoszonej obniżki planów, wpływ na D2 (zamówienia DRAM chińskich CSP). Kontrola 14.12 wieczorem (ok. 22:00): wyniki Oracle jeszcze nieopublikowane (po sesji, telekonferencja 17:00 ET); akcje Oracle ok. +3,3% w trakcie sesji (AP za BNN Bloomberg) → 🟢 bez zmian, prognoza w punktach utrzymana do publikacji. Nota (Reuters 14.12): Barclays szacuje wydatki sześciu największych firm technologicznych na infrastrukturę AI na 767 mld USD w tym roku i ponad 1,3 bln USD w przyszłym – szacunek analityków, nie prognoza spółek.",
-      "note_en": "No change in capex guidance since the 29–30 Oct results (Amazon about USD 220bn in 2026 and \"significantly more\" in 2027; the others raised or kept plans) → 🟢. On 7 Dec Oracle set its fiscal Q2 2027 results for 14 Dec after the close (latest FY2027 guidance: USD 90–95bn capex, September; Q1 capex USD 28.5bn, FCF −USD 5bn). TrendForce (4 Dec) expects Oracle to revise capex down \"more substantially\" – an analyst estimate, not a guidance change. Outlook in points: an Oracle capex cut on 14 Dec → 🔴, probability 0.25 (own estimate). Note: Bloomberg Intelligence (7 Dec) cut its 2027–2030 capex forecast for neoclouds and data-center developers by about 40% (to USD 754.8bn) – an analyst estimate, not hyperscalers'. Check 14 Dec: previews of Oracle results (after the 14 Dec session) show no plan change; Zacks gives FY2027 guidance as about USD 70bn net capex excluding USD 20–25bn of customer prepayments (USD 90–95bn in total). Chinese platforms (note, Reuters 2 Dec): Tencent, Alibaba and ByteDance shift budgets from Nvidia to domestic chips; three sources expect slower growth in Chinese cloud investment – no announced cut, relevant to D2 (Chinese CSP DRAM orders). Evening check 14 Dec (about 22:00 CET): Oracle results not yet published (after the close, call at 5 p.m. ET); Oracle shares about +3.3% intraday (AP via BNN Bloomberg) → 🟢 unchanged, outlook kept until publication. Note (Reuters 14 Dec): Barclays estimates the six largest tech companies' AI infrastructure spending at USD 767bn this year and over USD 1.3tn next year – an analyst estimate, not company guidance.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+      "note": "Oracle (8-K, 14.12, źródło pierwotne): potwierdził prognozę capeksu na FY2027 – 90–95 mld USD (ok. 70 mld USD wydatku netto); w II kw. capex ok. 30,8 mld USD przyspieszony przez wcześniejsze oddanie mocy, FCF −24,4 mld USD; w II poł. FY2027 FCF ok. −5 mld USD, dodatni w II poł. FY2028; pozyskał 20 mld USD (ok. 10 mld w akcjach i 10 mld w obligacjach) i deklaruje pełne finansowanie cyklu FY2027–2030. Przychody 22,1 mld USD (+38% r/r). Prognoza w punktach (obniżka capeksu Oracle 14.12, p = 0,25) nie zmaterializowała się i wygasa. Pozostali hiperskalerzy bez zmian prognoz od 29–30.10 → 🟢 bez zmian. Nota: RPO Oracle 638 mld USD wobec 664 mld USD kwartał wcześniej (spadek sekwencyjny; wg Investing.com portfel zamówień pod lupą po nowych ograniczeniach USA dla zdalnego dostępu do chipów AI) – nota w C3. Chińskie platformy: bez ogłoszonych obniżek planów.",
+      "note_en": "Oracle (8-K, 14 Dec, primary source): reaffirmed FY2027 capex guidance of USD 90–95bn (about USD 70bn net cash outlay); Q2 capex about USD 30.8bn, brought forward by early delivery of capacity, FCF −USD 24.4bn; 2H FY2027 FCF about −USD 5bn, positive in 2H FY2028; raised USD 20bn (about USD 10bn in equity and USD 10bn in notes) and says the FY2027–2030 investment cycle is fully funded. Revenue USD 22.1bn (+38% y/y). The outlook in points (an Oracle capex cut on 14 Dec, p = 0.25) did not materialise and expires. Other hyperscalers have not changed guidance since 29–30 Oct → 🟢 unchanged. Note: Oracle RPO USD 638bn vs USD 664bn a quarter earlier (a sequential decline; per Investing.com the backlog is under scrutiny after new US limits on remote access to AI chips) – noted in C3. Chinese platforms: no announced plan cuts.",
       "status_since": "2026-10-06",
-      "status_prev": "green",
-      "outlook": {
-        "status": "red",
-        "probability": 0.25,
-        "decision_date": "2026-12-14",
-        "basis": "Wyniki Oracle za II kw. FY2027 (14.12): możliwa obniżka prognozy capeksu FY2027 (90–95 mld USD); TrendForce (4.12) oczekuje wyraźniejszej obniżki, spółka nie sygnalizowała zmiany.",
-        "basis_en": "Oracle fiscal Q2 2027 results (14 Dec): a possible cut to FY2027 capex guidance (USD 90–95bn); TrendForce (4 Dec) expects a more substantial cut, the company has not signalled a change.",
-        "source": "https://www.marketscreener.com/news/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-ce7851d3da8df526",
-        "probability_source": "scheduled",
-        "added_points": 5.0
-      }
+      "status_prev": "green"
     },
     {
       "id": "B2",
@@ -525,14 +458,14 @@
       "name_en": "AI stocks vs home market (US, Korea, Japan)",
       "value": -7.7,
       "unit": "pp",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "status": "yellow",
       "points": 12.5,
       "max_points": 25.0,
       "preliminary": false,
-      "source": "https://finance.yahoo.com/quote/MAGS/history/",
-      "note": "USA (11.12, kurs z końca sesji; Yahoo Finance – wtórne): MAGS 63,03 USD wobec 65,96 USD na koniec 2025 r. (−4,4%), S&P 500 ok. 7068 pkt (+0,3% w sesji; Trading Economics – wtórne) wobec 6845,50 pkt (+3,3%) → ok. −7,7 pp (10.12: −8,3 pp). Odbicie po czwartkowej wyprzedaży: Broadcom ok. +7–9%, Micron ok. +7%, Meta ok. +5%. Korea: 11.12 KOSPI −4,3% śróddziennie, SK hynix ok. −7%, Samsung Electronics ok. −5% (wtórne); brak zestawienia od początku roku. Japonia: brak zestawienia Advantest/Tokyo Electron vs TOPIX od początku roku. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Kontrola 14.12: brak sesji w USA od 11.12. Azja 14.12 (śróddziennie; investingLive, CNBC – wtórne): KOSPI ok. +1,3–2%, SK hynix ok. +3–4%, Samsung ok. +1%, Nikkei ok. +1,9%; w ubiegłym tygodniu Nvidia −8%, Alphabet −5,6% (CNBC). → 🟡 bez zmian.",
-      "note_en": "US (11 Dec, end-of-session price; Yahoo Finance – secondary): MAGS USD 63.03 vs USD 65.96 at end-2025 (−4.4%), S&P 500 about 7,068 (+0.3% on the day; Trading Economics – secondary) vs 6,845.50 (+3.3%) → about −7.7 pp (10 Dec: −8.3 pp). Rebound after Thursday's sell-off: Broadcom about +7–9%, Micron about +7%, Meta about +5%. Korea: on 11 Dec KOSPI −4.3% intraday, SK hynix about −7%, Samsung Electronics about −5% (secondary); no year-to-date comparison available. Japan: no year-to-date Advantest/Tokyo Electron vs TOPIX comparison. The riskiest available measure – US → 🟡 unchanged. Check 14 Dec: no US session since 11 Dec. Asia 14 Dec (intraday; investingLive, CNBC – secondary): KOSPI about +1.3–2%, SK hynix about +3–4%, Samsung about +1%, Nikkei about +1.9%; last week Nvidia −8%, Alphabet −5.6% (CNBC). → 🟡 unchanged.",
+      "source": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
+      "note": "USA: Reuters (14.12) – S&P 500 −1,17% do 6983,69 pkt, Nasdaq −1,19%, indeksy chipów i technologii w dół; MAGS bez zestawienia z 14.12 – ostatni pełny odczyt 11.12: ok. −7,7 pp wobec S&P 500 od początku roku; spadek spółek AI szerszy niż rynku utrzymuje miarę w przedziale 0–10 pp. Korea 15.12 (śróddziennie; AFP, Investing.com – wtórne): KOSPI −3 do −4% (poniżej 5000 pkt), SK hynix −4,5%, Samsung −3%; brak zestawienia od początku roku. Japonia: Nikkei −0,8%, TOPIX −0,7%; brak zestawienia Advantest/Tokyo Electron. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
+      "note_en": "US: Reuters (14 Dec) – S&P 500 −1.17% to 6,983.69, Nasdaq −1.19%, chip and tech indices lower; no MAGS figure for 14 Dec – last full reading 11 Dec: about −7.7 pp vs the S&P 500 year to date; AI stocks falling more than the market keep the measure in the 0–10 pp range. Korea 15 Dec (intraday; AFP, Investing.com – secondary): KOSPI −3 to −4% (below 5,000), SK hynix −4.5%, Samsung −3%; no year-to-date comparison. Japan: Nikkei −0.8%, TOPIX −0.7%; no Advantest/Tokyo Electron comparison. Highest-risk available measure – US → 🟡 unchanged.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -703,16 +636,16 @@
       "category": "D",
       "name": "Stawki wynajmu GPU",
       "name_en": "GPU rental rates",
-      "value": -10.9,
+      "value": -15.0,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-14",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 12.12, sprawdzone 13.12): +7,9% d/d, +6,3% w 7 dni, −10,9% w 30 dni (11.12: −13,8%). Spadek spot w miesiąc poniżej 15% i brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian; sobotnie odbicie oddala próg wczesnego ostrzeżenia. Kontrola 14.12: Ornn OCPI H100 – ostatnie rozliczenie 12.12 (3,02 USD/h wg strony porównawczej Ornn); Silicon Data B200 7,68 USD/h (10.12) – bez odczytu stawek kontraktowych → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (12 Dec settle, checked 13 Dec): +7.9% d/d, +6.3% over 7 days, −10.9% over 30 days (11 Dec: −13.8%). Spot decline in a month below 15% and no contract (1-year+) reading → 🟡 unchanged; Saturday's rebound moves the early-warning threshold further away. Check 14 Dec: Ornn OCPI H100 – last settlement 12 Dec (USD 3.02/h per Ornn comparison page); Silicon Data B200 USD 7.68/h (10 Dec) – no contract-rate reading → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 14.12): 2,71 USD/h, −4,9% d/d, −8,4% w 7 dni, −15,0% w 30 dni (12.12: −10,9%). Spot w miesiąc dokładnie na progu wczesnego ostrzeżenia (≥ 15%) przy braku odczytu stawek kontraktowych (1 rok+) – oba warianty dają 🟡; 🔴 wymaga spadku stawek kontraktowych → 🟡 bez zmian, blisko progu. Potwierdzenie spadku kontraktów (np. Silicon Data, raporty neocloudów) podniosłoby status do 🔴 i uruchomiło wyzwalacz D.",
+      "note_en": "Ornn OCPI H100 (14 Dec settle): USD 2.71/h, −4.9% d/d, −8.4% over 7 days, −15.0% over 30 days (12 Dec: −10.9%). Spot over the month exactly at the early-warning threshold (≥ 15%) with no contract (1-year+) reading – both variants give 🟡; 🔴 requires falling contract rates → 🟡 unchanged, near threshold. Confirmed falling contract rates (e.g. Silicon Data, neocloud reports) would lift the status to 🔴 and set off the D trigger.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -838,14 +771,14 @@
       "name_en": "10Y–2Y yield curve",
       "value": 0.14,
       "unit": "pp",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "status": "yellow",
       "points": 10.0,
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "note": "Treasury 11.12: 2Y 4,74%, 10Y 4,88% → 0,14 pp (10.12: 0,15; FRED T10Y2Y 10.12: 0,15). W tydzień (od 4.12: 2Y 4,79%, 10Y 5,01%) 2Y −5 pb, 10Y −13 pb; w miesiąc (od 10.11: 2Y 4,73%, 10Y 4,98%) 2Y +1 pb, 10Y −10 pb. W obu okresach spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); wzrost 2Y, który wskazywał zaostrzanie polityki, wygasł (miesięcznie +1 pb). Obraz mieszany bez zaostrzania przez krzywą – jak 26.11 → 🟡 (wcześniej 🔴). Podwyżka Fed z 9.12 liczy się w E3. Kontrola 14.12: brak nowej sesji od 11.12; FRED T10Y2Y 11.12: 0,14 pp (zgodne z Treasury) → 🟡 bez zmian.",
-      "note_en": "Treasury 11 Dec: 2Y 4.74%, 10Y 4.88% → 0.14 pp (10 Dec: 0.15; FRED T10Y2Y 10 Dec: 0.15). Over a week (from 4 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −5 bp, 10Y −13 bp; over a month (from 10 Nov: 2Y 4.73%, 10Y 4.98%) 2Y +1 bp, 10Y −10 bp. In both periods flattening via a falling 10Y (slowdown expectations); the 2Y rise that signalled policy tightening has faded (+1 bp over the month). Mixed picture with no tightening via the curve – as on 26 Nov → 🟡 (previously 🔴). The Fed hike of 9 Dec counts in E3. Check 14 Dec: no new session since 11 Dec; FRED T10Y2Y 11 Dec: 0.14 pp (matches Treasury) → 🟡 unchanged.",
+      "note": "Treasury 14.12: 2Y 4,72%, 10Y 4,86% → 0,14 pp (11.12: 0,14). W tydzień (od 7.12: 2Y 4,79%, 10Y 5,01%) 2Y −7 pb, 10Y −15 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia) przy lekko spadającym 2Y; w miesiąc (od 13.11, wcześniejsze raporty) 10Y niżej, 2Y bez wyraźnego wzrostu. Obraz mieszany, bez zaostrzania przez krzywą → 🟡 bez zmian. Podwyżka Fed z 9.12 liczy się w E3.",
+      "note_en": "Treasury 14 Dec: 2Y 4.72%, 10Y 4.86% → 0.14 pp (11 Dec: 0.14). Over the week (from 7 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −7 bp, 10Y −15 bp – flattening via a falling 10Y (slowdown expectations) with a slightly falling 2Y; over the month (from 13 Nov, earlier reports) 10Y lower, 2Y without a clear rise. Mixed picture, no tightening via the curve → 🟡 unchanged. The Fed hike of 9 Dec counts in E3.",
       "status_since": "2026-12-11",
       "status_prev": "red"
     },
@@ -872,16 +805,16 @@
       "category": "E",
       "name": "Bank Japonii i carry trade na jenie",
       "name_en": "Bank of Japan and the yen carry trade",
-      "value": 161.4,
+      "value": 161.8,
       "unit": "JPY/USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "status": "yellow",
       "points": 10.0,
       "max_points": 20.0,
       "preliminary": false,
-      "source": "https://tradingeconomics.com/japan/currency",
-      "note": "BoJ: posiedzenie 17–18.12; Kyodo (8.12, za FXStreet – wtórne): BoJ planuje podwyżkę o 25 pb do 1,5% 18.12; swapy OIS wyceniały ją na ok. 86–93% (Reuters, ok. 1.12) → > 50% → 🟡 bez zmian. USD/JPY ok. 161,4 (11.12; Trading Economics – wtórne), ponad czteromiesięczne minimum jena; w miesiąc jen słabszy o ok. 1% – bez umocnienia. 🔴 wymagałby umocnienia jena o > 3% w 5 sesji przy podwyżce. Kontrola 14.12: USD/JPY ok. 161,40 (investingLive 14.12 – wtórne); Tankan dużych producentów +27, najwyżej od 1991 r.; rentowność 10Y JGB ok. 2,57% (+3 pb); podwyżka do 1,5% 18.12 szeroko oczekiwana (OIS ok. 83,5% wg Nero Signal – data niepewna). Jen bez umocnienia → 🟡 bez zmian.",
-      "note_en": "BoJ: meeting 17–18 Dec; Kyodo (8 Dec, via FXStreet – secondary): the BoJ plans a 25 bp hike to 1.5% on 18 Dec; OIS priced it at about 86–93% (Reuters, around 1 Dec) → > 50% → 🟡 unchanged. USD/JPY about 161.4 (11 Dec; Trading Economics – secondary), the yen at a more than four-month low; over a month the yen is about 1% weaker – no strengthening. 🔴 would need the yen to strengthen by > 3% within 5 sessions alongside a hike. Check 14 Dec: USD/JPY about 161.40 (investingLive 14 Dec – secondary); large manufacturers' Tankan +27, highest since 1991; 10Y JGB yield about 2.57% (+3 bp); a hike to 1.5% on 18 Dec widely expected (OIS about 83.5% per Nero Signal – date uncertain). No yen strengthening → 🟡 unchanged.",
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
+      "note": "USD/JPY 161,81 (15.12, ok. 02:30 GMT; AFP – wtórne), 14.12: 161,83 – jen bez umocnienia, w miesiąc słabszy. Posiedzenie BoJ 17–18.12: podwyżka do 1,5% szeroko oczekiwana (Kyodo 8.12; OIS ok. 86–93% wg Reuters ok. 1.12; Investing.com 15.12: rynki oczekują podwyżek o 25 pb w Japonii, W. Brytanii i strefie euro w tym tygodniu) → > 50% → 🟡 bez zmian. 🔴 wymagałby umocnienia jena o > 3% w 5 sesji przy podwyżce.",
+      "note_en": "USD/JPY 161.81 (15 Dec, about 02:30 GMT; AFP – secondary), 14 Dec: 161.83 – no yen strengthening, weaker over the month. BoJ meeting 17–18 Dec: a hike to 1.5% widely expected (Kyodo 8 Dec; OIS about 86–93% per Reuters around 1 Dec; Investing.com 15 Dec: markets expect 25 bp hikes in Japan, Britain and the euro zone this week) → > 50% → 🟡 unchanged. 🔴 would need the yen to strengthen by > 3% within 5 sessions alongside a hike.",
       "status_since": "2026-10-16"
     },
     {
@@ -985,19 +918,14 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-14",
-      "title": "Wyniki Oracle za II kw. FY2027 po sesji (B1, A5)",
-      "title_en": "Oracle fiscal Q2 2027 results after the session (B1, A5)"
-    },
-    {
       "date": "2026-12-15",
-      "title": "Głosowanie w Mandan (Dakota Płn.) w sprawie centrum danych (C5, F1); PPI w USA",
-      "title_en": "Mandan (North Dakota) vote on a data center (C5, F1); US PPI"
+      "title": "PPI w USA; Beaufort County (Karolina Płd.) – dalsze prace nad 2-letnią pauzą (C5, F1)",
+      "title_en": "US PPI; Beaufort County (South Carolina) – further work on a 2-year pause (C5, F1)"
     },
     {
       "date": "2026-12-17",
-      "title": "Wyniki Micron (D2, D3); Census BTOS cykl 202625 (C2); Arizona Corporation Commission – taryfa APS (C5); PUCT – raporty z audytu sieci w Teksasie (F1, B5)",
-      "title_en": "Micron results (D2, D3); Census BTOS cycle 202625 (C2); Arizona Corporation Commission – APS tariff (C5); PUCT – Texas grid audit reports (F1, B5)"
+      "title": "Wyniki Micron (D2, D3); Census BTOS (C2); Lutnick przed Senatem w sprawie chipów Nvidii w Chinach (D5); ACC – taryfa APS (C5)",
+      "title_en": "Micron results (D2, D3); Census BTOS (C2); Lutnick before the Senate on Nvidia chips in China (D5); ACC – APS tariff (C5)"
     },
     {
       "date": "2026-12-18",
@@ -1006,8 +934,8 @@
     },
     {
       "date": "2026-12-21",
-      "title": "Eksport Korei 1–20.12 (D6); ostateczne głosowanie Rapid City (F1)",
-      "title_en": "Korea exports 1–20 Dec (D6); Rapid City final vote (F1)"
+      "title": "Eksport Korei 1–20.12 (D6); Anthropic w Nasdaq-100; ostateczne głosowanie Rapid City (F1)",
+      "title_en": "Korea exports 1–20 Dec (D6); Anthropic joins the Nasdaq-100; Rapid City final vote (F1)"
     },
     {
       "date": "2026-12-23",
