@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T07:57:17+01:00",
+  "updated_at": "2026-12-15T21:57:03+01:00",
   "entry": {
     "kind": "short",
     "score": 640,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Barometr 640/1000 (−5): Oracle utrzymał plan inwestycji 90–95 mld USD, ale cena wynajmu GPU H100 spadła o 15% w miesiąc.",
-    "headline_en": "Barometer at 640/1000 (−5): Oracle kept its USD 90–95bn investment plan, but the H100 GPU rental price fell 15% in a month."
+    "headline": "Barometr 640/1000 (−5 wobec 14.12, bez zmian od rana): Nvidia na minimum roku, prezes nowojorskiego Fed zapowiada dalsze podwyżki stóp, a Oracle zyskuje ok. 10% po wynikach.",
+    "headline_en": "Barometer at 640/1000 (−5 vs 14 Dec, unchanged since the morning): Nvidia at its low for the year, the New York Fed president signals further rate hikes, and Oracle gains about 10% after results."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 640/1000 – o 5 punktów mniej niż w poprzednim raporcie, nadal w paśmie korekty. Oracle nie obniżył planu inwestycji: potwierdził 90–95 mld USD i pełne finansowanie do 2030 r., choć w kwartale wydał o 24,4 mld USD więcej gotówki, niż zarobił. Wall Street spadła o ok. 1,2%, KOSPI o 3–4%. Dalej Micron (czwartek) i Bank Japonii (piątek). Oracle potwierdza 90–95 mld USD na nowe moce obliczeniowe, a godzina wynajmu karty H100 jest o 15% tańsza niż miesiąc temu.",
-    "summary_en": "Score 640/1000 – 5 points lower than in the previous report, still in the correction band. Oracle did not cut its investment plan: it reaffirmed USD 90–95bn and full funding through 2030, even though in the quarter it spent USD 24.4bn more cash than it earned. Wall Street fell about 1.2%, KOSPI 3–4%. Next come Micron (Thursday) and the Bank of Japan (Friday). Oracle confirms USD 90–95bn for new computing capacity, while an hour of H100 card rental is 15% cheaper than a month ago.",
+    "summary": "Wynik 640/1000 – o 5 punktów mniej niż 14.12, bez zmian od porannego raportu, w paśmie korekty. Bazowa inflacja hurtowa (PPI +0,4% m/m) przewyższyła oczekiwania, a prezes nowojorskiego Fed uznał dalsze podwyżki stóp za prawdopodobne. Rentowność 10-letnich obligacji USA: 4,84%; Hang Seng Tech −1%. Dalej Micron (czwartek) i Bank Japonii (piątek). Akcje Oracle wzrosły o ok. 10% po potwierdzeniu planu wydania 90–95 mld USD na moce obliczeniowe, a akcje Nvidii, głównego dostawcy chipów do takich inwestycji, spadły do minimum roku.",
+    "summary_en": "Score 640/1000 – 5 points lower than on 14 Dec, unchanged since the morning report, in the correction band. Core wholesale inflation (PPI +0.4% m/m) beat expectations, and the New York Fed president called further rate hikes likely. 10-year US Treasury yield: 4.84%; Hang Seng Tech −1%. Next come Micron (Thursday) and the Bank of Japan (Friday). Oracle shares rose about 10% after it confirmed a plan to spend USD 90–95bn on computing capacity, while shares of Nvidia, the main chip supplier for such investments, fell to their low for the year.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -46,83 +46,86 @@
         "A1": {
           "date": "2026-12-15",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "changed"
+          "result": "changed",
+          "note": "10Y 4,84% (15.12)."
         },
         "A2": {
           "date": "2026-12-15",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "IG 0,99% (11.12); brak nowego odczytu premii AI."
+          "note": "IG 1,01% (14.12); brak nowego odczytu premii AI."
         },
         "A3": {
           "date": "2026-12-15",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged",
-          "note": "FRED 11.12: 3,80% – bez nowego odczytu."
+          "result": "changed",
+          "note": "14.12: 3,85% – status bez zmian."
         },
         "A5": {
           "date": "2026-12-15",
-          "source": "https://www.securitasglobal.com/risk-perspectives/oracle-cds-record-288-basis-points-ai-debt/",
+          "source": "https://www.businessday.co.za/world/international-companies/2026-10-15-ai-credit-fears-push-tech-default-insurance-to-record-highs/",
           "result": "unchanged",
-          "note": "Wyszukiwania CDS record / SoftBank CDS XII 2026 – brak nowych rekordów."
+          "note": "Wyszukiwanie CDS record XII 2026 (Oracle, SoftBank, Meta, CoreWeave) – brak nowych rekordów po 25.11."
         },
         "A6": {
           "date": "2026-12-15",
-          "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+          "source": "https://www.marketscreener.com/news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-ce7851d2d88df225",
           "result": "unchanged",
-          "note": "Brak nowego odczytu spreadów ABS/CMBS."
+          "note": "Brak nowego odczytu spreadów ABS/CMBS; emisje Applied Digital i TeraWulf (ok. 6,75 mld USD) – nota z wcześniejszych dni."
         },
         "A7": {
           "date": "2026-12-15",
-          "source": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298",
+          "source": "https://news.bgov.com/bankruptcy-law/coreweaves-brazen-dream-crashes-into-reality-as-yields-top-15",
           "result": "unchanged",
           "note": "Brak nowych notowań obligacji neocloudów po 14.12."
         },
         "A8": {
           "date": "2026-12-15",
-          "source": "https://usd.ai/blog/gpu-private-credit",
+          "source": "https://finance.yahoo.com/markets/stocks/articles/private-credit-faces-2-distinct-181852402.html",
           "result": "unchanged",
-          "note": "Wyszukiwania downgrade/force majeure/GPU-backed loan/private credit redemptions – brak nowych zdarzeń."
+          "note": "Wyszukiwania downgrade/GPU-backed/private credit redemptions 15.12 – brak nowych zdarzeń."
         },
         "B1": {
           "date": "2026-12-15",
-          "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
           "result": "unchanged",
-          "note": "Oracle potwierdził 90–95 mld USD; prognoza w punktach wygasa."
+          "note": "Brak zmian prognoz capeksu; ankieta BofA (15.12): 56% zarządzających oczekuje cięcia capeksu przez dużego inwestora AI w 6 mies. – nota, nie odczyt."
         },
         "B2": {
           "date": "2026-12-15",
-          "source": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
-          "result": "unchanged"
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+          "result": "unchanged",
+          "note": "Nvidia nowe minimum roku; brak ostatecznych zamknięć i zestawienia MAGS."
         },
         "B4": {
           "date": "2026-12-15",
-          "source": "https://news.futunn.com/en/post/1007280814/hong-kong-stock-market-close-three-major-indices-close-higher",
-          "result": "unchanged",
-          "note": "Zamknięcie HSTECH 14.12 bez zmian; sesja 15.12 w toku (Hang Seng −1,1 do −1,3% śróddziennie); zamknięcia STAR 50 z 14.12 nie znaleziono."
+          "source": "https://www.thestandard.com.hk/finance/article/351427/Hang-Seng-Index-narrows-losses-in-afternoon-on-Tuesday-MiniMax-down-12-percent",
+          "result": "changed",
+          "note": "HSTECH 3596,52 (−1,00%) → −41,6% od szczytu."
         },
         "B5": {
           "date": "2026-12-15",
-          "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned",
+          "source": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
           "result": "unchanged",
-          "note": "Cleanview bez aktualizacji udziału."
+          "note": "Cleanview bez aktualizacji udziału; brak nowych decyzji 15.12."
         },
         "C5": {
           "date": "2026-12-15",
-          "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned",
+          "source": "https://www.govtech.com/artificial-intelligence/denton-texas-approves-data-center-development-moratorium",
           "result": "unchanged",
-          "note": "NY S10642 nadal niepodpisana; Beaufort County (SC) – druga lektura pauzy 2-letniej; skala i tak na maksimum."
+          "note": "Brak nowych ustaw stanowych 15.12; skala na maksimum."
         },
         "D1": {
           "date": "2026-12-15",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed"
+          "result": "unchanged",
+          "note": "Ostatnie rozliczenie 14.12 (−15,0% w 30 dni); brak nowszego."
         },
         "D2": {
           "date": "2026-12-15",
           "source": "https://www.trendforce.com/presscenter/news",
           "result": "unchanged",
-          "note": "Brak nowych komunikatów TrendForce od 11.12; Digitimes 14.12 o udziałach HBM – bez zmian zamówień."
+          "note": "Brak nowych komunikatów TrendForce o DRAM/HBM od 11.12."
         },
         "D6": {
           "date": "2026-12-15",
@@ -133,30 +136,32 @@
         "E2": {
           "date": "2026-12-15",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "changed"
+          "result": "changed",
+          "note": "0,17 pp (15.12)."
         },
         "E3": {
           "date": "2026-12-15",
-          "source": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
+          "source": "https://pro.thestreet.com/stock-market-today/2026-12-15",
           "result": "unchanged",
-          "note": "Musalem i Kashkari (AFP 15.12) – kolejne podwyżki możliwe; bez nowej decyzji."
+          "note": "Williams – dalsze zacieśnienie prawdopodobne; bez nowej decyzji."
         },
         "E4": {
           "date": "2026-12-15",
           "source": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
-          "result": "changed"
+          "result": "unchanged",
+          "note": "Brak nowszego kursu niż poranny 161,81; BoJ 18.12."
         },
         "F1": {
           "date": "2026-12-15",
-          "source": "https://www.actionnews5.com/2026/12/15/panola-county-supervisors-vote-down-data-center-moratorium-request/",
+          "source": "https://www.fox4news.com/news/denton-passes-90-day-moratorium-new-data-center-developments",
           "result": "unchanged",
-          "note": "Lokalne decyzje 14.12 (Panola – odrzucone, Chelan – odrzucone, Beaufort – druga lektura, Butte County SD – 5-letnie moratorium, jedno źródło); bez nowego moratorium stanowego."
+          "note": "Brak nowych moratoriów stanowych 15.12 (Denton z 1.12 już ujęty)."
         },
         "G2": {
           "date": "2026-12-15",
-          "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
+          "source": "https://thenewstack.io/openai-spacexai-meta-price-war",
           "result": "unchanged",
-          "note": "Brak nowych obniżek cen modeli frontier w XII."
+          "note": "Brak nowych obniżek cen modeli frontier."
         },
         "G3": {
           "date": "2026-12-15",
@@ -168,26 +173,19 @@
           "date": "2026-12-15",
           "source": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
           "result": "unchanged",
-          "note": "Brak nowych premier open-weight o wyższym wyniku (Qwen4-35B-A3B z 3–4.12 – model mały)."
+          "note": "Brak nowych premier open-weight 15.12."
         }
       },
-      "reuters": [
-        {
-          "date": "2026-12-14",
-          "title": "Wall Street falls with chip stocks; AI concerns linger",
-          "url": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
-          "signal": "B2"
-        }
-      ],
+      "reuters": [],
       "trendforce": [],
       "searches": {
-        "A": 4,
-        "B": 5,
+        "A": 5,
+        "B": 6,
         "C": 2,
-        "D": 4,
-        "E": 3,
+        "D": 3,
+        "E": 2,
         "F": 2,
-        "G": 2
+        "G": 1
       }
     },
     "lasting_events": [
@@ -303,16 +301,16 @@
         "category": "A",
         "name": "Rentowność 10Y USA",
         "name_en": "US 10Y Treasury yield",
-        "value": 4.86,
+        "value": 4.84,
         "unit": "%",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 14.12): 10Y 4,86% (11.12: 4,88%; 10.12: 4,93%). FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-        "note_en": "Treasury (14 Dec close): 10Y 4.86% (11 Dec: 4.88%; 10 Dec: 4.93%). FRED DGS10 – lagged confirmation. Within 4.5–5.25% → 🟡 unchanged.",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "note": "Treasury (zamknięcie 15.12): 10Y 4,84% (14.12: 4,86%; 11.12: 4,88%). FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
+        "note_en": "Treasury (close 15 Dec): 10Y 4.84% (14 Dec: 4.86%; 11 Dec: 4.88%). FRED DGS10 – delayed confirmation. Within 4.5–5.25% → 🟡 unchanged.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -341,14 +339,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 11.12: 3,80% (10.12: 3,76%; 9.12: 3,65%) – trzeci kolejny wzrost. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 11.12: 0,99% (10.12: 0,97%). Niski spread junk przy bardzo wysokich premiach neocloudów (A7) i rekordach CDS (A5) nadal wskazuje stres sektorowy, nie systemowy; bez wspólnego ruchu credit_spreads. Kontrola 14.12 wieczorem: nowy odczyt FRED za 11.12 → 🟡 bez zmian.",
-        "note_en": "FRED BAMLH0A0HYM2 11 Dec: 3.80% (10 Dec: 3.76%; 9 Dec: 3.65%) – a third consecutive rise. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 11 Dec: 0.99% (10 Dec: 0.97%). A low junk spread alongside very high neocloud premiums (A7) and CDS records (A5) still points to sector, not systemic, stress; no joint credit_spreads move. Evening check 14 Dec: new FRED reading for 11 Dec → 🟡 unchanged.",
+        "note": "FRED BAMLH0A0HYM2 14.12: 3,85% (11.12: 3,80%; 10.12: 3,76%; 9.12: 3,65%) – czwarty kolejny wzrost. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 14.12: 1,01% (11.12: 0,99%). Junk nadal daleko od progu 🔴 przy bardzo wysokich premiach neocloudów (A7) – stres raczej sektorowy niż systemowy, choć oba spready rosną od tygodnia; bez wspólnego ruchu credit_spreads (A2 bez nowego odczytu).",
+        "note_en": "FRED BAMLH0A0HYM2 14 Dec: 3.85% (11 Dec: 3.80%; 10 Dec: 3.76%; 9 Dec: 3.65%) – a fourth consecutive rise. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 14 Dec: 1.01% (11 Dec: 0.99%). Junk still far from the 🔴 threshold while neocloud premiums are very high (A7) – stress looks sectoral rather than systemic, although both spreads have been rising for a week; no joint credit_spreads move (A2 has no new reading).",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -478,10 +476,9 @@
         "points": 12.5,
         "max_points": 25.0,
         "preliminary": false,
-        "source": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
-        "note": "USA: Reuters (14.12) – S&P 500 −1,17% do 6983,69 pkt, Nasdaq −1,19%, indeksy chipów i technologii w dół; MAGS bez zestawienia z 14.12 – ostatni pełny odczyt 11.12: ok. −7,7 pp wobec S&P 500 od początku roku; spadek spółek AI szerszy niż rynku utrzymuje miarę w przedziale 0–10 pp. Korea 15.12 (śróddziennie; AFP, Investing.com – wtórne): KOSPI −3 do −4% (poniżej 5000 pkt), SK hynix −4,5%, Samsung −3%; brak zestawienia od początku roku. Japonia: Nikkei −0,8%, TOPIX −0,7%; brak zestawienia Advantest/Tokyo Electron. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
-        "note_en": "US: Reuters (14 Dec) – S&P 500 −1.17% to 6,983.69, Nasdaq −1.19%, chip and tech indices lower; no MAGS figure for 14 Dec – last full reading 11 Dec: about −7.7 pp vs the S&P 500 year to date; AI stocks falling more than the market keep the measure in the 0–10 pp range. Korea 15 Dec (intraday; AFP, Investing.com – secondary): KOSPI −3 to −4% (below 5,000), SK hynix −4.5%, Samsung −3%; no year-to-date comparison. Japan: Nikkei −0.8%, TOPIX −0.7%; no Advantest/Tokyo Electron comparison. Highest-risk available measure – US → 🟡 unchanged.",
-        "conflict_of_interest": true,
+        "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+        "note": "USA: 15.12 Nvidia na nowym minimum roku (ok. 119,8–120,2 USD, −2,8% śróddziennie; ok. −50% od października; Yahoo Finance, FXEmpire – wtórne); Oracle +10–11% po wynikach; indeksy przed zamknięciem: S&P 500 ok. −0,9%, Dow ok. −1,4%, Nasdaq ok. −0,4% (Yahoo Finance, 7 min przed zamknięciem) – ostatecznych zamknięć nie znaleziono. MAGS: ostatni pełny odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; spadek Nvidii może poszerzyć tę lukę ku progowi 10 pp – blisko progu, do sprawdzenia przy następnym zestawieniu. Korea (15.12, AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
+        "note_en": "US: on 15 Dec Nvidia hit a new low for the year (about USD 119.8–120.2, −2.8% intraday; about −50% since October; Yahoo Finance, FXEmpire – secondary); Oracle +10–11% after results; indices shortly before the close: S&P 500 about −0.9%, Dow about −1.4%, Nasdaq about −0.4% (Yahoo Finance, 7 min before the close) – final closes not found. MAGS: last full reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; Nvidia's fall may widen the gap towards the 10 pp threshold – near threshold, to be checked at the next comparison. Korea (15 Dec, AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Riskiest available measure – US → 🟡 unchanged.",
         "status_since": "2026-10-06",
         "status_prev": "yellow"
       },
@@ -508,16 +505,16 @@
         "category": "B",
         "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
         "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-        "value": 41.1,
+        "value": 41.6,
         "unit": "%",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "status": "red",
         "points": 15.0,
         "max_points": 15.0,
         "preliminary": false,
-        "source": "https://news.futunn.com/en/post/1007280814/hong-kong-stock-market-close-three-major-indices-close-higher",
-        "note": "Hang Seng Tech: zamknięcie 14.12 – 3632,82 pkt (+2,04%; Futu/Cailian, Longbridge, The Standard – wtórne, zgodne) → −41,1% od 52-tygodniowego szczytu 6162,47 pkt. STAR 50: ostatnie potwierdzone zamknięcie 11.12 – 1347,97 pkt (−2,82%; cnfin, Investing.com) → −38,3% od szczytu 2185,83 pkt (9.07); zamknięcia z 14.12 nie znaleziono (śródsesyjnie ok. 1321 pkt, −2%; 10jqka – wtórne). Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: obawy o finansowanie AI po wyprzedaży na Wall Street – przyczyna AI, nie chińska regulacja; w Hongkongu wsparcie kupujących z kontynentu (Southbound) – nota. Nota (Reuters 10.12): DeepSeek rozważa wycenę ok. 250 mld USD w IPO na STAR Market.",
-        "note_en": "Hang Seng Tech: 14 Dec close 3,632.82 (+2.04%; Futu/Cailian, Longbridge, The Standard – secondary, consistent) → −41.1% from the 52-week high of 6,162.47. STAR 50: last confirmed close 11 Dec – 1,347.97 (−2.82%; cnfin, Investing.com) → −38.3% from the 2,185.83 high (9 Jul); no 14 Dec close found (intraday about 1,321, −2%; 10jqka – secondary). Both measures in the 30–45% range → 🔴 unchanged. Cause: AI funding worries after the Wall Street sell-off – an AI cause, not Chinese regulation; in Hong Kong mainland (Southbound) buyers stepped in – note. Note (Reuters 10 Dec): DeepSeek weighs a valuation of about USD 250bn in a STAR Market IPO.",
+        "source": "https://www.thestandard.com.hk/finance/article/351427/Hang-Seng-Index-narrows-losses-in-afternoon-on-Tuesday-MiniMax-down-12-percent",
+        "note": "Hang Seng Tech: zamknięcie 15.12 – 3596,52 pkt (−1,00%; The Standard, Moomoo/Futu – wtórne, zgodne) → −41,6% od 52-tygodniowego szczytu 6162,47 pkt. STAR 50: ostatnie potwierdzone zamknięcie 11.12 – 1347,97 pkt (cnfin) → −38,3% od szczytu 2185,83 pkt (9.07); zamknięć z 14–15.12 nie znaleziono. Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: wyprzedaż spółek AI i wysokie rentowności w USA (MiniMax −12%, Z.AI −5%) – przyczyna AI, nie chińska regulacja.",
+        "note_en": "Hang Seng Tech: close 15 Dec – 3,596.52 (−1.00%; The Standard, Moomoo/Futu – secondary, consistent) → −41.6% from the 52-week high of 6,162.47. STAR 50: last confirmed close 11 Dec – 1,347.97 (cnfin) → −38.3% from the 2,185.83 high (9 Jul); closes for 14–15 Dec not found. Both measures within 30–45% → 🔴 unchanged. Cause: sell-off in AI stocks and high US yields (MiniMax −12%, Z.AI −5%) – an AI cause, not Chinese regulation.",
         "status_since": "2026-11-30",
         "status_prev": "black"
       },
@@ -784,16 +781,16 @@
         "category": "E",
         "name": "Krzywa 10Y–2Y",
         "name_en": "10Y–2Y yield curve",
-        "value": 0.14,
+        "value": 0.17,
         "unit": "pp",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "status": "yellow",
         "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 14.12: 2Y 4,72%, 10Y 4,86% → 0,14 pp (11.12: 0,14). W tydzień (od 7.12: 2Y 4,79%, 10Y 5,01%) 2Y −7 pb, 10Y −15 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia) przy lekko spadającym 2Y; w miesiąc (od 13.11, wcześniejsze raporty) 10Y niżej, 2Y bez wyraźnego wzrostu. Obraz mieszany, bez zaostrzania przez krzywą → 🟡 bez zmian. Podwyżka Fed z 9.12 liczy się w E3.",
-        "note_en": "Treasury 14 Dec: 2Y 4.72%, 10Y 4.86% → 0.14 pp (11 Dec: 0.14). Over the week (from 7 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −7 bp, 10Y −15 bp – flattening via a falling 10Y (slowdown expectations) with a slightly falling 2Y; over the month (from 13 Nov, earlier reports) 10Y lower, 2Y without a clear rise. Mixed picture, no tightening via the curve → 🟡 unchanged. The Fed hike of 9 Dec counts in E3.",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "note": "Treasury 15.12: 2Y 4,67%, 10Y 4,84% → 0,17 pp (14.12: 0,14). W tydzień (od 7.12: 2Y 4,79%, 10Y 5,01%) 2Y −12 pb, 10Y −17 pb – oba spadają, spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); dziś lekkie wystromienie przez spadek 2Y. Obraz mieszany → 🟡 bez zmian. Podwyżka Fed z 9.12 liczy się w E3.",
+        "note_en": "Treasury 15 Dec: 2Y 4.67%, 10Y 4.84% → 0.17 pp (14 Dec: 0.14). Over the week (from 7 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −12 bp, 10Y −17 bp – both falling, flattening via a lower 10Y (slowdown expectations); today a slight steepening via a lower 2Y. Mixed picture → 🟡 unchanged. The Fed hike of 9 Dec counts in E3.",
         "status_since": "2026-12-11",
         "status_prev": "red"
       },
@@ -809,9 +806,9 @@
         "points": 40.0,
         "max_points": 40.0,
         "preliminary": false,
-        "source": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
-        "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% (komunikat FOMC, głosowanie 12:0) – druga podwyżka w 2026 r. po 16.09. Projekcje (CNBC): mediana stopy na koniec 2027 r. 4,6% (9 uczestników – dwie podwyżki, 8 – trzy), inflacja bazowa 2,7% na 2027 r. Podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. 10Y 4,92% (< 5,25%) → bez wyzwalacza E; zdarzenie przejściowe (podwyżka przy 10Y > 5,25% byłaby trwała). Po decyzji S&P 500 −0,8%, Nasdaq −0,7% (CNBC). Kontrola 14.12: bez nowych decyzji; projekcje Fed zakładają dwie kolejne podwyżki w 2027 r. (CNBC 14.12) → 🔴 bez zmian.",
-        "note_en": "On 9 Dec the Fed raised its rate by 25 bp to 4.00–4.25% (FOMC statement, 12–0 vote) – the second hike of 2026 after 16 Sep. Projections (CNBC): median rate at end-2027 4.6% (9 participants – two hikes, 8 – three), core inflation 2.7% for 2027. A hike in the last 3 months → 🔴 unchanged. 10Y 4.92% (< 5.25%) → no E trigger; a transient event (a hike with 10Y > 5.25% would be lasting). After the decision the S&P 500 fell 0.8% and the Nasdaq 0.7% (CNBC). Check 14 Dec: no new decisions; Fed projections imply two more hikes in 2027 (CNBC 14 Dec) → 🔴 unchanged.",
+        "source": "https://pro.thestreet.com/stock-market-today/2026-12-15",
+        "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% (komunikat FOMC, 12:0) – druga podwyżka w 2026 r. Podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. 15.12: prezes NY Fed John Williams – dalsze zacieśnienie w przyszłym roku prawdopodobnie właściwe, AI trwałym źródłem inflacji (TheStreet – wtórne); bazowy PPI za listopad +0,4% m/m wobec oczekiwanych +0,2% (Yahoo Finance), w tym rekordowe wzrosty cen sprzętu AI. Goldman podniósł prawdopodobieństwo recesji w USA w 12 mies. do 20% z 15%. 10Y 4,84% (< 5,25%) → bez wyzwalacza E.",
+        "note_en": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec (FOMC statement, 12–0) – the second hike in 2026. A hike within the last 3 months → 🔴 unchanged. 15 Dec: NY Fed President John Williams – further tightening next year likely appropriate, AI a persistent source of inflation (TheStreet – secondary); November core PPI +0.4% m/m vs +0.2% expected (Yahoo Finance), including record gains in AI hardware prices. Goldman raised its 12-month US recession probability to 20% from 15%. 10Y 4.84% (< 5.25%) → no E trigger.",
         "status_since": "2026-10-06",
         "status_prev": "red"
       },
@@ -932,11 +929,6 @@
       }
     ],
     "calendar": [
-      {
-        "date": "2026-12-15",
-        "title": "PPI w USA; Beaufort County (Karolina Płd.) – dalsze prace nad 2-letnią pauzą (C5, F1)",
-        "title_en": "US PPI; Beaufort County (South Carolina) – further work on a 2-year pause (C5, F1)"
-      },
       {
         "date": "2026-12-17",
         "title": "Wyniki Micron (D2, D3); Census BTOS (C2); Lutnick przed Senatem w sprawie chipów Nvidii w Chinach (D5); ACC – taryfa APS (C5)",
