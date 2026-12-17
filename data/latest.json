@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "report_type": "short",
   "score": 640,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Barometr 640/1000 bez zmian: akcje chipów odbijają po zapowiedzi współpracy USA–Chin w półprzewodnikach, a indeks Hang Seng Tech jest już 42% poniżej szczytu.",
-  "headline_en": "Barometer unchanged at 640/1000: chip stocks rebound after a promise of US–China cooperation on semiconductors, while the Hang Seng Tech index is now 42% below its peak.",
-  "summary": "Wynik 640/1000 – bez zmian wobec porannego raportu, w paśmie korekty. Akcje producentów chipów odbiły (SK hynix ponad +9%, Micron ponad +7%) po tym, jak chińskie media państwowe podały, że Trump i Xi zgodzili się współpracować w sektorze chipów. W Hongkongu indeks spółek technologicznych spadł o 1,1%, do 42,3% poniżej szczytu. Spread obligacji śmieciowych (dodatkowe oprocentowanie najsłabszych firm) wzrósł piąty raz z rzędu, do 3,91%. Jutro wyniki Micronu, w piątek decyzja Banku Japonii.",
-  "summary_en": "Score 640/1000 – unchanged from this morning's report, in the correction band. Chipmakers' shares rebounded (SK hynix up more than 9%, Micron up more than 7%) after Chinese state media said Trump and Xi agreed to cooperate in the chip sector. In Hong Kong the tech index fell 1.1%, to 42.3% below its peak. The junk-bond spread (the extra interest paid by the weakest companies) rose for a fifth time in a row, to 3.91%. Micron reports tomorrow, and the Bank of Japan decides on Friday.",
-  "report_file": "history/history-16-12-2026.json",
+  "headline": "Wynajem chipu H100 o 16,5% tańszy niż miesiąc temu; wynik 640/1000 bez zmian.",
+  "headline_en": "Renting an H100 chip is 16.5% cheaper than a month ago; score unchanged at 640/1000.",
+  "summary": "Wynik 640/1000 – bez zmian wobec poprzedniego raportu, w paśmie korekty. Godzina wynajmu chipu Nvidia H100 kosztuje o 16,5% mniej niż miesiąc temu. Rentowność 10-letnich obligacji USA wzrosła do 4,90%. Finansowanie centrów danych drożeje: obligacje TeraWulf mogą wymagać ponad 11% (dotyczy Anthropic – potencjalny konflikt interesów). W piątek decyzja Banku Japonii. Godzina pracy chipu tanieje o jedną szóstą w miesiąc, a akcje producentów chipów drożeją o 6% w jeden dzień.",
+  "summary_en": "Score 640/1000 – unchanged from the previous report, in the correction band. An hour of renting an Nvidia H100 chip costs 16.5% less than a month ago. The 10-year US Treasury yield rose to 4.90%. Data-center financing is getting costlier: TeraWulf's bonds may need to pay more than 11% (this concerns Anthropic – potential conflict of interest). The Bank of Japan decides on Friday. An hour of chip time gets a sixth cheaper in a month, while chipmakers' shares get 6% dearer in a single day.",
+  "report_file": "history/history-17-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,158 +29,136 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged",
-        "note": "Treasury bez zamknięcia 16.12 w chwili raportu (ostatnie 15.12: 4,84%); rynek w trakcie sesji ok. 4,87–4,89% (Motley Fool, Yahoo – wtórne)."
-      },
-      "A2": {
-        "date": "2026-12-16",
-        "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-        "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI; IG 15.12: 1,03%."
-      },
-      "A3": {
-        "date": "2026-12-16",
-        "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "FRED 15.12: 3,91%; status bez zmian."
-      },
-      "A5": {
-        "date": "2026-12-16",
-        "source": "https://www.kotakneo.com/news/global-markets/coreweave-debt-concerns-deepen-as-cds-spreads-jump-149-basis-points-despite-a-43-billion-loan-facility/",
-        "result": "unchanged",
-        "note": "CDS CoreWeave 15.12 ok. 1294 pb (+123 pb w tydzień), Oracle 376 pb (−25 pb) – wtórne; brak nowych emitentów z rekordem poza już liczonymi."
-      },
-      "A6": {
-        "date": "2026-12-16",
-        "source": "https://www.bloomberg.com/news/articles/2026-04-28/nvidia-tied-data-center-raises-4-59-billion",
-        "result": "unchanged",
-        "note": "Brak nowych odczytów spreadów ABS/CMBS centrów danych ani nowych wyłączeń 16.12."
-      },
-      "A7": {
-        "date": "2026-12-16",
-        "source": "https://www.kotakneo.com/news/global-markets/coreweave-debt-concerns-deepen-as-cds-spreads-jump-149-basis-points-despite-a-43-billion-loan-facility/",
-        "result": "unchanged",
-        "note": "CDS CoreWeave ok. 1294 pb (15.12, wtórne) – zgodne z ⚫⚫; brak nowszej wyceny obligacji."
-      },
-      "A8": {
-        "date": "2026-12-16",
-        "source": "https://finance.yahoo.com/markets/stocks/articles/private-credit-faces-2-distinct-181852402.html",
-        "result": "unchanged",
-        "note": "„private credit redemptions”, „GPU-backed”, „downgrade” XII 2026: bez nowych zdarzeń 16.12."
-      },
-      "B1": {
-        "date": "2026-12-16",
-        "source": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
-        "result": "unchanged",
-        "note": "Bez zmian prognoz capeksu; ankieta BofA (XII): 56% zarządzających oczekuje cięcia capeksu przez hiperskalera w ciągu 6 miesięcy (X: ok. 30%) – oczekiwanie, nie decyzja."
-      },
-      "B2": {
-        "date": "2026-12-16",
-        "source": "https://www.iux24.com/news/us-stocks-rally-led-by-technology-shares-and-semiconductor-gains-20261216/",
-        "result": "unchanged",
-        "note": "16.12 odbicie technologii (Nasdaq ok. +0,7–1,5%, wtórne, sesja w chwili raportu niezamknięta); brak porównawczego odczytu MAGS vs S&P 500 od początku roku – status bez zmian."
-      },
-      "B4": {
-        "date": "2026-12-16",
-        "source": "https://longbridge.com/en/news/308906303",
-        "result": "changed",
-        "note": "HSTECH 16.12: 3556,93 (−42,3% od szczytu); status bez zmian."
-      },
-      "B5": {
-        "date": "2026-12-16",
-        "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned",
-        "result": "unchanged",
-        "note": "Cleanview bez aktualizacji; Nowy Jork – ustawa S10642 nadal bez podpisu, termin 23.12."
-      },
-      "C5": {
-        "date": "2026-12-16",
-        "source": "https://www.wbng.com/2026/12/15/bill-pause-large-data-center-permits-awaits-hochuls-signature/",
-        "result": "unchanged",
-        "note": "Hochul ma czas do 23.12; bez nowych środków w mocy; C5 na maksimum skali."
-      },
-      "D1": {
-        "date": "2026-12-16",
-        "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "OCPI H100 bez nowego rozliczenia po 15.12 (2,73 USD/h, −10,8% w 30 dni); brak stawek kontraktowych."
-      },
-      "D2": {
-        "date": "2026-12-16",
-        "source": "https://www.trendforce.com/presscenter/news",
-        "result": "unchanged",
-        "note": "Komunikat TrendForce 16.12 dotyczy laserów EML/CW-DFB – bez związku z DRAM; bez nowych cięć zamówień; Micron – umowa z Apple 8,5 mld USD, wyniki 17.12."
-      },
-      "D5": {
-        "date": "2026-12-16",
-        "source": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
-        "result": "changed",
-        "note": "Nota: chińskie media – zgoda na współpracę w sektorze chipów po spotkaniu Trump–Xi; status bez zmian."
-      },
-      "D6": {
-        "date": "2026-12-16",
-        "source": "https://en.sedaily.com/market/2026/12/16/kospi-reclaims-5040-after-trump-signals-wider-chip-exports",
-        "result": "unchanged",
-        "note": "Kolejny odczyt 1–20.12 ok. 21.12."
+        "result": "changed"
       },
       "E2": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "result": "changed"
+      },
+      "A2": {
+        "date": "2026-12-17",
+        "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak zamknięcia Treasury 16.12; FRED T10Y2Y 15.12: 0,17."
+        "note": "FRED BAMLC0A0CM – ostatni odczyt 15.12 (1,03%), brak 16.12; brak nowego odczytu premii AI."
+      },
+      "A3": {
+        "date": "2026-12-17",
+        "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+        "result": "unchanged",
+        "note": "FRED BAMLH0A0HYM2 – ostatni odczyt 15.12 (3,91%); 16.12 jeszcze nieopublikowany."
+      },
+      "A5": {
+        "date": "2026-12-17",
+        "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+        "result": "unchanged"
+      },
+      "A6": {
+        "date": "2026-12-17",
+        "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+        "result": "unchanged"
+      },
+      "A7": {
+        "date": "2026-12-17",
+        "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+        "result": "unchanged"
+      },
+      "A8": {
+        "date": "2026-12-17",
+        "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+        "result": "unchanged"
+      },
+      "B1": {
+        "date": "2026-12-17",
+        "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+        "result": "unchanged"
+      },
+      "B2": {
+        "date": "2026-12-17",
+        "source": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/",
+        "result": "unchanged"
+      },
+      "B4": {
+        "date": "2026-12-17",
+        "source": "https://in.investing.com/indices/hang-seng-tech",
+        "result": "unchanged",
+        "note": "Sesja w Hongkongu 17.12 w toku w chwili raportu; ostatnie zamknięcie 16.12 (−42,3%)."
+      },
+      "B5": {
+        "date": "2026-12-17",
+        "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
+        "result": "unchanged"
+      },
+      "C5": {
+        "date": "2026-12-17",
+        "source": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/ny-state-senator-kristen-gonzalez-passes-data-center",
+        "result": "unchanged"
+      },
+      "D1": {
+        "date": "2026-12-17",
+        "source": "https://data.ornn.com/markets/h100-sxm",
+        "result": "changed"
+      },
+      "D2": {
+        "date": "2026-12-17",
+        "source": "https://www.trendforce.com/presscenter/news",
+        "result": "unchanged"
+      },
+      "D6": {
+        "date": "2026-12-17",
+        "source": "https://www.koreajoongangdaily.com/",
+        "result": "unchanged",
+        "note": "Następny odczyt (1–20.12) 21.12; brak nowych danych."
       },
       "E3": {
-        "date": "2026-12-16",
-        "source": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/",
+        "date": "2026-12-17",
+        "source": "https://www.cmegroup.com/en/markets/interest-rates/cme-fedwatch-tool.html",
         "result": "unchanged",
-        "note": "Sprzedaż detaliczna XI 0% m/m, grupa kontrolna +0,7% – wspiera oczekiwania podwyżki w styczniu; bez nowej decyzji."
+        "note": "Brak nowego odczytu FedWatch po 15.12 (82,7%); strona CME bez dostępu z treścią."
       },
       "E4": {
-        "date": "2026-12-16",
-        "source": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach",
-        "result": "unchanged",
-        "note": "USD/JPY ok. 162 (najwyżej od 4,5 mies.); rynek 96,8% na podwyżkę BoJ 18.12 – 🟡 bez zmian."
+        "date": "2026-12-17",
+        "source": "https://www.fxstreet.com/news/japanese-yen-weakens-again-as-tokyo-repeats-its-promise-to-act-202612152306",
+        "result": "unchanged"
       },
       "F1": {
-        "date": "2026-12-16",
-        "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned",
-        "result": "unchanged",
-        "note": "Bez nowych moratoriów w mocy; NY S10642 – decyzja do 23.12 (bez podpisu staje się prawem)."
+        "date": "2026-12-17",
+        "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
+        "result": "unchanged"
       },
       "G2": {
-        "date": "2026-12-16",
-        "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
-        "result": "unchanged",
-        "note": "Bez nowych zmian cenników frontier 16.12."
+        "date": "2026-12-17",
+        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-companies-are-now-racing-to-the-bottom-crashing-token-prices-and-competitive-models-push-companies-to-cut-costs",
+        "result": "unchanged"
       },
       "G3": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
-        "note": "Brak nowego odczytu Ramp."
+        "note": "Ramp bez nowego odczytu udziału open-source."
       },
       "G4": {
-        "date": "2026-12-16",
-        "source": "https://artificialanalysis.ai/changelog",
-        "result": "unchanged",
-        "note": "Changelog bez wpisów z 16.12; luka bez zmian."
+        "date": "2026-12-17",
+        "source": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "result": "unchanged"
       }
     },
-    "reuters": [],
-    "trendforce": [
+    "reuters": [
       {
-        "date": "2026-12-16",
-        "title": "EML and CW-DFB laser chips become strategic assets in the AI era; demand to reach 4.95 billion units by 2031",
-        "url": "https://www.trendforce.com/presscenter/news",
-        "signal": null
+        "date": "2026-12-15",
+        "title": "Nvidia offers Amazon a year to pay for AI chips – FT reports (Reuters relay)",
+        "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports",
+        "signal": "A6"
       }
     ],
+    "trendforce": [],
     "searches": {
-      "A": 4,
-      "B": 5,
+      "A": 5,
+      "B": 3,
       "C": 2,
-      "D": 5,
+      "D": 4,
       "E": 3,
       "F": 2,
       "G": 2
@@ -299,16 +277,16 @@
       "category": "A",
       "name": "Rentowność 10Y USA",
       "name_en": "US 10Y Treasury yield",
-      "value": 4.84,
+      "value": 4.9,
       "unit": "%",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "status": "yellow",
       "points": 27.78,
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "note": "Treasury (zamknięcie 15.12): 10Y 4,84% (14.12: 4,86%; 11.12: 4,88%). FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-      "note_en": "Treasury (close 15 Dec): 10Y 4.84% (14 Dec: 4.86%; 11 Dec: 4.88%). FRED DGS10 – delayed confirmation. Within 4.5–5.25% → 🟡 unchanged.",
+      "note": "Treasury (zamknięcie 16.12): 10Y 4,90% (15.12: 4,84%; 14.12: 4,86%). FRED DGS10 – ostatni odczyt 15.12 (4,84%), potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
+      "note_en": "Treasury (close 16 Dec): 10Y 4.90% (15 Dec: 4.84%; 14 Dec: 4.86%). FRED DGS10 – latest reading 15 Dec (4.84%), delayed confirmation. Within 4.5–5.25% → 🟡 unchanged.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -398,8 +376,8 @@
       "max_points": 33.33,
       "preliminary": false,
       "source": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
-      "note": "Status 🔴 z mierzonego poszerzenia spreadów CMBS centrów danych (Trepp: AAA o stałej stopie 182 pb, 27.10; CREFC: obligacje z ratingiem A 1,95 → 2,57 pp) i spadku emisji ABS/CMBS centrów danych (−19,9% r/r w trzy miesiące); kierunek potwierdza Reuters (analiza 2.12, LSEG: obligacje projektów centrów danych +118 pb w trzy miesiące, mediana). Nowe (Reuters, Hongkong 4.12, przedruk Investing.com 6.12): po regułach eksportowych USA banki zaostrzają ocenę finansowania centrów AI w Azji – syndykacja kredytu do 3,1 mld USD dla Zankore (Citigroup, ING, Natixis, UOB) utknęła, kredyt nieuruchomiony; PaleBlueDot szuka ok. 600 mln USD od private credit (m.in. Brookfield) na obiekt w Korei dla Xiaohongshu, a kredytodawcy pytają o licencję USA; pożyczki dla centrów danych w Azji i Pacyfiku 36,9 mld USD od początku 2026 r. (+45% r/r, Dealogic). Bez nowego odczytu spreadów ABS/CMBS → 🔴 bez zmian. IFR (28.11, jedno źródło): Compass Datacenters przełożył emisję ABS na styczeń – nota. Część finansowania (TeraWulf, kampusy CoreWeave) dotyczy Anthropic – potencjalny konflikt interesów. Wieczór 7.12: bez nowego odczytu spreadów ABS/CMBS centrów danych w wyszukiwaniach („data center bonds trading wider”, „data center financing” grudzień 2026). Nowe 9.12 (nota): HSBC sprzedał ok. 300 mln USD z kredytu budowlanego 18 mld USD na Project Jupiter po cenach ok. 85 centów za dolara (Bloomberg; Bisnow: poniżej 90) – kredyt projektowy, nie transza ABS/CMBS, więc nie zdarzenie A8; syndykacja kredytu 3,1 mld SGD (2,4 mld USD) dla STT GDC (KKR) opóźniona – termin zobowiązań banków przesunięty z 4.12 na 18.12 (Bloomberg 2.12). → 🔴 bez zmian. Project Jupiter dotyczy obiektów Oracle/OpenAI. Kontrola 14.12: brak nowego odczytu spreadów ABS/CMBS ani nowych wyłączeń; termin zobowiązań banków w syndykacji STT GDC 18.12 → 🔴 bez zmian.",
-      "note_en": "Status 🔴 from the measured widening of data-center CMBS spreads (Trepp: fixed-rate AAA 182 bp, 27 Oct; CREFC: A-rated bonds 1.95 → 2.57 pp) and lower data-center ABS/CMBS issuance (−19.9% y/y over three months); the direction is confirmed by Reuters (analysis 2 Dec, LSEG: data-center project bonds +118 bp over three months, median). New (Reuters, Hong Kong 4 Dec, Investing.com reprint 6 Dec): after the US export rules banks are tightening scrutiny of AI data-center financing in Asia – syndication of an up to USD 3.1bn loan for Zankore (Citigroup, ING, Natixis, UOB) has stalled and the loan is undrawn; PaleBlueDot is seeking about USD 600m from private credit (including Brookfield) for a Korean site serving Xiaohongshu, and lenders are asking whether a US licence is needed; Asia-Pacific data-center borrowing USD 36.9bn year to date (+45% y/y, Dealogic). No new ABS/CMBS spread reading → 🔴 unchanged. IFR (28 Nov, single source): Compass Datacenters postponed an ABS issue to January – note. Part of the financing (TeraWulf, CoreWeave campuses) concerns Anthropic – potential conflict of interest. Evening of 7 Dec: no new data-center ABS/CMBS spread reading in searches (\"data center bonds trading wider\", \"data center financing\" December 2026). New 9 Dec (note): HSBC sold about USD 300m of the USD 18bn Project Jupiter construction loan at around 85 cents on the dollar (Bloomberg; Bisnow: below 90) – a project loan, not an ABS/CMBS tranche, so not an A8 event; syndication of the SGD 3.1bn (USD 2.4bn) loan for STT GDC (KKR) delayed – the banks' commitment deadline moved from 4 Dec to 18 Dec (Bloomberg 2 Dec). → 🔴 unchanged. Project Jupiter concerns Oracle/OpenAI facilities. Check 14 Dec: no new ABS/CMBS spread reading or new exemptions; bank commitment deadline in the STT GDC syndication 18 Dec → 🔴 unchanged.",
+      "note": "Status 🔴 z mierzonego poszerzenia spreadów CMBS centrów danych (Trepp: AAA o stałej stopie 182 pb, 27.10; CREFC: obligacje z ratingiem A 1,95 → 2,57 pp) i spadku emisji ABS/CMBS centrów danych (−19,9% r/r w trzy miesiące); kierunek potwierdza Reuters (analiza 2.12, LSEG: obligacje projektów centrów danych +118 pb w trzy miesiące, mediana). Nowe (Reuters, Hongkong 4.12, przedruk Investing.com 6.12): po regułach eksportowych USA banki zaostrzają ocenę finansowania centrów AI w Azji – syndykacja kredytu do 3,1 mld USD dla Zankore (Citigroup, ING, Natixis, UOB) utknęła, kredyt nieuruchomiony; PaleBlueDot szuka ok. 600 mln USD od private credit (m.in. Brookfield) na obiekt w Korei dla Xiaohongshu, a kredytodawcy pytają o licencję USA; pożyczki dla centrów danych w Azji i Pacyfiku 36,9 mld USD od początku 2026 r. (+45% r/r, Dealogic). Bez nowego odczytu spreadów ABS/CMBS → 🔴 bez zmian. IFR (28.11, jedno źródło): Compass Datacenters przełożył emisję ABS na styczeń – nota. Część finansowania (TeraWulf, kampusy CoreWeave) dotyczy Anthropic – potencjalny konflikt interesów. Wieczór 7.12: bez nowego odczytu spreadów ABS/CMBS centrów danych w wyszukiwaniach („data center bonds trading wider”, „data center financing” grudzień 2026). Nowe 9.12 (nota): HSBC sprzedał ok. 300 mln USD z kredytu budowlanego 18 mld USD na Project Jupiter po cenach ok. 85 centów za dolara (Bloomberg; Bisnow: poniżej 90) – kredyt projektowy, nie transza ABS/CMBS, więc nie zdarzenie A8; syndykacja kredytu 3,1 mld SGD (2,4 mld USD) dla STT GDC (KKR) opóźniona – termin zobowiązań banków przesunięty z 4.12 na 18.12 (Bloomberg 2.12). → 🔴 bez zmian. Project Jupiter dotyczy obiektów Oracle/OpenAI. Kontrola 14.12: brak nowego odczytu spreadów ABS/CMBS ani nowych wyłączeń; termin zobowiązań banków w syndykacji STT GDC 18.12 → 🔴 bez zmian. Nowe 17.12 (nota; CNBC 17.12): CREFC – pięcioletnie ABS centrów danych z ratingiem A średnio 257 pb ponad obligacje skarbowe w trzech miesiącach do początku grudnia (195 pb w I kw. 2026; 5 transakcji wobec 8) – kierunek bez zmian; TeraWulf planuje obligacje śmieciowe 5,25 mld USD na centrum w Kentucky, Anthropic pokryje odsetki powyżej ok. 8,6% (Bloomberg 14.12), rentowność może przekroczyć 11%; QTS (Blackstone) zmniejszył listopadową emisję długu prywatnego z 800 do 300 mln USD zamiast płacić wyższe rentowności (Bloomberg); Nvidia dała Amazonowi do 364 dni na zapłatę za chipy warte dziesiątki mld USD (FT 15.12, Reuters nie zweryfikował) – finansowanie dostawcy; Oracle (dokument SEC 14.12) zamierza odroczyć ok. 110 mld USD wydatków dzięki przedpłatom klientów, sprzętowi klientów i finansowaniu dostawców. Transakcje w toku lub bez nowego odczytu spreadów → 🔴 bez zmian. TeraWulf dotyczy Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Status 🔴 from the measured widening of data-center CMBS spreads (Trepp: fixed-rate AAA 182 bp, 27 Oct; CREFC: A-rated bonds 1.95 → 2.57 pp) and lower data-center ABS/CMBS issuance (−19.9% y/y over three months); the direction is confirmed by Reuters (analysis 2 Dec, LSEG: data-center project bonds +118 bp over three months, median). New (Reuters, Hong Kong 4 Dec, Investing.com reprint 6 Dec): after the US export rules banks are tightening scrutiny of AI data-center financing in Asia – syndication of an up to USD 3.1bn loan for Zankore (Citigroup, ING, Natixis, UOB) has stalled and the loan is undrawn; PaleBlueDot is seeking about USD 600m from private credit (including Brookfield) for a Korean site serving Xiaohongshu, and lenders are asking whether a US licence is needed; Asia-Pacific data-center borrowing USD 36.9bn year to date (+45% y/y, Dealogic). No new ABS/CMBS spread reading → 🔴 unchanged. IFR (28 Nov, single source): Compass Datacenters postponed an ABS issue to January – note. Part of the financing (TeraWulf, CoreWeave campuses) concerns Anthropic – potential conflict of interest. Evening of 7 Dec: no new data-center ABS/CMBS spread reading in searches (\"data center bonds trading wider\", \"data center financing\" December 2026). New 9 Dec (note): HSBC sold about USD 300m of the USD 18bn Project Jupiter construction loan at around 85 cents on the dollar (Bloomberg; Bisnow: below 90) – a project loan, not an ABS/CMBS tranche, so not an A8 event; syndication of the SGD 3.1bn (USD 2.4bn) loan for STT GDC (KKR) delayed – the banks' commitment deadline moved from 4 Dec to 18 Dec (Bloomberg 2 Dec). → 🔴 unchanged. Project Jupiter concerns Oracle/OpenAI facilities. Check 14 Dec: no new ABS/CMBS spread reading or new exemptions; bank commitment deadline in the STT GDC syndication 18 Dec → 🔴 unchanged. New 17 Dec (note; CNBC 17 Dec): CREFC – five-year single-A data-center ABS averaged 257 bp over Treasuries in the three months to early December (195 bp in Q1 2026; 5 deals vs 8) – direction unchanged; TeraWulf plans a USD 5.25bn junk bond for a Kentucky data center, with Anthropic covering interest above about 8.6% (Bloomberg 14 Dec); the yield could exceed 11%; QTS (Blackstone) cut a November private debt sale from USD 800m to 300m rather than pay higher yields (Bloomberg); Nvidia gave Amazon up to 364 days to pay for chips worth tens of billions of dollars (FT 15 Dec, not verified by Reuters) – vendor financing; Oracle (SEC filing 14 Dec) plans to defer about USD 110bn of spending through customer prepayments, customer-supplied hardware and vendor financing. Deals in progress or no new spread reading → 🔴 unchanged. TeraWulf concerns Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-10-29",
       "status_prev": "yellow"
@@ -475,8 +453,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-      "note": "USA (Reuters, zamknięcie 15.12): S&P 500 −1,30% do 6893,46 pkt (najniżej od 13.04; −6,1% w grudniu), Nasdaq −0,87%, Dow −1,62%; sektory IT i usług komunikacyjnych ok. −1% wobec obaw o zwrot z inwestycji w AI i ich finansowanie; Oracle +9,9% po wynikach i kontraktach z Google i Metą za 42 mld USD; Nvidia −3,59% do 119,18 USD (Chip Dispatch – wtórne), −50,2% od rekordu z początku października (Reuters). MAGS: ostatni pełny porównawczy odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; etfcentral (10.12) – MAGS −5,42% od początku roku, bez porównania z S&P 500 z tej samej daty. Spadek Nvidii przy jednoczesnym spadku całego S&P 500 nie pozwala potwierdzić przekroczenia progu 10 pp – blisko progu. Korea 15.12 (AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
-      "note_en": "US (Reuters, 15 Dec close): S&P 500 −1.30% to 6,893.46 (lowest since 13 Apr; −6.1% in December), Nasdaq −0.87%, Dow −1.62%; IT and communication services sectors about −1% on concerns over returns on AI investment and its financing; Oracle +9.9% after results and USD 42bn of contracts with Google and Meta; Nvidia −3.59% to USD 119.18 (Chip Dispatch – secondary), −50.2% from its early-October record (Reuters). MAGS: last full comparative reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; etfcentral (10 Dec) – MAGS −5.42% year to date, with no S&P 500 comparison for the same date. Nvidia's fall alongside a fall in the whole S&P 500 does not confirm a breach of the 10 pp threshold – near threshold. Korea 15 Dec (AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Highest-risk available measure – US → 🟡 unchanged.",
+      "note": "USA (Reuters, zamknięcie 15.12): S&P 500 −1,30% do 6893,46 pkt (najniżej od 13.04; −6,1% w grudniu), Nasdaq −0,87%, Dow −1,62%; sektory IT i usług komunikacyjnych ok. −1% wobec obaw o zwrot z inwestycji w AI i ich finansowanie; Oracle +9,9% po wynikach i kontraktach z Google i Metą za 42 mld USD; Nvidia −3,59% do 119,18 USD (Chip Dispatch – wtórne), −50,2% od rekordu z początku października (Reuters). MAGS: ostatni pełny porównawczy odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; etfcentral (10.12) – MAGS −5,42% od początku roku, bez porównania z S&P 500 z tej samej daty. Spadek Nvidii przy jednoczesnym spadku całego S&P 500 nie pozwala potwierdzić przekroczenia progu 10 pp – blisko progu. Korea 15.12 (AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Nowe 17.12 (zamknięcie 16.12; AP przez Local10, Invezz): S&P 500 +1,17% do 6974,08 pkt, Nasdaq +1,5% do 23 448,50, indeks półprzewodników SOX ok. +6%; Nvidia +3,4% do 123,28 USD, Micron +7,9% do 801,79 USD po umowie z Apple za 8,5 mld USD. S&P 500 nadal 10,8% poniżej rekordu z 6.10. Brak nowego porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian.",
+      "note_en": "US (Reuters, 15 Dec close): S&P 500 −1.30% to 6,893.46 (lowest since 13 Apr; −6.1% in December), Nasdaq −0.87%, Dow −1.62%; IT and communication services sectors about −1% on concerns over returns on AI investment and its financing; Oracle +9.9% after results and USD 42bn of contracts with Google and Meta; Nvidia −3.59% to USD 119.18 (Chip Dispatch – secondary), −50.2% from its early-October record (Reuters). MAGS: last full comparative reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; etfcentral (10 Dec) – MAGS −5.42% year to date, with no S&P 500 comparison for the same date. Nvidia's fall alongside a fall in the whole S&P 500 does not confirm a breach of the 10 pp threshold – near threshold. Korea 15 Dec (AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Highest-risk available measure – US → 🟡 unchanged. New 17 Dec (16 Dec close; AP via Local10, Invezz): S&P 500 +1.17% to 6,974.08, Nasdaq +1.5% to 23,448.50, SOX semiconductor index about +6%; Nvidia +3.4% to USD 123.28, Micron +7.9% to USD 801.79 after a USD 8.5bn agreement with Apple. The S&P 500 is still 10.8% below its 6 Oct record. No new comparative MAGS vs S&P 500 reading → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -646,16 +624,16 @@
       "category": "D",
       "name": "Stawki wynajmu GPU",
       "name_en": "GPU rental rates",
-      "value": -10.8,
+      "value": -16.5,
       "unit": "% (30 dni, H100)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 15.12): 2,73 USD/h, +0,7% d/d, −8,4% w 7 dni, −10,8% w 30 dni (14.12: −15,0%). Spot w miesiąc znów poniżej progu wczesnego ostrzeżenia (≥ 15%), ale nadal spada; brak odczytu stawek kontraktowych (1 rok+). Spadający spot nie spełnia warunku 🟢 (wzrost); 🔴 wymaga spadku stawek kontraktowych → 🟡 bez zmian. Potwierdzenie spadku kontraktów podniosłoby status do 🔴 i uruchomiło wyzwalacz D.",
-      "note_en": "Ornn OCPI H100 (15 Dec settle): USD 2.73/h, +0.7% d/d, −8.4% over 7 days, −10.8% over 30 days (14 Dec: −15.0%). Monthly spot change back below the early-warning threshold (≥ 15%) but still falling; no contract (1-year+) reading. Falling spot does not meet the 🟢 condition (rising); 🔴 requires falling contract rates → 🟡 unchanged. Confirmed falling contract rates would lift the status to 🔴 and set off the D trigger.",
+      "note": "Ornn OCPI H100 (rozliczenie 16.12): −3,3% d/d, −9,0% w 7 dni, −16,5% w 30 dni (15.12: −10,8%). Spot w miesiąc znów powyżej progu wczesnego ostrzeżenia (spadek ≥ 15%) – warunek 🟡 spełniony; brak odczytu stawek kontraktowych (1 rok+). 🔴 wymaga spadku stawek kontraktowych → 🟡 bez zmian. Potwierdzenie spadku kontraktów podniosłoby status do 🔴 i uruchomiło wyzwalacz D.",
+      "note_en": "Ornn OCPI H100 (16 Dec settle): −3.3% d/d, −9.0% over 7 days, −16.5% over 30 days (15 Dec: −10.8%). Monthly spot change back beyond the early-warning threshold (a fall of ≥ 15%) – the 🟡 condition is met; no contract (1-year+) reading. 🔴 requires falling contract rates → 🟡 unchanged. Confirmed falling contract rates would lift the status to 🔴 and set off the D trigger.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -779,16 +757,16 @@
       "category": "E",
       "name": "Krzywa 10Y–2Y",
       "name_en": "10Y–2Y yield curve",
-      "value": 0.17,
+      "value": 0.19,
       "unit": "pp",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "status": "yellow",
       "points": 10.0,
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "note": "Treasury 15.12: 2Y 4,67%, 10Y 4,84% → 0,17 pp (14.12: 0,14). W tydzień (od 7.12: 2Y 4,79%, 10Y 5,01%) 2Y −12 pb, 10Y −17 pb – oba spadają, spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia); dziś lekkie wystromienie przez spadek 2Y. Obraz mieszany → 🟡 bez zmian. Podwyżka Fed z 9.12 liczy się w E3.",
-      "note_en": "Treasury 15 Dec: 2Y 4.67%, 10Y 4.84% → 0.17 pp (14 Dec: 0.14). Over the week (from 7 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −12 bp, 10Y −17 bp – both falling, flattening via a lower 10Y (slowdown expectations); today a slight steepening via a lower 2Y. Mixed picture → 🟡 unchanged. The Fed hike of 9 Dec counts in E3.",
+      "note": "Treasury 16.12: 2Y 4,71%, 10Y 4,90% → 0,19 pp (15.12: 0,17; FRED T10Y2Y 16.12: 0,19 – zgodne). W dzień 2Y +4 pb, 10Y +6 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych). W tydzień (od 7.12: 2Y 4,79%, 10Y 5,01%) 2Y −8 pb, 10Y −11 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia). Obraz mieszany → 🟡 bez zmian. Podwyżka Fed z 9.12 liczy się w E3.",
+      "note_en": "Treasury 16 Dec: 2Y 4.71%, 10Y 4.90% → 0.19 pp (15 Dec: 0.17; FRED T10Y2Y 16 Dec: 0.19 – consistent). On the day 2Y +4 bp, 10Y +6 bp – slight steepening via a higher 10Y (tightening financial conditions). Over the week (from 7 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −8 bp, 10Y −11 bp – flattening via a lower 10Y (slowdown expectations). Mixed picture → 🟡 unchanged. The Fed hike of 9 Dec counts in E3.",
       "status_since": "2026-12-11",
       "status_prev": "red"
     },
@@ -929,8 +907,8 @@
   "calendar": [
     {
       "date": "2026-12-17",
-      "title": "Wyniki Micron (D2, D3); Census BTOS (C2); Lutnick przed Senatem w sprawie chipów Nvidii w Chinach (D5); ACC – taryfa APS (C5); PUCT – raporty z audytu sieci (F1)",
-      "title_en": "Micron results (D2, D3); Census BTOS (C2); Lutnick before the Senate on Nvidia chips in China (D5); ACC – APS tariff (C5); PUCT – grid audit reports (F1)"
+      "title": "Lutnick przed senacką komisją bankową w sprawie eksportu chipów Nvidii (D5); PUCT – raporty z audytu sieci (F1); ACC – taryfa APS (C5); Census BTOS (C2)",
+      "title_en": "Lutnick before the Senate Banking Committee on Nvidia chip exports (D5); PUCT – grid audit reports (F1); ACC – APS tariff (C5); Census BTOS (C2)"
     },
     {
       "date": "2026-12-18",
@@ -944,8 +922,8 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 – bez podpisu staje się prawem (F1, C5); wygasa niepotwierdzony odczyt Deutsche Bank o popycie na DRAM (D2)",
-      "title_en": "Deadline for the New York governor's decision on bill S10642 – it becomes law without a signature (F1, C5); the unconfirmed Deutsche Bank DRAM-demand reading expires (D2)"
+      "title": "Termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 (F1, C5); wygasa niepotwierdzony odczyt Deutsche Bank o popycie na DRAM (D2)",
+      "title_en": "Deadline for the New York governor's decision on bill S10642 (F1, C5); the unconfirmed Deutsche Bank DRAM-demand reading expires (D2)"
     },
     {
       "date": "2026-12-25",
