@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T07:57:39+01:00",
+  "updated_at": "2026-12-17T21:56:52+01:00",
   "entry": {
     "kind": "short",
     "score": 640,
@@ -16,15 +16,15 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Wynajem chipu H100 o 16,5% tańszy niż miesiąc temu; wynik 640/1000 bez zmian.",
-    "headline_en": "Renting an H100 chip is 16.5% cheaper than a month ago; score unchanged at 640/1000."
+    "headline": "Rentowność 10-letnich obligacji USA rośnie do 4,99%, akcje chipów odbijają; wynik 640/1000 bez zmian.",
+    "headline_en": "The 10-year US Treasury yield rises to 4.99% and chip stocks rebound; score unchanged at 640/1000."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 640/1000 – bez zmian wobec poprzedniego raportu, w paśmie korekty. Godzina wynajmu chipu Nvidia H100 kosztuje o 16,5% mniej niż miesiąc temu. Rentowność 10-letnich obligacji USA wzrosła do 4,90%. Finansowanie centrów danych drożeje: obligacje TeraWulf mogą wymagać ponad 11% (dotyczy Anthropic – potencjalny konflikt interesów). W piątek decyzja Banku Japonii. Godzina pracy chipu tanieje o jedną szóstą w miesiąc, a akcje producentów chipów drożeją o 6% w jeden dzień.",
-    "summary_en": "Score 640/1000 – unchanged from the previous report, in the correction band. An hour of renting an Nvidia H100 chip costs 16.5% less than a month ago. The 10-year US Treasury yield rose to 4.90%. Data-center financing is getting costlier: TeraWulf's bonds may need to pay more than 11% (this concerns Anthropic – potential conflict of interest). The Bank of Japan decides on Friday. An hour of chip time gets a sixth cheaper in a month, while chipmakers' shares get 6% dearer in a single day.",
-    "curve_comment": null,
-    "curve_comment_en": null,
+    "summary": "Wynik 640/1000 – bez zmian wobec porannego raportu, w paśmie korekty. Rentowność 10-letnich obligacji USA wzrosła do 4,99%, najwyżej od 8 grudnia, co podnosi koszt długu na centra danych. Indeks chińskich spółek technologicznych Hang Seng Tech stoi 42,3% poniżej rocznego szczytu. Po sesji wyniki Microna, w nocy decyzja Banku Japonii. Nvidia drożeje w ciągu dnia o ok. 12%, a godzina wynajmu jej chipu H100 jest o 16,5% tańsza niż miesiąc temu.",
+    "summary_en": "Score 640/1000 – unchanged from the morning report, in the correction band. The 10-year US Treasury yield rose to 4.99%, the highest since 8 December, which raises the cost of data-center debt. The Hang Seng Tech index of Chinese tech companies stands 42.3% below its one-year high. Micron reports after the close, and the Bank of Japan decides overnight. Nvidia gains about 12% during the day, while an hour of renting its H100 chip is 16.5% cheaper than a month ago.",
+    "curve_comment": "Krzywa 10Y–2Y: 0,18 pp (16.12: 0,19). Obie rentowności wzrosły 17.12 o ok. 10 pb; w tydzień lekkie wystromienie przez wzrost 10Y, w miesiąc spłaszczenie przez spadek 10Y – obraz mieszany (🟡).",
+    "curve_comment_en": "10Y–2Y curve: 0.18 pp (16 Dec: 0.19). Both yields rose by about 10 bp on 17 Dec; over the week a slight steepening via a rising 10Y, over the month a flattening via a falling 10Y – a mixed picture (🟡).",
     "category_comments": null,
     "top_signals": [
       "A7",
@@ -45,107 +45,115 @@
       "checked": {
         "A1": {
           "date": "2026-12-17",
-          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve",
           "result": "changed"
         },
         "E2": {
           "date": "2026-12-17",
-          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve",
           "result": "changed"
         },
         "A2": {
           "date": "2026-12-17",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "FRED BAMLC0A0CM – ostatni odczyt 15.12 (1,03%), brak 16.12; brak nowego odczytu premii AI."
+          "note": "FRED BAMLC0A0CM 16.12: 1,03% bez zmian; brak nowego odczytu premii AI."
         },
         "A3": {
           "date": "2026-12-17",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged",
-          "note": "FRED BAMLH0A0HYM2 – ostatni odczyt 15.12 (3,91%); 16.12 jeszcze nieopublikowany."
+          "result": "changed",
+          "note": "Nowy odczyt 16.12 (3,89%); status bez zmian."
         },
         "A5": {
           "date": "2026-12-17",
-          "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-          "result": "unchanged"
+          "source": "https://cryptobriefing.com/coreweave-cds-tops-1400-bps-ai-spending/",
+          "result": "unchanged",
+          "note": "Brak nowych rekordów CDS po 25.11 w wyszukiwaniu 17.12."
         },
         "A6": {
           "date": "2026-12-17",
-          "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-          "result": "unchanged"
+          "source": "https://www.newsquawk.com/headlines/coreweave-crwv-closes-usd-43bln-investment-grade-delayed-draw-term-loan-at-sofr-300bps-maturing-in-december-2032",
+          "result": "unchanged",
+          "note": "Pożyczka CoreWeave 4,3 mld USD (SOFR+300 pb, 15.12) już ujęta; brak nowych transakcji."
         },
         "A7": {
           "date": "2026-12-17",
-          "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+          "source": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
           "result": "unchanged"
         },
         "A8": {
           "date": "2026-12-17",
-          "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-          "result": "unchanged"
+          "source": "https://thenextweb.com/news/oracle-sp-downgrade-ai-spending-junk-risk",
+          "result": "unchanged",
+          "note": "Brak nowych obniżek ratingu w grudniu w wyszukiwaniu 17.12."
         },
         "B1": {
           "date": "2026-12-17",
-          "source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-          "result": "unchanged"
+          "source": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+          "result": "unchanged",
+          "note": "Brak zmian prognoz capeksu; wyniki Microna (17.12 po sesji) jeszcze nieopublikowane w źródłach w chwili raportu."
         },
         "B2": {
           "date": "2026-12-17",
-          "source": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/",
-          "result": "unchanged"
+          "source": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+          "result": "unchanged",
+          "note": "17.12 w południe: S&P 500 ok. +2,6–3,0%, Nasdaq ok. +3,5–4,0%, Nvidia ok. +12%; brak zamknięcia i danych YTD dla miar względnych – status bez zmian."
         },
         "B4": {
           "date": "2026-12-17",
           "source": "https://in.investing.com/indices/hang-seng-tech",
-          "result": "unchanged",
-          "note": "Sesja w Hongkongu 17.12 w toku w chwili raportu; ostatnie zamknięcie 16.12 (−42,3%)."
+          "result": "changed"
         },
         "B5": {
           "date": "2026-12-17",
-          "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
-          "result": "unchanged"
+          "source": "https://news-usa.today/newark-imposes-one-year-data-center-moratorium-151-nj-towns-now-restrict-facilities/",
+          "result": "unchanged",
+          "note": "Nowe pauzy lokalne (Champaign, Newark, Missoula); brak nowego odczytu Cleanview."
         },
         "C5": {
           "date": "2026-12-17",
-          "source": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/ny-state-senator-kristen-gonzalez-passes-data-center",
-          "result": "unchanged"
+          "source": "https://ktvz.com/news/2026/12/17/oregon-leaders-advance-three-year-data-center-moratorium-in-the-2027-legislative-season/",
+          "result": "unchanged",
+          "note": "Oregon: projekt HB 3229 (pauza do 2030) na sesję 2027 – nie jest prawem; Nowy Jork: poprawki gubernator do ustawy przed 23.12."
         },
         "D1": {
           "date": "2026-12-17",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed"
+          "result": "unchanged",
+          "note": "Ostatnie rozliczenie 16.12 (−16,5% w 30 dni); brak nowego."
         },
         "D2": {
           "date": "2026-12-17",
-          "source": "https://www.trendforce.com/presscenter/news",
+          "source": "https://www.trendforce.com/presscenter/news/20261217-13359.html",
           "result": "unchanged"
         },
         "D6": {
           "date": "2026-12-17",
           "source": "https://www.koreajoongangdaily.com/",
           "result": "unchanged",
-          "note": "Następny odczyt (1–20.12) 21.12; brak nowych danych."
+          "note": "Następny odczyt (1–20.12) 21.12."
         },
         "E3": {
           "date": "2026-12-17",
-          "source": "https://www.cmegroup.com/en/markets/interest-rates/cme-fedwatch-tool.html",
+          "source": "https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12",
           "result": "unchanged",
-          "note": "Brak nowego odczytu FedWatch po 15.12 (82,7%); strona CME bez dostępu z treścią."
+          "note": "Brak odczytu FedWatch z 17.12; ostatnie: 82,7% (15.12, Reuters), rynki predykcyjne 70–74% (12.12)."
         },
         "E4": {
           "date": "2026-12-17",
-          "source": "https://www.fxstreet.com/news/japanese-yen-weakens-again-as-tokyo-repeats-its-promise-to-act-202612152306",
-          "result": "unchanged"
+          "source": "https://www.regardsofwallstreet.com/news/bank-of-japan-rate-decision-december-18-2026-what-time",
+          "result": "unchanged",
+          "note": "USD/JPY ok. 161 przed decyzją BoJ (18.12, ok. 03:00 UTC); oczekiwana podwyżka do 1,5%."
         },
         "F1": {
           "date": "2026-12-17",
-          "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
+          "source": "https://news-usa.today/hochul-proposes-chapter-amendments-to-data-center-moratorium-bill-before-dec-23-deadline/",
           "result": "unchanged"
         },
         "G2": {
           "date": "2026-12-17",
-          "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-companies-are-now-racing-to-the-bottom-crashing-token-prices-and-competitive-models-push-companies-to-cut-costs",
+          "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-companies-are-now-raising-prices",
           "result": "unchanged"
         },
         "G3": {
@@ -156,27 +164,34 @@
         },
         "G4": {
           "date": "2026-12-17",
-          "source": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-          "result": "unchanged"
+          "source": "https://artificialanalysis.ai/",
+          "result": "unchanged",
+          "note": "Brak nowego wydania open-weight zmieniającego lukę."
         }
       },
-      "reuters": [
+      "reuters": [],
+      "trendforce": [
         {
-          "date": "2026-12-15",
-          "title": "Nvidia offers Amazon a year to pay for AI chips – FT reports (Reuters relay)",
-          "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports",
-          "signal": "A6"
+          "date": "2026-12-17",
+          "title": "Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices",
+          "url": "https://www.trendforce.com/presscenter/news/20261217-13359.html",
+          "signal": null
+        },
+        {
+          "date": "2026-12-16",
+          "title": "EML and CW-DFB LD Chips Become Strategic Assets in the AI Era",
+          "url": "https://www.trendforce.com/presscenter/news/20261216-13355.html",
+          "signal": null
         }
       ],
-      "trendforce": [],
       "searches": {
-        "A": 5,
-        "B": 3,
-        "C": 2,
+        "A": 3,
+        "B": 4,
+        "C": 1,
         "D": 4,
-        "E": 3,
-        "F": 2,
-        "G": 2
+        "E": 4,
+        "F": 1,
+        "G": 1
       }
     },
     "lasting_events": [
@@ -292,16 +307,16 @@
         "category": "A",
         "name": "Rentowność 10Y USA",
         "name_en": "US 10Y Treasury yield",
-        "value": 4.9,
+        "value": 4.99,
         "unit": "%",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 16.12): 10Y 4,90% (15.12: 4,84%; 14.12: 4,86%). FRED DGS10 – ostatni odczyt 15.12 (4,84%), potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-        "note_en": "Treasury (close 16 Dec): 10Y 4.90% (15 Dec: 4.84%; 14 Dec: 4.86%). FRED DGS10 – latest reading 15 Dec (4.84%), delayed confirmation. Within 4.5–5.25% → 🟡 unchanged.",
+        "note": "Treasury (zamknięcie 17.12): 10Y 4,99% (16.12: 4,90%; 15.12: 4,84%) – +9 pb w dzień, najwyżej od 8.12 (5,01%). FRED DGS10 – ostatni odczyt 15.12 (4,84%), potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
+        "note_en": "Treasury (17 Dec close): 10Y 4.99% (16 Dec: 4.90%; 15 Dec: 4.84%) – +9 bp on the day, the highest since 8 Dec (5.01%). FRED DGS10 – last reading 15 Dec (4.84%), lagging confirmation. Within 4.5–5.25% → 🟡 unchanged.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -330,14 +345,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 15.12: 3,91% (14.12: 3,85%; 11.12: 3,80%; 10.12: 3,76%; 9.12: 3,65%) – piąty kolejny wzrost. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 15.12: 1,03% (14.12: 1,01%). Junk nadal daleko od progu 🔴 przy bardzo wysokich premiach neocloudów (A7) – stres raczej sektorowy niż systemowy, choć oba spready rosną od tygodnia; bez wspólnego ruchu credit_spreads (A2 bez nowego odczytu).",
-        "note_en": "FRED BAMLH0A0HYM2 15 Dec: 3.91% (14 Dec: 3.85%; 11 Dec: 3.80%; 10 Dec: 3.76%; 9 Dec: 3.65%) – a fifth consecutive rise. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 15 Dec: 1.03% (14 Dec: 1.01%). Junk still far from the 🔴 threshold while neocloud premiums are very high (A7) – stress looks sectoral rather than systemic, although both spreads have been rising for a week; no joint credit_spreads move (A2 has no new reading).",
+        "note": "FRED BAMLH0A0HYM2 16.12: 3,89% (15.12: 3,91%; 14.12: 3,85%) – pierwszy spadek po pięciu wzrostach. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 16.12: 1,03% bez zmian.",
+        "note_en": "FRED BAMLH0A0HYM2 16 Dec: 3.89% (15 Dec: 3.91%; 14 Dec: 3.85%) – first decline after five increases. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 16 Dec: 1.03%, unchanged.",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -498,14 +513,14 @@
         "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
         "value": 42.3,
         "unit": "%",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "status": "red",
         "points": 15.0,
         "max_points": 15.0,
         "preliminary": false,
-        "source": "https://longbridge.com/en/news/308906303",
-        "note": "Hang Seng Tech: zamknięcie 16.12 – 3556,93 pkt (−1,10%; Longbridge, Futu – wtórne, zgodne) → −42,3% od 52-tygodniowego szczytu 6162,47 pkt (15.12: 3596,52, −41,6%). Hang Seng 21 956,81 (−0,77%), rano 21 714 – najniżej w roku; przyczyna: obawy o podwyżki stóp w USA po danych o inflacji PPI; najsłabsze Meituan, Baidu, Alibaba. STAR 50: zamknięcie 14.12 – 1333,12 pkt (−1,10%; Bastille Post) → −39,0% od szczytu 2185,83 pkt (9.07); nowszego zamknięcia nie znaleziono. Obie miary w przedziale 30–45% → 🔴 bez zmian. Przyczyna: wyprzedaż spółek AI i wysokie rentowności w USA – przyczyna AI, nie chińska regulacja.",
-        "note_en": "Hang Seng Tech: close 16 Dec – 3,556.93 (−1.10%; Longbridge, Futu – secondary, consistent) → −42.3% from the 52-week high of 6,162.47 (15 Dec: 3,596.52, −41.6%). Hang Seng 21,956.81 (−0.77%), morning low 21,714 – lowest of the year; cause: worries about US rate hikes after the PPI inflation data; Meituan, Baidu and Alibaba the weakest. STAR 50: close 14 Dec – 1,333.12 (−1.10%; Bastille Post) → −39.0% from the 2,185.83 high (9 Jul); no newer close found. Both measures within 30–45% → 🔴 unchanged. Cause: sell-off in AI stocks and high US yields – an AI cause, not Chinese regulation.",
+        "source": "https://in.investing.com/indices/hang-seng-tech",
+        "note": "Hang Seng Tech: zamknięcie 17.12 – 3553,97 pkt (−0,08%; Investing.com – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (16.12: 3556,93, −42,3%). Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). W przedziale > 30% → 🔴 bez zmian.",
+        "note_en": "Hang Seng Tech: 17 Dec close – 3,553.97 (−0.08%; Investing.com – secondary) → −42.3% from the 52-week closing high of 6,162.47 (16 Dec: 3,556.93, −42.3%). About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Above 30% → 🔴 unchanged.",
         "status_since": "2026-11-30",
         "status_prev": "black"
       },
@@ -772,16 +787,16 @@
         "category": "E",
         "name": "Krzywa 10Y–2Y",
         "name_en": "10Y–2Y yield curve",
-        "value": 0.19,
+        "value": 0.18,
         "unit": "pp",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "status": "yellow",
         "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 16.12: 2Y 4,71%, 10Y 4,90% → 0,19 pp (15.12: 0,17; FRED T10Y2Y 16.12: 0,19 – zgodne). W dzień 2Y +4 pb, 10Y +6 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych). W tydzień (od 7.12: 2Y 4,79%, 10Y 5,01%) 2Y −8 pb, 10Y −11 pb – spłaszczenie przez spadek 10Y (oczekiwanie spowolnienia). Obraz mieszany → 🟡 bez zmian. Podwyżka Fed z 9.12 liczy się w E3.",
-        "note_en": "Treasury 16 Dec: 2Y 4.71%, 10Y 4.90% → 0.19 pp (15 Dec: 0.17; FRED T10Y2Y 16 Dec: 0.19 – consistent). On the day 2Y +4 bp, 10Y +6 bp – slight steepening via a higher 10Y (tightening financial conditions). Over the week (from 7 Dec: 2Y 4.79%, 10Y 5.01%) 2Y −8 bp, 10Y −11 bp – flattening via a lower 10Y (slowdown expectations). Mixed picture → 🟡 unchanged. The Fed hike of 9 Dec counts in E3.",
+        "note": "Treasury 17.12: 2Y 4,81%, 10Y 4,99% → 0,18 pp (16.12: 0,19). W dzień 2Y +10 pb, 10Y +9 pb – równoległy wzrost. W tydzień (od 10.12): 2Y +3 pb, 10Y +6 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 17.11): 2Y +1 pb, 10Y −11 pb – spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian.",
+        "note_en": "Treasury 17 Dec: 2Y 4.81%, 10Y 4.99% → 0.18 pp (16 Dec: 0.19). On the day 2Y +10 bp, 10Y +9 bp – a parallel rise. Over the week (since 10 Dec): 2Y +3 bp, 10Y +6 bp – slight steepening via a rising 10Y (tighter financial conditions); over the month (since 17 Nov): 2Y +1 bp, 10Y −11 bp – flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged.",
         "status_since": "2026-12-11",
         "status_prev": "red"
       },
@@ -921,14 +936,14 @@
     ],
     "calendar": [
       {
-        "date": "2026-12-17",
-        "title": "Lutnick przed senacką komisją bankową w sprawie eksportu chipów Nvidii (D5); PUCT – raporty z audytu sieci (F1); ACC – taryfa APS (C5); Census BTOS (C2)",
-        "title_en": "Lutnick before the Senate Banking Committee on Nvidia chip exports (D5); PUCT – grid audit reports (F1); ACC – APS tariff (C5); Census BTOS (C2)"
-      },
-      {
         "date": "2026-12-18",
         "title": "Decyzja BoJ (oczekiwana podwyżka do 1,5%) (E4); termin zobowiązań banków w syndykacji STT GDC (A6); wygasanie opcji (triple witching)",
         "title_en": "BoJ decision (hike to 1.5% expected) (E4); bank commitment deadline in the STT GDC syndication (A6); triple-witching options expiry"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Reakcja rynku na wyniki Microna za I kw. FY2027 (prognoza 61,5 mld USD) (D2, D3)",
+        "title_en": "Market reaction to Micron's fiscal Q1 2027 results (guidance USD 61.5bn) (D2, D3)"
       },
       {
         "date": "2026-12-21",
