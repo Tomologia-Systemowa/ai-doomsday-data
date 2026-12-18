@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -94,14 +94,6 @@
     ],
     "D1": [
       {
-        "period": "30d do 2026-12-02",
-        "as_of": "2026-12-02",
-        "measure": "spot_30d",
-        "change_pct": -11.8,
-        "direction": "down",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
         "period": "30d do 2026-12-03",
         "as_of": "2026-12-03",
         "measure": "spot_30d",
@@ -172,6 +164,14 @@
         "change_pct": -16.5,
         "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-17",
+        "as_of": "2026-12-17",
+        "measure": "spot_30d",
+        "change_pct": -13.7,
+        "direction": "down",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }
     ],
     "D3": [
@@ -202,6 +202,13 @@
         "value": 131.4,
         "unit": "dni (Micron, ×91)",
         "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+      },
+      {
+        "period": "FY27Q1",
+        "as_of": "2026-12-17",
+        "value": 118.4,
+        "unit": "dni (Micron, ×91)",
+        "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
       }
     ],
     "D4": [
