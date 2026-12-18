@@ -231,13 +231,13 @@
     ],
     "G4": [
       {
-        "as_of": "2026-12-11",
-        "value": 27.7,
+        "as_of": "2026-12-18",
+        "value": 30.6,
         "unit": "%",
-        "index_version": "v5.0.2",
-        "best_closed": "Claude Fable 5.2 (max) 65",
-        "best_open": "Kimi K3.1 Pro 47",
-        "source": "https://artificialanalysis.ai/models/open-source"
+        "index_version": "v5.1",
+        "best_closed": "Claude Fable 5.2 (max) 62",
+        "best_open": "Kimi K3.1 Pro 43",
+        "source": "https://artificialanalysis.ai/leaderboards/models"
       }
     ],
     "D6": [

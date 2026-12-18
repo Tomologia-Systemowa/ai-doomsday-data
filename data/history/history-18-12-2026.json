@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T07:59:16+01:00",
+  "updated_at": "2026-12-18T21:57:19+01:00",
   "entry": {
     "kind": "short",
     "score": 640,
@@ -16,15 +16,15 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Bank Japonii podnosi stopę do 1,5%, Micron podaje rekordowe przychody; wynik 640/1000 bez zmian.",
-    "headline_en": "The Bank of Japan raises its rate to 1.5% and Micron reports record revenue; score unchanged at 640/1000."
+    "headline": "Wieczorem bez zmian: wynik 640/1000, rentowności i spready lekko w dół, Hang Seng Tech nadal 42% pod szczytem.",
+    "headline_en": "Evening: no change – score 640/1000, yields and spreads slightly lower, Hang Seng Tech still 42% below its peak."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 640/1000 – bez zmian wobec czwartku, 5 punktów mniej niż w poniedziałek, w paśmie korekty. Bank Japonii podniósł stopę do 1,5%, najwyżej od 1995 r.; jen prawie się nie ruszył. Micron, producent pamięci, ma zakontraktowane ponad 80% sprzedaży na bieżący rok obrotowy, a jego zapasy maleją. Godzina wynajmu chipu H100 jest o 13,7% tańsza niż miesiąc temu. W poniedziałek dane o eksporcie Korei. Micron podał rekordowe przychody 63,6 mld USD, a jego akcje straciły po sesji 8%.",
-    "summary_en": "Score 640/1000 – unchanged from Thursday, 5 points lower than on Monday, in the correction band. The Bank of Japan raised its rate to 1.5%, the highest since 1995; the yen barely moved. Micron, a memory maker, has more than 80% of its current fiscal-year sales under contract, and its inventories are falling. An hour of renting an H100 chip is 13.7% cheaper than a month ago. Korea's export data come on Monday. Micron reported record revenue of USD 63.6bn, and its shares lost 8% after the close.",
-    "curve_comment": null,
-    "curve_comment_en": null,
+    "summary": "Wynik 640/1000 – bez zmian wobec porannego raportu i czwartku, 5 punktów mniej niż w poniedziałek, w paśmie korekty. Rentowność 10-letnich obligacji USA spadła do 4,98%, a spread obligacji śmieciowych (dodatkowe oprocentowanie, którego inwestorzy żądają od słabszych firm) do 3,71%. Indeks chińskich spółek technologicznych Hang Seng Tech pozostaje 42,3% poniżej szczytu. W poniedziałek dane o eksporcie Korei. Bank Japonii podniósł stopę najwyżej od 1995 r., a jen oddał cały zysk przed otwarciem w Nowym Jorku.",
+    "summary_en": "Score 640/1000 – unchanged from this morning's report and from Thursday, 5 points lower than on Monday, in the correction band. The US 10-year Treasury yield fell to 4.98%, and the junk-bond spread (the extra interest investors demand from weaker companies) to 3.71%. The Hang Seng Tech index of Chinese technology stocks remains 42.3% below its peak. Korea's export data come on Monday. The Bank of Japan raised its rate to the highest since 1995, and the yen gave back its entire gain before the New York open.",
+    "curve_comment": "Krzywa 10Y–2Y zwęziła się do 0,17 pp (18.12) z 0,18 pp: 2Y bez zmian na 4,81%, 10Y −1 pb do 4,98%. W tygodniu obie rentowności wzrosły, a 10Y szybciej, co oznacza lekkie wystromienie przez wzrost długiego końca; w miesiąc krzywa spłaszczyła się przez spadek 10Y. Obraz pozostaje mieszany.",
+    "curve_comment_en": "The 10Y–2Y curve narrowed to 0.17 pp (18 Dec) from 0.18 pp: the 2Y unchanged at 4.81%, the 10Y −1 bp to 4.98%. Over the week both yields rose, the 10Y faster, meaning slight steepening via the long end; over the month the curve flattened via a falling 10Y. The picture remains mixed.",
     "category_comments": null,
     "top_signals": [
       "A7",
@@ -45,183 +45,145 @@
       "checked": {
         "A1": {
           "date": "2026-12-18",
-          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve",
-          "result": "unchanged",
-          "note": "Treasury: ostatnie zamknięcie 17.12 – 10Y 4,99% (już ujęte); dzisiejsza sesja jeszcze się nie odbyła."
+          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "result": "changed",
+          "note": "Treasury 18.12: 10Y 4,98%."
         },
         "A2": {
           "date": "2026-12-18",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "FRED BAMLC0A0CM 16.12: 1,03% bez zmian; brak nowego odczytu premii AI."
+          "note": "FRED BAMLC0A0CM 17.12: 0,99%; brak nowego odczytu premii AI."
         },
         "A3": {
           "date": "2026-12-18",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged",
-          "note": "FRED BAMLH0A0HYM2: ostatni odczyt 16.12 (3,89%), już ujęty."
+          "result": "changed",
+          "note": "FRED 17.12: 3,71%."
         },
         "A5": {
           "date": "2026-12-18",
-          "source": "https://www.newsquawk.com/headlines/oracle-orcl-cds-hit-a-fresh-record-high",
+          "source": "https://www.newsbytesapp.com/news/business/coreweave-cds-spread-falls-as-ai-funding-worries-ease/tldr",
           "result": "unchanged",
-          "note": "Brak nowych emitentów z rekordem CDS po 25.11 (wyszukiwania „CDS record”, „Oracle/SoftBank CDS December 2026”); CoreWeave 1229–1300 pb (15.12, irates.today, Shattered – wtórne), poniżej rekordu z listopada."
+          "note": "Wieczorny przegląd („CDS record”, „CoreWeave CDS December 2026”): brak nowych rekordów; NewsBytes (18.12, wtórne) – CDS CoreWeave spadł do ok. 1180 pb z ok. 1294 pb, Oracle ok. 360 pb, Nvidia ok. 130 pb (strona niedostępna – 403)."
         },
         "A6": {
           "date": "2026-12-18",
-          "source": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
+          "source": "https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645",
           "result": "unchanged",
-          "note": "Nowa nota: rozmowy o finansowaniu chipów dla Anthropic (17 mld USD, Reuters/Bloomberg) – w negocjacjach, status bez zmian."
+          "note": "Finansowanie chipów Anthropic (17 mld USD) nadal w negocjacjach; brak nowych transakcji ABS/CMBS."
         },
         "A7": {
           "date": "2026-12-18",
-          "source": "https://irates.today/name/coreweave.html",
+          "source": "https://www.newsbytesapp.com/news/business/coreweave-cds-spread-falls-as-ai-funding-worries-ease/tldr",
           "result": "unchanged",
-          "note": "Brak nowego odczytu kosztu długu neocloudów; CDS CoreWeave 1229–1300 pb (15.12, wtórne)."
+          "note": "Brak nowego odczytu kosztu długu neocloudów; spadek CDS CoreWeave (wtórne) – nota."
         },
         "A8": {
           "date": "2026-12-18",
-          "source": "https://tradersunion.com/news/business-wealth/show/3985415-ai-financing-expands-private-credit/",
+          "source": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/private-credit-funds-test-liquidity-limits-as-redemptions-surge-s-p-webinar-108416033",
           "result": "unchanged",
-          "note": "Brak nowych obniżek ratingów, niewypłacalności ani limitów wypłat w wyszukiwaniu 18.12; Moody's (komentarz) o ryzyku refinansowania 2027–2029 – nota."
+          "note": "Wyszukiwania „downgrade”, „private credit redemptions BDC data center”: brak nowych zdarzeń kredytowych 18.12."
         },
         "B1": {
           "date": "2026-12-18",
-          "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921",
+          "source": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
           "result": "unchanged",
-          "note": "Brak zmian prognoz capeksu hiperskalerów; Micron obniżył capex na I poł. FY2027 z 25 do 24 mld USD (producent pamięci, nie hiperskaler – nota w D3)."
+          "note": "Brak zmian prognoz capeksu hiperskalerów."
         },
         "B2": {
           "date": "2026-12-18",
-          "source": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/",
+          "source": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
           "result": "unchanged",
-          "note": "17.12: S&P 500 +3,19% do 7196,60, Nasdaq +4,14%, Nvidia ok. +11,8–11,9%; brak porównawczego odczytu MAGS od początku roku → status bez zmian."
+          "note": "Brak porównawczego odczytu MAGS/KOSPI/TOPIX od początku roku z 18.12; Micron – sprzeczne doniesienia o kursie (Investing −6,4% w trakcie sesji, Zacks +7,2%)."
         },
         "B4": {
           "date": "2026-12-18",
-          "source": "https://in.investing.com/indices/hang-seng-tech",
-          "result": "unchanged",
-          "note": "HSTECH 18.12 w trakcie sesji ok. 3538 pkt (−0,4%), zamknięcie 17.12 3553,97 (−42,3%) już ujęte."
+          "source": "https://www.lookonchain.com/feeds/86566",
+          "result": "changed",
+          "note": "HSTECH 18.12: 3552,74 (−42,3%)."
         },
         "B5": {
           "date": "2026-12-18",
           "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
           "result": "unchanged",
-          "note": "Cleanview bez aktualizacji udziału; Nowy Jork – gubernator negocjuje zawężenie ustawy (termin 23.12)."
+          "note": "Cleanview bez aktualizacji; Nowy Jork – decyzja do 23.12."
         },
         "C5": {
           "date": "2026-12-18",
           "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
           "result": "unchanged",
-          "note": "Nowy Jork: gubernator Hochul chce zawęzić ustawę o moratorium (próg 50 MW zamiast 20 MW), termin 23.12; status 🔴 z trwałych zdarzeń bez zmian."
+          "note": "Brak nowych decyzji stanowych 18.12 (wyszukiwania „Hochul data center bill”, „data center moratorium vote December 2026”)."
         },
         "D1": {
           "date": "2026-12-18",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Ornn 17.12: −13,7% w 30 dni; brak odczytu kontraktów."
+          "result": "unchanged",
+          "note": "Ornn: ostatnie rozliczenie nadal 17.12 (−13,7% w 30 dni)."
         },
         "D2": {
           "date": "2026-12-18",
-          "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921",
+          "source": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
           "result": "unchanged",
-          "note": "Micron (17.12): brak cięć zamówień; słabszy popyt w Azji Płd.-Wsch., budowach powiązanych z Chinami i u neocloudów, z nadwyżką zrównoważony przez innych klientów centrów danych; podaż DRAM ciaśniejsza w FY2027–2028; TrendForce 17–18.12 bez rewizji popytu → 🟡 bez zmian."
+          "note": "Micron oczekuje potrojenia popytu na HBM w 2027 r. (CNBC 18.12); brak nowych komunikatów TrendForce po porannych dwóch (bez wpływu na D2)."
         },
         "D6": {
           "date": "2026-12-18",
           "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
           "result": "unchanged",
-          "note": "Kolejny odczyt (1–20.12) ok. 21.12; brak nowych danych."
+          "note": "Kolejny odczyt 21.12."
         },
         "E2": {
           "date": "2026-12-18",
-          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve",
-          "result": "unchanged",
-          "note": "Treasury 17.12: 2Y 4,81%, 10Y 4,99% (już ujęte); brak nowego zamknięcia."
+          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "result": "changed",
+          "note": "Treasury 18.12: 0,17 pp."
         },
         "E3": {
           "date": "2026-12-18",
           "source": "https://news.kalshi.com/p/fed-interest-rate-odds-january-hike-chances-surge-to-70-after-december-increase",
           "result": "unchanged",
-          "note": "Kalshi ok. 70% na podwyżkę w styczniu (po 10.12), Polymarket 74% (11–12.12); FedWatch 82,7% (15.12, Reuters) – > 50% → 🔴 bez zmian."
+          "note": "Brak nowych decyzji ani wyceny poniżej 50%; 🔴 bez zmian."
         },
         "E4": {
           "date": "2026-12-18",
-          "source": "https://dailypioneer.com/world/bank-of-japan-raises-rates-to-15-highest-since-1995-in-7-2-vote",
+          "source": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
           "result": "changed",
-          "note": "BoJ podniósł stopę do 1,5%; jen ok. 161,1 – bez umocnienia."
+          "note": "USD/JPY ok. 160,9–161,3 po decyzji BoJ."
         },
         "F1": {
           "date": "2026-12-18",
-          "source": "https://www.fingerlakes1.com/2026/12/17/hochul-seeks-narrower-data-center-rules-december-deadline/",
+          "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
           "result": "unchanged",
-          "note": "Nowy Jork: ustawa S10642 czeka na decyzję gubernator do 23.12; Lansing (NY) uchyliło 17.12 lokalny zakaz centrów danych; q100 bez zmian."
+          "note": "Brak nowych moratoriów w mocy 18.12; q100 bez zmian."
         },
         "G2": {
           "date": "2026-12-18",
-          "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
+          "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "Brak nowych obniżek cen modeli frontier w grudniu."
+          "note": "Gemini Helium – nowy model, bez obniżek cen modeli frontier."
         },
         "G3": {
           "date": "2026-12-18",
           "source": "https://ramp.com/data/ai-index",
           "result": "unavailable",
-          "note": "Brak nowego odczytu udziału open-source w Ramp AI Index (ostatni 9.09 – ponad 90 dni)."
+          "note": "Brak nowego odczytu udziału open-source w Ramp AI Index (ostatni 9.09)."
         },
         "G4": {
           "date": "2026-12-18",
-          "source": "https://artificialanalysis.ai/changelog",
-          "result": "unchanged",
-          "note": "AA changelog 12–18.12: Mistral 5 Flash (max) 40, Mistral 5 Nano 36, DeepSeek V4.1 Flash 41 – poniżej Kimi K3.1 Pro (47); luka bez zmian."
-        },
-        "D3": {
-          "date": "2026-12-18",
-          "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "source": "https://artificialanalysis.ai/leaderboards/models",
           "result": "changed",
-          "note": "Micron DIO ok. 118 dni (131 kwartał wcześniej) – spadek."
+          "note": "AA v5.1: luka 19 pkt (30,6%)."
         }
       },
-      "reuters": [
-        {
-          "date": "2026-12-16",
-          "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
-          "signal": "A6"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Bank of Japan raises rates to 1.5%, highest since 1995, in 7-2 vote",
-          "url": "https://dailypioneer.com/world/bank-of-japan-raises-rates-to-15-highest-since-1995-in-7-2-vote",
-          "signal": "E4"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Trump says Xi open to AI guardrails, chip curbs remain",
-          "url": "https://gazewire.com/technology-innovation/ai-and-automation/trump-says-xi-open-to-ai-guardrails-as-us-chip-curbs-stay-in-place",
-          "signal": null
-        }
-      ],
-      "trendforce": [
-        {
-          "date": "2026-12-18",
-          "title": "Top 10 fabless IC design houses post 81% YoY revenue growth in 3Q26, led by NVIDIA and Broadcom",
-          "url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
-          "signal": null
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Chinese AR glasses brands set to pass one million shipments in 2026",
-          "url": "https://www.trendforce.com/presscenter/news/20261218-13362.html",
-          "signal": null
-        }
-      ],
+      "reuters": [],
+      "trendforce": [],
       "searches": {
-        "A": 5,
-        "B": 4,
-        "C": 1,
-        "D": 4,
-        "E": 3,
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 2,
         "F": 1,
         "G": 2
       }
@@ -339,16 +301,16 @@
         "category": "A",
         "name": "Rentowność 10Y USA",
         "name_en": "US 10Y Treasury yield",
-        "value": 4.99,
+        "value": 4.98,
         "unit": "%",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 17.12): 10Y 4,99% (16.12: 4,90%; 15.12: 4,84%) – +9 pb w dzień, najwyżej od 8.12 (5,01%). FRED DGS10 – ostatni odczyt 15.12 (4,84%), potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
-        "note_en": "Treasury (17 Dec close): 10Y 4.99% (16 Dec: 4.90%; 15 Dec: 4.84%) – +9 bp on the day, the highest since 8 Dec (5.01%). FRED DGS10 – last reading 15 Dec (4.84%), lagging confirmation. Within 4.5–5.25% → 🟡 unchanged.",
+        "note": "Treasury (zamknięcie 18.12): 10Y 4,98% (17.12: 4,99%; 16.12: 4,90%) – −1 pb w dzień. FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian.",
+        "note_en": "Treasury (18 Dec close): 10Y 4.98% (17 Dec: 4.99%; 16 Dec: 4.90%) – −1 bp on the day. FRED DGS10 – lagging confirmation. Within 4.5–5.25% → 🟡 unchanged.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -377,14 +339,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 16.12: 3,89% (15.12: 3,91%; 14.12: 3,85%) – pierwszy spadek po pięciu wzrostach. W przedziale 3,5–5% → 🟡 bez zmian. Spread IG (BAMLC0A0CM) 16.12: 1,03% bez zmian.",
-        "note_en": "FRED BAMLH0A0HYM2 16 Dec: 3.89% (15 Dec: 3.91%; 14 Dec: 3.85%) – first decline after five increases. Within 3.5–5% → 🟡 unchanged. IG spread (BAMLC0A0CM) 16 Dec: 1.03%, unchanged.",
+        "note": "FRED BAMLH0A0HYM2 17.12: 3,71% (16.12: 3,89%; 15.12: 3,91%) – drugi spadek z rzędu, −18 pb w dzień po rajdzie akcji technologicznych. W przedziale 3,5–5% → 🟡 bez zmian, 21 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 17.12: 0,99% (16.12: 1,03%).",
+        "note_en": "FRED BAMLH0A0HYM2 17 Dec: 3.71% (16 Dec: 3.89%; 15 Dec: 3.91%) – a second decline in a row, −18 bp on the day after the tech-stock rally. Within 3.5–5% → 🟡 unchanged, 21 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 17 Dec: 0.99% (16 Dec: 1.03%).",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -545,14 +507,14 @@
         "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
         "value": 42.3,
         "unit": "%",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "status": "red",
         "points": 15.0,
         "max_points": 15.0,
         "preliminary": false,
-        "source": "https://in.investing.com/indices/hang-seng-tech",
-        "note": "Hang Seng Tech: zamknięcie 17.12 – 3553,97 pkt (−0,08%; Investing.com – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (16.12: 3556,93, −42,3%). Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). W przedziale > 30% → 🔴 bez zmian.",
-        "note_en": "Hang Seng Tech: 17 Dec close – 3,553.97 (−0.08%; Investing.com – secondary) → −42.3% from the 52-week closing high of 6,162.47 (16 Dec: 3,556.93, −42.3%). About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Above 30% → 🔴 unchanged.",
+        "source": "https://www.lookonchain.com/feeds/86566",
+        "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian.",
+        "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged.",
         "status_since": "2026-11-30",
         "status_prev": "black"
       },
@@ -819,16 +781,16 @@
         "category": "E",
         "name": "Krzywa 10Y–2Y",
         "name_en": "10Y–2Y yield curve",
-        "value": 0.18,
+        "value": 0.17,
         "unit": "pp",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "status": "yellow",
         "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 17.12: 2Y 4,81%, 10Y 4,99% → 0,18 pp (16.12: 0,19). W dzień 2Y +10 pb, 10Y +9 pb – równoległy wzrost. W tydzień (od 10.12): 2Y +3 pb, 10Y +6 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 17.11): 2Y +1 pb, 10Y −11 pb – spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian.",
-        "note_en": "Treasury 17 Dec: 2Y 4.81%, 10Y 4.99% → 0.18 pp (16 Dec: 0.19). On the day 2Y +10 bp, 10Y +9 bp – a parallel rise. Over the week (since 10 Dec): 2Y +3 bp, 10Y +6 bp – slight steepening via a rising 10Y (tighter financial conditions); over the month (since 17 Nov): 2Y +1 bp, 10Y −11 bp – flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged.",
+        "note": "Treasury 18.12: 2Y 4,81%, 10Y 4,98% → 0,17 pp (17.12: 0,18). W dzień 2Y bez zmian, 10Y −1 pb. W tydzień (od 11.12): wzrost obu rentowności, 10Y szybciej (lekkie wystromienie przez wzrost 10Y – zaostrzenie warunków finansowych); w miesiąc (od 18.11): spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian.",
+        "note_en": "Treasury 18 Dec: 2Y 4.81%, 10Y 4.98% → 0.17 pp (17 Dec: 0.18). On the day 2Y unchanged, 10Y −1 bp. Over the week (since 11 Dec): both yields up, the 10Y faster (slight steepening via a rising 10Y – tighter financial conditions); over the month (since 18 Nov): flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged.",
         "status_since": "2026-12-11",
         "status_prev": "red"
       },
@@ -855,16 +817,16 @@
         "category": "E",
         "name": "Bank Japonii i carry trade na jenie",
         "name_en": "Bank of Japan and the yen carry trade",
-        "value": 161.1,
+        "value": 160.9,
         "unit": "JPY/USD",
         "as_of": "2026-12-18",
         "status": "yellow",
         "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
-        "source": "https://dailypioneer.com/world/bank-of-japan-raises-rates-to-15-highest-since-1995-in-7-2-vote",
-        "note": "BoJ podniósł 18.12 stopę o 25 pb do 1,5% (najwyżej od 1995 r.; głosowanie 7–2; Reuters za Daily Pioneer). Jen prawie bez reakcji: ok. 161,1 JPY/USD po decyzji (Business Recorder, FXStreet – wtórne; 15.12: 161,8). Podwyżka w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 3% w 5 sesji. Sondaż Reuters: 1,75% do końca marca.",
-        "note_en": "The BoJ raised its rate by 25 bp to 1.5% on 18 Dec (highest since 1995; 7–2 vote; Reuters via Daily Pioneer). The yen barely reacted: about 161.1 JPY/USD after the decision (Business Recorder, FXStreet – secondary; 15 Dec: 161.8). A hike within the last 3 months → 🟡 unchanged; 🔴 would require the yen to strengthen by > 3% within 5 sessions. Reuters poll: 1.75% by end-March.",
+        "source": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
+        "note": "BoJ podniósł 18.12 stopę o 25 pb do 1,5% (najwyżej od 1995 r.; głosowanie 7–2; Reuters za Daily Pioneer). USD/JPY w ciągu dnia ok. 160,9–161,3 (FXStreet: ruch tylko 63 pipsów, zysk jena oddany przed otwarciem w Nowym Jorku – wtórne; 15.12: 161,8) – umocnienie jena ok. 0,5% w tydzień. Podwyżka w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 3% w 5 sesji. Sondaż Reuters: 1,75% do końca marca.",
+        "note_en": "The BoJ raised its rate by 25 bp to 1.5% on 18 Dec (highest since 1995; 7–2 vote; Reuters via Daily Pioneer). USD/JPY traded at about 160.9–161.3 during the day (FXStreet: a move of just 63 pips, the yen's gain given back before the New York open – secondary; 15 Dec: 161.8) – the yen about 0.5% stronger on the week. A hike within the last 3 months → 🟡 unchanged; 🔴 would require the yen to strengthen by > 3% within 5 sessions. Reuters poll: 1.75% by end-March.",
         "status_since": "2026-10-16"
       },
       {
@@ -951,16 +913,16 @@
         "category": "G",
         "name": "Luka jakości open-weight vs zamknięte",
         "name_en": "Open-weight vs closed quality gap",
-        "value": 27.7,
-        "unit": "% (AA v5.0.2)",
-        "as_of": "2026-12-11",
+        "value": 30.6,
+        "unit": "% (AA v5.1)",
+        "as_of": "2026-12-18",
         "status": "yellow",
         "points": 18.75,
         "max_points": 37.5,
         "preliminary": false,
-        "source": "https://artificialanalysis.ai/changelog",
-        "note": "Artificial Analysis Intelligence Index v5.0.2 (sprawdzone 12.12): nowy GPT-6.3 Astra (max) 64 (11.12) – drugi po Claude Fable 5.2 (max) 65; najlepszy open-weight nadal Kimi K3.1 Pro 47 → luka 18 pkt (27,7%), wobec najlepszego modelu spoza Anthropic 17 pkt (26,6%; wcześniej 24,2%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 14.12: bez nowych premier open-weight; ogłoszenie indeksu v5 (11.12) opisuje Kimi K3.1 Pro jako model bez opublikowanych wag (46 pkt), strona modeli AA – jako open-weight (47); jeśli wag brak, najlepszy open-weight to DeepSeek V4.1 Flash / GLM-5.3 (32) i luka byłaby większa – wybrano mniejszą lukę (ostrożniej). → 🟡 bez zmian.",
-        "note_en": "Artificial Analysis Intelligence Index v5.0.2 (checked 12 Dec): the new GPT-6.3 Astra (max) 64 (11 Dec) – second after Claude Fable 5.2 (max) 65; best open-weight still Kimi K3.1 Pro 47 → gap 18 pts (27.7%), vs the best non-Anthropic model 17 pts (26.6%; previously 24.2%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The best closed model is Anthropic's – potential conflict of interest; external sources only. Check 14 Dec: no new open-weight releases; the index v5 announcement (11 Dec) describes Kimi K3.1 Pro as weights not yet released (46), the AA models page as open-weight (47); if the weights are not out, the best open-weight is DeepSeek V4.1 Flash / GLM-5.3 (32) and the gap would be larger – the smaller gap is used (more cautious). → 🟡 unchanged.",
+        "source": "https://artificialanalysis.ai/leaderboards/models",
+        "note": "Zmiana wersji: Artificial Analysis przeszedł 18.12 na Intelligence Index v5.1 (FrontierPhysics zamiast CritPt v2, AutomationBench-AA 1.5, GDP.pdf v1.1) – porównania tylko w obrębie v5.1. v5.1 (sprawdzone 18.12, ustawienie max/xhigh): Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59; nowy Gemini Helium (xhigh) 55; najlepszy open-weight Kimi K3.1 Pro 43 → luka 19 pkt (30,6%); wobec najlepszego modelu spoza Anthropic 18 pkt (29,5%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Zastrzeżenie z 14.12 o statusie wag Kimi K3.1 Pro aktualne – wybrano mniejszą lukę. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+        "note_en": "Version change: Artificial Analysis moved to Intelligence Index v5.1 on 18 Dec (FrontierPhysics replaces CritPt v2, AutomationBench-AA 1.5, GDP.pdf v1.1) – comparisons within v5.1 only. v5.1 (checked 18 Dec, max/xhigh setting): Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59; the new Gemini Helium (xhigh) 55; best open-weight Kimi K3.1 Pro 43 → gap 19 pts (30.6%); vs the best non-Anthropic model 18 pts (29.5%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The 14 Dec caveat on the status of Kimi K3.1 Pro's weights still applies – the smaller gap was chosen. The best closed model is Anthropic's – potential conflict of interest; external sources only.",
         "conflict_of_interest": true,
         "status_since": "2026-10-06",
         "status_prev": "yellow"
