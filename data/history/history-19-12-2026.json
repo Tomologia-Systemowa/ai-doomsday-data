@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T07:55:48+01:00",
+  "updated_at": "2026-12-19T21:55:37+01:00",
   "entry": {
     "kind": "short",
     "score": 640,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Sobota bez zmian: wynik 640/1000; stawki wynajmu GPU w ciągu miesiąca nadal 14% niżej.",
-    "headline_en": "Saturday, no change: score 640/1000; GPU rental rates still 14% lower than a month ago."
+    "headline": "Sobotni wieczór bez zmian: wynik 640/1000; nowe odczyty dopiero w poniedziałek.",
+    "headline_en": "Saturday evening unchanged: score 640/1000; new readings only on Monday."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 640/1000 – bez zmian wobec piątku, w paśmie korekty. Jedyny nowy odczyt: stawki wynajmu procesorów graficznych H100 na rynku natychmiastowym są o 14,0% niższe niż miesiąc temu (Ornn), tuż poniżej progu wczesnego ostrzeżenia. W piątek Nasdaq wzrósł o 1,92%, trzecią sesję z rzędu. W poniedziałek dane o eksporcie Korei, a do środy gubernator Nowego Jorku musi zdecydować o ustawie wstrzymującej pozwolenia dla dużych centrów danych.",
-    "summary_en": "Score 640/1000 – unchanged from Friday, in the correction band. The only new reading: spot rental rates for H100 graphics processors are 14.0% lower than a month ago (Ornn), just below the early-warning threshold. On Friday the Nasdaq rose 1.92%, its third gain in a row. Korea's export data come on Monday, and by Wednesday the New York governor must decide on a bill pausing permits for large data centers.",
+    "summary": "Wynik 640/1000 – bez zmian wobec porannego raportu, w paśmie korekty. Wieczorny przegląd soboty nie przyniósł nowych odczytów: rynki są zamknięte, a stawki wynajmu procesorów graficznych H100 pozostają o 14,0% niższe niż miesiąc temu (Ornn, rozliczenie z 18.12). Ustawa wstrzymująca pozwolenia dla dużych centrów danych w Nowym Jorku nadal czeka na podpis; według NYS Focus gubernator żąda zmian. W poniedziałek dane o eksporcie Korei, decyzja w Nowym Jorku do środy.",
+    "summary_en": "Score 640/1000 – unchanged from the morning report, in the correction band. The Saturday evening review brought no new readings: markets are closed, and rental rates for H100 graphics processors remain 14.0% lower than a month ago (Ornn, 18 Dec settlement). New York's bill pausing permits for large data centers still awaits signature; according to NYS Focus the governor is demanding changes. Korea's export data come on Monday, and the New York decision is due by Wednesday.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -47,7 +47,7 @@
           "date": "2026-12-19",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
           "result": "unchanged",
-          "note": "Treasury 18.12: 10Y 4,98% – odczyt już w raporcie z 18.12; kolejna sesja 21.12."
+          "note": "Weekend – brak sesji po 18.12; 10Y 4,98% (Treasury 18.12) bez zmian."
         },
         "A2": {
           "date": "2026-12-19",
@@ -65,71 +65,71 @@
           "date": "2026-12-19",
           "source": "https://www.ifre.com/topic-codes/2509450/cds-market-flashes-warning-on-ai-ratings-downgrades",
           "result": "unchanged",
-          "note": "Wyszukiwanie „CDS record”, „downgrade” XII 2026: brak nowych rekordów CDS po 18.12."
+          "note": "Wyszukiwanie „CDS record downgrade AI” XII 2026 (wieczór 19.12): brak nowych rekordów CDS ani obniżek ratingów."
         },
         "A6": {
           "date": "2026-12-19",
-          "source": "https://dealroom.co/news/179930-edged-us-lands-1-7b-in-debt-for-ai-data-centers/",
+          "source": "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers/",
           "result": "unchanged",
-          "note": "Brak nowych transakcji ABS/CMBS ani odczytu spreadów po 18.12."
+          "note": "Wyszukiwanie „data center financing private credit” XII 2026: brak nowych transakcji ABS/CMBS ani odczytu spreadów."
         },
         "A7": {
           "date": "2026-12-19",
           "source": "https://www.ifre.com/topic-codes/2509450/cds-market-flashes-warning-on-ai-ratings-downgrades",
           "result": "unchanged",
-          "note": "Brak nowego odczytu kosztu długu neocloudów."
+          "note": "Brak nowego odczytu kosztu długu neocloudów (weekend)."
         },
         "A8": {
           "date": "2026-12-19",
-          "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+          "source": "https://thenextweb.com/news/softbank-10b-margin-loan-openai-stake-collateral",
           "result": "unchanged",
-          "note": "Wyszukiwania „private credit redemptions BDC”, „downgrade”, „data center financing”: brak nowych zdarzeń 🔴; Cliffwater – już w nocie, bez ekspozycji na AI."
+          "note": "Wyszukiwania „neocloud refinancing”, „SoftBank margin loan” XII 2026: brak nowych zdarzeń kredytowych."
         },
         "B1": {
           "date": "2026-12-19",
-          "source": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+          "source": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
           "result": "unchanged",
-          "note": "Brak zmian prognoz capeksu hiperskalerów."
+          "note": "Brak zmian prognoz capeksu po 18.12."
         },
         "B2": {
           "date": "2026-12-19",
           "source": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides",
           "result": "unchanged",
-          "note": "18.12: S&P 500 +1,46% do 7301, Nasdaq +1,92% (wtórne); brak porównawczego odczytu MAGS/KOSPI/TOPIX od początku roku."
+          "note": "Weekend – brak sesji; odczyt z 15.12 bez zmian."
         },
         "B4": {
           "date": "2026-12-19",
           "source": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
           "result": "unchanged",
-          "note": "Rynki w Hongkongu i Szanghaju zamknięte w weekend; odczyt HSTECH 18.12 (−42,3%) już w raporcie."
+          "note": "Rynki w Hongkongu i Szanghaju zamknięte; HSTECH −42,3% (18.12) bez zmian."
         },
         "B5": {
           "date": "2026-12-19",
-          "source": "https://www.wcax.com/2026/12/15/bill-pause-large-data-center-permits-awaits-hochuls-signature/",
+          "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
           "result": "unchanged",
-          "note": "Cleanview bez aktualizacji; Nowy Jork – decyzja w sprawie ustawy do 23.12."
+          "note": "Cleanview bez aktualizacji; Nowy Jork – decyzja w sprawie S10642 do 23.12."
         },
         "C5": {
           "date": "2026-12-19",
-          "source": "https://www.wcax.com/2026/12/15/bill-pause-large-data-center-permits-awaits-hochuls-signature/",
+          "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
           "result": "unchanged",
-          "note": "Ustawa S10642 nadal niepodpisana (WCAX 15.12, Spectrum News 14.12); brak nowych decyzji stanowych."
+          "note": "S10642 nadal niepodpisana; NYS Focus (17.12): gubernator żąda zmian przed podpisem; brak nowych decyzji stanowych."
         },
         "D1": {
           "date": "2026-12-19",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Ornn rozliczenie 18.12: 0,0% d/d, −10,0% w 7 dni, −14,0% w 30 dni."
+          "result": "unchanged",
+          "note": "Ornn: ostatnie rozliczenie 18.12 (−14,0% w 30 dni) – brak nowego rozliczenia w weekend."
         },
         "D2": {
           "date": "2026-12-19",
           "source": "https://www.trendforce.com/presscenter/news",
           "result": "unchanged",
-          "note": "Komunikaty TrendForce 17–18.12 (smartfony, projektanci układów, okulary AR) bez zmian zamówień DRAM."
+          "note": "Brak komunikatów TrendForce z 19.12; brak zmian zamówień DRAM."
         },
         "D6": {
           "date": "2026-12-19",
-          "source": "https://www.trendforce.com/presscenter/news",
+          "source": "https://www.koreajoongangdaily.com/business/koreas-chip-export-boom-exposed-to-usled-ai-supply-chain-risks-bok-warns/12997691",
           "result": "unchanged",
           "note": "Kolejny odczyt (1–20.12) 21.12."
         },
@@ -137,31 +137,31 @@
           "date": "2026-12-19",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
           "result": "unchanged",
-          "note": "Treasury 18.12: 2Y 4,81%, 10Y 4,98% → 0,17 pp – już w raporcie z 18.12."
+          "note": "Weekend – brak sesji; 0,17 pp (18.12) bez zmian."
         },
         "E3": {
           "date": "2026-12-19",
           "source": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
           "result": "unchanged",
-          "note": "Kalshi (styczeń 2027): podwyżka 25 pb ok. 66–68% (bez znacznika czasu); 🔴 bez zmian."
+          "note": "Brak nowych decyzji ani wypowiedzi Fed; podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian."
         },
         "E4": {
           "date": "2026-12-19",
-          "source": "https://www.fxstreet.com/news/japanese-yen-to-close-a-third-consecutive-week-up-against-the-usd-202612111449",
+          "source": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach",
           "result": "unchanged",
           "note": "Brak potwierdzonego kursu zamknięcia USD/JPY z 18.12; 🟡 bez zmian."
         },
         "F1": {
           "date": "2026-12-19",
-          "source": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project",
+          "source": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/",
           "result": "unchanged",
-          "note": "Brak nowych moratoriów w mocy ani wstrzymań projektów po 18.12 (ostatnie: Nscale 9.12, Rowan 10.12)."
+          "note": "Wyszukiwanie „data center moratorium county vote” XII 2026: brak nowych moratoriów stanowych w mocy."
         },
         "G2": {
           "date": "2026-12-19",
           "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "Brak zmian cenników modeli frontier; Gemini Helium – nowy model, nie obniżka cennika."
+          "note": "Brak zmian cenników modeli frontier po 18.12."
         },
         "G3": {
           "date": "2026-12-19",
@@ -173,32 +173,19 @@
           "date": "2026-12-19",
           "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "AA v5.1: brak nowych modeli po 18.12; luka 30,6% bez zmian."
+          "note": "AA v5.1: brak wpisów z 19.12; luka 30,6% bez zmian."
         }
       },
       "reuters": [],
-      "trendforce": [
-        {
-          "date": "2026-12-18",
-          "title": "Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26",
-          "url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
-          "signal": null
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Chinese AR Glasses Brands Set to Surpass One Million Units in Shipments in 2026",
-          "url": "https://www.trendforce.com/presscenter/news/20261218-13362.html",
-          "signal": null
-        }
-      ],
+      "trendforce": [],
       "searches": {
-        "A": 3,
-        "B": 2,
-        "C": 1,
+        "A": 4,
+        "B": 3,
+        "C": 2,
         "D": 3,
         "E": 2,
         "F": 2,
-        "G": 2
+        "G": 3
       }
     },
     "lasting_events": [
