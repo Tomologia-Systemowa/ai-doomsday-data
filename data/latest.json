@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "report_type": "short",
   "score": 640,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Sobotni wieczór bez zmian: wynik 640/1000; nowe odczyty dopiero w poniedziałek.",
-  "headline_en": "Saturday evening unchanged: score 640/1000; new readings only on Monday.",
-  "summary": "Wynik 640/1000 – bez zmian wobec porannego raportu, w paśmie korekty. Wieczorny przegląd soboty nie przyniósł nowych odczytów: rynki są zamknięte, a stawki wynajmu procesorów graficznych H100 pozostają o 14,0% niższe niż miesiąc temu (Ornn, rozliczenie z 18.12). Ustawa wstrzymująca pozwolenia dla dużych centrów danych w Nowym Jorku nadal czeka na podpis; według NYS Focus gubernator żąda zmian. W poniedziałek dane o eksporcie Korei, decyzja w Nowym Jorku do środy.",
-  "summary_en": "Score 640/1000 – unchanged from the morning report, in the correction band. The Saturday evening review brought no new readings: markets are closed, and rental rates for H100 graphics processors remain 14.0% lower than a month ago (Ornn, 18 Dec settlement). New York's bill pausing permits for large data centers still awaits signature; according to NYS Focus the governor is demanding changes. Korea's export data come on Monday, and the New York decision is due by Wednesday.",
-  "report_file": "history/history-19-12-2026.json",
+  "headline": "Wynik 640/1000 bez zmian; czynsz za procesory graficzne H100 spada wolniej, a New York Times opisuje prośbę CoreWeave do Nvidii o pożyczki.",
+  "headline_en": "Score unchanged at 640/1000; H100 GPU rental rates are falling more slowly, and the New York Times reports CoreWeave asked Nvidia for loans.",
+  "summary": "Wynik 640/1000 – bez zmian wobec soboty, w paśmie korekty. Stawki wynajmu procesorów graficznych H100 są już tylko 5,8% niższe niż miesiąc temu (wcześniej 14%), bo z porównania wypadły wysokie stawki z listopada (Ornn, 19.12). New York Times podał, że CoreWeave – wynajmujący moce obliczeniowe za pożyczone pieniądze – prosił Nvidię o dodatkowe finansowanie i go nie dostał; to jedno źródło. W poniedziałek eksport Korei, do środy decyzja w Nowym Jorku.",
+  "summary_en": "Score 640/1000 – unchanged from Saturday, in the correction band. H100 GPU rental rates are now only 5.8% lower than a month ago (14% before), because November's high rates have left the comparison (Ornn, 19 Dec). The New York Times reported that CoreWeave – which rents out computing power bought with borrowed money – asked Nvidia for additional financing and did not get it; that is a single source. On Monday Korea's exports, by Wednesday the New York decision.",
+  "report_file": "history/history-20-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,148 +29,162 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Weekend – brak sesji po 18.12; 10Y 4,98% (Treasury 18.12) bez zmian."
+        "note": "Niedziela – brak sesji po 18.12; 10Y 4,98% bez zmian."
       },
       "A2": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
         "note": "Brak nowego odczytu premii AI; FRED bez publikacji w weekend."
       },
       "A3": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "FRED: ostatni odczyt 17.12 – 3,71%; następna publikacja 21.12."
+        "note": "Ostatni odczyt 17.12 – 3,71%; następna publikacja 21.12."
       },
       "A5": {
-        "date": "2026-12-19",
-        "source": "https://www.ifre.com/topic-codes/2509450/cds-market-flashes-warning-on-ai-ratings-downgrades",
+        "date": "2026-12-20",
+        "source": "https://aiweekly.co/alerts/softbanks-5-year-cds-hits-585-bps-highest-since-2009-as-openai-revenue-growth",
         "result": "unchanged",
-        "note": "Wyszukiwanie „CDS record downgrade AI” XII 2026 (wieczór 19.12): brak nowych rekordów CDS ani obniżek ratingów."
+        "note": "„CDS record”, „SoftBank CDS” XII 2026: brak nowych rekordów; SoftBank 585 pb (5.12) – maksimum od 2009, nie rekord."
       },
       "A6": {
-        "date": "2026-12-19",
-        "source": "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers/",
+        "date": "2026-12-20",
+        "source": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
         "result": "unchanged",
-        "note": "Wyszukiwanie „data center financing private credit” XII 2026: brak nowych transakcji ABS/CMBS ani odczytu spreadów."
+        "note": "Brak nowego odczytu spreadów ABS/CMBS centrów danych ani nowych transakcji zamkniętych."
       },
       "A7": {
-        "date": "2026-12-19",
-        "source": "https://www.ifre.com/topic-codes/2509450/cds-market-flashes-warning-on-ai-ratings-downgrades",
+        "date": "2026-12-20",
+        "source": "https://en.oninvest.com/article/nyt-coreweave-debt-woes-threaten-to-ripple-through-the-ai-industry-and-wall-street",
         "result": "unchanged",
-        "note": "Brak nowego odczytu kosztu długu neocloudów (weekend)."
+        "note": "NYT (18.12): obligacje CoreWeave na poziomach stresowych, bez nowej rentowności – brak nowego odczytu premii."
       },
       "A8": {
-        "date": "2026-12-19",
-        "source": "https://thenextweb.com/news/softbank-10b-margin-loan-openai-stake-collateral",
+        "date": "2026-12-20",
+        "source": "https://en.oninvest.com/article/nyt-coreweave-debt-woes-threaten-to-ripple-through-the-ai-industry-and-wall-street",
         "result": "unchanged",
-        "note": "Wyszukiwania „neocloud refinancing”, „SoftBank margin loan” XII 2026: brak nowych zdarzeń kredytowych."
+        "note": "NYT: CoreWeave prosił Nvidię o finansowanie – nota, bez zdarzenia 🔴; „private credit redemptions” XII 2026: Cliffwater (już w nocie), brak nowych limitów u funduszy z ekspozycją na AI."
       },
       "B1": {
-        "date": "2026-12-19",
-        "source": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+        "date": "2026-12-20",
+        "source": "https://finance.yahoo.com/technology/ai/articles/cramer-openai-warning-sends-signal-230700805.html",
         "result": "unchanged",
         "note": "Brak zmian prognoz capeksu po 18.12."
       },
       "B2": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides",
         "result": "unchanged",
-        "note": "Weekend – brak sesji; odczyt z 15.12 bez zmian."
+        "note": "Weekend – brak sesji."
       },
       "B4": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
         "result": "unchanged",
-        "note": "Rynki w Hongkongu i Szanghaju zamknięte; HSTECH −42,3% (18.12) bez zmian."
+        "note": "Rynki zamknięte; HSTECH −42,3% (18.12) bez zmian."
       },
       "B5": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
         "result": "unchanged",
-        "note": "Cleanview bez aktualizacji; Nowy Jork – decyzja w sprawie S10642 do 23.12."
+        "note": "Cleanview bez aktualizacji; NY S10642 nadal bez decyzji."
       },
       "C5": {
-        "date": "2026-12-19",
-        "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
+        "date": "2026-12-20",
+        "source": "https://news.bloomberglaw.com/artificial-intelligence/new-york-data-center-moratorium-faces-growing-business-pushback",
         "result": "unchanged",
-        "note": "S10642 nadal niepodpisana; NYS Focus (17.12): gubernator żąda zmian przed podpisem; brak nowych decyzji stanowych."
+        "note": "S10642 nadal niepodpisana (brak doniesień o podpisie/wecie do 20.12); C5 na maksimum skali."
       },
       "D1": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ornn: ostatnie rozliczenie 18.12 (−14,0% w 30 dni) – brak nowego rozliczenia w weekend."
+        "result": "changed",
+        "note": "Nowe rozliczenie 19.12: −5,8% w 30 dni (z −14,0%); 🟡 bez zmian."
       },
       "D2": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://www.trendforce.com/presscenter/news",
         "result": "unchanged",
-        "note": "Brak komunikatów TrendForce z 19.12; brak zmian zamówień DRAM."
+        "note": "Brak nowych komunikatów TrendForce o DRAM od 7.12 (20.12: tylko rynek robotów humanoidalnych)."
       },
       "D6": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://www.koreajoongangdaily.com/business/koreas-chip-export-boom-exposed-to-usled-ai-supply-chain-risks-bok-warns/12997691",
         "result": "unchanged",
-        "note": "Kolejny odczyt (1–20.12) 21.12."
+        "note": "Odczyt 1–20.12 w poniedziałek 21.12."
       },
       "E2": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Weekend – brak sesji; 0,17 pp (18.12) bez zmian."
+        "note": "Niedziela – brak sesji; 0,17 pp (18.12)."
       },
       "E3": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
         "result": "unchanged",
-        "note": "Brak nowych decyzji ani wypowiedzi Fed; podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian."
+        "note": "Brak nowych decyzji Fed; podwyżka 9.12 → 🔴 bez zmian."
       },
       "E4": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach",
         "result": "unchanged",
-        "note": "Brak potwierdzonego kursu zamknięcia USD/JPY z 18.12; 🟡 bez zmian."
+        "note": "Weekend; brak potwierdzonego zamknięcia USD/JPY z 18.12; 🟡 bez zmian."
       },
       "F1": {
-        "date": "2026-12-19",
-        "source": "https://www.orlandoweekly.com/news/orlando-area-news/orange-county-approves-12-month-moratorium-on-data-centers/",
+        "date": "2026-12-20",
+        "source": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/?outputType=amp",
         "result": "unchanged",
-        "note": "Wyszukiwanie „data center moratorium county vote” XII 2026: brak nowych moratoriów stanowych w mocy."
+        "note": "„data center moratorium vote” XII 2026: tylko pauzy lokalne (Orange County, Bulloch County – już znane); brak nowych moratoriów stanowych."
       },
       "G2": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://artificialanalysis.ai/changelog",
         "result": "unchanged",
         "note": "Brak zmian cenników modeli frontier po 18.12."
       },
       "G3": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "https://ramp.com/data/ai-index",
         "result": "unavailable",
-        "note": "Brak nowego odczytu udziału open-source w Ramp AI Index (ostatni 9.09)."
+        "note": "Brak nowego odczytu udziału open-source w Ramp; sygnał pominięty (odczyt starszy niż 90 dni)."
       },
       "G4": {
-        "date": "2026-12-19",
-        "source": "https://artificialanalysis.ai/changelog",
+        "date": "2026-12-20",
+        "source": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
         "result": "unchanged",
-        "note": "AA v5.1: brak wpisów z 19.12; luka 30,6% bez zmian."
+        "note": "Brak nowych wydań open-weight zmieniających lukę; Meta Muse Glimmer 1.5 (30B, 18.12) – model mały, poniżej czołówki."
       }
     },
-    "reuters": [],
-    "trendforce": [],
+    "reuters": [
+      {
+        "date": "2026-12-19",
+        "title": "Youth jobs in AI-exposed roles drop 19% in US, 28% in France",
+        "url": "https://aiweekly.co/ai-news-today",
+        "signal": null
+      }
+    ],
+    "trendforce": [
+      {
+        "date": "2026-12-20",
+        "title": "China's humanoid robot market to grow 60% in 2027",
+        "url": "https://www.trendforce.com/presscenter/news",
+        "signal": null
+      }
+    ],
     "searches": {
-      "A": 4,
-      "B": 3,
+      "A": 5,
+      "B": 2,
       "C": 2,
-      "D": 3,
+      "D": 4,
       "E": 2,
       "F": 2,
-      "G": 3
+      "G": 2
     }
   },
   "lasting_events": [
@@ -423,8 +437,8 @@
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
-      "note": "Trwałe zdarzenie ciężkie: S&P obniżył 9.11 rating Akamai do BB+ (spekulacyjny); kontrola 7.12 – nadal BB+ z perspektywą stabilną, warunek końca (powrót do BBB-) niespełniony → 🔴. Przegląd 7.12 („downgrade”, „refinancing”, „force majeure”, „GPU-backed loan”, „private credit redemptions”) bez nowych zdarzeń 🔴. Noty: Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty (5% wobec wniosków ok. 15%), S&P obniżył rating funduszu do A- – brak wskazanej ekspozycji na AI, nieliczone; utknięta syndykacja kredytu Zankore (Reuters 4/6.12) to wstrzymanie, nie nieudane refinansowanie – nota w A6; Edged Compute (S&P BB+ → BB, 2.12) – emitent już spekulacyjny, nota; OpenAI – runda 20 mld USD wciąż otwarta (FT 1.12), nie runda po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nowe 10.12 (nota): Nvidia złożyła 9.12 zaległy raport 10-Q (Reuters) – nowy czynnik ryzyka: partnerzy-neocloudy mieli i mogą mieć opóźnienia w pozyskiwaniu kapitału i budowie centrów danych; maksymalna ekspozycja z gwarancji dla partnerów wzrosła o 9,5 mld USD do 118 mld USD (w tym 105 mld USD dla kampusu SB Energy w Ohio, wynajętego spółce OpenAI), bez dotychczasowych płatności z gwarancji; odpisy ok. 1,8 mld USD na udziałach w spółkach prywatnych w III kw. Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach.) do czasu domknięcia finansowania, oczekiwanego w I kw. 2027 r.; rozmowy o kredycie pomostowym z gwarancją Nvidii przeciągają się (AFP za Bloombergiem, 9.12) – to wstrzymanie i opóźnienie, nie nieudane refinansowanie ani emisja awaryjna → bez zdarzenia 🔴, blisko progu (nieudane refinansowanie neoclouda). Projekt Monarch obsługuje kontrakt Anthropic (ok. 45 mld USD) – potencjalny konflikt interesów. Przegląd 10.12 („downgrade”, „GPU-backed loan”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń 🔴. Kontrola 14.12 („downgrade”, „refinancing”, „GPU-backed loan”, „private credit redemptions” XII 2026): bez nowych zdarzeń 🔴; Akamai nadal BB+. Nscale – wstrzymanie budowy (CNBC 14.12 przypomina), nadal bez nieudanego refinansowania.",
-      "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai to BB+ (speculative grade); check on 7 Dec – still BB+ with a stable outlook, end condition (return to BBB-) not met → 🔴. Review on 7 Dec (\"downgrade\", \"refinancing\", \"force majeure\", \"GPU-backed loan\", \"private credit redemptions\") found no new 🔴-level events. Notes: Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row (5% against requests of about 15%), S&P cut the fund to A- – no stated AI exposure, not counted; the stalled Zankore loan syndication (Reuters 4/6 Dec) is a hold-up, not a failed refinancing – note in A6; Edged Compute (S&P BB+ → BB, 2 Dec) – issuer already speculative, note; OpenAI – USD 20bn round still open (FT 1 Dec), not a lower-valuation round. Concerns Anthropic – potential conflict of interest; external sources only. New 10 Dec (note): Nvidia filed its overdue 10-Q on 9 Dec (Reuters) – a new risk factor: neocloud partners have experienced and may continue to experience delays in raising capital and building data centers; maximum exposure under partner guarantees rose by USD 9.5bn to USD 118bn (incl. USD 105bn for SB Energy's Ohio campus leased to an OpenAI affiliate), with no payments under any guarantee so far; impairments of about USD 1.8bn on private-company stakes in Q3. Nscale is pausing construction of its Monarch campus (West Virginia) until financing closes, expected in Q1 2027; talks on a bridge loan backed by Nvidia guarantees are dragging on (AFP citing Bloomberg, 9 Dec) – a pause and delay, not a failed refinancing or emergency issue → no 🔴 event, near threshold (failed neocloud refinancing). The Monarch project serves an Anthropic contract (about USD 45bn) – potential conflict of interest. Review on 10 Dec (\"downgrade\", \"GPU-backed loan\", \"force majeure\", \"private credit redemptions\") found no new 🔴 events. Check 14 Dec (\"downgrade\", \"refinancing\", \"GPU-backed loan\", \"private credit redemptions\" Dec 2026): no new 🔴 events; Akamai still BB+. Nscale – construction halt (recalled by CNBC 14 Dec), still no failed refinancing.",
+      "note": "Trwałe zdarzenie ciężkie: S&P obniżył 9.11 rating Akamai do BB+ (spekulacyjny); kontrola 7.12 – nadal BB+ z perspektywą stabilną, warunek końca (powrót do BBB-) niespełniony → 🔴. Przegląd 7.12 („downgrade”, „refinancing”, „force majeure”, „GPU-backed loan”, „private credit redemptions”) bez nowych zdarzeń 🔴. Noty: Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty (5% wobec wniosków ok. 15%), S&P obniżył rating funduszu do A- – brak wskazanej ekspozycji na AI, nieliczone; utknięta syndykacja kredytu Zankore (Reuters 4/6.12) to wstrzymanie, nie nieudane refinansowanie – nota w A6; Edged Compute (S&P BB+ → BB, 2.12) – emitent już spekulacyjny, nota; OpenAI – runda 20 mld USD wciąż otwarta (FT 1.12), nie runda po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nowe 10.12 (nota): Nvidia złożyła 9.12 zaległy raport 10-Q (Reuters) – nowy czynnik ryzyka: partnerzy-neocloudy mieli i mogą mieć opóźnienia w pozyskiwaniu kapitału i budowie centrów danych; maksymalna ekspozycja z gwarancji dla partnerów wzrosła o 9,5 mld USD do 118 mld USD (w tym 105 mld USD dla kampusu SB Energy w Ohio, wynajętego spółce OpenAI), bez dotychczasowych płatności z gwarancji; odpisy ok. 1,8 mld USD na udziałach w spółkach prywatnych w III kw. Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach.) do czasu domknięcia finansowania, oczekiwanego w I kw. 2027 r.; rozmowy o kredycie pomostowym z gwarancją Nvidii przeciągają się (AFP za Bloombergiem, 9.12) – to wstrzymanie i opóźnienie, nie nieudane refinansowanie ani emisja awaryjna → bez zdarzenia 🔴, blisko progu (nieudane refinansowanie neoclouda). Projekt Monarch obsługuje kontrakt Anthropic (ok. 45 mld USD) – potencjalny konflikt interesów. Przegląd 10.12 („downgrade”, „GPU-backed loan”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń 🔴. Kontrola 14.12 („downgrade”, „refinancing”, „GPU-backed loan”, „private credit redemptions” XII 2026): bez nowych zdarzeń 🔴; Akamai nadal BB+. Nscale – wstrzymanie budowy (CNBC 14.12 przypomina), nadal bez nieudanego refinansowania. Nowe 20.12 (nota): New York Times (18.12, za Oninvest – jedno źródło) – CoreWeave prosił Nvidię o dodatkowe długoterminowe finansowanie, Nvidia pożyczek nie udzieliła; spółka sfinalizowała 9.12 emisję akcji i warrantów za 3 mld USD (komunikat CoreWeave) z premią 25% do kursu – to nie emisja awaryjna ani nieudane refinansowanie → bez zdarzenia 🔴, blisko progu. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai to BB+ (speculative grade); check on 7 Dec – still BB+ with a stable outlook, end condition (return to BBB-) not met → 🔴. Review on 7 Dec (\"downgrade\", \"refinancing\", \"force majeure\", \"GPU-backed loan\", \"private credit redemptions\") found no new 🔴-level events. Notes: Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row (5% against requests of about 15%), S&P cut the fund to A- – no stated AI exposure, not counted; the stalled Zankore loan syndication (Reuters 4/6 Dec) is a hold-up, not a failed refinancing – note in A6; Edged Compute (S&P BB+ → BB, 2 Dec) – issuer already speculative, note; OpenAI – USD 20bn round still open (FT 1 Dec), not a lower-valuation round. Concerns Anthropic – potential conflict of interest; external sources only. New 10 Dec (note): Nvidia filed its overdue 10-Q on 9 Dec (Reuters) – a new risk factor: neocloud partners have experienced and may continue to experience delays in raising capital and building data centers; maximum exposure under partner guarantees rose by USD 9.5bn to USD 118bn (incl. USD 105bn for SB Energy's Ohio campus leased to an OpenAI affiliate), with no payments under any guarantee so far; impairments of about USD 1.8bn on private-company stakes in Q3. Nscale is pausing construction of its Monarch campus (West Virginia) until financing closes, expected in Q1 2027; talks on a bridge loan backed by Nvidia guarantees are dragging on (AFP citing Bloomberg, 9 Dec) – a pause and delay, not a failed refinancing or emergency issue → no 🔴 event, near threshold (failed neocloud refinancing). The Monarch project serves an Anthropic contract (about USD 45bn) – potential conflict of interest. Review on 10 Dec (\"downgrade\", \"GPU-backed loan\", \"force majeure\", \"private credit redemptions\") found no new 🔴 events. Check 14 Dec (\"downgrade\", \"refinancing\", \"GPU-backed loan\", \"private credit redemptions\" Dec 2026): no new 🔴 events; Akamai still BB+. Nscale – construction halt (recalled by CNBC 14 Dec), still no failed refinancing. New 20 Dec (note): The New York Times (18 Dec, via Oninvest – single source) – CoreWeave asked Nvidia for additional long-term financing and Nvidia did not grant the loans; the company completed on 9 Dec a USD 3bn share-and-warrant offering (CoreWeave release) at a 25% premium to the share price – not an emergency issue or a failed refinancing → no 🔴 event, near threshold. CoreWeave has contracts with Anthropic – potential conflict of interest.",
       "status_since": "2026-11-09",
       "status_prev": "yellow",
       "lasting": [
@@ -635,14 +649,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-19",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 18.12): 0,0% d/d, −10,0% w 7 dni, −14,0% w 30 dni (17.12: −13,7%). Spot nadal tuż poniżej progu wczesnego ostrzeżenia (15% w miesiąc); brak odczytu stawek kontraktowych (1 rok+). 🔴 wymaga spadku stawek kontraktowych → 🟡 bez zmian. Potwierdzenie spadku kontraktów podniosłoby status do 🔴 i uruchomiło wyzwalacz D.",
-      "note_en": "Ornn OCPI H100 (18 Dec settle): 0.0% d/d, −10.0% over 7 days, −14.0% over 30 days (17 Dec: −13.7%). Spot still just below the early-warning threshold (15% in a month); no contract (1-year+) reading. 🔴 requires falling contract rates → 🟡 unchanged. Confirmed falling contract rates would lift the status to 🔴 and set off the D trigger.",
+      "note": "Ornn OCPI H100 (rozliczenie 19.12): +4,0% d/d, −13,2% w 7 dni, −5,8% w 30 dni (18.12: −14,0%) – miesięczny spadek spotu wyraźnie się zmniejszył po wypadnięciu z okna wyższych stawek z listopada; próg wczesnego ostrzeżenia (−15% w miesiąc) dalej. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (19 Dec settlement): +4.0% d/d, −13.2% over 7 days, −5.8% over 30 days (18 Dec: −14.0%) – the monthly spot decline narrowed sharply as November's higher rates left the window; the early-warning threshold (−15% in a month) is further away. No contract-rate (1 year+) reading; 🔴 requires falling contracts → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
