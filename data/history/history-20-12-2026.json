@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T07:56:22+01:00",
+  "updated_at": "2026-12-20T21:55:42+01:00",
   "entry": {
     "kind": "short",
     "score": 640,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Wynik 640/1000 bez zmian; czynsz za procesory graficzne H100 spada wolniej, a New York Times opisuje prośbę CoreWeave do Nvidii o pożyczki.",
-    "headline_en": "Score unchanged at 640/1000; H100 GPU rental rates are falling more slowly, and the New York Times reports CoreWeave asked Nvidia for loans."
+    "headline": "Wynik 640/1000 bez zmian; w niedzielę brak nowych odczytów, a ustawa Nowego Jorku o pauzie dla centrów danych nadal czeka na decyzję gubernator.",
+    "headline_en": "Score unchanged at 640/1000; no new readings on Sunday, and New York's data-center pause bill is still awaiting the governor's decision."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 640/1000 – bez zmian wobec soboty, w paśmie korekty. Stawki wynajmu procesorów graficznych H100 są już tylko 5,8% niższe niż miesiąc temu (wcześniej 14%), bo z porównania wypadły wysokie stawki z listopada (Ornn, 19.12). New York Times podał, że CoreWeave – wynajmujący moce obliczeniowe za pożyczone pieniądze – prosił Nvidię o dodatkowe finansowanie i go nie dostał; to jedno źródło. W poniedziałek eksport Korei, do środy decyzja w Nowym Jorku.",
-    "summary_en": "Score 640/1000 – unchanged from Saturday, in the correction band. H100 GPU rental rates are now only 5.8% lower than a month ago (14% before), because November's high rates have left the comparison (Ornn, 19 Dec). The New York Times reported that CoreWeave – which rents out computing power bought with borrowed money – asked Nvidia for additional financing and did not get it; that is a single source. On Monday Korea's exports, by Wednesday the New York decision.",
+    "summary": "Wynik 640/1000 – bez zmian wobec porannego raportu, w paśmie korekty. W niedzielę nie pojawiły się nowe odczyty: rynki były zamknięte, a stawki wynajmu procesorów graficznych H100 mają ostatnie rozliczenie z 19.12. Gubernator Nowego Jorku nadal negocjuje z legislaturą zmiany w ustawie o rocznej pauzie dla dużych centrów danych; termin decyzji mija 23.12. W poniedziałek eksport Korei za 1–20.12 i nowe dane o spreadach.",
+    "summary_en": "Score 640/1000 – unchanged from the morning report, in the correction band. No new readings appeared on Sunday: markets were closed, and the last settlement of H100 GPU rental rates is from 19 Dec. New York's governor is still negotiating changes with the legislature to the bill on a one-year pause for large data centers; the decision deadline is 23 Dec. On Monday, Korea's exports for 1–20 Dec and new spread data.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -47,7 +47,7 @@
           "date": "2026-12-20",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
           "result": "unchanged",
-          "note": "Niedziela – brak sesji po 18.12; 10Y 4,98% bez zmian."
+          "note": "Niedziela wieczór – ostatni wiersz Treasury 18.12; 10Y 4,98% bez zmian."
         },
         "A2": {
           "date": "2026-12-20",
@@ -59,41 +59,41 @@
           "date": "2026-12-20",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
           "result": "unchanged",
-          "note": "Ostatni odczyt 17.12 – 3,71%; następna publikacja 21.12."
+          "note": "FRED: ostatni odczyt 17.12 – 3,71% (strona aktualizowana 18.12); następny 21.12."
         },
         "A5": {
           "date": "2026-12-20",
-          "source": "https://aiweekly.co/alerts/softbanks-5-year-cds-hits-585-bps-highest-since-2009-as-openai-revenue-growth",
+          "source": "https://cryptobriefing.com/oracle-credit-default-swap-spread-doubles/",
           "result": "unchanged",
-          "note": "„CDS record”, „SoftBank CDS” XII 2026: brak nowych rekordów; SoftBank 585 pb (5.12) – maksimum od 2009, nie rekord."
+          "note": "„CDS record” XII 2026: najnowszy rekord nadal Oracle 384,87 pb (4.12); brak nowych rekordów od rana."
         },
         "A6": {
           "date": "2026-12-20",
-          "source": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+          "source": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx",
           "result": "unchanged",
-          "note": "Brak nowego odczytu spreadów ABS/CMBS centrów danych ani nowych transakcji zamkniętych."
+          "note": "Brak nowych spreadów ABS/CMBS centrów danych ani nowych transakcji od rana; DDTL 4.5 CoreWeave (14.12) już ujęty."
         },
         "A7": {
           "date": "2026-12-20",
-          "source": "https://en.oninvest.com/article/nyt-coreweave-debt-woes-threaten-to-ripple-through-the-ai-industry-and-wall-street",
+          "source": "https://www.tikr.com/blog/nvidia-looks-a-little-bit-less-generous-with-financial-support-per-a-closing-bell-guest-coreweave-feels-it-first",
           "result": "unchanged",
-          "note": "NYT (18.12): obligacje CoreWeave na poziomach stresowych, bez nowej rentowności – brak nowego odczytu premii."
+          "note": "Brak nowego odczytu rentowności obligacji CoreWeave; weekend."
         },
         "A8": {
           "date": "2026-12-20",
-          "source": "https://en.oninvest.com/article/nyt-coreweave-debt-woes-threaten-to-ripple-through-the-ai-industry-and-wall-street",
+          "source": "https://fourweekmba.com/ai-cliffwater-caps-withdrawals-from-30b-credit-fund-again/",
           "result": "unchanged",
-          "note": "NYT: CoreWeave prosił Nvidię o finansowanie – nota, bez zdarzenia 🔴; „private credit redemptions” XII 2026: Cliffwater (już w nocie), brak nowych limitów u funduszy z ekspozycją na AI."
+          "note": "„private credit redemptions”, „GPU-backed loan”, „data center financing” XII 2026: brak nowych zdarzeń od rana (Cliffwater z 3.12 już w nocie)."
         },
         "B1": {
           "date": "2026-12-20",
           "source": "https://finance.yahoo.com/technology/ai/articles/cramer-openai-warning-sends-signal-230700805.html",
           "result": "unchanged",
-          "note": "Brak zmian prognoz capeksu po 18.12."
+          "note": "Brak zmian prognoz capeksu w weekend."
         },
         "B2": {
           "date": "2026-12-20",
-          "source": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides",
+          "source": "https://www.fxstreet.com/news/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708",
           "result": "unchanged",
           "note": "Weekend – brak sesji."
         },
@@ -105,33 +105,33 @@
         },
         "B5": {
           "date": "2026-12-20",
-          "source": "https://nysfocus.com/2026/12/17/ny-data-center-bill-ai-hochul-moratorium",
+          "source": "https://www.news10.com/news/hochul-responsible-data-center-act/",
           "result": "unchanged",
-          "note": "Cleanview bez aktualizacji; NY S10642 nadal bez decyzji."
+          "note": "Cleanview bez aktualizacji; NY S10642 – termin decyzji 23.12, nadal bez podpisu i weta."
         },
         "C5": {
           "date": "2026-12-20",
-          "source": "https://news.bloomberglaw.com/artificial-intelligence/new-york-data-center-moratorium-faces-growing-business-pushback",
+          "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/18/hochul-butts-heads-with-legislature-over-data-center-surveillance-pricing-bills",
           "result": "unchanged",
-          "note": "S10642 nadal niepodpisana (brak doniesień o podpisie/wecie do 20.12); C5 na maksimum skali."
+          "note": "S10642 nadal niepodpisana; negocjacje gubernator z legislaturą trwają (Spectrum 18.12, NEWS10)."
         },
         "D1": {
           "date": "2026-12-20",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Nowe rozliczenie 19.12: −5,8% w 30 dni (z −14,0%); 🟡 bez zmian."
+          "result": "unchanged",
+          "note": "Ornn: ostatnie rozliczenie nadal 19.12 (−5,8% w 30 dni); brak rozliczenia weekendowego."
         },
         "D2": {
           "date": "2026-12-20",
           "source": "https://www.trendforce.com/presscenter/news",
           "result": "unchanged",
-          "note": "Brak nowych komunikatów TrendForce o DRAM od 7.12 (20.12: tylko rynek robotów humanoidalnych)."
+          "note": "TrendForce 18.12: komunikaty o projektantach układów scalonych i okularach AR – bez rewizji popytu/zamówień na pamięci."
         },
         "D6": {
           "date": "2026-12-20",
-          "source": "https://www.koreajoongangdaily.com/business/koreas-chip-export-boom-exposed-to-usled-ai-supply-chain-risks-bok-warns/12997691",
+          "source": "https://www.koreatimes.co.kr/economy/others/20261211/exports-up-83-in-first-10-days-of-dec",
           "result": "unchanged",
-          "note": "Odczyt 1–20.12 w poniedziałek 21.12."
+          "note": "Odczyt 1–20.12 Korea Customs Service w poniedziałek 21.12."
         },
         "E2": {
           "date": "2026-12-20",
@@ -143,25 +143,25 @@
           "date": "2026-12-20",
           "source": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
           "result": "unchanged",
-          "note": "Brak nowych decyzji Fed; podwyżka 9.12 → 🔴 bez zmian."
+          "note": "Brak nowych decyzji Fed."
         },
         "E4": {
           "date": "2026-12-20",
-          "source": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach",
+          "source": "https://www.fxstreet.com/news/usd-jpy-price-forecast-extends-correction-in-aftermath-of-bojs-hawkish-policy-202612180554",
           "result": "unchanged",
-          "note": "Weekend; brak potwierdzonego zamknięcia USD/JPY z 18.12; 🟡 bez zmian."
+          "note": "Weekend; USD/JPY w piątek ok. 160,9–161,0 (FXStreet, wtórne); brak potwierdzonego zamknięcia; 🟡 bez zmian."
         },
         "F1": {
           "date": "2026-12-20",
-          "source": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/?outputType=amp",
+          "source": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
           "result": "unchanged",
-          "note": "„data center moratorium vote” XII 2026: tylko pauzy lokalne (Orange County, Bulloch County – już znane); brak nowych moratoriów stanowych."
+          "note": "„data center moratorium”, „governor data center pause” XII 2026: brak nowych decyzji od rana; NY S10642 – termin 23.12."
         },
         "G2": {
           "date": "2026-12-20",
           "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "Brak zmian cenników modeli frontier po 18.12."
+          "note": "Changelog AA: brak wpisów 19–20.12 i brak zmian cen."
         },
         "G3": {
           "date": "2026-12-20",
@@ -171,34 +171,33 @@
         },
         "G4": {
           "date": "2026-12-20",
-          "source": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+          "source": "https://artificialanalysis.ai/changelog",
           "result": "unchanged",
-          "note": "Brak nowych wydań open-weight zmieniających lukę; Meta Muse Glimmer 1.5 (30B, 18.12) – model mały, poniżej czołówki."
+          "note": "Brak nowych modeli po 18.12 (ostatnie: Muse Glimmer 1.5, Gemini Helium – AA v5.1)."
         }
       },
-      "reuters": [
-        {
-          "date": "2026-12-19",
-          "title": "Youth jobs in AI-exposed roles drop 19% in US, 28% in France",
-          "url": "https://aiweekly.co/ai-news-today",
-          "signal": null
-        }
-      ],
+      "reuters": [],
       "trendforce": [
         {
-          "date": "2026-12-20",
-          "title": "China's humanoid robot market to grow 60% in 2027",
+          "date": "2026-12-18",
+          "title": "Global top ten IC design houses post 81% YoY revenue growth in 3Q26, driven by Broadcom's custom chip business",
+          "url": "https://www.trendforce.com/presscenter/news",
+          "signal": null
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Chinese AR glasses brands set to pass one million shipments in 2026",
           "url": "https://www.trendforce.com/presscenter/news",
           "signal": null
         }
       ],
       "searches": {
-        "A": 5,
-        "B": 2,
+        "A": 4,
+        "B": 3,
         "C": 2,
         "D": 4,
         "E": 2,
-        "F": 2,
+        "F": 3,
         "G": 2
       }
     },
