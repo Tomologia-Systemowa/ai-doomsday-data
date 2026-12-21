@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -90,17 +90,16 @@
         "value": 24.6,
         "unit": "%",
         "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx (cykl 202624; pobrany 7.12)"
+      },
+      {
+        "period": "2026-11-16/2026-11-29",
+        "as_of": "2026-12-17",
+        "value": 24.7,
+        "unit": "%",
+        "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx (cykl 202625; pobrany 21.12)"
       }
     ],
     "D1": [
-      {
-        "period": "30d do 2026-12-06",
-        "as_of": "2026-12-06",
-        "measure": "spot_30d",
-        "change_pct": -13.1,
-        "direction": "down",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
       {
         "period": "30d do 2026-12-08",
         "as_of": "2026-12-08",
@@ -170,6 +169,14 @@
         "as_of": "2026-12-19",
         "measure": "spot_30d",
         "change_pct": -5.8,
+        "direction": "down",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-20",
+        "as_of": "2026-12-20",
+        "measure": "spot_30d",
+        "change_pct": -9.3,
         "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }
