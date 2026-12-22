@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-21",
-  "report_type": "full",
+  "date": "2026-12-22",
+  "report_type": "short",
   "score": 650,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": 10,
-  "headline": "Wynik 650/1000, o 10 punktów wyżej niż rano: krzywa rentowności obligacji USA wskazuje na zaostrzanie warunków finansowania.",
-  "headline_en": "Score 650/1000, 10 points higher than this morning: the US Treasury yield curve points to tightening financing conditions.",
-  "summary": "Wynik wynosi 650/1000, o 10 punktów więcej niż w porannym raporcie. Zmieniła się jedna rzecz: rentowności obligacji USA w poniedziałek znów wzrosły – dziesięcioletnich do 5,02%, dwuletnich do 4,86%. Krzywa rentowności, czyli różnica między oprocentowaniem długu długiego i krótkiego, zarówno w ostatnim tygodniu, jak i w miesiącu zmieniała się w sposób typowy dla zaostrzania warunków finansowania: rynek spodziewa się wyższych stóp Fed i żąda więcej za pożyczanie na długo. Pozostałe sygnały bez zmian statusu: indeks Hang Seng Tech odbił o 2,5%, ale wciąż jest ok. 41% poniżej szczytu. W najbliższych dniach: wynik głosowania Izby Reprezentantów nad zaostrzeniem kontroli eksportu chipów, decyzja gubernator Nowego Jorku w sprawie moratorium na centra danych (do 23.12) i inflacja PCE (23.12).",
-  "summary_en": "The score is 650/1000, 10 points more than in the morning report. One thing changed: US Treasury yields rose again on Monday – the ten-year to 5.02%, the two-year to 4.86%. The yield curve, i.e. the gap between the interest on long and short debt, moved both over the last week and over the month in a way typical of tightening financing conditions: the market expects higher Fed rates and demands more for lending long. The other signals kept their status: the Hang Seng Tech index rebounded 2.5% but is still about 41% below its high. In the coming days: the outcome of the House vote on tighter chip export controls, the New York governor’s decision on the data-center moratorium (by 23 Dec) and PCE inflation (23 Dec).",
-  "report_file": "history/history-21-12-2026.json",
+  "change_vs_previous": 0,
+  "headline": "Wynik bez zmian – 650/1000: Kongres USA przyjął pakiet ograniczeń eksportu chipów, akcje producentów chipów w Azji spadają.",
+  "headline_en": "Score unchanged at 650/1000: the US Congress passed a chip export-control package, Asian chipmaker shares are falling.",
+  "summary": "Wynik bez zmian: 650/1000, tyle samo co w poprzednim raporcie. Izba Reprezentantów przyjęła 331:0 pakiet zaostrzający kontrolę eksportu chipów AI i przesłała go prezydentowi; we wtorek Kospi spadł o 2,2%, SK hynix o ponad 5%, a Hang Seng Tech w trakcie sesji o ok. 2%. Stawki najmu GPU H100 odbiły (−2,4% w 30 dni wobec −9,3% dzień wcześniej). Żaden sygnał nie zmienił statusu. Najbliżej: inflacja PCE i decyzja gubernator Nowego Jorku w sprawie moratorium na centra danych (23.12).",
+  "summary_en": "Score unchanged: 650/1000, the same as in the previous report. The House of Representatives passed, 331–0, a package tightening export controls on AI chips and sent it to the President; on Tuesday the Kospi fell 2.2%, SK hynix more than 5% and the Hang Seng Tech about 2% intraday. H100 GPU rental rates rebounded (−2.4% over 30 days vs −9.3% a day earlier). No signal changed status. Next up: PCE inflation and the New York governor's decision on the data-center moratorium (23 Dec).",
+  "report_file": "history/history-22-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,219 +29,167 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed"
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 21.12 (5,02%) już w raporcie wieczornym; Reuters 22.12 w Azji: 10Y 5,0115%."
       },
       "A2": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "IG 18.12: 0,97%; brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed"
-      },
-      "A4": {
-        "date": "2026-12-21",
-        "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "FRED nadal 18.12: 3,65%; dane za 21.12 zapowiedziane na 22.12."
       },
       "A5": {
-        "date": "2026-12-21",
-        "source": "https://www.tikr.com/blog/oracles-default-swaps-are-over-400-basis-points-at-a-record-high-coreweave-is-flashing-the-same-warning",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.9fin.com/insights/oracle-coreweave-default-ai",
+        "result": "unchanged",
+        "note": "Brak nowych rekordów CDS po 4.12."
       },
       "A6": {
-        "date": "2026-12-21",
-        "source": "https://www.zerohedge.com/markets/tenant-pays-coupon-anthropic-agrees-subsidize-landlords-525-billion-junk-bond-data-center",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.datacenterfrontier.com/machine-learning/news/55407627/anthropic-openai-keep-expanding-the-ai-data-center-map-and-the-financing-gets-harder",
+        "result": "unchanged",
+        "note": "Brak nowych transakcji ABS/CMBS ani zmian standardów od wieczora 21.12."
       },
       "A7": {
-        "date": "2026-12-21",
-        "source": "https://stockanalysis.com/news/nasdaq-100-reconstitution-2026-coreweave-out/",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
+        "result": "unchanged",
+        "note": "Brak nowego odczytu rentowności obligacji neocloudów."
       },
       "A8": {
-        "date": "2026-12-21",
-        "source": "https://www.globalbankingandfinance.com/nscales-data-centre-anthropic-suffered-partial-collapse-days/",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
+        "result": "unchanged",
+        "note": "Wyszukiwania downgrade/force majeure/redemption – brak nowych zdarzeń."
       },
       "B1": {
-        "date": "2026-12-21",
-        "source": "https://greyswansignals.com/ai-capex",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+        "result": "unchanged",
+        "note": "Brak zmian prognoz capeksu."
       },
       "B2": {
-        "date": "2026-12-21",
-        "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-        "result": "unchanged"
-      },
-      "B3": {
-        "date": "2026-12-21",
-        "source": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+        "result": "unchanged",
+        "note": "21.12 S&P 500 +0,66% (hiperskalerzy liderami: Alphabet +2,7%); 22.12 Kospi −2,2%, SK hynix > −5% (Reuters); brak pełnego odczytu porównawczego YTD → 🟡 bez zmian."
       },
       "B4": {
-        "date": "2026-12-21",
-        "source": "https://news.futunn.com/en/post/1007916966/hong-kong-stock-market-closing-review-hang-seng-tech-index",
-        "result": "changed"
+        "date": "2026-12-22",
+        "source": "https://www.thestandard.com.hk/finance/article/352018/Hong-Kong-shares-inch-down-at-open",
+        "result": "changed",
+        "note": "Odczyt zaktualizowany, status bez zmian."
       },
       "B5": {
-        "date": "2026-12-21",
-        "source": "https://www.useluminix.com/reports/industry-analysis/data-center-moratoriums-after-the-midterms",
-        "result": "unchanged"
-      },
-      "C1": {
-        "date": "2026-12-21",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged"
-      },
-      "C2": {
-        "date": "2026-12-21",
-        "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx",
-        "result": "unchanged"
-      },
-      "C3": {
-        "date": "2026-12-21",
-        "source": "https://www.marketscreener.com/news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script-ce7850d3d881f327",
-        "result": "unchanged"
-      },
-      "C4": {
-        "date": "2026-12-21",
-        "source": "https://enterprisedna.co/resources/news/mckinsey-state-of-ai-2026-enterprise-roi-gap/",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://dcmap.us/insights/policy/",
+        "result": "unchanged",
+        "note": "Brak aktualizacji Cleanview."
       },
       "C5": {
-        "date": "2026-12-21",
-        "source": "https://news-usa.today/hochul-proposes-chapter-amendments-to-data-center-moratorium-bill-before-dec-23-deadline/",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/17/hochul-data-center-bill-changes-",
+        "result": "unchanged",
+        "note": "S10642 – decyzja gubernator nadal oczekiwana (termin 23.12)."
       },
       "D1": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged"
+        "result": "changed",
+        "note": "Nowe rozliczenie 21.12; status bez zmian."
       },
       "D2": {
-        "date": "2026-12-21",
-        "source": "https://www.trendforce.com/research/memory-storage",
-        "result": "unchanged"
-      },
-      "D3": {
-        "date": "2026-12-21",
-        "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-        "result": "unchanged"
-      },
-      "D4": {
-        "date": "2026-12-21",
-        "source": "https://cryptobriefing.com/nvidia-h100-gpu-value-rises-30-percent/",
-        "result": "unchanged"
-      },
-      "D5": {
-        "date": "2026-12-21",
-        "source": "https://www.usnews.com/news/politics/articles/2026-12-21/us-house-to-vote-on-sweeping-chips-export-control-legislation",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.trendforce.com/presscenter/news",
+        "result": "unchanged",
+        "note": "Brak nowych komunikatów TrendForce po 18.12."
       },
       "D6": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
-        "result": "unchanged"
-      },
-      "E1": {
-        "date": "2026-12-21",
-        "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Kolejne dane 1.01.2027."
       },
       "E2": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed"
+        "result": "unchanged",
+        "note": "Brak nowego zamknięcia po 21.12."
       },
       "E3": {
-        "date": "2026-12-21",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://primexbt.com/news/dollar-pauses-rally-as-fed-rate-hike-odds-for-january-stand-near-83/",
+        "result": "unchanged",
+        "note": "FedWatch ok. 83–85% szans na podwyżkę w styczniu."
       },
       "E4": {
-        "date": "2026-12-21",
-        "source": "https://nerosignal.substack.com/p/tokyo-got-a-150-rate-a-weaker-yen",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+        "result": "changed",
+        "note": "USD/JPY 161,6."
       },
       "F1": {
-        "date": "2026-12-21",
-        "source": "https://www.globalbankingandfinance.com/nscales-data-centre-anthropic-suffered-partial-collapse-days/",
-        "result": "unchanged"
-      },
-      "G1": {
-        "date": "2026-12-21",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://www.registerherald.com/2026/12/21/union-places-moratorium-on-data-center/",
+        "result": "unchanged",
+        "note": "Nowe lokalne pauzy (Greensboro, Moreno Valley, Union OH) – nota; brak nowych moratoriów stanowych."
       },
       "G2": {
-        "date": "2026-12-21",
-        "source": "https://www.marketscreener.com/news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script-ce7850d3d881f327",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://capitalandcompute.net/ai-model-releases/",
+        "result": "unchanged",
+        "note": "Brak nowych zmian cenników frontier."
       },
       "G3": {
-        "date": "2026-12-21",
-        "source": "https://ramp.com/data/ai-index-sept-2026",
-        "result": "unchanged"
+        "date": "2026-12-22",
+        "source": "https://ramp.com/data/ai-index",
+        "result": "unchanged",
+        "note": "Brak nowego odczytu Ramp."
       },
       "G4": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source": "https://artificialanalysis.ai/leaderboards/models",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowych modeli open-weight wyżej niż Kimi K3.1 Pro."
+      },
+      "D5": {
+        "date": "2026-12-22",
+        "source": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+        "result": "changed",
+        "note": "Nota o ustawie eksportowej; status bez zmian."
       }
     },
     "reuters": [
       {
         "date": "2026-12-21",
-        "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/",
-        "signal": null
-      },
-      {
-        "date": "2026-12-21",
-        "title": "US House to vote on sweeping chips export-control legislation",
-        "url": "https://www.usnews.com/news/politics/articles/2026-12-21/us-house-to-vote-on-sweeping-chips-export-control-legislation",
+        "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+        "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
         "signal": "D5"
       },
       {
-        "date": "2026-12-21",
-        "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-        "url": "https://www.marketscreener.com/news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script-ce7850d3d881f327",
-        "signal": "G2"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-        "url": "https://www.marketscreener.com/news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-ce7850d2df81f425",
-        "signal": null
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
-        "url": "https://www.marketscreener.com/news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-ce7850d2df80f526",
-        "signal": "B4"
+        "date": "2026-12-22",
+        "title": "Asian shares drift as US chip curb sours AI mood",
+        "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+        "signal": "B2"
       }
     ],
-    "trendforce": [
-      {
-        "date": "2026-12-21",
-        "title": "2027 Memory Outlook: BIS Rules Ease Memory Shortage (research bulletin)",
-        "url": "https://www.trendforce.com/research/memory-storage",
-        "signal": "D2"
-      }
-    ],
+    "trendforce": [],
     "searches": {
-      "A": 5,
+      "A": 3,
       "B": 4,
-      "C": 3,
-      "D": 5,
-      "E": 3,
-      "F": 3,
-      "G": 2
+      "C": 2,
+      "D": 3,
+      "E": 2,
+      "F": 1,
+      "G": 1
     }
   },
   "lasting_events": [
@@ -568,9 +516,9 @@
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://news.futunn.com/en/post/1007916966/hong-kong-stock-market-closing-review-hang-seng-tech-index",
-      "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12.",
-      "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close.",
+      "source": "https://www.thestandard.com.hk/finance/article/352018/Hong-Kong-shares-inch-down-at-open",
+      "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian.",
+      "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -706,14 +654,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -792,8 +740,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 14.12 (nota, Reuters 11.12): Nvidia zatrzyma własność systemów dostarczanych regionalnym chmurom za granicą (Vera Rubin tylko w najmie), by ograniczyć przemyt do Chin (śledztwo wobec Megaspeed) – handel chipami AI, bez odpisu ani obniżki prognozy → 🟢 bez zmian. Nowe 16.12 (nota, Reuters 15.12): Nvidia wstrzymała dostawy do Chin czterech słabszych chipów AI dopuszczonych przez przepisy USA (m.in. L20, RTX Pro 5000, RTX Pro 6000D) i odwołała grudniowe dostawy RTX Pro 5500 (zamówienia ByteDance, Alibaby i Tencentu na ponad 3 mln kart, ponad 35 mld USD); powodu nie podano; przychody z Chin i Hongkongu 11,05 mld USD w kwartale do 25.10. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Lutnick przed Senatem 17.12. Nowe 16.12 wieczorem (nota): po kolacji Trumpa z Xi Jinpingiem na marginesie G20 w Miami (15.12) chińskie media państwowe podały, że obie strony „zgodziły się współpracować w sektorze chipów”, a Trump według Xinhua jest gotów eksportować więcej półprzewodników do Chin (Yahoo Finance, Seoul Economic Daily – wtórne; Biały Dom bez własnej relacji). Indeks półprzewodników SOX ok. +5%, SK hynix > +9%, Micron > +7%, Nvidia ok. +3% (16.12). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 21.12 (nota): minister handlu Lutnick zeznał 17.12 przed senacką komisją bankową, że resort zatwierdził sprzedaż ok. 127 tys. chipów H200 Nvidii podmiotom z Chin (heygotrade, TIKR – wtórne). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 21.12: Senat jednogłośnie przyjął 20.12 pakiet kontroli eksportu chipów (Export Controls Modernization Act: nadzór Kongresu nad eksportem, śledzenie chipów, wymogi wobec sojuszników co do sprzętu do produkcji chipów); Izba Reprezentantów głosuje 21.12 w trybie wymagającym 2/3 głosów (Reuters, przez US News); wynik niepotwierdzony. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
-      "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged. New 14 Dec (note, Reuters 11 Dec): Nvidia will keep ownership of systems supplied to regional overseas clouds (Vera Rubin only under rental) to curb smuggling to China (Megaspeed investigation) – AI-chip trade, no write-down or guidance cut → 🟢 unchanged. New 16 Dec (note, Reuters 15 Dec): Nvidia suspended shipments to China of four lower-performance AI chips permitted under US rules (incl. L20, RTX Pro 5000, RTX Pro 6000D) and cancelled December deliveries of the RTX Pro 5500 (ByteDance, Alibaba and Tencent orders for more than 3 million cards, over USD 35bn); no reason given; China and Hong Kong revenue USD 11.05bn in the quarter to 25 Oct. No inventory write-down or guidance cut → 🟢 unchanged. Lutnick before the Senate on 17 Dec. New 16 Dec evening (note): after Trump's dinner with Xi Jinping on the sidelines of the G20 in Miami (15 Dec), Chinese state media said both sides 'agreed to cooperate in the chip sector', and according to Xinhua Trump is willing to export more semiconductors to China (Yahoo Finance, Seoul Economic Daily – secondary; no White House readout yet). SOX semiconductor index about +5%, SK hynix > +9%, Micron > +7%, Nvidia about +3% (16 Dec). No inventory write-down or guidance cut → 🟢 unchanged. New 21 Dec (note): Commerce Secretary Lutnick told the Senate Banking Committee on 17 Dec that the department approved sales of about 127,000 Nvidia H200 chips to Chinese entities (heygotrade, TIKR – secondary). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 21 Dec: The Senate unanimously passed a chip export-control package on 20 Dec (Export Controls Modernization Act: congressional oversight of exports, chip tracking, requirements on allies for chipmaking equipment); the House votes on 21 Dec under a procedure requiring two-thirds (Reuters, via US News); outcome unconfirmed. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged.",
+      "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 14.12 (nota, Reuters 11.12): Nvidia zatrzyma własność systemów dostarczanych regionalnym chmurom za granicą (Vera Rubin tylko w najmie), by ograniczyć przemyt do Chin (śledztwo wobec Megaspeed) – handel chipami AI, bez odpisu ani obniżki prognozy → 🟢 bez zmian. Nowe 16.12 (nota, Reuters 15.12): Nvidia wstrzymała dostawy do Chin czterech słabszych chipów AI dopuszczonych przez przepisy USA (m.in. L20, RTX Pro 5000, RTX Pro 6000D) i odwołała grudniowe dostawy RTX Pro 5500 (zamówienia ByteDance, Alibaby i Tencentu na ponad 3 mln kart, ponad 35 mld USD); powodu nie podano; przychody z Chin i Hongkongu 11,05 mld USD w kwartale do 25.10. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Lutnick przed Senatem 17.12. Nowe 16.12 wieczorem (nota): po kolacji Trumpa z Xi Jinpingiem na marginesie G20 w Miami (15.12) chińskie media państwowe podały, że obie strony „zgodziły się współpracować w sektorze chipów”, a Trump według Xinhua jest gotów eksportować więcej półprzewodników do Chin (Yahoo Finance, Seoul Economic Daily – wtórne; Biały Dom bez własnej relacji). Indeks półprzewodników SOX ok. +5%, SK hynix > +9%, Micron > +7%, Nvidia ok. +3% (16.12). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 21.12 (nota): minister handlu Lutnick zeznał 17.12 przed senacką komisją bankową, że resort zatwierdził sprzedaż ok. 127 tys. chipów H200 Nvidii podmiotom z Chin (heygotrade, TIKR – wtórne). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 21.12: Senat jednogłośnie przyjął 20.12 pakiet kontroli eksportu chipów (Export Controls Modernization Act: nadzór Kongresu nad eksportem, śledzenie chipów, wymogi wobec sojuszników co do sprzętu do produkcji chipów); Izba Reprezentantów głosuje 21.12 w trybie wymagającym 2/3 głosów (Reuters, przez US News); wynik niepotwierdzony. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Rano 22.12: Izba Reprezentantów przyjęła 21.12 pakiet kontroli eksportu chipów 331:0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act i in.) i przesłała go prezydentowi; Biały Dom nie zadeklarował podpisu (Reuters, przez The Korea Times i Daily Star). Chiny zapowiedziały środki odwetowe; 22.12 Kospi −2,2%, SK hynix > −5%, Tajwan −2,1% (Reuters). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
+      "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged. New 14 Dec (note, Reuters 11 Dec): Nvidia will keep ownership of systems supplied to regional overseas clouds (Vera Rubin only under rental) to curb smuggling to China (Megaspeed investigation) – AI-chip trade, no write-down or guidance cut → 🟢 unchanged. New 16 Dec (note, Reuters 15 Dec): Nvidia suspended shipments to China of four lower-performance AI chips permitted under US rules (incl. L20, RTX Pro 5000, RTX Pro 6000D) and cancelled December deliveries of the RTX Pro 5500 (ByteDance, Alibaba and Tencent orders for more than 3 million cards, over USD 35bn); no reason given; China and Hong Kong revenue USD 11.05bn in the quarter to 25 Oct. No inventory write-down or guidance cut → 🟢 unchanged. Lutnick before the Senate on 17 Dec. New 16 Dec evening (note): after Trump's dinner with Xi Jinping on the sidelines of the G20 in Miami (15 Dec), Chinese state media said both sides 'agreed to cooperate in the chip sector', and according to Xinhua Trump is willing to export more semiconductors to China (Yahoo Finance, Seoul Economic Daily – secondary; no White House readout yet). SOX semiconductor index about +5%, SK hynix > +9%, Micron > +7%, Nvidia about +3% (16 Dec). No inventory write-down or guidance cut → 🟢 unchanged. New 21 Dec (note): Commerce Secretary Lutnick told the Senate Banking Committee on 17 Dec that the department approved sales of about 127,000 Nvidia H200 chips to Chinese entities (heygotrade, TIKR – secondary). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 21 Dec: The Senate unanimously passed a chip export-control package on 20 Dec (Export Controls Modernization Act: congressional oversight of exports, chip tracking, requirements on allies for chipmaking equipment); the House votes on 21 Dec under a procedure requiring two-thirds (Reuters, via US News); outcome unconfirmed. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Morning 22 Dec: On 21 Dec the House passed the chip export-control package 331–0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act and others) and sent it to the President; the White House has not said whether he will sign (Reuters, via The Korea Times and Daily Star). China threatened countermeasures; on 22 Dec the Kospi fell 2.2%, SK hynix more than 5%, Taiwan 2.1% (Reuters). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -873,16 +821,16 @@
       "category": "E",
       "name": "Bank Japonii i carry trade na jenie",
       "name_en": "Bank of Japan and the yen carry trade",
-      "value": 160.9,
+      "value": 161.6,
       "unit": "JPY/USD",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-22",
       "status": "yellow",
       "points": 10.0,
       "max_points": 20.0,
       "preliminary": false,
-      "source": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
-      "note": "BoJ podniósł 18.12 stopę o 25 pb do 1,5% (najwyżej od 1995 r.; głosowanie 7–2; Reuters za Daily Pioneer). USD/JPY w ciągu dnia ok. 160,9–161,3 (FXStreet: ruch tylko 63 pipsów, zysk jena oddany przed otwarciem w Nowym Jorku – wtórne; 15.12: 161,8) – umocnienie jena ok. 0,5% w tydzień. Podwyżka w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 3% w 5 sesji. Sondaż Reuters: 1,75% do końca marca. Kontrola 21.12: MUFG (JPY Weekly 21.12) – USD/JPY poniżej 161,50 po decyzji BoJ (18.12, 17:00 JST), tydzień otwarty na 161,39 – kurs praktycznie bez zmian w tydzień i w ramach ±3% w miesiąc. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian. Wieczór 21.12: USD/JPY ok. 161,5–161,9 w Tokio 21.12, 10Y JGB 2,705% (+1,5 pb; nerosignal – wtórne) – jen słabszy po podwyżce BoJ; w ramach ±3% w miesiąc. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian.",
-      "note_en": "The BoJ raised its rate by 25 bp to 1.5% on 18 Dec (highest since 1995; 7–2 vote; Reuters via Daily Pioneer). USD/JPY traded at about 160.9–161.3 during the day (FXStreet: a move of just 63 pips, the yen's gain given back before the New York open – secondary; 15 Dec: 161.8) – the yen about 0.5% stronger on the week. A hike within the last 3 months → 🟡 unchanged; 🔴 would require the yen to strengthen by > 3% within 5 sessions. Reuters poll: 1.75% by end-March. Check 21 Dec: MUFG (JPY Weekly 21 Dec) – USD/JPY below 161.50 after the BoJ decision (18 Dec, 17:00 JST), the week opened at 161.39 – practically unchanged on the week and within ±3% over the month. BoJ hike in the last 3 months → 🟡 unchanged. Evening 21 Dec: USD/JPY about 161.5–161.9 in Tokyo on 21 Dec, 10Y JGB 2.705% (+1.5 bp; nerosignal – secondary) – the yen weaker after the BoJ hike; within ±3% over the month. BoJ hike in the last 3 months → 🟡 unchanged.",
+      "source": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+      "note": "BoJ podniósł 18.12 stopę o 25 pb do 1,5% (najwyżej od 1995 r.; głosowanie 7–2; Reuters za Daily Pioneer). USD/JPY w ciągu dnia ok. 160,9–161,3 (FXStreet: ruch tylko 63 pipsów, zysk jena oddany przed otwarciem w Nowym Jorku – wtórne; 15.12: 161,8) – umocnienie jena ok. 0,5% w tydzień. Podwyżka w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 3% w 5 sesji. Sondaż Reuters: 1,75% do końca marca. Kontrola 21.12: MUFG (JPY Weekly 21.12) – USD/JPY poniżej 161,50 po decyzji BoJ (18.12, 17:00 JST), tydzień otwarty na 161,39 – kurs praktycznie bez zmian w tydzień i w ramach ±3% w miesiąc. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian. Wieczór 21.12: USD/JPY ok. 161,5–161,9 w Tokio 21.12, 10Y JGB 2,705% (+1,5 pb; nerosignal – wtórne) – jen słabszy po podwyżce BoJ; w ramach ±3% w miesiąc. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian. Rano 22.12: USD/JPY ok. 161,6 – jen w pobliżu czteromiesięcznego minimum (Reuters); w ramach ±3% w miesiąc. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian.",
+      "note_en": "The BoJ raised its rate by 25 bp to 1.5% on 18 Dec (highest since 1995; 7–2 vote; Reuters via Daily Pioneer). USD/JPY traded at about 160.9–161.3 during the day (FXStreet: a move of just 63 pips, the yen's gain given back before the New York open – secondary; 15 Dec: 161.8) – the yen about 0.5% stronger on the week. A hike within the last 3 months → 🟡 unchanged; 🔴 would require the yen to strengthen by > 3% within 5 sessions. Reuters poll: 1.75% by end-March. Check 21 Dec: MUFG (JPY Weekly 21 Dec) – USD/JPY below 161.50 after the BoJ decision (18 Dec, 17:00 JST), the week opened at 161.39 – practically unchanged on the week and within ±3% over the month. BoJ hike in the last 3 months → 🟡 unchanged. Evening 21 Dec: USD/JPY about 161.5–161.9 in Tokyo on 21 Dec, 10Y JGB 2.705% (+1.5 bp; nerosignal – secondary) – the yen weaker after the BoJ hike; within ±3% over the month. BoJ hike in the last 3 months → 🟡 unchanged. Morning 22 Dec: USD/JPY about 161.6 – the yen near a four-month low (Reuters); within ±3% over the month. BoJ hike in the last 3 months → 🟡 unchanged.",
       "status_since": "2026-10-16"
     },
     {
@@ -987,8 +935,8 @@
   "calendar": [
     {
       "date": "2026-12-22",
-      "title": "Wynik głosowania Izby Reprezentantów nad pakietem kontroli eksportu chipów (D5); FRED – spready za 21.12 (A2, A3)",
-      "title_en": "Outcome of the House vote on the chip export-control package (D5); FRED spreads for 21 Dec (A2, A3)"
+      "title": "FRED – spready za 21.12 (A2, A3); zamknięcie rentowności w USA (A1, E2)",
+      "title_en": "FRED spreads for 21 Dec (A2, A3); US Treasury close (A1, E2)"
     },
     {
       "date": "2026-12-23",
@@ -1006,24 +954,9 @@
       "title_en": "The 25 Nov CDS records leave the A5 window (Oracle's 4 Dec record stays); the unconfirmed WSJ reading on OpenAI expires (C3)"
     },
     {
-      "date": "2026-12-29",
-      "title": "Obniżka cen Opus 5.5 z 30.09 wychodzi z okna kwartału G2",
-      "title_en": "The 30 Sep Opus 5.5 price cut leaves the G2 quarter window"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Protokół grudniowego posiedzenia FOMC (E3)",
-      "title_en": "Minutes of the December FOMC meeting (E3)"
-    },
-    {
       "date": "2027-01-01",
-      "title": "Eksport Korei za grudzień (MOTIE; D6)",
-      "title_en": "Korea's December exports (MOTIE; D6)"
-    },
-    {
-      "date": "2027-01-04",
-      "title": "ISM Manufacturing PMI za grudzień (E1)",
-      "title_en": "ISM Manufacturing PMI for December (E1)"
+      "title": "Decyzja prezydenta USA w sprawie pakietu kontroli eksportu chipów – 10 dni (bez niedziel) od przekazania ustawy (D5)",
+      "title_en": "US President's decision on the chip export-control package – 10 days (Sundays excepted) after presentment (D5)"
     }
   ],
   "disclaimer": "To nie jest porada inwestycyjna.",
