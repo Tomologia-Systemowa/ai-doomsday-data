@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T07:56:24+01:00",
+  "updated_at": "2026-12-22T21:57:15+01:00",
   "entry": {
     "kind": "short",
     "score": 650,
@@ -16,13 +16,24 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Wynik bez zmian – 650/1000: Kongres USA przyjął pakiet ograniczeń eksportu chipów, akcje producentów chipów w Azji spadają.",
-    "headline_en": "Score unchanged at 650/1000: the US Congress passed a chip export-control package, Asian chipmaker shares are falling."
+    "headline": "Wynik bez zmian – 650/1000: S&P obniżył rating Nvidii do AA-, akcje producentów chipów tracą po przyjęciu przez Kongres pakietu kontroli eksportu.",
+    "headline_en": "Score unchanged at 650/1000: S&P cut Nvidia's rating to AA-, chipmaker shares fall after Congress passed the export-control package."
   },
-  "events": [],
+  "events": [
+    {
+      "date": "2026-12-22",
+      "type": "rating",
+      "signal": "A8",
+      "severity": "info",
+      "title": "S&P obniża rating Nvidii z AA do AA- (perspektywa negatywna)",
+      "title_en": "S&P cuts Nvidia's rating from AA to AA- (negative outlook)",
+      "source": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "duration": "transient"
+    }
+  ],
   "report": {
-    "summary": "Wynik bez zmian: 650/1000, tyle samo co w poprzednim raporcie. Izba Reprezentantów przyjęła 331:0 pakiet zaostrzający kontrolę eksportu chipów AI i przesłała go prezydentowi; we wtorek Kospi spadł o 2,2%, SK hynix o ponad 5%, a Hang Seng Tech w trakcie sesji o ok. 2%. Stawki najmu GPU H100 odbiły (−2,4% w 30 dni wobec −9,3% dzień wcześniej). Żaden sygnał nie zmienił statusu. Najbliżej: inflacja PCE i decyzja gubernator Nowego Jorku w sprawie moratorium na centra danych (23.12).",
-    "summary_en": "Score unchanged: 650/1000, the same as in the previous report. The House of Representatives passed, 331–0, a package tightening export controls on AI chips and sent it to the President; on Tuesday the Kospi fell 2.2%, SK hynix more than 5% and the Hang Seng Tech about 2% intraday. H100 GPU rental rates rebounded (−2.4% over 30 days vs −9.3% a day earlier). No signal changed status. Next up: PCE inflation and the New York governor's decision on the data-center moratorium (23 Dec).",
+    "summary": "Wynik bez zmian: 650/1000, tyle samo co rano. S&P obniżył rating kredytowy Nvidii z AA do AA- (nadal inwestycyjny), wskazując słabości nadzoru i ryzyko naruszeń kontroli eksportu; akcje producentów chipów w USA tracą, AMD ok. 7%. Najbliżej: inflacja PCE i decyzja gubernator Nowego Jorku w sprawie moratorium na centra danych (23.12). Spread obligacji śmieciowych – dopłata żądana od najsłabszych firm – spadł do 3,57%, najniżej od ponad tygodnia, dzień przed obniżką ratingu najsilniejszej spółki sektora AI.",
+    "summary_en": "Score unchanged: 650/1000, the same as this morning. S&P cut Nvidia's credit rating from AA to AA- (still investment grade), citing governance weaknesses and the risk of export-control violations; US chipmaker shares are falling, AMD about 7%. Next up: PCE inflation and the New York governor's decision on the data-center moratorium (23 Dec). The junk-bond spread – the premium demanded from the weakest companies – fell to 3.57%, its lowest in more than a week, the day before the AI sector's strongest company was downgraded.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -46,32 +57,32 @@
         "A1": {
           "date": "2026-12-22",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Ostatnie zamknięcie 21.12 (5,02%) już w raporcie wieczornym; Reuters 22.12 w Azji: 10Y 5,0115%."
+          "result": "changed",
+          "note": "Zamknięcie 22.12: 10Y 5,02%."
         },
         "A2": {
           "date": "2026-12-22",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "IG 18.12: 0,97%; brak nowego odczytu premii AI."
+          "note": "IG 21.12: 0,96%; brak nowego odczytu premii AI."
         },
         "A3": {
           "date": "2026-12-22",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged",
-          "note": "FRED nadal 18.12: 3,65%; dane za 21.12 zapowiedziane na 22.12."
+          "result": "changed",
+          "note": "HY 21.12: 3,57%; status bez zmian."
         },
         "A5": {
           "date": "2026-12-22",
-          "source": "https://www.9fin.com/insights/oracle-coreweave-default-ai",
+          "source": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/",
           "result": "unchanged",
-          "note": "Brak nowych rekordów CDS po 4.12."
+          "note": "Wyszukiwanie „CDS record” Oracle/CoreWeave/SoftBank 21–22.12 – brak nowych rekordów."
         },
         "A6": {
           "date": "2026-12-22",
-          "source": "https://www.datacenterfrontier.com/machine-learning/news/55407627/anthropic-openai-keep-expanding-the-ai-data-center-map-and-the-financing-gets-harder",
+          "source": "https://www.lseg.com/en/insights/data-analytics/data-center-financing-will-the-growth-continue",
           "result": "unchanged",
-          "note": "Brak nowych transakcji ABS/CMBS ani zmian standardów od wieczora 21.12."
+          "note": "Brak nowych transakcji ABS/CMBS ani zmian standardów."
         },
         "A7": {
           "date": "2026-12-22",
@@ -81,9 +92,9 @@
         },
         "A8": {
           "date": "2026-12-22",
-          "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
-          "result": "unchanged",
-          "note": "Wyszukiwania downgrade/force majeure/redemption – brak nowych zdarzeń."
+          "source": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+          "result": "changed",
+          "note": "S&P: Nvidia AA → AA- (inwestycyjny) – nota; status bez zmian."
         },
         "B1": {
           "date": "2026-12-22",
@@ -93,39 +104,39 @@
         },
         "B2": {
           "date": "2026-12-22",
-          "source": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
-          "result": "unchanged",
-          "note": "21.12 S&P 500 +0,66% (hiperskalerzy liderami: Alphabet +2,7%); 22.12 Kospi −2,2%, SK hynix > −5% (Reuters); brak pełnego odczytu porównawczego YTD → 🟡 bez zmian."
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+          "result": "changed",
+          "note": "Nota z sesji 22.12; status bez zmian."
         },
         "B4": {
           "date": "2026-12-22",
-          "source": "https://www.thestandard.com.hk/finance/article/352018/Hong-Kong-shares-inch-down-at-open",
-          "result": "changed",
-          "note": "Odczyt zaktualizowany, status bez zmian."
+          "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+          "result": "unchanged",
+          "note": "Brak nowego odczytu po porannym (HSTECH ok. −2% w trakcie sesji 22.12)."
         },
         "B5": {
           "date": "2026-12-22",
           "source": "https://dcmap.us/insights/policy/",
           "result": "unchanged",
-          "note": "Brak aktualizacji Cleanview."
+          "note": "Brak aktualizacji."
         },
         "C5": {
           "date": "2026-12-22",
-          "source": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/17/hochul-data-center-bill-changes-",
+          "source": "https://www.fingerlakes1.com/2026/12/22/hochul-data-center-bill-new-york-focus/",
           "result": "unchanged",
-          "note": "S10642 – decyzja gubernator nadal oczekiwana (termin 23.12)."
+          "note": "S10642 – Hochul nadal negocjuje poprawki, termin 23.12; skala na maksimum."
         },
         "D1": {
           "date": "2026-12-22",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Nowe rozliczenie 21.12; status bez zmian."
+          "result": "unchanged",
+          "note": "Ostatnie rozliczenie 21.12 (−2,4% w 30 dni), już w raporcie porannym."
         },
         "D2": {
           "date": "2026-12-22",
-          "source": "https://www.trendforce.com/presscenter/news",
+          "source": "https://www.trendforce.com/presscenter/news/20261222-13368.html",
           "result": "unchanged",
-          "note": "Brak nowych komunikatów TrendForce po 18.12."
+          "note": "Komunikat TrendForce 22.12 o ASIC sieciowych – bez rewizji popytu na pamięci."
         },
         "D6": {
           "date": "2026-12-22",
@@ -136,32 +147,32 @@
         "E2": {
           "date": "2026-12-22",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Brak nowego zamknięcia po 21.12."
+          "result": "changed",
+          "note": "Zamknięcie 22.12: 0,17 pp; status bez zmian."
         },
         "E3": {
           "date": "2026-12-22",
           "source": "https://primexbt.com/news/dollar-pauses-rally-as-fed-rate-hike-odds-for-january-stand-near-83/",
           "result": "unchanged",
-          "note": "FedWatch ok. 83–85% szans na podwyżkę w styczniu."
+          "note": "Brak nowych danych; PCE 23.12."
         },
         "E4": {
           "date": "2026-12-22",
           "source": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
-          "result": "changed",
-          "note": "USD/JPY 161,6."
+          "result": "unchanged",
+          "note": "Brak nowych decyzji BoJ ani interwencji; USD/JPY ok. 161,6."
         },
         "F1": {
           "date": "2026-12-22",
-          "source": "https://www.registerherald.com/2026/12/21/union-places-moratorium-on-data-center/",
+          "source": "https://www.fingerlakes1.com/2026/12/22/hochul-data-center-bill-new-york-focus/",
           "result": "unchanged",
-          "note": "Nowe lokalne pauzy (Greensboro, Moreno Valley, Union OH) – nota; brak nowych moratoriów stanowych."
+          "note": "Brak nowych moratoriów stanowych."
         },
         "G2": {
           "date": "2026-12-22",
           "source": "https://capitalandcompute.net/ai-model-releases/",
           "result": "unchanged",
-          "note": "Brak nowych zmian cenników frontier."
+          "note": "Brak zmian cenników frontier."
         },
         "G3": {
           "date": "2026-12-22",
@@ -173,37 +184,38 @@
           "date": "2026-12-22",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "result": "unchanged",
-          "note": "Brak nowych modeli open-weight wyżej niż Kimi K3.1 Pro."
+          "note": "Brak nowych modeli open-weight."
         },
         "D5": {
           "date": "2026-12-22",
-          "source": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+          "source": "https://www.forbes.com/sites/siladityaray/2026/12/22/china-threatens-retaliation-after-congress-passes-sweeping-ai-chip-export-curbs/",
           "result": "changed",
-          "note": "Nota o ustawie eksportowej; status bez zmian."
+          "note": "Nota: zapowiedź odwetu Chin; status bez zmian."
         }
       },
       "reuters": [
         {
-          "date": "2026-12-21",
-          "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-          "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
-          "signal": "D5"
-        },
-        {
           "date": "2026-12-22",
-          "title": "Asian shares drift as US chip curb sours AI mood",
-          "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
-          "signal": "B2"
+          "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+          "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
+          "signal": "A8"
         }
       ],
-      "trendforce": [],
+      "trendforce": [
+        {
+          "date": "2026-12-22",
+          "title": "Chiplet-based networking ASICs and AI network upgrades",
+          "url": "https://www.trendforce.com/presscenter/news/20261222-13368.html",
+          "signal": null
+        }
+      ],
       "searches": {
-        "A": 3,
-        "B": 4,
+        "A": 5,
+        "B": 3,
         "C": 2,
         "D": 3,
         "E": 2,
-        "F": 1,
+        "F": 2,
         "G": 1
       }
     },
@@ -322,14 +334,14 @@
         "name_en": "US 10Y Treasury yield",
         "value": 5.02,
         "unit": "%",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 18.12): 10Y 4,98% (17.12: 4,99%; 16.12: 4,90%) – −1 pb w dzień. FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 21.12: ostatnie zamknięcie Treasury nadal 18.12 – 4,98% → 🟡 bez zmian. Wieczór 21.12: Treasury (zamknięcie 21.12) – 10Y 5,02% (18.12: 4,98%; +4 pb). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb.",
-        "note_en": "Treasury (18 Dec close): 10Y 4.98% (17 Dec: 4.99%; 16 Dec: 4.90%) – −1 bp on the day. FRED DGS10 – lagging confirmation. Within 4.5–5.25% → 🟡 unchanged. Check 21 Dec: the latest Treasury close is still 18 Dec – 4.98% → 🟡 unchanged. Evening 21 Dec: Treasury (21 Dec close) – 10Y 5.02% (18 Dec: 4.98%; +4 bp). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold.",
+        "note": "Treasury (zamknięcie 18.12): 10Y 4,98% (17.12: 4,99%; 16.12: 4,90%) – −1 pb w dzień. FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 21.12: ostatnie zamknięcie Treasury nadal 18.12 – 4,98% → 🟡 bez zmian. Wieczór 21.12: Treasury (zamknięcie 21.12) – 10Y 5,02% (18.12: 4,98%; +4 pb). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb. Wieczór 22.12: Treasury (zamknięcie 22.12) – 10Y 5,02% (21.12: 5,02%; bez zmian). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb.",
+        "note_en": "Treasury (18 Dec close): 10Y 4.98% (17 Dec: 4.99%; 16 Dec: 4.90%) – −1 bp on the day. FRED DGS10 – lagging confirmation. Within 4.5–5.25% → 🟡 unchanged. Check 21 Dec: the latest Treasury close is still 18 Dec – 4.98% → 🟡 unchanged. Evening 21 Dec: Treasury (21 Dec close) – 10Y 5.02% (18 Dec: 4.98%; +4 bp). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold. Evening 22 Dec: Treasury (22 Dec close) – 10Y 5.02% (21 Dec: 5.02%; unchanged). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -358,14 +370,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 17.12: 3,71% (16.12: 3,89%; 15.12: 3,91%) – drugi spadek z rzędu, −18 pb w dzień po rajdzie akcji technologicznych. W przedziale 3,5–5% → 🟡 bez zmian, 21 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 17.12: 0,99% (16.12: 1,03%). Kontrola 21.12: FRED nadal z odczytem 17.12 (3,71%); dane za 18.12 zapowiedziane na 21.12 → 🟡 bez zmian. Wieczór 21.12: FRED BAMLH0A0HYM2 18.12: 3,65% (17.12: 3,71%; −6 pb). W przedziale 3,5–5% → 🟡 bez zmian, 15 pb nad progiem 🟢.",
-        "note_en": "FRED BAMLH0A0HYM2 17 Dec: 3.71% (16 Dec: 3.89%; 15 Dec: 3.91%) – a second decline in a row, −18 bp on the day after the tech-stock rally. Within 3.5–5% → 🟡 unchanged, 21 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 17 Dec: 0.99% (16 Dec: 1.03%). Check 21 Dec: FRED still shows 17 Dec (3.71%); data for 18 Dec scheduled for 21 Dec → 🟡 unchanged. Evening 21 Dec: FRED BAMLH0A0HYM2 18 Dec: 3.65% (17 Dec: 3.71%; −6 bp). Within 3.5–5% → 🟡 unchanged, 15 bp above the 🟢 threshold.",
+        "note": "FRED BAMLH0A0HYM2 17.12: 3,71% (16.12: 3,89%; 15.12: 3,91%) – drugi spadek z rzędu, −18 pb w dzień po rajdzie akcji technologicznych. W przedziale 3,5–5% → 🟡 bez zmian, 21 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 17.12: 0,99% (16.12: 1,03%). Kontrola 21.12: FRED nadal z odczytem 17.12 (3,71%); dane za 18.12 zapowiedziane na 21.12 → 🟡 bez zmian. Wieczór 21.12: FRED BAMLH0A0HYM2 18.12: 3,65% (17.12: 3,71%; −6 pb). W przedziale 3,5–5% → 🟡 bez zmian, 15 pb nad progiem 🟢. Wieczór 22.12: FRED BAMLH0A0HYM2 21.12: 3,57% (18.12: 3,65%; −8 pb). W przedziale 3,5–5% → 🟡 bez zmian, blisko progu: 7 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 21.12: 0,96% (18.12: 0,97%).",
+        "note_en": "FRED BAMLH0A0HYM2 17 Dec: 3.71% (16 Dec: 3.89%; 15 Dec: 3.91%) – a second decline in a row, −18 bp on the day after the tech-stock rally. Within 3.5–5% → 🟡 unchanged, 21 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 17 Dec: 0.99% (16 Dec: 1.03%). Check 21 Dec: FRED still shows 17 Dec (3.71%); data for 18 Dec scheduled for 21 Dec → 🟡 unchanged. Evening 21 Dec: FRED BAMLH0A0HYM2 18 Dec: 3.65% (17 Dec: 3.71%; −6 bp). Within 3.5–5% → 🟡 unchanged, 15 bp above the 🟢 threshold. Evening 22 Dec: FRED BAMLH0A0HYM2 21 Dec: 3.57% (18 Dec: 3.65%; −8 bp). Within 3.5–5% → 🟡 unchanged, near threshold: 7 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 21 Dec: 0.96% (18 Dec: 0.97%).",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -457,8 +469,8 @@
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
-        "note": "Trwałe zdarzenie ciężkie: S&P obniżył 9.11 rating Akamai do BB+ (spekulacyjny); kontrola 7.12 – nadal BB+ z perspektywą stabilną, warunek końca (powrót do BBB-) niespełniony → 🔴. Przegląd 7.12 („downgrade”, „refinancing”, „force majeure”, „GPU-backed loan”, „private credit redemptions”) bez nowych zdarzeń 🔴. Noty: Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty (5% wobec wniosków ok. 15%), S&P obniżył rating funduszu do A- – brak wskazanej ekspozycji na AI, nieliczone; utknięta syndykacja kredytu Zankore (Reuters 4/6.12) to wstrzymanie, nie nieudane refinansowanie – nota w A6; Edged Compute (S&P BB+ → BB, 2.12) – emitent już spekulacyjny, nota; OpenAI – runda 20 mld USD wciąż otwarta (FT 1.12), nie runda po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nowe 10.12 (nota): Nvidia złożyła 9.12 zaległy raport 10-Q (Reuters) – nowy czynnik ryzyka: partnerzy-neocloudy mieli i mogą mieć opóźnienia w pozyskiwaniu kapitału i budowie centrów danych; maksymalna ekspozycja z gwarancji dla partnerów wzrosła o 9,5 mld USD do 118 mld USD (w tym 105 mld USD dla kampusu SB Energy w Ohio, wynajętego spółce OpenAI), bez dotychczasowych płatności z gwarancji; odpisy ok. 1,8 mld USD na udziałach w spółkach prywatnych w III kw. Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach.) do czasu domknięcia finansowania, oczekiwanego w I kw. 2027 r.; rozmowy o kredycie pomostowym z gwarancją Nvidii przeciągają się (AFP za Bloombergiem, 9.12) – to wstrzymanie i opóźnienie, nie nieudane refinansowanie ani emisja awaryjna → bez zdarzenia 🔴, blisko progu (nieudane refinansowanie neoclouda). Projekt Monarch obsługuje kontrakt Anthropic (ok. 45 mld USD) – potencjalny konflikt interesów. Przegląd 10.12 („downgrade”, „GPU-backed loan”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń 🔴. Kontrola 14.12 („downgrade”, „refinancing”, „GPU-backed loan”, „private credit redemptions” XII 2026): bez nowych zdarzeń 🔴; Akamai nadal BB+. Nscale – wstrzymanie budowy (CNBC 14.12 przypomina), nadal bez nieudanego refinansowania. Nowe 20.12 (nota): New York Times (18.12, za Oninvest – jedno źródło) – CoreWeave prosił Nvidię o dodatkowe długoterminowe finansowanie, Nvidia pożyczek nie udzieliła; spółka sfinalizowała 9.12 emisję akcji i warrantów za 3 mld USD (komunikat CoreWeave) z premią 25% do kursu – to nie emisja awaryjna ani nieudane refinansowanie → bez zdarzenia 🔴, blisko progu. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów. Kontrola 21.12 („downgrade”, „refinancing”, „GPU-backed loan”, „force majeure”, „private credit redemptions” XII 2026): bez nowych zdarzeń 🔴; Akamai nadal BB+ (warunek końca niespełniony); limity wypłat Cliffwater i BCRED (5%) bez wskazanej ekspozycji na AI – nota. Wieczór 21.12: FT (21.12; Reuters nie zweryfikował): na początku grudnia wichura spowodowała częściowe zawalenie stalowej konstrukcji w kampusie Monarch (Nscale, Wirginia Zach.) przed wstrzymaniem budowy 10.12; Anthropic dał Nscale czas do lutego na domknięcie finansowania. Uszkodzenie i opóźnienie, nie zdarzenie kredytowe → bez zdarzenia 🔴; Akamai nadal BB+ → 🔴 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów.",
-        "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai to BB+ (speculative grade); check on 7 Dec – still BB+ with a stable outlook, end condition (return to BBB-) not met → 🔴. Review on 7 Dec (\"downgrade\", \"refinancing\", \"force majeure\", \"GPU-backed loan\", \"private credit redemptions\") found no new 🔴-level events. Notes: Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row (5% against requests of about 15%), S&P cut the fund to A- – no stated AI exposure, not counted; the stalled Zankore loan syndication (Reuters 4/6 Dec) is a hold-up, not a failed refinancing – note in A6; Edged Compute (S&P BB+ → BB, 2 Dec) – issuer already speculative, note; OpenAI – USD 20bn round still open (FT 1 Dec), not a lower-valuation round. Concerns Anthropic – potential conflict of interest; external sources only. New 10 Dec (note): Nvidia filed its overdue 10-Q on 9 Dec (Reuters) – a new risk factor: neocloud partners have experienced and may continue to experience delays in raising capital and building data centers; maximum exposure under partner guarantees rose by USD 9.5bn to USD 118bn (incl. USD 105bn for SB Energy's Ohio campus leased to an OpenAI affiliate), with no payments under any guarantee so far; impairments of about USD 1.8bn on private-company stakes in Q3. Nscale is pausing construction of its Monarch campus (West Virginia) until financing closes, expected in Q1 2027; talks on a bridge loan backed by Nvidia guarantees are dragging on (AFP citing Bloomberg, 9 Dec) – a pause and delay, not a failed refinancing or emergency issue → no 🔴 event, near threshold (failed neocloud refinancing). The Monarch project serves an Anthropic contract (about USD 45bn) – potential conflict of interest. Review on 10 Dec (\"downgrade\", \"GPU-backed loan\", \"force majeure\", \"private credit redemptions\") found no new 🔴 events. Check 14 Dec (\"downgrade\", \"refinancing\", \"GPU-backed loan\", \"private credit redemptions\" Dec 2026): no new 🔴 events; Akamai still BB+. Nscale – construction halt (recalled by CNBC 14 Dec), still no failed refinancing. New 20 Dec (note): The New York Times (18 Dec, via Oninvest – single source) – CoreWeave asked Nvidia for additional long-term financing and Nvidia did not grant the loans; the company completed on 9 Dec a USD 3bn share-and-warrant offering (CoreWeave release) at a 25% premium to the share price – not an emergency issue or a failed refinancing → no 🔴 event, near threshold. CoreWeave has contracts with Anthropic – potential conflict of interest. Check 21 Dec (\"downgrade\", \"refinancing\", \"GPU-backed loan\", \"force majeure\", \"private credit redemptions\" Dec 2026): no new 🔴 events; Akamai still BB+ (end condition not met); Cliffwater and BCRED redemption limits (5%) with no stated AI exposure – note. Evening 21 Dec: FT (21 Dec; Reuters did not verify): in early December high winds caused a partial collapse of the steel frame at the Monarch campus (Nscale, West Virginia) before construction was paused on 10 Dec; Anthropic gave Nscale until February to close its financing. Damage and delay, not a credit event → no 🔴 event; Akamai still BB+ → 🔴 unchanged. Concerns Anthropic – potential conflict of interest.",
+        "note": "Trwałe zdarzenie ciężkie: S&P obniżył 9.11 rating Akamai do BB+ (spekulacyjny); kontrola 7.12 – nadal BB+ z perspektywą stabilną, warunek końca (powrót do BBB-) niespełniony → 🔴. Przegląd 7.12 („downgrade”, „refinancing”, „force majeure”, „GPU-backed loan”, „private credit redemptions”) bez nowych zdarzeń 🔴. Noty: Cliffwater (ok. 30 mld USD) czwarty kwartał z rzędu ograniczył wypłaty (5% wobec wniosków ok. 15%), S&P obniżył rating funduszu do A- – brak wskazanej ekspozycji na AI, nieliczone; utknięta syndykacja kredytu Zankore (Reuters 4/6.12) to wstrzymanie, nie nieudane refinansowanie – nota w A6; Edged Compute (S&P BB+ → BB, 2.12) – emitent już spekulacyjny, nota; OpenAI – runda 20 mld USD wciąż otwarta (FT 1.12), nie runda po niższej wycenie. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nowe 10.12 (nota): Nvidia złożyła 9.12 zaległy raport 10-Q (Reuters) – nowy czynnik ryzyka: partnerzy-neocloudy mieli i mogą mieć opóźnienia w pozyskiwaniu kapitału i budowie centrów danych; maksymalna ekspozycja z gwarancji dla partnerów wzrosła o 9,5 mld USD do 118 mld USD (w tym 105 mld USD dla kampusu SB Energy w Ohio, wynajętego spółce OpenAI), bez dotychczasowych płatności z gwarancji; odpisy ok. 1,8 mld USD na udziałach w spółkach prywatnych w III kw. Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach.) do czasu domknięcia finansowania, oczekiwanego w I kw. 2027 r.; rozmowy o kredycie pomostowym z gwarancją Nvidii przeciągają się (AFP za Bloombergiem, 9.12) – to wstrzymanie i opóźnienie, nie nieudane refinansowanie ani emisja awaryjna → bez zdarzenia 🔴, blisko progu (nieudane refinansowanie neoclouda). Projekt Monarch obsługuje kontrakt Anthropic (ok. 45 mld USD) – potencjalny konflikt interesów. Przegląd 10.12 („downgrade”, „GPU-backed loan”, „force majeure”, „private credit redemptions”) bez nowych zdarzeń 🔴. Kontrola 14.12 („downgrade”, „refinancing”, „GPU-backed loan”, „private credit redemptions” XII 2026): bez nowych zdarzeń 🔴; Akamai nadal BB+. Nscale – wstrzymanie budowy (CNBC 14.12 przypomina), nadal bez nieudanego refinansowania. Nowe 20.12 (nota): New York Times (18.12, za Oninvest – jedno źródło) – CoreWeave prosił Nvidię o dodatkowe długoterminowe finansowanie, Nvidia pożyczek nie udzieliła; spółka sfinalizowała 9.12 emisję akcji i warrantów za 3 mld USD (komunikat CoreWeave) z premią 25% do kursu – to nie emisja awaryjna ani nieudane refinansowanie → bez zdarzenia 🔴, blisko progu. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów. Kontrola 21.12 („downgrade”, „refinancing”, „GPU-backed loan”, „force majeure”, „private credit redemptions” XII 2026): bez nowych zdarzeń 🔴; Akamai nadal BB+ (warunek końca niespełniony); limity wypłat Cliffwater i BCRED (5%) bez wskazanej ekspozycji na AI – nota. Wieczór 21.12: FT (21.12; Reuters nie zweryfikował): na początku grudnia wichura spowodowała częściowe zawalenie stalowej konstrukcji w kampusie Monarch (Nscale, Wirginia Zach.) przed wstrzymaniem budowy 10.12; Anthropic dał Nscale czas do lutego na domknięcie finansowania. Uszkodzenie i opóźnienie, nie zdarzenie kredytowe → bez zdarzenia 🔴; Akamai nadal BB+ → 🔴 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów. Wieczór 22.12 (nota): S&P Global Ratings obniżył 22.12 długoterminowy rating Nvidii z AA do AA- z perspektywą negatywną (wcześniej CreditWatch negatywny od końca XI), wskazując słabości zarządzania i nadzoru oraz potencjalne naruszenia kontroli eksportu i trwające dochodzenia; według S&P fundamenty biznesowe i finansowe pozostają silne (Reuters przez MarketScreener i Nikkei Asia; CNBC). Rating nadal inwestycyjny – to nie obniżka do poziomu spekulacyjnego ani inne zdarzenie z listy 🔴/🟡 → bez nowego zdarzenia; Akamai nadal BB+ (warunek końca niespełniony) → 🔴 bez zmian. Według Reuters obniżka raczej nie zakłóci od razu finansowania Nvidii; kolejne mogą podnieść koszt długu. Nvidia gwarantuje zobowiązania partnerów (maks. ekspozycja 118 mld USD wg 10-Q) – stąd znaczenie dla finansowania neocloudów.",
+        "note_en": "Lasting heavy event: on 9 Nov S&P cut Akamai to BB+ (speculative grade); check on 7 Dec – still BB+ with a stable outlook, end condition (return to BBB-) not met → 🔴. Review on 7 Dec (\"downgrade\", \"refinancing\", \"force majeure\", \"GPU-backed loan\", \"private credit redemptions\") found no new 🔴-level events. Notes: Cliffwater (about USD 30bn) limited withdrawals for the fourth quarter in a row (5% against requests of about 15%), S&P cut the fund to A- – no stated AI exposure, not counted; the stalled Zankore loan syndication (Reuters 4/6 Dec) is a hold-up, not a failed refinancing – note in A6; Edged Compute (S&P BB+ → BB, 2 Dec) – issuer already speculative, note; OpenAI – USD 20bn round still open (FT 1 Dec), not a lower-valuation round. Concerns Anthropic – potential conflict of interest; external sources only. New 10 Dec (note): Nvidia filed its overdue 10-Q on 9 Dec (Reuters) – a new risk factor: neocloud partners have experienced and may continue to experience delays in raising capital and building data centers; maximum exposure under partner guarantees rose by USD 9.5bn to USD 118bn (incl. USD 105bn for SB Energy's Ohio campus leased to an OpenAI affiliate), with no payments under any guarantee so far; impairments of about USD 1.8bn on private-company stakes in Q3. Nscale is pausing construction of its Monarch campus (West Virginia) until financing closes, expected in Q1 2027; talks on a bridge loan backed by Nvidia guarantees are dragging on (AFP citing Bloomberg, 9 Dec) – a pause and delay, not a failed refinancing or emergency issue → no 🔴 event, near threshold (failed neocloud refinancing). The Monarch project serves an Anthropic contract (about USD 45bn) – potential conflict of interest. Review on 10 Dec (\"downgrade\", \"GPU-backed loan\", \"force majeure\", \"private credit redemptions\") found no new 🔴 events. Check 14 Dec (\"downgrade\", \"refinancing\", \"GPU-backed loan\", \"private credit redemptions\" Dec 2026): no new 🔴 events; Akamai still BB+. Nscale – construction halt (recalled by CNBC 14 Dec), still no failed refinancing. New 20 Dec (note): The New York Times (18 Dec, via Oninvest – single source) – CoreWeave asked Nvidia for additional long-term financing and Nvidia did not grant the loans; the company completed on 9 Dec a USD 3bn share-and-warrant offering (CoreWeave release) at a 25% premium to the share price – not an emergency issue or a failed refinancing → no 🔴 event, near threshold. CoreWeave has contracts with Anthropic – potential conflict of interest. Check 21 Dec (\"downgrade\", \"refinancing\", \"GPU-backed loan\", \"force majeure\", \"private credit redemptions\" Dec 2026): no new 🔴 events; Akamai still BB+ (end condition not met); Cliffwater and BCRED redemption limits (5%) with no stated AI exposure – note. Evening 21 Dec: FT (21 Dec; Reuters did not verify): in early December high winds caused a partial collapse of the steel frame at the Monarch campus (Nscale, West Virginia) before construction was paused on 10 Dec; Anthropic gave Nscale until February to close its financing. Damage and delay, not a credit event → no 🔴 event; Akamai still BB+ → 🔴 unchanged. Concerns Anthropic – potential conflict of interest. Evening 22 Dec (note): on 22 Dec S&P Global Ratings cut Nvidia's long-term rating from AA to AA- with a negative outlook (on negative CreditWatch since late November), citing management and governance weaknesses and potential export-control violations and ongoing investigations; S&P says the business and financial fundamentals remain strong (Reuters via MarketScreener and Nikkei Asia; CNBC). The rating is still investment grade – not a downgrade to speculative grade or any other event on the 🔴/🟡 list → no new event; Akamai still BB+ (end condition not met) → 🔴 unchanged. Reuters says the cut is unlikely to disrupt Nvidia's financing immediately; further cuts could raise its borrowing costs. Nvidia guarantees partners' obligations (maximum exposure USD 118bn per its 10-Q) – hence the relevance for neocloud financing.",
         "status_since": "2026-11-09",
         "status_prev": "yellow",
         "lasting": [
@@ -496,8 +508,8 @@
         "max_points": 25.0,
         "preliminary": false,
         "source": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-        "note": "USA (Reuters, zamknięcie 15.12): S&P 500 −1,30% do 6893,46 pkt (najniżej od 13.04; −6,1% w grudniu), Nasdaq −0,87%, Dow −1,62%; sektory IT i usług komunikacyjnych ok. −1% wobec obaw o zwrot z inwestycji w AI i ich finansowanie; Oracle +9,9% po wynikach i kontraktach z Google i Metą za 42 mld USD; Nvidia −3,59% do 119,18 USD (Chip Dispatch – wtórne), −50,2% od rekordu z początku października (Reuters). MAGS: ostatni pełny porównawczy odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; etfcentral (10.12) – MAGS −5,42% od początku roku, bez porównania z S&P 500 z tej samej daty. Spadek Nvidii przy jednoczesnym spadku całego S&P 500 nie pozwala potwierdzić przekroczenia progu 10 pp – blisko progu. Korea 15.12 (AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Nowe 17.12 (zamknięcie 16.12; AP przez Local10, Invezz): S&P 500 +1,17% do 6974,08 pkt, Nasdaq +1,5% do 23 448,50, indeks półprzewodników SOX ok. +6%; Nvidia +3,4% do 123,28 USD, Micron +7,9% do 801,79 USD po umowie z Apple za 8,5 mld USD. S&P 500 nadal 10,8% poniżej rekordu z 6.10. Brak nowego porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Kontrola 21.12: piątek 18.12 – S&P 500 +1,46% do 7301,33 pkt (+3,33% w tygodniu), Nasdaq +1,92% do 24 888,18 (+5,51%; Yahoo Finance 20.12); Nvidia +11,75% 17.12 (do 137,77 USD) po doniesieniach o umowie z Anthropic i zeznaniu Lutnicka, 18.12 141,22 USD. MAGS od początku roku 1,83–2,54% (Yahoo, 17.12; dwie wartości na stronie), wobec kategorii Large Blend 5,14% – brak porównania z S&P 500 z tej samej daty; różnica rzędu 3 pp → 🟡 bez zmian. Wieczór 21.12: sesja 21.12 w toku: S&P 500 ok. +0,5%, Nasdaq ok. +0,3–1% (Yahoo Finance, relacja na żywo – wtórne); brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian.",
-        "note_en": "US (Reuters, 15 Dec close): S&P 500 −1.30% to 6,893.46 (lowest since 13 Apr; −6.1% in December), Nasdaq −0.87%, Dow −1.62%; IT and communication services sectors about −1% on concerns over returns on AI investment and its financing; Oracle +9.9% after results and USD 42bn of contracts with Google and Meta; Nvidia −3.59% to USD 119.18 (Chip Dispatch – secondary), −50.2% from its early-October record (Reuters). MAGS: last full comparative reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; etfcentral (10 Dec) – MAGS −5.42% year to date, with no S&P 500 comparison for the same date. Nvidia's fall alongside a fall in the whole S&P 500 does not confirm a breach of the 10 pp threshold – near threshold. Korea 15 Dec (AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Highest-risk available measure – US → 🟡 unchanged. New 17 Dec (16 Dec close; AP via Local10, Invezz): S&P 500 +1.17% to 6,974.08, Nasdaq +1.5% to 23,448.50, SOX semiconductor index about +6%; Nvidia +3.4% to USD 123.28, Micron +7.9% to USD 801.79 after a USD 8.5bn agreement with Apple. The S&P 500 is still 10.8% below its 6 Oct record. No new comparative MAGS vs S&P 500 reading → 🟡 unchanged. Check 21 Dec: Friday 18 Dec – S&P 500 +1.46% to 7,301.33 (+3.33% on the week), Nasdaq +1.92% to 24,888.18 (+5.51%; Yahoo Finance 20 Dec); Nvidia +11.75% on 17 Dec (to USD 137.77) on reports of a deal with Anthropic and Lutnick's testimony, USD 141.22 on 18 Dec. MAGS year to date 1.83–2.54% (Yahoo, 17 Dec; two values on the page) vs the Large Blend category at 5.14% – no S&P 500 comparison for the same date; a gap of about 3 pp → 🟡 unchanged. Evening 21 Dec: 21 Dec session in progress: S&P 500 about +0.5%, Nasdaq about +0.3–1% (Yahoo Finance live blog – secondary); no comparative MAGS vs S&P 500 reading → 🟡 unchanged.",
+        "note": "USA (Reuters, zamknięcie 15.12): S&P 500 −1,30% do 6893,46 pkt (najniżej od 13.04; −6,1% w grudniu), Nasdaq −0,87%, Dow −1,62%; sektory IT i usług komunikacyjnych ok. −1% wobec obaw o zwrot z inwestycji w AI i ich finansowanie; Oracle +9,9% po wynikach i kontraktach z Google i Metą za 42 mld USD; Nvidia −3,59% do 119,18 USD (Chip Dispatch – wtórne), −50,2% od rekordu z początku października (Reuters). MAGS: ostatni pełny porównawczy odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; etfcentral (10.12) – MAGS −5,42% od początku roku, bez porównania z S&P 500 z tej samej daty. Spadek Nvidii przy jednoczesnym spadku całego S&P 500 nie pozwala potwierdzić przekroczenia progu 10 pp – blisko progu. Korea 15.12 (AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Nowe 17.12 (zamknięcie 16.12; AP przez Local10, Invezz): S&P 500 +1,17% do 6974,08 pkt, Nasdaq +1,5% do 23 448,50, indeks półprzewodników SOX ok. +6%; Nvidia +3,4% do 123,28 USD, Micron +7,9% do 801,79 USD po umowie z Apple za 8,5 mld USD. S&P 500 nadal 10,8% poniżej rekordu z 6.10. Brak nowego porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Kontrola 21.12: piątek 18.12 – S&P 500 +1,46% do 7301,33 pkt (+3,33% w tygodniu), Nasdaq +1,92% do 24 888,18 (+5,51%; Yahoo Finance 20.12); Nvidia +11,75% 17.12 (do 137,77 USD) po doniesieniach o umowie z Anthropic i zeznaniu Lutnicka, 18.12 141,22 USD. MAGS od początku roku 1,83–2,54% (Yahoo, 17.12; dwie wartości na stronie), wobec kategorii Large Blend 5,14% – brak porównania z S&P 500 z tej samej daty; różnica rzędu 3 pp → 🟡 bez zmian. Wieczór 21.12: sesja 21.12 w toku: S&P 500 ok. +0,5%, Nasdaq ok. +0,3–1% (Yahoo Finance, relacja na żywo – wtórne); brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Wieczór 22.12: sesja w USA w toku (ok. 19:40 UTC): S&P 500 ok. −0,4 do −0,8%, Nasdaq ok. −1,1 do −1,6%, Nvidia ok. −4,7% po obniżce ratingu przez S&P i przyjęciu pakietu kontroli eksportu (Yahoo Finance, relacja na żywo – wtórne). Brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Anthropic (notowany od XII) ok. −6% – dotyczy Anthropic, potencjalny konflikt interesów; nie zmienia statusu.",
+        "note_en": "US (Reuters, 15 Dec close): S&P 500 −1.30% to 6,893.46 (lowest since 13 Apr; −6.1% in December), Nasdaq −0.87%, Dow −1.62%; IT and communication services sectors about −1% on concerns over returns on AI investment and its financing; Oracle +9.9% after results and USD 42bn of contracts with Google and Meta; Nvidia −3.59% to USD 119.18 (Chip Dispatch – secondary), −50.2% from its early-October record (Reuters). MAGS: last full comparative reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; etfcentral (10 Dec) – MAGS −5.42% year to date, with no S&P 500 comparison for the same date. Nvidia's fall alongside a fall in the whole S&P 500 does not confirm a breach of the 10 pp threshold – near threshold. Korea 15 Dec (AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Highest-risk available measure – US → 🟡 unchanged. New 17 Dec (16 Dec close; AP via Local10, Invezz): S&P 500 +1.17% to 6,974.08, Nasdaq +1.5% to 23,448.50, SOX semiconductor index about +6%; Nvidia +3.4% to USD 123.28, Micron +7.9% to USD 801.79 after a USD 8.5bn agreement with Apple. The S&P 500 is still 10.8% below its 6 Oct record. No new comparative MAGS vs S&P 500 reading → 🟡 unchanged. Check 21 Dec: Friday 18 Dec – S&P 500 +1.46% to 7,301.33 (+3.33% on the week), Nasdaq +1.92% to 24,888.18 (+5.51%; Yahoo Finance 20 Dec); Nvidia +11.75% on 17 Dec (to USD 137.77) on reports of a deal with Anthropic and Lutnick's testimony, USD 141.22 on 18 Dec. MAGS year to date 1.83–2.54% (Yahoo, 17 Dec; two values on the page) vs the Large Blend category at 5.14% – no S&P 500 comparison for the same date; a gap of about 3 pp → 🟡 unchanged. Evening 21 Dec: 21 Dec session in progress: S&P 500 about +0.5%, Nasdaq about +0.3–1% (Yahoo Finance live blog – secondary); no comparative MAGS vs S&P 500 reading → 🟡 unchanged. Evening 22 Dec: US session in progress (about 19:40 UTC): S&P 500 about −0.4 to −0.8%, Nasdaq about −1.1 to −1.6%, Nvidia about −4.7% after the S&P rating cut and passage of the export-control package (Yahoo Finance live coverage – secondary). No comparable MAGS vs S&P 500 reading → 🟡 unchanged. Anthropic (listed since December) about −6% – concerns Anthropic, potential conflict of interest; does not change the status.",
         "status_since": "2026-10-06",
         "status_prev": "yellow"
       },
@@ -755,8 +767,8 @@
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-        "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 14.12 (nota, Reuters 11.12): Nvidia zatrzyma własność systemów dostarczanych regionalnym chmurom za granicą (Vera Rubin tylko w najmie), by ograniczyć przemyt do Chin (śledztwo wobec Megaspeed) – handel chipami AI, bez odpisu ani obniżki prognozy → 🟢 bez zmian. Nowe 16.12 (nota, Reuters 15.12): Nvidia wstrzymała dostawy do Chin czterech słabszych chipów AI dopuszczonych przez przepisy USA (m.in. L20, RTX Pro 5000, RTX Pro 6000D) i odwołała grudniowe dostawy RTX Pro 5500 (zamówienia ByteDance, Alibaby i Tencentu na ponad 3 mln kart, ponad 35 mld USD); powodu nie podano; przychody z Chin i Hongkongu 11,05 mld USD w kwartale do 25.10. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Lutnick przed Senatem 17.12. Nowe 16.12 wieczorem (nota): po kolacji Trumpa z Xi Jinpingiem na marginesie G20 w Miami (15.12) chińskie media państwowe podały, że obie strony „zgodziły się współpracować w sektorze chipów”, a Trump według Xinhua jest gotów eksportować więcej półprzewodników do Chin (Yahoo Finance, Seoul Economic Daily – wtórne; Biały Dom bez własnej relacji). Indeks półprzewodników SOX ok. +5%, SK hynix > +9%, Micron > +7%, Nvidia ok. +3% (16.12). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 21.12 (nota): minister handlu Lutnick zeznał 17.12 przed senacką komisją bankową, że resort zatwierdził sprzedaż ok. 127 tys. chipów H200 Nvidii podmiotom z Chin (heygotrade, TIKR – wtórne). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 21.12: Senat jednogłośnie przyjął 20.12 pakiet kontroli eksportu chipów (Export Controls Modernization Act: nadzór Kongresu nad eksportem, śledzenie chipów, wymogi wobec sojuszników co do sprzętu do produkcji chipów); Izba Reprezentantów głosuje 21.12 w trybie wymagającym 2/3 głosów (Reuters, przez US News); wynik niepotwierdzony. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Rano 22.12: Izba Reprezentantów przyjęła 21.12 pakiet kontroli eksportu chipów 331:0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act i in.) i przesłała go prezydentowi; Biały Dom nie zadeklarował podpisu (Reuters, przez The Korea Times i Daily Star). Chiny zapowiedziały środki odwetowe; 22.12 Kospi −2,2%, SK hynix > −5%, Tajwan −2,1% (Reuters). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
-        "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged. New 14 Dec (note, Reuters 11 Dec): Nvidia will keep ownership of systems supplied to regional overseas clouds (Vera Rubin only under rental) to curb smuggling to China (Megaspeed investigation) – AI-chip trade, no write-down or guidance cut → 🟢 unchanged. New 16 Dec (note, Reuters 15 Dec): Nvidia suspended shipments to China of four lower-performance AI chips permitted under US rules (incl. L20, RTX Pro 5000, RTX Pro 6000D) and cancelled December deliveries of the RTX Pro 5500 (ByteDance, Alibaba and Tencent orders for more than 3 million cards, over USD 35bn); no reason given; China and Hong Kong revenue USD 11.05bn in the quarter to 25 Oct. No inventory write-down or guidance cut → 🟢 unchanged. Lutnick before the Senate on 17 Dec. New 16 Dec evening (note): after Trump's dinner with Xi Jinping on the sidelines of the G20 in Miami (15 Dec), Chinese state media said both sides 'agreed to cooperate in the chip sector', and according to Xinhua Trump is willing to export more semiconductors to China (Yahoo Finance, Seoul Economic Daily – secondary; no White House readout yet). SOX semiconductor index about +5%, SK hynix > +9%, Micron > +7%, Nvidia about +3% (16 Dec). No inventory write-down or guidance cut → 🟢 unchanged. New 21 Dec (note): Commerce Secretary Lutnick told the Senate Banking Committee on 17 Dec that the department approved sales of about 127,000 Nvidia H200 chips to Chinese entities (heygotrade, TIKR – secondary). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 21 Dec: The Senate unanimously passed a chip export-control package on 20 Dec (Export Controls Modernization Act: congressional oversight of exports, chip tracking, requirements on allies for chipmaking equipment); the House votes on 21 Dec under a procedure requiring two-thirds (Reuters, via US News); outcome unconfirmed. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Morning 22 Dec: On 21 Dec the House passed the chip export-control package 331–0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act and others) and sent it to the President; the White House has not said whether he will sign (Reuters, via The Korea Times and Daily Star). China threatened countermeasures; on 22 Dec the Kospi fell 2.2%, SK hynix more than 5%, Taiwan 2.1% (Reuters). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged.",
+        "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 14.12 (nota, Reuters 11.12): Nvidia zatrzyma własność systemów dostarczanych regionalnym chmurom za granicą (Vera Rubin tylko w najmie), by ograniczyć przemyt do Chin (śledztwo wobec Megaspeed) – handel chipami AI, bez odpisu ani obniżki prognozy → 🟢 bez zmian. Nowe 16.12 (nota, Reuters 15.12): Nvidia wstrzymała dostawy do Chin czterech słabszych chipów AI dopuszczonych przez przepisy USA (m.in. L20, RTX Pro 5000, RTX Pro 6000D) i odwołała grudniowe dostawy RTX Pro 5500 (zamówienia ByteDance, Alibaby i Tencentu na ponad 3 mln kart, ponad 35 mld USD); powodu nie podano; przychody z Chin i Hongkongu 11,05 mld USD w kwartale do 25.10. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Lutnick przed Senatem 17.12. Nowe 16.12 wieczorem (nota): po kolacji Trumpa z Xi Jinpingiem na marginesie G20 w Miami (15.12) chińskie media państwowe podały, że obie strony „zgodziły się współpracować w sektorze chipów”, a Trump według Xinhua jest gotów eksportować więcej półprzewodników do Chin (Yahoo Finance, Seoul Economic Daily – wtórne; Biały Dom bez własnej relacji). Indeks półprzewodników SOX ok. +5%, SK hynix > +9%, Micron > +7%, Nvidia ok. +3% (16.12). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 21.12 (nota): minister handlu Lutnick zeznał 17.12 przed senacką komisją bankową, że resort zatwierdził sprzedaż ok. 127 tys. chipów H200 Nvidii podmiotom z Chin (heygotrade, TIKR – wtórne). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 21.12: Senat jednogłośnie przyjął 20.12 pakiet kontroli eksportu chipów (Export Controls Modernization Act: nadzór Kongresu nad eksportem, śledzenie chipów, wymogi wobec sojuszników co do sprzętu do produkcji chipów); Izba Reprezentantów głosuje 21.12 w trybie wymagającym 2/3 głosów (Reuters, przez US News); wynik niepotwierdzony. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Rano 22.12: Izba Reprezentantów przyjęła 21.12 pakiet kontroli eksportu chipów 331:0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act i in.) i przesłała go prezydentowi; Biały Dom nie zadeklarował podpisu (Reuters, przez The Korea Times i Daily Star). Chiny zapowiedziały środki odwetowe; 22.12 Kospi −2,2%, SK hynix > −5%, Tajwan −2,1% (Reuters). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 22.12: Chiny (ministerstwo handlu) zapowiedziały środki odwetowe, jeśli USA wprowadzą pakiet kontroli eksportu (Forbes, UPI – wtórne); prezydent nie podpisał jeszcze ustawy. 22.12 w USA: AMD −7%, Intel > −5%, Micron −4%, Nvidia ok. −4,7% (Yahoo Finance – wtórne). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
+        "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged. New 14 Dec (note, Reuters 11 Dec): Nvidia will keep ownership of systems supplied to regional overseas clouds (Vera Rubin only under rental) to curb smuggling to China (Megaspeed investigation) – AI-chip trade, no write-down or guidance cut → 🟢 unchanged. New 16 Dec (note, Reuters 15 Dec): Nvidia suspended shipments to China of four lower-performance AI chips permitted under US rules (incl. L20, RTX Pro 5000, RTX Pro 6000D) and cancelled December deliveries of the RTX Pro 5500 (ByteDance, Alibaba and Tencent orders for more than 3 million cards, over USD 35bn); no reason given; China and Hong Kong revenue USD 11.05bn in the quarter to 25 Oct. No inventory write-down or guidance cut → 🟢 unchanged. Lutnick before the Senate on 17 Dec. New 16 Dec evening (note): after Trump's dinner with Xi Jinping on the sidelines of the G20 in Miami (15 Dec), Chinese state media said both sides 'agreed to cooperate in the chip sector', and according to Xinhua Trump is willing to export more semiconductors to China (Yahoo Finance, Seoul Economic Daily – secondary; no White House readout yet). SOX semiconductor index about +5%, SK hynix > +9%, Micron > +7%, Nvidia about +3% (16 Dec). No inventory write-down or guidance cut → 🟢 unchanged. New 21 Dec (note): Commerce Secretary Lutnick told the Senate Banking Committee on 17 Dec that the department approved sales of about 127,000 Nvidia H200 chips to Chinese entities (heygotrade, TIKR – secondary). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 21 Dec: The Senate unanimously passed a chip export-control package on 20 Dec (Export Controls Modernization Act: congressional oversight of exports, chip tracking, requirements on allies for chipmaking equipment); the House votes on 21 Dec under a procedure requiring two-thirds (Reuters, via US News); outcome unconfirmed. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Morning 22 Dec: On 21 Dec the House passed the chip export-control package 331–0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act and others) and sent it to the President; the White House has not said whether he will sign (Reuters, via The Korea Times and Daily Star). China threatened countermeasures; on 22 Dec the Kospi fell 2.2%, SK hynix more than 5%, Taiwan 2.1% (Reuters). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 22 Dec: China (commerce ministry) threatened countermeasures if the US enacts the export-control package (Forbes, UPI – secondary); the President has not yet signed the bill. On 22 Dec in the US: AMD −7%, Intel > −5%, Micron −4%, Nvidia about −4.7% (Yahoo Finance – secondary). No inventory write-down or guidance cut → 🟢 unchanged.",
         "status_since": "2026-10-06",
         "status_prev": "green"
       },
@@ -800,16 +812,16 @@
         "category": "E",
         "name": "Krzywa 10Y–2Y",
         "name_en": "10Y–2Y yield curve",
-        "value": 0.16,
+        "value": 0.17,
         "unit": "pp",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "status": "red",
         "points": 20.0,
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 18.12: 2Y 4,81%, 10Y 4,98% → 0,17 pp (17.12: 0,18). W tydzień (od 11.12: 2Y 4,74%, 10Y 4,88%): 2Y +7 pb, 10Y +10 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 18.11: 2Y 4,80%, 10Y 5,07%): 2Y +1 pb, 10Y −9 pb – spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian. Wieczór 21.12: Treasury 21.12: 2Y 4,86%, 10Y 5,02% → 0,16 pp (18.12: 0,17). W tydzień (od 14.12: 2Y 4,72%, 10Y 4,86%): 2Y +14 pb, 10Y +16 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 20.11: 2Y 4,63%, 10Y 4,92%): 2Y +23 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🟡→🔴.",
-        "note_en": "Treasury 18 Dec: 2Y 4.81%, 10Y 4.98% → 0.17 pp (17 Dec: 0.18). Over the week (from 11 Dec: 2Y 4.74%, 10Y 4.88%): 2Y +7 bp, 10Y +10 bp – mild steepening via a rising 10Y (tighter financial conditions); over the month (from 18 Nov: 2Y 4.80%, 10Y 5.07%): 2Y +1 bp, 10Y −9 bp – flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged. Evening 21 Dec: Treasury 21 Dec: 2Y 4.86%, 10Y 5.02% → 0.16 pp (18 Dec: 0.17). Over the week (from 14 Dec: 2Y 4.72%, 10Y 4.86%): 2Y +14 bp, 10Y +16 bp – slight steepening via a rising 10Y (tightening financial conditions); over the month (from 20 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +23 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🟡→🔴.",
+        "note": "Treasury 18.12: 2Y 4,81%, 10Y 4,98% → 0,17 pp (17.12: 0,18). W tydzień (od 11.12: 2Y 4,74%, 10Y 4,88%): 2Y +7 pb, 10Y +10 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 18.11: 2Y 4,80%, 10Y 5,07%): 2Y +1 pb, 10Y −9 pb – spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian. Wieczór 21.12: Treasury 21.12: 2Y 4,86%, 10Y 5,02% → 0,16 pp (18.12: 0,17). W tydzień (od 14.12: 2Y 4,72%, 10Y 4,86%): 2Y +14 pb, 10Y +16 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 20.11: 2Y 4,63%, 10Y 4,92%): 2Y +23 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🟡→🔴. Wieczór 22.12: Treasury 22.12: 2Y 4,85%, 10Y 5,02% → 0,17 pp (21.12: 0,16). W tydzień (od 15.12: 2Y 4,67%, 10Y 4,84%): 2Y +18 pb, 10Y +18 pb – równoległy wzrost rentowności (zaostrzenie warunków finansowych); w miesiąc (od 23.11: 2Y 4,63%, 10Y 4,92%): 2Y +22 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian.",
+        "note_en": "Treasury 18 Dec: 2Y 4.81%, 10Y 4.98% → 0.17 pp (17 Dec: 0.18). Over the week (from 11 Dec: 2Y 4.74%, 10Y 4.88%): 2Y +7 bp, 10Y +10 bp – mild steepening via a rising 10Y (tighter financial conditions); over the month (from 18 Nov: 2Y 4.80%, 10Y 5.07%): 2Y +1 bp, 10Y −9 bp – flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged. Evening 21 Dec: Treasury 21 Dec: 2Y 4.86%, 10Y 5.02% → 0.16 pp (18 Dec: 0.17). Over the week (from 14 Dec: 2Y 4.72%, 10Y 4.86%): 2Y +14 bp, 10Y +16 bp – slight steepening via a rising 10Y (tightening financial conditions); over the month (from 20 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +23 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🟡→🔴. Evening 22 Dec: Treasury 22 Dec: 2Y 4.85%, 10Y 5.02% → 0.17 pp (21 Dec: 0.16). Over the week (from 15 Dec: 2Y 4.67%, 10Y 4.84%): 2Y +18 bp, 10Y +18 bp – a parallel rise in yields (tightening financial conditions); over the month (from 23 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +22 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged.",
         "status_since": "2026-12-21",
         "status_prev": "yellow"
       },
@@ -948,11 +960,6 @@
       }
     ],
     "calendar": [
-      {
-        "date": "2026-12-22",
-        "title": "FRED – spready za 21.12 (A2, A3); zamknięcie rentowności w USA (A1, E2)",
-        "title_en": "FRED spreads for 21 Dec (A2, A3); US Treasury close (A1, E2)"
-      },
       {
         "date": "2026-12-23",
         "title": "Termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 (F1, C5, B5); PCE za listopad (E3); wygasa niepotwierdzony odczyt Deutsche Bank o popycie na DRAM (D2)",
