@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T07:56:12+01:00",
+  "updated_at": "2026-12-23T21:55:52+01:00",
   "entry": {
     "kind": "short",
     "score": 650,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Wynik bez zmian – 650/1000: chińskie platformy według Reutersa deklarują zakup chipów Intela za 16–22 mld USD, a Hang Seng Tech traci 2,7% po przyjęciu przez Kongres pakietu kontroli eksportu.",
-    "headline_en": "Score unchanged at 650/1000: Chinese platforms are committing USD 16–22bn to Intel chips, per Reuters, while the Hang Seng Tech falls 2.7% after Congress passed the export-control package."
+    "headline": "Wynik bez zmian – 650/1000: bazowa inflacja PCE w USA na trzyletnim maksimum (3,4%), a gubernator Nowego Jorku do wieczora nie podpisała ani nie zawetowała ustawy o moratorium na centra danych.",
+    "headline_en": "Score unchanged – 650/1000: US core PCE inflation at a three-year high (3.4%), and by evening New York's governor had neither signed nor vetoed the data-center moratorium bill."
   },
   "events": [],
   "report": {
-    "summary": "Wynik bez zmian: 650/1000. Hang Seng Tech, indeks chińskich spółek technologicznych, spadł 22.12 o 2,7% i jest 42,5% poniżej rocznego szczytu. Wynajem GPU H100 (Ornn) jest o 4,1% tańszy niż miesiąc temu. Dziś inflacja PCE; Nowy Jork nadal bez decyzji o moratorium na centra danych. Według Reutersa ByteDance, Alibaba i Tencent zobowiązały się kupić chipy Intela za 16–22 mld USD, gdy u prezydenta leży ustawa mogąca zakazać ich eksportu do Chin.",
-    "summary_en": "Score unchanged: 650/1000. The Hang Seng Tech, an index of Chinese tech stocks, fell 2.7% on 22 Dec and stands 42.5% below its one-year high. H100 GPU rental (Ornn) is 4.1% cheaper than a month ago. PCE inflation is out today; New York has still not decided on the data-center moratorium. According to Reuters, ByteDance, Alibaba and Tencent have committed to buy USD 16–22bn of Intel chips while a bill that could bar their export to China sits on the President's desk.",
+    "summary": "Wynik bez zmian: 650/1000, tyle samo co rano. Bazowa inflacja PCE, miara cen najczęściej śledzona przez Fed, wzrosła w listopadzie do 3,4% r/r – najwyżej od trzech lat – co podtrzymuje oczekiwania podwyżki stóp w styczniu. Rentowność 10-letnich obligacji USA: 5,03%. Hang Seng Tech odbił o 1,3%, ale wciąż jest 41,7% poniżej rocznego szczytu. Termin decyzji gubernator Nowego Jorku w sprawie ustawy o moratorium mijał 23.12; do publikacji brak podpisu i weta.",
+    "summary_en": "Score unchanged: 650/1000, the same as this morning. Core PCE inflation, the price measure the Fed watches most closely, rose to 3.4% y/y in November – a three-year high – keeping expectations of a January rate hike alive. The US 10-year Treasury yield: 5.03%. The Hang Seng Tech rebounded 1.3% but is still 41.7% below its one-year high. The New York governor's deadline on the moratorium bill was 23 Dec; no signature or veto as of publication.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -46,86 +46,86 @@
         "A1": {
           "date": "2026-12-23",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Brak nowego zamknięcia po 22.12 (10Y 5,02%, już w raporcie)."
+          "result": "changed",
+          "note": "Zamknięcie 23.12: 10Y 5,03%."
         },
         "A2": {
           "date": "2026-12-23",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "Brak nowego odczytu premii AI."
+          "note": "FRED IG 22.12: 0,97%; brak nowego odczytu premii AI."
         },
         "A3": {
           "date": "2026-12-23",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
           "result": "unchanged",
-          "note": "FRED: ostatni odczyt 21.12 – 3,57% (bez nowego)."
+          "note": "FRED 22.12: 3,58% (21.12: 3,57%); 🟡 bez zmian."
         },
         "A5": {
           "date": "2026-12-23",
-          "source": "https://tilt.now/news/story/2026-11-25-oracle-coreweave-hit-record-cds-highs-as-ai-credit-risk-dhj8e914ej9664qv4lx5wp80p",
-          "result": "unchanged",
-          "note": "Wyszukiwanie „CDS record” Oracle/CoreWeave/SoftBank 22–23.12 – brak nowych rekordów."
+          "source": "https://zerohedge.com/markets/sp-downgrades-nvidia-aa-outlook-negative-cds-asks-what-took-so-long",
+          "result": "changed",
+          "note": "Nota: CDS Oracle ok. 385 pb; liczba emitentów bez zmian."
         },
         "A6": {
           "date": "2026-12-23",
-          "source": "https://privateequitywire.com/news/ai-debt-selloff-hits-data-centre-bonds-harder-than-cloud-and-chipmaker-debt",
+          "source": "https://www.computeforecast.com/long-reads/private-credit-gpu-infrastructure-risk-neocloud-debt-2026/",
           "result": "unchanged",
-          "note": "Brak nowych transakcji ABS/CMBS ani zmian standardów."
+          "note": "Brak nowych transakcji ABS/CMBS."
         },
         "A7": {
           "date": "2026-12-23",
-          "source": "https://whtc.com/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+          "source": "https://capacityglobal.com/news/coreweaves-debt-hits-35bn/",
           "result": "unchanged",
           "note": "Brak nowego odczytu rentowności obligacji neocloudów."
         },
         "A8": {
           "date": "2026-12-23",
-          "source": "https://www.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-5100923",
+          "source": "https://semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
           "result": "unchanged",
-          "note": "Brak nowych zdarzeń kredytowych; Akamai nadal BB+."
+          "note": "Analizy obniżki Nvidii (już w raporcie 22.12); brak nowych zdarzeń kredytowych."
         },
         "B1": {
           "date": "2026-12-23",
-          "source": "https://scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+          "source": "https://www.khan.co.kr/en/article/202612230616017/",
           "result": "unchanged",
           "note": "Brak zmian prognoz capeksu."
         },
         "B2": {
           "date": "2026-12-23",
-          "source": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions",
+          "source": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
           "result": "unchanged",
-          "note": "22.12: Nasdaq −1,08%, SOX −4,57%; status bez zmian."
+          "note": "Brak zamknięcia 23.12 w chwili raportu; status bez zmian."
         },
         "B4": {
           "date": "2026-12-23",
-          "source": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc",
+          "source": "https://www.thestandard.com.hk/finance/article/352165/Hong-Kong-shares-close-higher-on-tech-rally",
           "result": "changed",
-          "note": "HSTECH 22.12: 3545 pkt, −42,5% od szczytu; 🔴 bez zmian."
+          "note": "HSTECH 23.12: 3592,58 pkt, −41,7% od szczytu."
         },
         "B5": {
           "date": "2026-12-23",
-          "source": "https://dcmap.us/insights/policy/",
+          "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
           "result": "unchanged",
           "note": "Brak aktualizacji."
         },
         "C5": {
           "date": "2026-12-23",
-          "source": "https://www.fingerlakes1.com/2026/12/22/hochul-data-center-bill-new-york-focus/",
+          "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
           "result": "unchanged",
-          "note": "S10642 – brak podpisu ani weta; termin podawany jako 23.12 lub 31.12."
+          "note": "S10642 – termin 23.12, brak podpisu ani weta w chwili raportu."
         },
         "D1": {
           "date": "2026-12-23",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Rozliczenie 22.12: −4,1% w 30 dni; 🟡 bez zmian."
+          "result": "unchanged",
+          "note": "Ostatnie rozliczenie 22.12 (−4,1% w 30 dni) – już w raporcie."
         },
         "D2": {
           "date": "2026-12-23",
           "source": "https://www.trendforce.com/presscenter/news",
           "result": "unchanged",
-          "note": "Brak nowych komunikatów TrendForce o rewizji popytu po 22.12."
+          "note": "Brak nowych komunikatów TrendForce."
         },
         "D5": {
           "date": "2026-12-23",
@@ -135,33 +135,33 @@
         },
         "D6": {
           "date": "2026-12-23",
-          "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
+          "source": "https://www.koreajoongangdaily.com/business/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-by-2027/13033408",
           "result": "unchanged",
           "note": "Kolejne dane 1.01.2027."
         },
         "E2": {
           "date": "2026-12-23",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged",
-          "note": "Brak nowego zamknięcia po 22.12 (0,17 pp)."
+          "result": "changed",
+          "note": "23.12: 0,17 pp; 🔴 bez zmian."
         },
         "E3": {
           "date": "2026-12-23",
-          "source": "https://www.fxstreet.com/analysis/what-a-33-core-pce-reading-means-for-a-january-fed-hike-202611251701",
-          "result": "unchanged",
-          "note": "PCE za listopad publikowane 23.12 po 14:30 CET – po raporcie."
+          "source": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "result": "changed",
+          "note": "Nota: bazowy PCE 3,4% r/r; 🔴 bez zmian."
         },
         "E4": {
           "date": "2026-12-23",
-          "source": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04",
+          "source": "https://www.fxstreet.com/analysis/usd-jpy-price-annual-forecast-is-2027-the-year-of-the-yen-comeback-202612221246",
           "result": "unchanged",
           "note": "Brak nowych decyzji BoJ ani interwencji."
         },
         "F1": {
           "date": "2026-12-23",
-          "source": "https://www.fingerlakes1.com/2026/12/22/hochul-data-center-bill-new-york-focus/",
-          "result": "unchanged",
-          "note": "Brak nowych moratoriów stanowych."
+          "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+          "result": "changed",
+          "note": "Nota: termin decyzji 23.12; q100 bez zmian."
         },
         "G2": {
           "date": "2026-12-23",
@@ -179,7 +179,7 @@
           "date": "2026-12-23",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "result": "unchanged",
-          "note": "Brak nowych modeli open-weight po 18.12."
+          "note": "Brak nowych modeli open-weight."
         }
       },
       "reuters": [
@@ -188,17 +188,23 @@
           "title": "Exclusive: Chinese buyers commit to over 2 million Intel Crescent Island AI chips",
           "url": "https://latintimes.com/intel-china-crescent-island-ai-chips-603265",
           "signal": "D5"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Chinese chipmakers push for self-reliance with 2028 in sight (Reuters-Yonhap)",
+          "url": "https://www.khan.co.kr/en/article/202612230616017/",
+          "signal": null
         }
       ],
       "trendforce": [],
       "searches": {
-        "A": 4,
+        "A": 3,
         "B": 3,
         "C": 2,
-        "D": 5,
+        "D": 3,
         "E": 3,
-        "F": 1,
-        "G": 2
+        "F": 3,
+        "G": 1
       }
     },
     "lasting_events": [
@@ -314,16 +320,16 @@
         "category": "A",
         "name": "Rentowność 10Y USA",
         "name_en": "US 10Y Treasury yield",
-        "value": 5.02,
+        "value": 5.03,
         "unit": "%",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 18.12): 10Y 4,98% (17.12: 4,99%; 16.12: 4,90%) – −1 pb w dzień. FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 21.12: ostatnie zamknięcie Treasury nadal 18.12 – 4,98% → 🟡 bez zmian. Wieczór 21.12: Treasury (zamknięcie 21.12) – 10Y 5,02% (18.12: 4,98%; +4 pb). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb. Wieczór 22.12: Treasury (zamknięcie 22.12) – 10Y 5,02% (21.12: 5,02%; bez zmian). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb.",
-        "note_en": "Treasury (18 Dec close): 10Y 4.98% (17 Dec: 4.99%; 16 Dec: 4.90%) – −1 bp on the day. FRED DGS10 – lagging confirmation. Within 4.5–5.25% → 🟡 unchanged. Check 21 Dec: the latest Treasury close is still 18 Dec – 4.98% → 🟡 unchanged. Evening 21 Dec: Treasury (21 Dec close) – 10Y 5.02% (18 Dec: 4.98%; +4 bp). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold. Evening 22 Dec: Treasury (22 Dec close) – 10Y 5.02% (21 Dec: 5.02%; unchanged). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold.",
+        "note": "Treasury (zamknięcie 18.12): 10Y 4,98% (17.12: 4,99%; 16.12: 4,90%) – −1 pb w dzień. FRED DGS10 – potwierdzenie z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian. Kontrola 21.12: ostatnie zamknięcie Treasury nadal 18.12 – 4,98% → 🟡 bez zmian. Wieczór 21.12: Treasury (zamknięcie 21.12) – 10Y 5,02% (18.12: 4,98%; +4 pb). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb. Wieczór 22.12: Treasury (zamknięcie 22.12) – 10Y 5,02% (21.12: 5,02%; bez zmian). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 23 pb. Wieczór 23.12: Treasury (zamknięcie 23.12) – 10Y 5,03% (22.12: 5,02%; +1 pb). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 22 pb.",
+        "note_en": "Treasury (18 Dec close): 10Y 4.98% (17 Dec: 4.99%; 16 Dec: 4.90%) – −1 bp on the day. FRED DGS10 – lagging confirmation. Within 4.5–5.25% → 🟡 unchanged. Check 21 Dec: the latest Treasury close is still 18 Dec – 4.98% → 🟡 unchanged. Evening 21 Dec: Treasury (21 Dec close) – 10Y 5.02% (18 Dec: 4.98%; +4 bp). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold. Evening 22 Dec: Treasury (22 Dec close) – 10Y 5.02% (21 Dec: 5.02%; unchanged). Within 4.5–5.25% → 🟡 unchanged; 23 bp short of the 🔴 threshold. Evening 23 Dec: Treasury (23 Dec close) – 10Y 5.03% (22 Dec: 5.02%; +1 bp). Within 4.5–5.25% → 🟡 unchanged; 22 bp short of the 🔴 threshold.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -394,8 +400,8 @@
         "max_points": 38.89,
         "preliminary": false,
         "source": "https://financefeeds.com/oracle-stock-plunges-47-in-2026-as-debt-default-insurance-costs-hit-record-highs/",
-        "note": "Reuters (25.11, dane S&P Global Market Intelligence): rekordowe 5-letnie CDS Oracle, Alphabetu, SpaceX i CoreWeave → 4 emitentów → 🔴. Nowe (nota): 4.12 CDS Oracle kolejny rekord – 384,87 pb, +21,27 pb (PrimeXBT za Crypto Briefing – wtórne; CNBC 4.12 potwierdza rekord bez poziomu); Oracle już liczony, liczba emitentów bez zmian. SoftBank – ostatni odczyt ok. 501 pb (najszerzej od X 2022 r., nie rekord). Wyszukiwania 7.12 („CDS record”, „SoftBank CDS”, „CoreWeave CDS” grudzień 2026) bez nowych emitentów; wcześniejsze rekordy Nvidii, Intela i Amazona (FT VII, Crypto Briefing X) są poza oknem miesiąca. Do ⚫ potrzeba 6+ emitentów; rekordy z 25.11 wypadają z okna 25.12. CoreWeave i SpaceX mają umowy z Anthropic – potencjalny konflikt interesów. Nowe 9.12 (nota): Bloomberg (7.12, za ad-hoc-news – wtórne) – ryzyko kredytowe SoftBanku najwyższe od 2009 r.; to maksimum wieloletnie, nie rekord, poziom w pb niepodany → liczba emitentów z rekordem bez zmian (4). Kontrola 14.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026): brak nowych emitentów z rekordem; SoftBank bez odczytu po 5.12. Rekordy z 25.11 wypadają z okna miesiąca 25.12 – bez nowych rekordów sygnał spadnie. Kontrola 21.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026): brak nowych rekordów; SoftBank ok. 585 pb 5.12 – najwyżej od 2009 r., nie rekord (Magica za Japan Times – wtórne). Po 25.12 w oknie miesiąca zostanie tylko rekord Oracle z 4.12 (1 emitent → 🟡), jeśli nie pojawią się nowe. Wieczór 21.12: wyszukiwania „credit default swaps record”, „SoftBank CDS” XII 2026 – brak nowych emitentów z rekordem; najnowsze odczyty z 11.12 (Oracle > 400 pb, CoreWeave > 1000 pb) już w oknie → 🔴 bez zmian.",
-        "note_en": "Reuters (25 Nov, S&P Global Market Intelligence data): record 5-year CDS for Oracle, Alphabet, SpaceX and CoreWeave → 4 issuers → 🔴. New (note): on 4 Dec Oracle CDS set another record – 384.87 bp, +21.27 bp (PrimeXBT citing Crypto Briefing – secondary; CNBC 4 Dec confirms a record without a level); Oracle is already counted, issuer count unchanged. SoftBank – latest reading about 501 bp (widest since Oct 2022, not a record). Searches on 7 Dec (\"CDS record\", \"SoftBank CDS\", \"CoreWeave CDS\" December 2026) found no new issuers; earlier records for Nvidia, Intel and Amazon (FT July, Crypto Briefing October) fall outside the one-month window. ⚫ needs 6+ issuers; the 25 Nov records leave the window on 25 Dec. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest. New 9 Dec (note): Bloomberg (7 Dec, via ad-hoc-news – secondary) – SoftBank's credit risk at its highest since 2009; a multi-year high, not a record, level in bp not given → number of issuers with a record unchanged (4). Check 14 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026): no new issuers at a record; no SoftBank reading after 5 Dec. The 25 Nov records leave the one-month window on 25 Dec – without new records the signal will fall. Check 21 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026): no new records; SoftBank about 585 bp on 5 Dec – highest since 2009, not a record (Magica citing the Japan Times – secondary). After 25 Dec only Oracle's 4 Dec record stays in the one-month window (1 issuer → 🟡) unless new ones appear. Evening 21 Dec: searches \"credit default swaps record\", \"SoftBank CDS\" Dec 2026 – no new issuers with a record; latest readings of 11 Dec (Oracle > 400 bp, CoreWeave > 1,000 bp) already in the window → 🔴 unchanged.",
+        "note": "Reuters (25.11, dane S&P Global Market Intelligence): rekordowe 5-letnie CDS Oracle, Alphabetu, SpaceX i CoreWeave → 4 emitentów → 🔴. Nowe (nota): 4.12 CDS Oracle kolejny rekord – 384,87 pb, +21,27 pb (PrimeXBT za Crypto Briefing – wtórne; CNBC 4.12 potwierdza rekord bez poziomu); Oracle już liczony, liczba emitentów bez zmian. SoftBank – ostatni odczyt ok. 501 pb (najszerzej od X 2022 r., nie rekord). Wyszukiwania 7.12 („CDS record”, „SoftBank CDS”, „CoreWeave CDS” grudzień 2026) bez nowych emitentów; wcześniejsze rekordy Nvidii, Intela i Amazona (FT VII, Crypto Briefing X) są poza oknem miesiąca. Do ⚫ potrzeba 6+ emitentów; rekordy z 25.11 wypadają z okna 25.12. CoreWeave i SpaceX mają umowy z Anthropic – potencjalny konflikt interesów. Nowe 9.12 (nota): Bloomberg (7.12, za ad-hoc-news – wtórne) – ryzyko kredytowe SoftBanku najwyższe od 2009 r.; to maksimum wieloletnie, nie rekord, poziom w pb niepodany → liczba emitentów z rekordem bez zmian (4). Kontrola 14.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026): brak nowych emitentów z rekordem; SoftBank bez odczytu po 5.12. Rekordy z 25.11 wypadają z okna miesiąca 25.12 – bez nowych rekordów sygnał spadnie. Kontrola 21.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026): brak nowych rekordów; SoftBank ok. 585 pb 5.12 – najwyżej od 2009 r., nie rekord (Magica za Japan Times – wtórne). Po 25.12 w oknie miesiąca zostanie tylko rekord Oracle z 4.12 (1 emitent → 🟡), jeśli nie pojawią się nowe. Wieczór 21.12: wyszukiwania „credit default swaps record”, „SoftBank CDS” XII 2026 – brak nowych emitentów z rekordem; najnowsze odczyty z 11.12 (Oracle > 400 pb, CoreWeave > 1000 pb) już w oknie → 🔴 bez zmian. Wieczór 23.12: CDS Oracle ponownie przy rekordzie ok. 380–385 pb, chwilowo powyżej 400 pb (456x Research, Zerohedge – wtórne, poziomy przybliżone); Oracle już liczony, liczba emitentów bez zmian (4) → 🔴 bez zmian. CDS Nvidii ok. 127 pb po obniżce ratingu przez S&P – nie rekord. Rekordy z 25.11 wypadają z okna 25.12.",
+        "note_en": "Reuters (25 Nov, S&P Global Market Intelligence data): record 5-year CDS for Oracle, Alphabet, SpaceX and CoreWeave → 4 issuers → 🔴. New (note): on 4 Dec Oracle CDS set another record – 384.87 bp, +21.27 bp (PrimeXBT citing Crypto Briefing – secondary; CNBC 4 Dec confirms a record without a level); Oracle is already counted, issuer count unchanged. SoftBank – latest reading about 501 bp (widest since Oct 2022, not a record). Searches on 7 Dec (\"CDS record\", \"SoftBank CDS\", \"CoreWeave CDS\" December 2026) found no new issuers; earlier records for Nvidia, Intel and Amazon (FT July, Crypto Briefing October) fall outside the one-month window. ⚫ needs 6+ issuers; the 25 Nov records leave the window on 25 Dec. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest. New 9 Dec (note): Bloomberg (7 Dec, via ad-hoc-news – secondary) – SoftBank's credit risk at its highest since 2009; a multi-year high, not a record, level in bp not given → number of issuers with a record unchanged (4). Check 14 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026): no new issuers at a record; no SoftBank reading after 5 Dec. The 25 Nov records leave the one-month window on 25 Dec – without new records the signal will fall. Check 21 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026): no new records; SoftBank about 585 bp on 5 Dec – highest since 2009, not a record (Magica citing the Japan Times – secondary). After 25 Dec only Oracle's 4 Dec record stays in the one-month window (1 issuer → 🟡) unless new ones appear. Evening 21 Dec: searches \"credit default swaps record\", \"SoftBank CDS\" Dec 2026 – no new issuers with a record; latest readings of 11 Dec (Oracle > 400 bp, CoreWeave > 1,000 bp) already in the window → 🔴 unchanged. Evening 23 Dec: Oracle CDS again near its record at about 380–385 bp, briefly above 400 bp (456x Research, Zerohedge – secondary, approximate levels); Oracle already counted, issuer count unchanged (4) → 🔴 unchanged. Nvidia CDS about 127 bp after the S&P downgrade – not a record. The 25 Nov records leave the window on 25 Dec.",
         "conflict_of_interest": true,
         "status_since": "2026-11-26",
         "status_prev": "yellow"
@@ -518,16 +524,16 @@
         "category": "B",
         "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
         "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-        "value": 42.5,
+        "value": 41.7,
         "unit": "%",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "status": "red",
         "points": 15.0,
         "max_points": 15.0,
         "preliminary": false,
-        "source": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc",
-        "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. Rano 23.12: Hang Seng Tech zamknięcie 22.12 – 3545 pkt (−2,66%; The Standard – wtórne; Hang Seng +0,07% do 22 230 pkt) → −42,5% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2,5 pp. Spadek po przyjęciu przez Kongres pakietu kontroli eksportu chipów (przyczyna regulacyjna USA–Chiny, nie popyt na AI). STAR 50 – brak potwierdzonego zamknięcia 22.12. Nadal > 30% → 🔴 bez zmian.",
-        "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. Morning 23 Dec: Hang Seng Tech close 22 Dec – 3,545 (−2.66%; The Standard – secondary; Hang Seng +0.07% to 22,230) → −42.5% from the 52-week closing high of 6,162.47; about 2.5 pp short of the ⚫ threshold (> 45%, about 3,389). The fall followed Congress passing the chip export-control package (a US–China regulatory cause, not AI demand). STAR 50 – no confirmed 22 Dec close. Still > 30% → 🔴 unchanged.",
+        "source": "https://www.thestandard.com.hk/finance/article/352165/Hong-Kong-shares-close-higher-on-tech-rally",
+        "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. Rano 23.12: Hang Seng Tech zamknięcie 22.12 – 3545 pkt (−2,66%; The Standard – wtórne; Hang Seng +0,07% do 22 230 pkt) → −42,5% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2,5 pp. Spadek po przyjęciu przez Kongres pakietu kontroli eksportu chipów (przyczyna regulacyjna USA–Chiny, nie popyt na AI). STAR 50 – brak potwierdzonego zamknięcia 22.12. Nadal > 30% → 🔴 bez zmian. Wieczór 23.12: Hang Seng Tech zamknięcie 23.12 – 3592,58 pkt (+1,32%; The Standard, Futu, Longbridge – wtórne; w trakcie sesji ponad +3%; Tencent +4,6%, Alibaba +2,9%) → −41,7% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt. Nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian.",
+        "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. Morning 23 Dec: Hang Seng Tech close 22 Dec – 3,545 (−2.66%; The Standard – secondary; Hang Seng +0.07% to 22,230) → −42.5% from the 52-week closing high of 6,162.47; about 2.5 pp short of the ⚫ threshold (> 45%, about 3,389). The fall followed Congress passing the chip export-control package (a US–China regulatory cause, not AI demand). STAR 50 – no confirmed 22 Dec close. Still > 30% → 🔴 unchanged. Evening 23 Dec: Hang Seng Tech closed 23 Dec at 3,592.58 (+1.32%; The Standard, Futu, Longbridge – secondary; above +3% intraday; Tencent +4.6%, Alibaba +2.9%) → −41.7% from the 52-week closing high of 6,162.47. Still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged.",
         "status_since": "2026-11-30",
         "status_prev": "black"
       },
@@ -796,14 +802,14 @@
         "name_en": "10Y–2Y yield curve",
         "value": 0.17,
         "unit": "pp",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "status": "red",
         "points": 20.0,
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 18.12: 2Y 4,81%, 10Y 4,98% → 0,17 pp (17.12: 0,18). W tydzień (od 11.12: 2Y 4,74%, 10Y 4,88%): 2Y +7 pb, 10Y +10 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 18.11: 2Y 4,80%, 10Y 5,07%): 2Y +1 pb, 10Y −9 pb – spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian. Wieczór 21.12: Treasury 21.12: 2Y 4,86%, 10Y 5,02% → 0,16 pp (18.12: 0,17). W tydzień (od 14.12: 2Y 4,72%, 10Y 4,86%): 2Y +14 pb, 10Y +16 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 20.11: 2Y 4,63%, 10Y 4,92%): 2Y +23 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🟡→🔴. Wieczór 22.12: Treasury 22.12: 2Y 4,85%, 10Y 5,02% → 0,17 pp (21.12: 0,16). W tydzień (od 15.12: 2Y 4,67%, 10Y 4,84%): 2Y +18 pb, 10Y +18 pb – równoległy wzrost rentowności (zaostrzenie warunków finansowych); w miesiąc (od 23.11: 2Y 4,63%, 10Y 4,92%): 2Y +22 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian.",
-        "note_en": "Treasury 18 Dec: 2Y 4.81%, 10Y 4.98% → 0.17 pp (17 Dec: 0.18). Over the week (from 11 Dec: 2Y 4.74%, 10Y 4.88%): 2Y +7 bp, 10Y +10 bp – mild steepening via a rising 10Y (tighter financial conditions); over the month (from 18 Nov: 2Y 4.80%, 10Y 5.07%): 2Y +1 bp, 10Y −9 bp – flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged. Evening 21 Dec: Treasury 21 Dec: 2Y 4.86%, 10Y 5.02% → 0.16 pp (18 Dec: 0.17). Over the week (from 14 Dec: 2Y 4.72%, 10Y 4.86%): 2Y +14 bp, 10Y +16 bp – slight steepening via a rising 10Y (tightening financial conditions); over the month (from 20 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +23 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🟡→🔴. Evening 22 Dec: Treasury 22 Dec: 2Y 4.85%, 10Y 5.02% → 0.17 pp (21 Dec: 0.16). Over the week (from 15 Dec: 2Y 4.67%, 10Y 4.84%): 2Y +18 bp, 10Y +18 bp – a parallel rise in yields (tightening financial conditions); over the month (from 23 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +22 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged.",
+        "note": "Treasury 18.12: 2Y 4,81%, 10Y 4,98% → 0,17 pp (17.12: 0,18). W tydzień (od 11.12: 2Y 4,74%, 10Y 4,88%): 2Y +7 pb, 10Y +10 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 18.11: 2Y 4,80%, 10Y 5,07%): 2Y +1 pb, 10Y −9 pb – spłaszczenie przez spadek 10Y (oczekiwania spowolnienia). Obraz mieszany → 🟡 bez zmian. Wieczór 21.12: Treasury 21.12: 2Y 4,86%, 10Y 5,02% → 0,16 pp (18.12: 0,17). W tydzień (od 14.12: 2Y 4,72%, 10Y 4,86%): 2Y +14 pb, 10Y +16 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 20.11: 2Y 4,63%, 10Y 4,92%): 2Y +23 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🟡→🔴. Wieczór 22.12: Treasury 22.12: 2Y 4,85%, 10Y 5,02% → 0,17 pp (21.12: 0,16). W tydzień (od 15.12: 2Y 4,67%, 10Y 4,84%): 2Y +18 pb, 10Y +18 pb – równoległy wzrost rentowności (zaostrzenie warunków finansowych); w miesiąc (od 23.11: 2Y 4,63%, 10Y 4,92%): 2Y +22 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian. Wieczór 23.12: Treasury 23.12: 2Y 4,86%, 10Y 5,03% → 0,17 pp (22.12: 0,17). W tydzień (od 16.12: 2Y 4,71%, 10Y 4,90%): 2Y +15 pb, 10Y +13 pb – równoległy wzrost rentowności z lekkim spłaszczeniem (zaostrzenie warunków); w miesiąc (od 23.11: 2Y 4,63%, 10Y 4,92%): 2Y +23 pb, 10Y +11 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian.",
+        "note_en": "Treasury 18 Dec: 2Y 4.81%, 10Y 4.98% → 0.17 pp (17 Dec: 0.18). Over the week (from 11 Dec: 2Y 4.74%, 10Y 4.88%): 2Y +7 bp, 10Y +10 bp – mild steepening via a rising 10Y (tighter financial conditions); over the month (from 18 Nov: 2Y 4.80%, 10Y 5.07%): 2Y +1 bp, 10Y −9 bp – flattening via a falling 10Y (slowdown expectations). Mixed picture → 🟡 unchanged. Evening 21 Dec: Treasury 21 Dec: 2Y 4.86%, 10Y 5.02% → 0.16 pp (18 Dec: 0.17). Over the week (from 14 Dec: 2Y 4.72%, 10Y 4.86%): 2Y +14 bp, 10Y +16 bp – slight steepening via a rising 10Y (tightening financial conditions); over the month (from 20 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +23 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🟡→🔴. Evening 22 Dec: Treasury 22 Dec: 2Y 4.85%, 10Y 5.02% → 0.17 pp (21 Dec: 0.16). Over the week (from 15 Dec: 2Y 4.67%, 10Y 4.84%): 2Y +18 bp, 10Y +18 bp – a parallel rise in yields (tightening financial conditions); over the month (from 23 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +22 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged. Evening 23 Dec: Treasury 23 Dec: 2Y 4.86%, 10Y 5.03% → 0.17 pp (22 Dec: 0.17). Over the week (from 16 Dec: 2Y 4.71%, 10Y 4.90%): 2Y +15 bp, 10Y +13 bp – a parallel rise in yields with slight flattening (tightening conditions); over the month (from 23 Nov: 2Y 4.63%, 10Y 4.92%): 2Y +23 bp, 10Y +11 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged.",
         "status_since": "2026-12-21",
         "status_prev": "yellow"
       },
@@ -819,9 +825,9 @@
         "points": 40.0,
         "max_points": 40.0,
         "preliminary": false,
-        "source": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-        "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% (komunikat FOMC, 12:0) – druga podwyżka w 2026 r. Podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. 15.12 (Reuters): CME FedWatch – 82,7% szans na podwyżkę o co najmniej 25 pb na posiedzeniu styczniowym (tydzień wcześniej ok. 67%); prezes NY Fed John Williams – wyższe koszty pieniądza prawdopodobnie potrzebne w przyszłym roku; PPI +5,7% r/r w listopadzie (po 6,3% w październiku), bazowy PPI +0,4% m/m wobec oczekiwanych +0,2%. 10Y 4,84% (< 5,25%) → bez wyzwalacza E. Kontrola 21.12: CME FedWatch – ok. 83,8% szans na podwyżkę o 25 pb na posiedzeniu 27.01, Kalshi/Polymarket ok. 81,5–82,5% (financialmarkets.com – wtórne); dane PCE za listopad 23.12 (konsensus: bazowy PCE 3,3% r/r). Podwyżka 9.12 w oknie 3 miesięcy → 🔴 bez zmian. Wieczór 21.12: 2Y 4,86% (21.12; +5 pb w dzień) – rynek nadal wycenia podwyżkę w styczniu (FedWatch ok. 84% wg porannej kontroli); podwyżka 9.12 w oknie 3 miesięcy → 🔴 bez zmian.",
-        "note_en": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec (FOMC statement, 12–0) – the second hike in 2026. A hike within the last 3 months → 🔴 unchanged. 15 Dec (Reuters): CME FedWatch – 82.7% chance of a hike of at least 25 bp at the January meeting (about 67% a week earlier); NY Fed President John Williams – higher borrowing costs likely needed next year; PPI +5.7% y/y in November (after 6.3% in October), core PPI +0.4% m/m vs +0.2% expected. 10Y 4.84% (< 5.25%) → no E trigger. Check 21 Dec: CME FedWatch – about 83.8% odds of a 25 bp hike at the 27 Jan meeting, Kalshi/Polymarket about 81.5–82.5% (financialmarkets.com – secondary); November PCE on 23 Dec (consensus: core PCE 3.3% y/y). The 9 Dec hike is inside the 3-month window → 🔴 unchanged. Evening 21 Dec: 2Y 4.86% (21 Dec; +5 bp on the day) – the market still prices a January hike (FedWatch about 84% per the morning check); the 9 Dec hike is inside the 3-month window → 🔴 unchanged.",
+        "source": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% (komunikat FOMC, 12:0) – druga podwyżka w 2026 r. Podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. 15.12 (Reuters): CME FedWatch – 82,7% szans na podwyżkę o co najmniej 25 pb na posiedzeniu styczniowym (tydzień wcześniej ok. 67%); prezes NY Fed John Williams – wyższe koszty pieniądza prawdopodobnie potrzebne w przyszłym roku; PPI +5,7% r/r w listopadzie (po 6,3% w październiku), bazowy PPI +0,4% m/m wobec oczekiwanych +0,2%. 10Y 4,84% (< 5,25%) → bez wyzwalacza E. Kontrola 21.12: CME FedWatch – ok. 83,8% szans na podwyżkę o 25 pb na posiedzeniu 27.01, Kalshi/Polymarket ok. 81,5–82,5% (financialmarkets.com – wtórne); dane PCE za listopad 23.12 (konsensus: bazowy PCE 3,3% r/r). Podwyżka 9.12 w oknie 3 miesięcy → 🔴 bez zmian. Wieczór 21.12: 2Y 4,86% (21.12; +5 pb w dzień) – rynek nadal wycenia podwyżkę w styczniu (FedWatch ok. 84% wg porannej kontroli); podwyżka 9.12 w oknie 3 miesięcy → 🔴 bez zmian. Wieczór 23.12: BEA (23.12, źródło pierwotne) – bazowy PCE za listopad +0,2% m/m i 3,4% r/r (najwyżej od trzech lat; zgodnie z konsensusem LSEG), całkowity PCE +0,1% m/m i 3,8% r/r; dochody +0,3%, wydatki +0,4% (Fox Business, Investinglive – potwierdzenie). Podwyżka 9.12 w oknie 3 miesięcy → 🔴 bez zmian.",
+        "note_en": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec (FOMC statement, 12–0) – the second hike in 2026. A hike within the last 3 months → 🔴 unchanged. 15 Dec (Reuters): CME FedWatch – 82.7% chance of a hike of at least 25 bp at the January meeting (about 67% a week earlier); NY Fed President John Williams – higher borrowing costs likely needed next year; PPI +5.7% y/y in November (after 6.3% in October), core PPI +0.4% m/m vs +0.2% expected. 10Y 4.84% (< 5.25%) → no E trigger. Check 21 Dec: CME FedWatch – about 83.8% odds of a 25 bp hike at the 27 Jan meeting, Kalshi/Polymarket about 81.5–82.5% (financialmarkets.com – secondary); November PCE on 23 Dec (consensus: core PCE 3.3% y/y). The 9 Dec hike is inside the 3-month window → 🔴 unchanged. Evening 21 Dec: 2Y 4.86% (21 Dec; +5 bp on the day) – the market still prices a January hike (FedWatch about 84% per the morning check); the 9 Dec hike is inside the 3-month window → 🔴 unchanged. Evening 23 Dec: BEA (23 Dec, primary source) – November core PCE +0.2% m/m and 3.4% y/y (a three-year high; in line with the LSEG consensus), headline PCE +0.1% m/m and 3.8% y/y; income +0.3%, spending +0.4% (Fox Business, Investinglive – confirmation). The 9 Dec hike within the 3-month window → 🔴 unchanged.",
         "status_since": "2026-10-06",
         "status_prev": "red"
       },
@@ -854,9 +860,9 @@
         "points": 50.0,
         "max_points": 50.0,
         "preliminary": false,
-        "source": "https://news.ballotpedia.org/?p=52893",
-        "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian. Nowe 13.12 (nota, lokalne): Orange County (Floryda) – 12-miesięczne moratorium na zatwierdzenia centrów danych o szczytowym poborze ≥ 20 MW, przyjęte 1.12 (Orlando Weekly, 2.12); lokalna pauza bez zmiany warunku q150 → q100 bez zmian. Kontrola 14.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych; PUCT – posiedzenie w sprawie raportów z audytu sieci 17.12 (Gibson Dunn) → q100 bez zmian. Kontrola 21.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych. Lokalne (nota): Bulloch County (Georgia) przedłużyło pauzę pozwoleń do VI 2027 (WTOC 2.12); Rapid City – ostateczne głosowanie nad regulacjami zamiast moratorium 21.12. Warunek q150 niespełniony → q100 bez zmian. Wieczór 21.12: FT (21.12): częściowe zawalenie konstrukcji w kampusie Monarch (Nscale) na początku grudnia – opóźnienie projektu bez roszczenia płatniczego; brak nowych moratoriów stanowych; warunek q150 niespełniony → q100 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów.",
-        "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged. New 13 Dec (note, local): Orange County (Florida) – a 12-month moratorium on approvals of data centers with a peak load ≥ 20 MW, adopted on 1 Dec (Orlando Weekly, 2 Dec); a local pause that does not change the q150 condition → q100 unchanged. Check 14 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria; PUCT meeting on the grid audit reports 17 Dec (Gibson Dunn) → q100 unchanged. Check 21 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria. Local (note): Bulloch County (Georgia) extended its permit pause to June 2027 (WTOC 2 Dec); Rapid City – final vote on rules instead of a moratorium on 21 Dec. The q150 condition is not met → q100 unchanged. Evening 21 Dec: FT (21 Dec): partial structural collapse at the Monarch campus (Nscale) in early December – a project delay without a payment claim; no new state moratoria; q150 condition not met → q100 unchanged. Concerns Anthropic – potential conflict of interest.",
+        "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+        "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian. Nowe 13.12 (nota, lokalne): Orange County (Floryda) – 12-miesięczne moratorium na zatwierdzenia centrów danych o szczytowym poborze ≥ 20 MW, przyjęte 1.12 (Orlando Weekly, 2.12); lokalna pauza bez zmiany warunku q150 → q100 bez zmian. Kontrola 14.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych; PUCT – posiedzenie w sprawie raportów z audytu sieci 17.12 (Gibson Dunn) → q100 bez zmian. Kontrola 21.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych. Lokalne (nota): Bulloch County (Georgia) przedłużyło pauzę pozwoleń do VI 2027 (WTOC 2.12); Rapid City – ostateczne głosowanie nad regulacjami zamiast moratorium 21.12. Warunek q150 niespełniony → q100 bez zmian. Wieczór 21.12: FT (21.12): częściowe zawalenie konstrukcji w kampusie Monarch (Nscale) na początku grudnia – opóźnienie projektu bez roszczenia płatniczego; brak nowych moratoriów stanowych; warunek q150 niespełniony → q100 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów. Wieczór 23.12: ustawa S10642 (Responsible Data Center Development Act) – według The Intercept i NY Post termin decyzji gubernator mija 23.12 (bez działania ustawa staje się prawem); do publikacji brak podpisu ani weta; biuro gubernator negocjuje poprawki (próg z 20 do 50 MW, zgodnie z rozporządzeniem z lipca). Bez zmiany warunku q150 → q100 bez zmian.",
+        "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged. New 13 Dec (note, local): Orange County (Florida) – a 12-month moratorium on approvals of data centers with a peak load ≥ 20 MW, adopted on 1 Dec (Orlando Weekly, 2 Dec); a local pause that does not change the q150 condition → q100 unchanged. Check 14 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria; PUCT meeting on the grid audit reports 17 Dec (Gibson Dunn) → q100 unchanged. Check 21 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria. Local (note): Bulloch County (Georgia) extended its permit pause to June 2027 (WTOC 2 Dec); Rapid City – final vote on rules instead of a moratorium on 21 Dec. The q150 condition is not met → q100 unchanged. Evening 21 Dec: FT (21 Dec): partial structural collapse at the Monarch campus (Nscale) in early December – a project delay without a payment claim; no new state moratoria; q150 condition not met → q100 unchanged. Concerns Anthropic – potential conflict of interest. Evening 23 Dec: bill S10642 (Responsible Data Center Development Act) – per The Intercept and the NY Post the governor's deadline is 23 Dec (with no action the bill becomes law); no signature or veto as of publication; the governor's office is negotiating amendments (threshold from 20 to 50 MW, in line with the July order). No change to the q150 condition → q100 unchanged.",
         "conflict_of_interest": true,
         "status_since": "2026-11-20",
         "status_prev": "q150",
@@ -942,11 +948,6 @@
       }
     ],
     "calendar": [
-      {
-        "date": "2026-12-23",
-        "title": "PCE za listopad (E3); termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 wg części źródeł (F1, C5, B5); wygasa niepotwierdzony odczyt Deutsche Bank o popycie na DRAM (D2)",
-        "title_en": "November PCE (E3); deadline for the New York governor's decision on bill S10642 per some sources (F1, C5, B5); the unconfirmed Deutsche Bank DRAM-demand reading expires (D2)"
-      },
       {
         "date": "2026-12-24",
         "title": "Skrócona sesja w USA; 25.12 giełdy zamknięte",
