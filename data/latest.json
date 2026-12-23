@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "report_type": "short",
   "score": 650,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Wynik bez zmian – 650/1000: S&P obniżył rating Nvidii do AA-, akcje producentów chipów tracą po przyjęciu przez Kongres pakietu kontroli eksportu.",
-  "headline_en": "Score unchanged at 650/1000: S&P cut Nvidia's rating to AA-, chipmaker shares fall after Congress passed the export-control package.",
-  "summary": "Wynik bez zmian: 650/1000, tyle samo co rano. S&P obniżył rating kredytowy Nvidii z AA do AA- (nadal inwestycyjny), wskazując słabości nadzoru i ryzyko naruszeń kontroli eksportu; akcje producentów chipów w USA tracą, AMD ok. 7%. Najbliżej: inflacja PCE i decyzja gubernator Nowego Jorku w sprawie moratorium na centra danych (23.12). Spread obligacji śmieciowych – dopłata żądana od najsłabszych firm – spadł do 3,57%, najniżej od ponad tygodnia, dzień przed obniżką ratingu najsilniejszej spółki sektora AI.",
-  "summary_en": "Score unchanged: 650/1000, the same as this morning. S&P cut Nvidia's credit rating from AA to AA- (still investment grade), citing governance weaknesses and the risk of export-control violations; US chipmaker shares are falling, AMD about 7%. Next up: PCE inflation and the New York governor's decision on the data-center moratorium (23 Dec). The junk-bond spread – the premium demanded from the weakest companies – fell to 3.57%, its lowest in more than a week, the day before the AI sector's strongest company was downgraded.",
-  "report_file": "history/history-22-12-2026.json",
+  "headline": "Wynik bez zmian – 650/1000: chińskie platformy według Reutersa deklarują zakup chipów Intela za 16–22 mld USD, a Hang Seng Tech traci 2,7% po przyjęciu przez Kongres pakietu kontroli eksportu.",
+  "headline_en": "Score unchanged at 650/1000: Chinese platforms are committing USD 16–22bn to Intel chips, per Reuters, while the Hang Seng Tech falls 2.7% after Congress passed the export-control package.",
+  "summary": "Wynik bez zmian: 650/1000. Hang Seng Tech, indeks chińskich spółek technologicznych, spadł 22.12 o 2,7% i jest 42,5% poniżej rocznego szczytu. Wynajem GPU H100 (Ornn) jest o 4,1% tańszy niż miesiąc temu. Dziś inflacja PCE; Nowy Jork nadal bez decyzji o moratorium na centra danych. Według Reutersa ByteDance, Alibaba i Tencent zobowiązały się kupić chipy Intela za 16–22 mld USD, gdy u prezydenta leży ustawa mogąca zakazać ich eksportu do Chin.",
+  "summary_en": "Score unchanged: 650/1000. The Hang Seng Tech, an index of Chinese tech stocks, fell 2.7% on 22 Dec and stands 42.5% below its one-year high. H100 GPU rental (Ornn) is 4.1% cheaper than a month ago. PCE inflation is out today; New York has still not decided on the data-center moratorium. According to Reuters, ByteDance, Alibaba and Tencent have committed to buy USD 16–22bn of Intel chips while a bill that could bar their export to China sits on the President's desk.",
+  "report_file": "history/history-23-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,168 +29,161 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Zamknięcie 22.12: 10Y 5,02%."
+        "result": "unchanged",
+        "note": "Brak nowego zamknięcia po 22.12 (10Y 5,02%, już w raporcie)."
       },
       "A2": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "IG 21.12: 0,96%; brak nowego odczytu premii AI."
+        "note": "Brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "HY 21.12: 3,57%; status bez zmian."
+        "result": "unchanged",
+        "note": "FRED: ostatni odczyt 21.12 – 3,57% (bez nowego)."
       },
       "A5": {
-        "date": "2026-12-22",
-        "source": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/",
+        "date": "2026-12-23",
+        "source": "https://tilt.now/news/story/2026-11-25-oracle-coreweave-hit-record-cds-highs-as-ai-credit-risk-dhj8e914ej9664qv4lx5wp80p",
         "result": "unchanged",
-        "note": "Wyszukiwanie „CDS record” Oracle/CoreWeave/SoftBank 21–22.12 – brak nowych rekordów."
+        "note": "Wyszukiwanie „CDS record” Oracle/CoreWeave/SoftBank 22–23.12 – brak nowych rekordów."
       },
       "A6": {
-        "date": "2026-12-22",
-        "source": "https://www.lseg.com/en/insights/data-analytics/data-center-financing-will-the-growth-continue",
+        "date": "2026-12-23",
+        "source": "https://privateequitywire.com/news/ai-debt-selloff-hits-data-centre-bonds-harder-than-cloud-and-chipmaker-debt",
         "result": "unchanged",
         "note": "Brak nowych transakcji ABS/CMBS ani zmian standardów."
       },
       "A7": {
-        "date": "2026-12-22",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
+        "date": "2026-12-23",
+        "source": "https://whtc.com/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
         "result": "unchanged",
         "note": "Brak nowego odczytu rentowności obligacji neocloudów."
       },
       "A8": {
-        "date": "2026-12-22",
-        "source": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-        "result": "changed",
-        "note": "S&P: Nvidia AA → AA- (inwestycyjny) – nota; status bez zmian."
+        "date": "2026-12-23",
+        "source": "https://www.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-5100923",
+        "result": "unchanged",
+        "note": "Brak nowych zdarzeń kredytowych; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-22",
-        "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+        "date": "2026-12-23",
+        "source": "https://scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
         "result": "unchanged",
         "note": "Brak zmian prognoz capeksu."
       },
       "B2": {
-        "date": "2026-12-22",
-        "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-        "result": "changed",
-        "note": "Nota z sesji 22.12; status bez zmian."
+        "date": "2026-12-23",
+        "source": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions",
+        "result": "unchanged",
+        "note": "22.12: Nasdaq −1,08%, SOX −4,57%; status bez zmian."
       },
       "B4": {
-        "date": "2026-12-22",
-        "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-        "result": "unchanged",
-        "note": "Brak nowego odczytu po porannym (HSTECH ok. −2% w trakcie sesji 22.12)."
+        "date": "2026-12-23",
+        "source": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc",
+        "result": "changed",
+        "note": "HSTECH 22.12: 3545 pkt, −42,5% od szczytu; 🔴 bez zmian."
       },
       "B5": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://dcmap.us/insights/policy/",
         "result": "unchanged",
         "note": "Brak aktualizacji."
       },
       "C5": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://www.fingerlakes1.com/2026/12/22/hochul-data-center-bill-new-york-focus/",
         "result": "unchanged",
-        "note": "S10642 – Hochul nadal negocjuje poprawki, termin 23.12; skala na maksimum."
+        "note": "S10642 – brak podpisu ani weta; termin podawany jako 23.12 lub 31.12."
       },
       "D1": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ostatnie rozliczenie 21.12 (−2,4% w 30 dni), już w raporcie porannym."
+        "result": "changed",
+        "note": "Rozliczenie 22.12: −4,1% w 30 dni; 🟡 bez zmian."
       },
       "D2": {
-        "date": "2026-12-22",
-        "source": "https://www.trendforce.com/presscenter/news/20261222-13368.html",
+        "date": "2026-12-23",
+        "source": "https://www.trendforce.com/presscenter/news",
         "result": "unchanged",
-        "note": "Komunikat TrendForce 22.12 o ASIC sieciowych – bez rewizji popytu na pamięci."
+        "note": "Brak nowych komunikatów TrendForce o rewizji popytu po 22.12."
+      },
+      "D5": {
+        "date": "2026-12-23",
+        "source": "https://latintimes.com/intel-china-crescent-island-ai-chips-603265",
+        "result": "changed",
+        "note": "Nota: Reuters o zobowiązaniach chińskich klientów na chipy Intela; status bez zmian."
       },
       "D6": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
         "result": "unchanged",
         "note": "Kolejne dane 1.01.2027."
       },
       "E2": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Zamknięcie 22.12: 0,17 pp; status bez zmian."
+        "result": "unchanged",
+        "note": "Brak nowego zamknięcia po 22.12 (0,17 pp)."
       },
       "E3": {
-        "date": "2026-12-22",
-        "source": "https://primexbt.com/news/dollar-pauses-rally-as-fed-rate-hike-odds-for-january-stand-near-83/",
+        "date": "2026-12-23",
+        "source": "https://www.fxstreet.com/analysis/what-a-33-core-pce-reading-means-for-a-january-fed-hike-202611251701",
         "result": "unchanged",
-        "note": "Brak nowych danych; PCE 23.12."
+        "note": "PCE za listopad publikowane 23.12 po 14:30 CET – po raporcie."
       },
       "E4": {
-        "date": "2026-12-22",
-        "source": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+        "date": "2026-12-23",
+        "source": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04",
         "result": "unchanged",
-        "note": "Brak nowych decyzji BoJ ani interwencji; USD/JPY ok. 161,6."
+        "note": "Brak nowych decyzji BoJ ani interwencji."
       },
       "F1": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://www.fingerlakes1.com/2026/12/22/hochul-data-center-bill-new-york-focus/",
         "result": "unchanged",
         "note": "Brak nowych moratoriów stanowych."
       },
       "G2": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://capitalandcompute.net/ai-model-releases/",
         "result": "unchanged",
         "note": "Brak zmian cenników frontier."
       },
       "G3": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
         "note": "Brak nowego odczytu Ramp."
       },
       "G4": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "https://artificialanalysis.ai/leaderboards/models",
         "result": "unchanged",
-        "note": "Brak nowych modeli open-weight."
-      },
-      "D5": {
-        "date": "2026-12-22",
-        "source": "https://www.forbes.com/sites/siladityaray/2026/12/22/china-threatens-retaliation-after-congress-passes-sweeping-ai-chip-export-curbs/",
-        "result": "changed",
-        "note": "Nota: zapowiedź odwetu Chin; status bez zmian."
+        "note": "Brak nowych modeli open-weight po 18.12."
       }
     },
     "reuters": [
       {
         "date": "2026-12-22",
-        "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-        "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
-        "signal": "A8"
+        "title": "Exclusive: Chinese buyers commit to over 2 million Intel Crescent Island AI chips",
+        "url": "https://latintimes.com/intel-china-crescent-island-ai-chips-603265",
+        "signal": "D5"
       }
     ],
-    "trendforce": [
-      {
-        "date": "2026-12-22",
-        "title": "Chiplet-based networking ASICs and AI network upgrades",
-        "url": "https://www.trendforce.com/presscenter/news/20261222-13368.html",
-        "signal": null
-      }
-    ],
+    "trendforce": [],
     "searches": {
-      "A": 5,
+      "A": 4,
       "B": 3,
       "C": 2,
-      "D": 3,
-      "E": 2,
-      "F": 2,
-      "G": 1
+      "D": 5,
+      "E": 3,
+      "F": 1,
+      "G": 2
     }
   },
   "lasting_events": [
@@ -510,16 +503,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 40.9,
+      "value": 42.5,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://www.thestandard.com.hk/finance/article/352018/Hong-Kong-shares-inch-down-at-open",
-      "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian.",
-      "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged.",
+      "source": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc",
+      "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. Rano 23.12: Hang Seng Tech zamknięcie 22.12 – 3545 pkt (−2,66%; The Standard – wtórne; Hang Seng +0,07% do 22 230 pkt) → −42,5% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2,5 pp. Spadek po przyjęciu przez Kongres pakietu kontroli eksportu chipów (przyczyna regulacyjna USA–Chiny, nie popyt na AI). STAR 50 – brak potwierdzonego zamknięcia 22.12. Nadal > 30% → 🔴 bez zmian.",
+      "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. Morning 23 Dec: Hang Seng Tech close 22 Dec – 3,545 (−2.66%; The Standard – secondary; Hang Seng +0.07% to 22,230) → −42.5% from the 52-week closing high of 6,162.47; about 2.5 pp short of the ⚫ threshold (> 45%, about 3,389). The fall followed Congress passing the chip export-control package (a US–China regulatory cause, not AI demand). STAR 50 – no confirmed 22 Dec close. Still > 30% → 🔴 unchanged.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -655,14 +648,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian. Rano 23.12: Ornn OCPI H100 (rozliczenie 22.12): −1,1% d/d, +2,2% w 7 dni, −4,1% w 30 dni – spot w miesiąc nadal w dół, ale daleko od progu −15%; brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged. Morning 23 Dec: Ornn OCPI H100 (22 Dec settlement): −1.1% d/d, +2.2% over 7 days, −4.1% over 30 days – spot still down on the month, but far from the −15% threshold; no contract-rate (1-year+) reading → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -741,8 +734,8 @@
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 14.12 (nota, Reuters 11.12): Nvidia zatrzyma własność systemów dostarczanych regionalnym chmurom za granicą (Vera Rubin tylko w najmie), by ograniczyć przemyt do Chin (śledztwo wobec Megaspeed) – handel chipami AI, bez odpisu ani obniżki prognozy → 🟢 bez zmian. Nowe 16.12 (nota, Reuters 15.12): Nvidia wstrzymała dostawy do Chin czterech słabszych chipów AI dopuszczonych przez przepisy USA (m.in. L20, RTX Pro 5000, RTX Pro 6000D) i odwołała grudniowe dostawy RTX Pro 5500 (zamówienia ByteDance, Alibaby i Tencentu na ponad 3 mln kart, ponad 35 mld USD); powodu nie podano; przychody z Chin i Hongkongu 11,05 mld USD w kwartale do 25.10. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Lutnick przed Senatem 17.12. Nowe 16.12 wieczorem (nota): po kolacji Trumpa z Xi Jinpingiem na marginesie G20 w Miami (15.12) chińskie media państwowe podały, że obie strony „zgodziły się współpracować w sektorze chipów”, a Trump według Xinhua jest gotów eksportować więcej półprzewodników do Chin (Yahoo Finance, Seoul Economic Daily – wtórne; Biały Dom bez własnej relacji). Indeks półprzewodników SOX ok. +5%, SK hynix > +9%, Micron > +7%, Nvidia ok. +3% (16.12). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 21.12 (nota): minister handlu Lutnick zeznał 17.12 przed senacką komisją bankową, że resort zatwierdził sprzedaż ok. 127 tys. chipów H200 Nvidii podmiotom z Chin (heygotrade, TIKR – wtórne). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 21.12: Senat jednogłośnie przyjął 20.12 pakiet kontroli eksportu chipów (Export Controls Modernization Act: nadzór Kongresu nad eksportem, śledzenie chipów, wymogi wobec sojuszników co do sprzętu do produkcji chipów); Izba Reprezentantów głosuje 21.12 w trybie wymagającym 2/3 głosów (Reuters, przez US News); wynik niepotwierdzony. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Rano 22.12: Izba Reprezentantów przyjęła 21.12 pakiet kontroli eksportu chipów 331:0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act i in.) i przesłała go prezydentowi; Biały Dom nie zadeklarował podpisu (Reuters, przez The Korea Times i Daily Star). Chiny zapowiedziały środki odwetowe; 22.12 Kospi −2,2%, SK hynix > −5%, Tajwan −2,1% (Reuters). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 22.12: Chiny (ministerstwo handlu) zapowiedziały środki odwetowe, jeśli USA wprowadzą pakiet kontroli eksportu (Forbes, UPI – wtórne); prezydent nie podpisał jeszcze ustawy. 22.12 w USA: AMD −7%, Intel > −5%, Micron −4%, Nvidia ok. −4,7% (Yahoo Finance – wtórne). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
-      "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged. New 14 Dec (note, Reuters 11 Dec): Nvidia will keep ownership of systems supplied to regional overseas clouds (Vera Rubin only under rental) to curb smuggling to China (Megaspeed investigation) – AI-chip trade, no write-down or guidance cut → 🟢 unchanged. New 16 Dec (note, Reuters 15 Dec): Nvidia suspended shipments to China of four lower-performance AI chips permitted under US rules (incl. L20, RTX Pro 5000, RTX Pro 6000D) and cancelled December deliveries of the RTX Pro 5500 (ByteDance, Alibaba and Tencent orders for more than 3 million cards, over USD 35bn); no reason given; China and Hong Kong revenue USD 11.05bn in the quarter to 25 Oct. No inventory write-down or guidance cut → 🟢 unchanged. Lutnick before the Senate on 17 Dec. New 16 Dec evening (note): after Trump's dinner with Xi Jinping on the sidelines of the G20 in Miami (15 Dec), Chinese state media said both sides 'agreed to cooperate in the chip sector', and according to Xinhua Trump is willing to export more semiconductors to China (Yahoo Finance, Seoul Economic Daily – secondary; no White House readout yet). SOX semiconductor index about +5%, SK hynix > +9%, Micron > +7%, Nvidia about +3% (16 Dec). No inventory write-down or guidance cut → 🟢 unchanged. New 21 Dec (note): Commerce Secretary Lutnick told the Senate Banking Committee on 17 Dec that the department approved sales of about 127,000 Nvidia H200 chips to Chinese entities (heygotrade, TIKR – secondary). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 21 Dec: The Senate unanimously passed a chip export-control package on 20 Dec (Export Controls Modernization Act: congressional oversight of exports, chip tracking, requirements on allies for chipmaking equipment); the House votes on 21 Dec under a procedure requiring two-thirds (Reuters, via US News); outcome unconfirmed. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Morning 22 Dec: On 21 Dec the House passed the chip export-control package 331–0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act and others) and sent it to the President; the White House has not said whether he will sign (Reuters, via The Korea Times and Daily Star). China threatened countermeasures; on 22 Dec the Kospi fell 2.2%, SK hynix more than 5%, Taiwan 2.1% (Reuters). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 22 Dec: China (commerce ministry) threatened countermeasures if the US enacts the export-control package (Forbes, UPI – secondary); the President has not yet signed the bill. On 22 Dec in the US: AMD −7%, Intel > −5%, Micron −4%, Nvidia about −4.7% (Yahoo Finance – secondary). No inventory write-down or guidance cut → 🟢 unchanged.",
+      "note": "Wąskie gardła trwają: SK hynix (28.10) – HBM wyprzedane na 2027 r.; TSMC – CoWoS nadal ograniczony; Digitimes – producenci pamięci wynegocjowali niemal całe moce DRAM i HBM na 2027 r. Handel chipami AI (nota): reguła BIS obowiązująca od 19.11 (licencje na eksport do krajów trzecich); Nvidia poleciła wstrzymać dostawy serwerów do Azji Płd.-Wsch.; ok. 600 tys. H200 czeka w Hongkongu; Nvidia złożyła 4.12 NT 10-Q (istotne słabości kontroli, ponowna ocena części wysyłek objętych kontrolą eksportu) – raport 10-Q do 9.12. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 14.12 (nota, Reuters 11.12): Nvidia zatrzyma własność systemów dostarczanych regionalnym chmurom za granicą (Vera Rubin tylko w najmie), by ograniczyć przemyt do Chin (śledztwo wobec Megaspeed) – handel chipami AI, bez odpisu ani obniżki prognozy → 🟢 bez zmian. Nowe 16.12 (nota, Reuters 15.12): Nvidia wstrzymała dostawy do Chin czterech słabszych chipów AI dopuszczonych przez przepisy USA (m.in. L20, RTX Pro 5000, RTX Pro 6000D) i odwołała grudniowe dostawy RTX Pro 5500 (zamówienia ByteDance, Alibaby i Tencentu na ponad 3 mln kart, ponad 35 mld USD); powodu nie podano; przychody z Chin i Hongkongu 11,05 mld USD w kwartale do 25.10. Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Lutnick przed Senatem 17.12. Nowe 16.12 wieczorem (nota): po kolacji Trumpa z Xi Jinpingiem na marginesie G20 w Miami (15.12) chińskie media państwowe podały, że obie strony „zgodziły się współpracować w sektorze chipów”, a Trump według Xinhua jest gotów eksportować więcej półprzewodników do Chin (Yahoo Finance, Seoul Economic Daily – wtórne; Biały Dom bez własnej relacji). Indeks półprzewodników SOX ok. +5%, SK hynix > +9%, Micron > +7%, Nvidia ok. +3% (16.12). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Nowe 21.12 (nota): minister handlu Lutnick zeznał 17.12 przed senacką komisją bankową, że resort zatwierdził sprzedaż ok. 127 tys. chipów H200 Nvidii podmiotom z Chin (heygotrade, TIKR – wtórne). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 21.12: Senat jednogłośnie przyjął 20.12 pakiet kontroli eksportu chipów (Export Controls Modernization Act: nadzór Kongresu nad eksportem, śledzenie chipów, wymogi wobec sojuszników co do sprzętu do produkcji chipów); Izba Reprezentantów głosuje 21.12 w trybie wymagającym 2/3 głosów (Reuters, przez US News); wynik niepotwierdzony. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Rano 22.12: Izba Reprezentantów przyjęła 21.12 pakiet kontroli eksportu chipów 331:0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act i in.) i przesłała go prezydentowi; Biały Dom nie zadeklarował podpisu (Reuters, przez The Korea Times i Daily Star). Chiny zapowiedziały środki odwetowe; 22.12 Kospi −2,2%, SK hynix > −5%, Tajwan −2,1% (Reuters). Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Wieczór 22.12: Chiny (ministerstwo handlu) zapowiedziały środki odwetowe, jeśli USA wprowadzą pakiet kontroli eksportu (Forbes, UPI – wtórne); prezydent nie podpisał jeszcze ustawy. 22.12 w USA: AMD −7%, Intel > −5%, Micron −4%, Nvidia ok. −4,7% (Yahoo Finance – wtórne). Brak odpisu zapasów ani obniżki prognozy → 🟢 bez zmian. Rano 23.12 (nota, Reuters 22.12, przez Latin Times): chińscy klienci, m.in. ByteDance, Alibaba i Tencent, zobowiązali się kupić ponad 2 mln akceleratorów Intel Crescent Island o wartości 16–22 mld USD według cen katalogowych; źródła nie są zgodne, czy złożono wiążące zamówienia; licencji eksportowej nie potwierdzono, a pakiet kontroli eksportu czeka na podpis prezydenta. Handel chipami AI bez odpisu zapasów ani obniżki prognozy → 🟢 bez zmian.",
+      "note_en": "Bottlenecks persist: SK hynix (28 Oct) – HBM sold out for 2027; TSMC – CoWoS still constrained; Digitimes – memory makers have negotiated nearly all 2027 DRAM and HBM capacity. AI-chip trade (note): BIS rule in force since 19 Nov (licences for exports to third countries); Nvidia told partners to halt server shipments to Southeast Asia; about 600k H200s held in Hong Kong; on 4 Dec Nvidia filed an NT 10-Q (material weaknesses in controls, reassessment of some export-controlled shipments) – the 10-Q is due by 9 Dec. No inventory write-down or guidance cut → 🟢 unchanged. New 14 Dec (note, Reuters 11 Dec): Nvidia will keep ownership of systems supplied to regional overseas clouds (Vera Rubin only under rental) to curb smuggling to China (Megaspeed investigation) – AI-chip trade, no write-down or guidance cut → 🟢 unchanged. New 16 Dec (note, Reuters 15 Dec): Nvidia suspended shipments to China of four lower-performance AI chips permitted under US rules (incl. L20, RTX Pro 5000, RTX Pro 6000D) and cancelled December deliveries of the RTX Pro 5500 (ByteDance, Alibaba and Tencent orders for more than 3 million cards, over USD 35bn); no reason given; China and Hong Kong revenue USD 11.05bn in the quarter to 25 Oct. No inventory write-down or guidance cut → 🟢 unchanged. Lutnick before the Senate on 17 Dec. New 16 Dec evening (note): after Trump's dinner with Xi Jinping on the sidelines of the G20 in Miami (15 Dec), Chinese state media said both sides 'agreed to cooperate in the chip sector', and according to Xinhua Trump is willing to export more semiconductors to China (Yahoo Finance, Seoul Economic Daily – secondary; no White House readout yet). SOX semiconductor index about +5%, SK hynix > +9%, Micron > +7%, Nvidia about +3% (16 Dec). No inventory write-down or guidance cut → 🟢 unchanged. New 21 Dec (note): Commerce Secretary Lutnick told the Senate Banking Committee on 17 Dec that the department approved sales of about 127,000 Nvidia H200 chips to Chinese entities (heygotrade, TIKR – secondary). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 21 Dec: The Senate unanimously passed a chip export-control package on 20 Dec (Export Controls Modernization Act: congressional oversight of exports, chip tracking, requirements on allies for chipmaking equipment); the House votes on 21 Dec under a procedure requiring two-thirds (Reuters, via US News); outcome unconfirmed. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Morning 22 Dec: On 21 Dec the House passed the chip export-control package 331–0 (S. 6088, Export Controls Modernization Act: AI Overwatch Act, Chip Security Act, MATCH Act and others) and sent it to the President; the White House has not said whether he will sign (Reuters, via The Korea Times and Daily Star). China threatened countermeasures; on 22 Dec the Kospi fell 2.2%, SK hynix more than 5%, Taiwan 2.1% (Reuters). AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged. Evening 22 Dec: China (commerce ministry) threatened countermeasures if the US enacts the export-control package (Forbes, UPI – secondary); the President has not yet signed the bill. On 22 Dec in the US: AMD −7%, Intel > −5%, Micron −4%, Nvidia about −4.7% (Yahoo Finance – secondary). No inventory write-down or guidance cut → 🟢 unchanged. Morning 23 Dec (note, Reuters 22 Dec, via Latin Times): Chinese customers including ByteDance, Alibaba and Tencent have committed to buy more than 2 million Intel Crescent Island accelerators worth USD 16–22bn at list prices; sources disagree on whether firm orders have been placed; no export licence has been confirmed, and the export-control package awaits the President's signature. AI-chip trade with no inventory write-down or guidance cut → 🟢 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "green"
     },
@@ -936,8 +929,8 @@
   "calendar": [
     {
       "date": "2026-12-23",
-      "title": "Termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 (F1, C5, B5); PCE za listopad (E3); wygasa niepotwierdzony odczyt Deutsche Bank o popycie na DRAM (D2)",
-      "title_en": "Deadline for the New York governor's decision on bill S10642 (F1, C5, B5); November PCE (E3); the unconfirmed Deutsche Bank DRAM-demand reading expires (D2)"
+      "title": "PCE za listopad (E3); termin decyzji gubernator Nowego Jorku w sprawie ustawy S10642 wg części źródeł (F1, C5, B5); wygasa niepotwierdzony odczyt Deutsche Bank o popycie na DRAM (D2)",
+      "title_en": "November PCE (E3); deadline for the New York governor's decision on bill S10642 per some sources (F1, C5, B5); the unconfirmed Deutsche Bank DRAM-demand reading expires (D2)"
     },
     {
       "date": "2026-12-24",
@@ -950,9 +943,14 @@
       "title_en": "The 25 Nov CDS records leave the A5 window (Oracle's 4 Dec record stays); the unconfirmed WSJ reading on OpenAI expires (C3)"
     },
     {
+      "date": "2026-12-31",
+      "title": "Najpóźniejszy podawany termin decyzji gubernator Nowego Jorku w sprawie S10642",
+      "title_en": "Latest reported deadline for the New York governor's decision on S10642"
+    },
+    {
       "date": "2027-01-01",
-      "title": "Decyzja prezydenta USA w sprawie pakietu kontroli eksportu chipów – 10 dni (bez niedziel) od przekazania ustawy (D5)",
-      "title_en": "US President's decision on the chip export-control package – 10 days (Sundays excepted) after presentment (D5)"
+      "title": "Decyzja prezydenta USA w sprawie pakietu kontroli eksportu chipów (D5); eksport Korei za grudzień (D6)",
+      "title_en": "US President's decision on the chip export-control package (D5); Korea's December exports (D6)"
     }
   ],
   "disclaimer": "To nie jest porada inwestycyjna.",
