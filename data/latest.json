@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "report_type": "short",
-  "score": 650,
+  "score": 644,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": 0,
-  "headline": "Wynik bez zmian – 650/1000: bazowa inflacja PCE w USA na trzyletnim maksimum (3,4%), a gubernator Nowego Jorku do wieczora nie podpisała ani nie zawetowała ustawy o moratorium na centra danych.",
-  "headline_en": "Score unchanged – 650/1000: US core PCE inflation at a three-year high (3.4%), and by evening New York's governor had neither signed nor vetoed the data-center moratorium bill.",
-  "summary": "Wynik bez zmian: 650/1000, tyle samo co rano. Bazowa inflacja PCE, miara cen najczęściej śledzona przez Fed, wzrosła w listopadzie do 3,4% r/r – najwyżej od trzech lat – co podtrzymuje oczekiwania podwyżki stóp w styczniu. Rentowność 10-letnich obligacji USA: 5,03%. Hang Seng Tech odbił o 1,3%, ale wciąż jest 41,7% poniżej rocznego szczytu. Termin decyzji gubernator Nowego Jorku w sprawie ustawy o moratorium mijał 23.12; do publikacji brak podpisu i weta.",
-  "summary_en": "Score unchanged: 650/1000, the same as this morning. Core PCE inflation, the price measure the Fed watches most closely, rose to 3.4% y/y in November – a three-year high – keeping expectations of a January rate hike alive. The US 10-year Treasury yield: 5.03%. The Hang Seng Tech rebounded 1.3% but is still 41.7% below its one-year high. The New York governor's deadline on the moratorium bill was 23 Dec; no signature or veto as of publication.",
-  "report_file": "history/history-23-12-2026.json",
+  "change_vs_previous": -6,
+  "headline": "Wynik spadł o 6 punktów, do 644/1000: wygasła niepotwierdzona informacja o słabszym popycie na pamięć dla centrów danych, a TrendForce drugi raz w grudniu obniżył prognozę dostaw serwerów AI na 2027 r.",
+  "headline_en": "The score fell 6 points to 644/1000: an unconfirmed report of weaker data-center memory demand expired, and TrendForce cut its 2027 AI server shipment forecast for the second time in December.",
+  "summary": "Wynik spadł o 6 punktów, do 644/1000, bo wygasła niepotwierdzona nota Deutsche Bank o słabszym popycie na pamięć DRAM dla centrów danych. TrendForce drugi raz w grudniu obniżył prognozę wzrostu dostaw serwerów AI na 2027 r. – do 28–29% – wskazując amerykańskie kontrole eksportu chipów. Ceny najmu GPU H100 spadły w miesiąc o 14,9%. Gubernator Nowego Jorku według jednego źródła podpisała ustawę o moratorium na centra danych pod warunkiem poprawek. Najbliżej: decyzja Trumpa w sprawie ustawy eksportowej (do 1.01).",
+  "summary_en": "The score fell 6 points to 644/1000 because an unconfirmed Deutsche Bank note on weaker DRAM memory demand for data centers expired. TrendForce cut its 2027 AI server shipment growth forecast for the second time in December – to 28–29% – citing US chip export controls. H100 GPU rental prices fell 14.9% over the month. According to one source, New York's governor signed the data-center moratorium bill subject to amendments. Next up: Trump's decision on the export bill (by 1 Jan).",
+  "report_file": "history/history-24-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,167 +29,180 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Zamknięcie 23.12: 10Y 5,03%."
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 23.12: 10Y 5,03%; 24.12 sesja skrócona, dane jeszcze nieopublikowane."
       },
       "A2": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "FRED IG 22.12: 0,97%; brak nowego odczytu premii AI."
+        "note": "Brak nowego odczytu premii AI."
       },
       "A3": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "FRED 22.12: 3,58% (21.12: 3,57%); 🟡 bez zmian."
+        "note": "FRED 22.12: 3,58% (21.12: 3,57%) – 🟡."
       },
       "A5": {
-        "date": "2026-12-23",
-        "source": "https://zerohedge.com/markets/sp-downgrades-nvidia-aa-outlook-negative-cds-asks-what-took-so-long",
-        "result": "changed",
-        "note": "Nota: CDS Oracle ok. 385 pb; liczba emitentów bez zmian."
+        "date": "2026-12-24",
+        "source": "https://seekingalpha.com/news/4676499-ai-credit-risk-mounts-as-cds-spreads-for-oracle-coreweave-hit-record-levels",
+        "result": "unchanged",
+        "note": "Brak nowych emitentów z rekordem CDS; rekordy z 25.11 w oknie do 25.12."
       },
       "A6": {
-        "date": "2026-12-23",
-        "source": "https://www.computeforecast.com/long-reads/private-credit-gpu-infrastructure-risk-neocloud-debt-2026/",
+        "date": "2026-12-24",
+        "source": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
         "result": "unchanged",
-        "note": "Brak nowych transakcji ABS/CMBS."
+        "note": "Brak nowych transakcji ABS/CMBS ani odczytu spreadów."
       },
       "A7": {
-        "date": "2026-12-23",
-        "source": "https://capacityglobal.com/news/coreweaves-debt-hits-35bn/",
+        "date": "2026-12-24",
+        "source": "https://ph.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-2765945",
         "result": "unchanged",
         "note": "Brak nowego odczytu rentowności obligacji neocloudów."
       },
       "A8": {
-        "date": "2026-12-23",
-        "source": "https://semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
+        "date": "2026-12-24",
+        "source": "https://ph.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-2765945",
         "result": "unchanged",
-        "note": "Analizy obniżki Nvidii (już w raporcie 22.12); brak nowych zdarzeń kredytowych."
+        "note": "Brak nowych obniżek ratingów ani zdarzeń kredytowych; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-23",
-        "source": "https://www.khan.co.kr/en/article/202612230616017/",
+        "date": "2026-12-24",
+        "source": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu."
+        "note": "Brak nowych prognoz capeksu hiperskalerów; Goldman Sachs (prognoza banku, nie spółek): 1,2 bln USD w 2027 r."
       },
       "B2": {
-        "date": "2026-12-23",
-        "source": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
+        "date": "2026-12-24",
+        "source": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
         "result": "unchanged",
-        "note": "Brak zamknięcia 23.12 w chwili raportu; status bez zmian."
+        "note": "Zamknięcie 23.12; brak porównania MAGS vs S&P 500."
       },
       "B4": {
-        "date": "2026-12-23",
-        "source": "https://www.thestandard.com.hk/finance/article/352165/Hong-Kong-shares-close-higher-on-tech-rally",
+        "date": "2026-12-24",
+        "source": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/",
         "result": "changed",
-        "note": "HSTECH 23.12: 3592,58 pkt, −41,7% od szczytu."
+        "note": "HSTECH 24.12: 3621 pkt, −41,2% od szczytu."
       },
       "B5": {
-        "date": "2026-12-23",
-        "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+        "date": "2026-12-24",
+        "source": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
         "result": "unchanged",
-        "note": "Brak aktualizacji."
+        "note": "Cleanview bez aktualizacji udziału."
       },
       "C5": {
-        "date": "2026-12-23",
-        "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+        "date": "2026-12-24",
+        "source": "https://nysfocus.com/interactives/2026-veto-watch/",
         "result": "unchanged",
-        "note": "S10642 – termin 23.12, brak podpisu ani weta w chwili raportu."
+        "note": "Nowy Jork: ustawa A11560 podpisana z poprawkami rozdziałowymi (jedno źródło); C5 już na maksimum, moratoria liczone w F1."
       },
       "D1": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ostatnie rozliczenie 22.12 (−4,1% w 30 dni) – już w raporcie."
+        "result": "changed",
+        "note": "Ornn 23.12: −14,9% w 30 dni – blisko progu."
       },
       "D2": {
-        "date": "2026-12-23",
-        "source": "https://www.trendforce.com/presscenter/news",
-        "result": "unchanged",
-        "note": "Brak nowych komunikatów TrendForce."
-      },
-      "D5": {
-        "date": "2026-12-23",
-        "source": "https://latintimes.com/intel-china-crescent-island-ai-chips-603265",
+        "date": "2026-12-24",
+        "source": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
         "result": "changed",
-        "note": "Nota: Reuters o zobowiązaniach chińskich klientów na chipy Intela; status bez zmian."
+        "note": "TrendForce 23.12: prognoza dostaw serwerów AI 2027 obniżona do 28–29%."
       },
       "D6": {
-        "date": "2026-12-23",
-        "source": "https://www.koreajoongangdaily.com/business/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-by-2027/13033408",
+        "date": "2026-12-24",
+        "source": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
         "result": "unchanged",
-        "note": "Kolejne dane 1.01.2027."
+        "note": "Brak nowego odczytu (kolejny 1.01.2027)."
       },
       "E2": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "23.12: 0,17 pp; 🔴 bez zmian."
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 23.12: 0,17 pp."
       },
       "E3": {
-        "date": "2026-12-23",
-        "source": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-        "result": "changed",
-        "note": "Nota: bazowy PCE 3,4% r/r; 🔴 bez zmian."
+        "date": "2026-12-24",
+        "source": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+        "result": "unchanged",
+        "note": "Po PCE 3,4% rynek nieznacznie zwiększył zakłady na kolejne podwyżki; podwyżka 9.12 w oknie."
       },
       "E4": {
-        "date": "2026-12-23",
-        "source": "https://www.fxstreet.com/analysis/usd-jpy-price-annual-forecast-is-2027-the-year-of-the-yen-comeback-202612221246",
+        "date": "2026-12-24",
+        "source": "https://www.fxleaders.com/news/2026/12/24/usd-jpy-forecast-dollar-tests-161-92-after-uedas-ai-speech/",
         "result": "unchanged",
-        "note": "Brak nowych decyzji BoJ ani interwencji."
+        "note": "USD/JPY ok. 161,9 po wystąpieniu Uedy 24.12 – w ramach ±3% w miesiąc."
       },
       "F1": {
-        "date": "2026-12-23",
-        "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
-        "result": "changed",
-        "note": "Nota: termin decyzji 23.12; q100 bez zmian."
+        "date": "2026-12-24",
+        "source": "https://nysfocus.com/interactives/2026-veto-watch/",
+        "result": "unchanged",
+        "note": "Ustawa NY podpisana z poprawkami (jedno źródło); q150 niespełniony."
       },
       "G2": {
-        "date": "2026-12-23",
-        "source": "https://capitalandcompute.net/ai-model-releases/",
+        "date": "2026-12-24",
+        "source": "https://www.finout.io/blog/claude-opus-5-6-pricing",
         "result": "unchanged",
-        "note": "Brak zmian cenników frontier."
+        "note": "Opus 5.6 w cenie Opus 5.5; brak obniżek."
       },
       "G3": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
         "note": "Brak nowego odczytu Ramp."
       },
       "G4": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source": "https://artificialanalysis.ai/leaderboards/models",
-        "result": "unchanged",
-        "note": "Brak nowych modeli open-weight."
+        "result": "changed",
+        "note": "Opus 5.6 (max) 65 vs Kimi K3.1 Pro 43 → luka 33,8%."
       }
     },
     "reuters": [
       {
         "date": "2026-12-22",
-        "title": "Exclusive: Chinese buyers commit to over 2 million Intel Crescent Island AI chips",
-        "url": "https://latintimes.com/intel-china-crescent-island-ai-chips-603265",
-        "signal": "D5"
+        "title": "After midterms, data center industry tries to win over public (Reuters, przedruk The Daily Reporter 23.12)",
+        "url": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
+        "signal": "C5"
       },
       {
+        "date": "2026-12-22",
+        "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill",
+        "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+        "signal": "D5"
+      }
+    ],
+    "trendforce": [
+      {
         "date": "2026-12-23",
-        "title": "Chinese chipmakers push for self-reliance with 2028 in sight (Reuters-Yonhap)",
-        "url": "https://www.khan.co.kr/en/article/202612230616017/",
+        "title": "TrendForce cuts 2027 AI server shipment growth forecast to 28–29%",
+        "url": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
+        "signal": "D2"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Samsung expected to regain top spot in HBM revenue in 2027",
+        "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+        "signal": "D2"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "AI network upgrades drive chiplet-based networking ASICs",
+        "url": "https://www.trendforce.com/presscenter/news/20261222-13368.html",
         "signal": null
       }
     ],
-    "trendforce": [],
     "searches": {
       "A": 3,
       "B": 3,
       "C": 2,
       "D": 3,
-      "E": 3,
+      "E": 2,
       "F": 3,
-      "G": 1
+      "G": 3
     }
   },
   "lasting_events": [
@@ -481,8 +494,8 @@
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-      "note": "USA (Reuters, zamknięcie 15.12): S&P 500 −1,30% do 6893,46 pkt (najniżej od 13.04; −6,1% w grudniu), Nasdaq −0,87%, Dow −1,62%; sektory IT i usług komunikacyjnych ok. −1% wobec obaw o zwrot z inwestycji w AI i ich finansowanie; Oracle +9,9% po wynikach i kontraktach z Google i Metą za 42 mld USD; Nvidia −3,59% do 119,18 USD (Chip Dispatch – wtórne), −50,2% od rekordu z początku października (Reuters). MAGS: ostatni pełny porównawczy odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; etfcentral (10.12) – MAGS −5,42% od początku roku, bez porównania z S&P 500 z tej samej daty. Spadek Nvidii przy jednoczesnym spadku całego S&P 500 nie pozwala potwierdzić przekroczenia progu 10 pp – blisko progu. Korea 15.12 (AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Nowe 17.12 (zamknięcie 16.12; AP przez Local10, Invezz): S&P 500 +1,17% do 6974,08 pkt, Nasdaq +1,5% do 23 448,50, indeks półprzewodników SOX ok. +6%; Nvidia +3,4% do 123,28 USD, Micron +7,9% do 801,79 USD po umowie z Apple za 8,5 mld USD. S&P 500 nadal 10,8% poniżej rekordu z 6.10. Brak nowego porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Kontrola 21.12: piątek 18.12 – S&P 500 +1,46% do 7301,33 pkt (+3,33% w tygodniu), Nasdaq +1,92% do 24 888,18 (+5,51%; Yahoo Finance 20.12); Nvidia +11,75% 17.12 (do 137,77 USD) po doniesieniach o umowie z Anthropic i zeznaniu Lutnicka, 18.12 141,22 USD. MAGS od początku roku 1,83–2,54% (Yahoo, 17.12; dwie wartości na stronie), wobec kategorii Large Blend 5,14% – brak porównania z S&P 500 z tej samej daty; różnica rzędu 3 pp → 🟡 bez zmian. Wieczór 21.12: sesja 21.12 w toku: S&P 500 ok. +0,5%, Nasdaq ok. +0,3–1% (Yahoo Finance, relacja na żywo – wtórne); brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Wieczór 22.12: sesja w USA w toku (ok. 19:40 UTC): S&P 500 ok. −0,4 do −0,8%, Nasdaq ok. −1,1 do −1,6%, Nvidia ok. −4,7% po obniżce ratingu przez S&P i przyjęciu pakietu kontroli eksportu (Yahoo Finance, relacja na żywo – wtórne). Brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Anthropic (notowany od XII) ok. −6% – dotyczy Anthropic, potencjalny konflikt interesów; nie zmienia statusu.",
-      "note_en": "US (Reuters, 15 Dec close): S&P 500 −1.30% to 6,893.46 (lowest since 13 Apr; −6.1% in December), Nasdaq −0.87%, Dow −1.62%; IT and communication services sectors about −1% on concerns over returns on AI investment and its financing; Oracle +9.9% after results and USD 42bn of contracts with Google and Meta; Nvidia −3.59% to USD 119.18 (Chip Dispatch – secondary), −50.2% from its early-October record (Reuters). MAGS: last full comparative reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; etfcentral (10 Dec) – MAGS −5.42% year to date, with no S&P 500 comparison for the same date. Nvidia's fall alongside a fall in the whole S&P 500 does not confirm a breach of the 10 pp threshold – near threshold. Korea 15 Dec (AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Highest-risk available measure – US → 🟡 unchanged. New 17 Dec (16 Dec close; AP via Local10, Invezz): S&P 500 +1.17% to 6,974.08, Nasdaq +1.5% to 23,448.50, SOX semiconductor index about +6%; Nvidia +3.4% to USD 123.28, Micron +7.9% to USD 801.79 after a USD 8.5bn agreement with Apple. The S&P 500 is still 10.8% below its 6 Oct record. No new comparative MAGS vs S&P 500 reading → 🟡 unchanged. Check 21 Dec: Friday 18 Dec – S&P 500 +1.46% to 7,301.33 (+3.33% on the week), Nasdaq +1.92% to 24,888.18 (+5.51%; Yahoo Finance 20 Dec); Nvidia +11.75% on 17 Dec (to USD 137.77) on reports of a deal with Anthropic and Lutnick's testimony, USD 141.22 on 18 Dec. MAGS year to date 1.83–2.54% (Yahoo, 17 Dec; two values on the page) vs the Large Blend category at 5.14% – no S&P 500 comparison for the same date; a gap of about 3 pp → 🟡 unchanged. Evening 21 Dec: 21 Dec session in progress: S&P 500 about +0.5%, Nasdaq about +0.3–1% (Yahoo Finance live blog – secondary); no comparative MAGS vs S&P 500 reading → 🟡 unchanged. Evening 22 Dec: US session in progress (about 19:40 UTC): S&P 500 about −0.4 to −0.8%, Nasdaq about −1.1 to −1.6%, Nvidia about −4.7% after the S&P rating cut and passage of the export-control package (Yahoo Finance live coverage – secondary). No comparable MAGS vs S&P 500 reading → 🟡 unchanged. Anthropic (listed since December) about −6% – concerns Anthropic, potential conflict of interest; does not change the status.",
+      "note": "USA (Reuters, zamknięcie 15.12): S&P 500 −1,30% do 6893,46 pkt (najniżej od 13.04; −6,1% w grudniu), Nasdaq −0,87%, Dow −1,62%; sektory IT i usług komunikacyjnych ok. −1% wobec obaw o zwrot z inwestycji w AI i ich finansowanie; Oracle +9,9% po wynikach i kontraktach z Google i Metą za 42 mld USD; Nvidia −3,59% do 119,18 USD (Chip Dispatch – wtórne), −50,2% od rekordu z początku października (Reuters). MAGS: ostatni pełny porównawczy odczyt 11.12 – ok. −7,7 pp wobec S&P 500 od początku roku; etfcentral (10.12) – MAGS −5,42% od początku roku, bez porównania z S&P 500 z tej samej daty. Spadek Nvidii przy jednoczesnym spadku całego S&P 500 nie pozwala potwierdzić przekroczenia progu 10 pp – blisko progu. Korea 15.12 (AFP – wtórne): KOSPI −3 do −4%, SK hynix −4,5%, Samsung −3%. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Nowe 17.12 (zamknięcie 16.12; AP przez Local10, Invezz): S&P 500 +1,17% do 6974,08 pkt, Nasdaq +1,5% do 23 448,50, indeks półprzewodników SOX ok. +6%; Nvidia +3,4% do 123,28 USD, Micron +7,9% do 801,79 USD po umowie z Apple za 8,5 mld USD. S&P 500 nadal 10,8% poniżej rekordu z 6.10. Brak nowego porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Kontrola 21.12: piątek 18.12 – S&P 500 +1,46% do 7301,33 pkt (+3,33% w tygodniu), Nasdaq +1,92% do 24 888,18 (+5,51%; Yahoo Finance 20.12); Nvidia +11,75% 17.12 (do 137,77 USD) po doniesieniach o umowie z Anthropic i zeznaniu Lutnicka, 18.12 141,22 USD. MAGS od początku roku 1,83–2,54% (Yahoo, 17.12; dwie wartości na stronie), wobec kategorii Large Blend 5,14% – brak porównania z S&P 500 z tej samej daty; różnica rzędu 3 pp → 🟡 bez zmian. Wieczór 21.12: sesja 21.12 w toku: S&P 500 ok. +0,5%, Nasdaq ok. +0,3–1% (Yahoo Finance, relacja na żywo – wtórne); brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Wieczór 22.12: sesja w USA w toku (ok. 19:40 UTC): S&P 500 ok. −0,4 do −0,8%, Nasdaq ok. −1,1 do −1,6%, Nvidia ok. −4,7% po obniżce ratingu przez S&P i przyjęciu pakietu kontroli eksportu (Yahoo Finance, relacja na żywo – wtórne). Brak porównawczego odczytu MAGS wobec S&P 500 → 🟡 bez zmian. Anthropic (notowany od XII) ok. −6% – dotyczy Anthropic, potencjalny konflikt interesów; nie zmienia statusu. Rano 24.12: zamknięcie 23.12 – S&P 500 +0,82% do 7378,44 pkt, Nasdaq +1,14%, Dow 50 106,46 pkt; Nvidia +4,4% do 140,81 USD po wtorkowym spadku (AP przez ABC News; Yahoo Finance). Brak porównawczego odczytu MAGS wobec S&P 500 od początku roku → 🟡 bez zmian.",
+      "note_en": "US (Reuters, 15 Dec close): S&P 500 −1.30% to 6,893.46 (lowest since 13 Apr; −6.1% in December), Nasdaq −0.87%, Dow −1.62%; IT and communication services sectors about −1% on concerns over returns on AI investment and its financing; Oracle +9.9% after results and USD 42bn of contracts with Google and Meta; Nvidia −3.59% to USD 119.18 (Chip Dispatch – secondary), −50.2% from its early-October record (Reuters). MAGS: last full comparative reading 11 Dec – about −7.7 pp vs the S&P 500 year to date; etfcentral (10 Dec) – MAGS −5.42% year to date, with no S&P 500 comparison for the same date. Nvidia's fall alongside a fall in the whole S&P 500 does not confirm a breach of the 10 pp threshold – near threshold. Korea 15 Dec (AFP – secondary): KOSPI −3 to −4%, SK hynix −4.5%, Samsung −3%. Highest-risk available measure – US → 🟡 unchanged. New 17 Dec (16 Dec close; AP via Local10, Invezz): S&P 500 +1.17% to 6,974.08, Nasdaq +1.5% to 23,448.50, SOX semiconductor index about +6%; Nvidia +3.4% to USD 123.28, Micron +7.9% to USD 801.79 after a USD 8.5bn agreement with Apple. The S&P 500 is still 10.8% below its 6 Oct record. No new comparative MAGS vs S&P 500 reading → 🟡 unchanged. Check 21 Dec: Friday 18 Dec – S&P 500 +1.46% to 7,301.33 (+3.33% on the week), Nasdaq +1.92% to 24,888.18 (+5.51%; Yahoo Finance 20 Dec); Nvidia +11.75% on 17 Dec (to USD 137.77) on reports of a deal with Anthropic and Lutnick's testimony, USD 141.22 on 18 Dec. MAGS year to date 1.83–2.54% (Yahoo, 17 Dec; two values on the page) vs the Large Blend category at 5.14% – no S&P 500 comparison for the same date; a gap of about 3 pp → 🟡 unchanged. Evening 21 Dec: 21 Dec session in progress: S&P 500 about +0.5%, Nasdaq about +0.3–1% (Yahoo Finance live blog – secondary); no comparative MAGS vs S&P 500 reading → 🟡 unchanged. Evening 22 Dec: US session in progress (about 19:40 UTC): S&P 500 about −0.4 to −0.8%, Nasdaq about −1.1 to −1.6%, Nvidia about −4.7% after the S&P rating cut and passage of the export-control package (Yahoo Finance live coverage – secondary). No comparable MAGS vs S&P 500 reading → 🟡 unchanged. Anthropic (listed since December) about −6% – concerns Anthropic, potential conflict of interest; does not change the status. Morning 24 Dec: close of 23 Dec – S&P 500 +0.82% to 7,378.44, Nasdaq +1.14%, Dow 50,106.46; Nvidia +4.4% to USD 140.81 after Tuesday's fall (AP via ABC News; Yahoo Finance). No comparable YTD reading of MAGS vs the S&P 500 → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -509,16 +522,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 41.7,
+      "value": 41.2,
       "unit": "%",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://www.thestandard.com.hk/finance/article/352165/Hong-Kong-shares-close-higher-on-tech-rally",
-      "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. Rano 23.12: Hang Seng Tech zamknięcie 22.12 – 3545 pkt (−2,66%; The Standard – wtórne; Hang Seng +0,07% do 22 230 pkt) → −42,5% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2,5 pp. Spadek po przyjęciu przez Kongres pakietu kontroli eksportu chipów (przyczyna regulacyjna USA–Chiny, nie popyt na AI). STAR 50 – brak potwierdzonego zamknięcia 22.12. Nadal > 30% → 🔴 bez zmian. Wieczór 23.12: Hang Seng Tech zamknięcie 23.12 – 3592,58 pkt (+1,32%; The Standard, Futu, Longbridge – wtórne; w trakcie sesji ponad +3%; Tencent +4,6%, Alibaba +2,9%) → −41,7% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt. Nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian.",
-      "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. Morning 23 Dec: Hang Seng Tech close 22 Dec – 3,545 (−2.66%; The Standard – secondary; Hang Seng +0.07% to 22,230) → −42.5% from the 52-week closing high of 6,162.47; about 2.5 pp short of the ⚫ threshold (> 45%, about 3,389). The fall followed Congress passing the chip export-control package (a US–China regulatory cause, not AI demand). STAR 50 – no confirmed 22 Dec close. Still > 30% → 🔴 unchanged. Evening 23 Dec: Hang Seng Tech closed 23 Dec at 3,592.58 (+1.32%; The Standard, Futu, Longbridge – secondary; above +3% intraday; Tencent +4.6%, Alibaba +2.9%) → −41.7% from the 52-week closing high of 6,162.47. Still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged.",
+      "source": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/",
+      "note": "Hang Seng Tech: zamknięcie 18.12 – 3552,74 pkt (−0,03%; Lookonchain, Futu/Longbridge – wtórne) → −42,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; w tygodniu ok. −0,2%. Do progu ⚫ (> 45%) brakuje ok. 2,7 pp (poziom ok. 3389 pkt). Nota: sesję ważyły doniesienia o planie USA wymogu weryfikacji lokalizacji chipów (Caifuhao za Orient Ink – niepotwierdzone, D5 nota). Powyżej 30% → 🔴 bez zmian. Kontrola 21.12: w połowie sesji 21.12 Hang Seng Tech 3654 pkt (+2,86%; Longbridge – wtórne; wzrosty Kuaishou i dwóch spółek modeli AI, Alibaba +4,2%) → ok. −40,7% od szczytu; nadal > 30% → 🔴 bez zmian. Wieczór 21.12: Hang Seng Tech zamknięcie 21.12: 3642 pkt (+2,53%; Futu, Longbridge – wtórne) → −40,9% od szczytu 6162,47 pkt; nadal > 30% → 🔴 bez zmian. STAR 50 – brak potwierdzonego zamknięcia 21.12. Rano 22.12: zamknięcie 21.12 potwierdzone – 3642 pkt (The Standard, Longbridge – wtórne) → −40,9% od szczytu. W trakcie sesji 22.12 (14:17 HKT) Hang Seng Tech 3569 pkt (−2,0%; Hua Hong −6,1%, SMIC −5,1%) po przyjęciu przez Izbę Reprezentantów pakietu kontroli eksportu chipów (Reuters) → ok. −42,1%; nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. Rano 23.12: Hang Seng Tech zamknięcie 22.12 – 3545 pkt (−2,66%; The Standard – wtórne; Hang Seng +0,07% do 22 230 pkt) → −42,5% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2,5 pp. Spadek po przyjęciu przez Kongres pakietu kontroli eksportu chipów (przyczyna regulacyjna USA–Chiny, nie popyt na AI). STAR 50 – brak potwierdzonego zamknięcia 22.12. Nadal > 30% → 🔴 bez zmian. Wieczór 23.12: Hang Seng Tech zamknięcie 23.12 – 3592,58 pkt (+1,32%; The Standard, Futu, Longbridge – wtórne; w trakcie sesji ponad +3%; Tencent +4,6%, Alibaba +2,9%) → −41,7% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt. Nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. Rano 24.12: Hang Seng Tech – zamknięcie skróconej sesji wigilijnej 24.12: 3621 pkt (+0,8%; Dimsum Daily, The Standard – wtórne) → −41,2% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; Hang Seng +0,46% do 22 697 pkt, w tygodniu +3,14% (pierwszy wzrost tygodniowy od czterech tygodni). STAR 50 – brak potwierdzonego zamknięcia 23–24.12. Nadal > 30% i poniżej progu ⚫ (> 45%) → 🔴 bez zmian. 25.12 giełda w Hongkongu zamknięta.",
+      "note_en": "Hang Seng Tech: 18 Dec close – 3,552.74 (−0.03%; Lookonchain, Futu/Longbridge – secondary) → −42.3% from the 52-week closing high of 6,162.47; about −0.2% on the week. About 2.7 pp short of the ⚫ threshold (> 45%; a level of about 3,389). Note: the session was weighed by reports of a US plan to require location verification in chips (Caifuhao via Orient Ink – unconfirmed, D5 note). Above 30% → 🔴 unchanged. Check 21 Dec: at midday on 21 Dec the Hang Seng Tech stood at 3,654 (+2.86%; Longbridge – secondary; gains in Kuaishou and two AI-model companies, Alibaba +4.2%) → about −40.7% from the high; still > 30% → 🔴 unchanged. Evening 21 Dec: Hang Seng Tech close 21 Dec: 3,642 (+2.53%; Futu, Longbridge – secondary) → −40.9% from the 6,162.47 high; still > 30% → 🔴 unchanged. STAR 50 – no confirmed 21 Dec close. Morning 22 Dec: the 21 Dec close confirmed – 3,642 (The Standard, Longbridge – secondary) → −40.9% from the high. During the 22 Dec session (14:17 HKT) the Hang Seng Tech stood at 3,569 (−2.0%; Hua Hong −6.1%, SMIC −5.1%) after the House passed the chip export-control package (Reuters) → about −42.1%; still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. Morning 23 Dec: Hang Seng Tech close 22 Dec – 3,545 (−2.66%; The Standard – secondary; Hang Seng +0.07% to 22,230) → −42.5% from the 52-week closing high of 6,162.47; about 2.5 pp short of the ⚫ threshold (> 45%, about 3,389). The fall followed Congress passing the chip export-control package (a US–China regulatory cause, not AI demand). STAR 50 – no confirmed 22 Dec close. Still > 30% → 🔴 unchanged. Evening 23 Dec: Hang Seng Tech closed 23 Dec at 3,592.58 (+1.32%; The Standard, Futu, Longbridge – secondary; above +3% intraday; Tencent +4.6%, Alibaba +2.9%) → −41.7% from the 52-week closing high of 6,162.47. Still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. Morning 24 Dec: Hang Seng Tech – close of the shortened Christmas Eve session on 24 Dec: 3,621 points (+0.8%; Dimsum Daily, The Standard – secondary) → −41.2% from the 52-week closing high of 6,162.47 points; Hang Seng +0.46% to 22,697 points, +3.14% on the week (first weekly gain in four weeks). STAR 50 – no confirmed close for 23–24 Dec. Still > 30% and below the ⚫ threshold (> 45%) → 🔴 unchanged. The Hong Kong exchange is closed on 25 Dec.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -654,14 +667,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-24",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian. Rano 23.12: Ornn OCPI H100 (rozliczenie 22.12): −1,1% d/d, +2,2% w 7 dni, −4,1% w 30 dni – spot w miesiąc nadal w dół, ale daleko od progu −15%; brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged. Morning 23 Dec: Ornn OCPI H100 (22 Dec settlement): −1.1% d/d, +2.2% over 7 days, −4.1% over 30 days – spot still down on the month, but far from the −15% threshold; no contract-rate (1-year+) reading → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian. Rano 23.12: Ornn OCPI H100 (rozliczenie 22.12): −1,1% d/d, +2,2% w 7 dni, −4,1% w 30 dni – spot w miesiąc nadal w dół, ale daleko od progu −15%; brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian. Rano 24.12: Ornn OCPI H100 (rozliczenie 23.12): −7,5% d/d, −2,3% w 7 dni, −14,9% w 30 dni – spot w miesiąc tuż przy progu wczesnego ostrzeżenia (−15%), ale go nie przekroczył; blisko progu. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged. Morning 23 Dec: Ornn OCPI H100 (22 Dec settlement): −1.1% d/d, +2.2% over 7 days, −4.1% over 30 days – spot still down on the month, but far from the −15% threshold; no contract-rate (1-year+) reading → 🟡 unchanged. Morning 24 Dec: Ornn OCPI H100 (settlement of 23 Dec): −7.5% d/d, −2.3% over 7 days, −14.9% over 30 days – spot over the month right at the early-warning threshold (−15%) but not past it; near threshold. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -672,22 +685,14 @@
       "name_en": "DRAM prices and demand",
       "value": null,
       "unit": null,
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-24",
       "status": "yellow",
-      "points": 18.75,
+      "points": 12.5,
       "max_points": 25.0,
       "preliminary": false,
-      "source": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
-      "note": "Popyt: TrendForce (25/27.11, źródło pierwotne) – część chińskich CSP od początku IV kw. ogranicza zamówienia na serwerowe DRAM na 2027 r. poza umowami LTA, uwolnioną podaż w dużej mierze przejęli CSP z Ameryki Płn.; udział w globalnym popycie nie podany; przyczyny: niepewność po wyborach w USA, reguły BIS, ograniczenia zasilania, słabsza elektronika. Jeden region tnie poza LTA, inne przejmują → 🟡. Ceny kontraktowe nadal rosną (IV kw. konwencjonalne DRAM +10–15% k/k, z HBM +15–20%; TrendForce 1.12) → 🟢; bardziej ryzykowna miara → 🟡 bez zmian. TrendForce 4.12 – prognoza dostaw serwerów AI w 2027 r. obniżona z 36% do blisko 30% r/r, bez zmiany prognozy popytu na bity DRAM; HBM: dostawy bitów +50–60% r/r w 2027 r., nadal poniżej popytu. Blisko progu 🔴 (obniżka prognozy popytu na bity przez prognostę lub cięcia w Ameryce Płn.). Brak nowych komunikatów TrendForce od 4.12 (sprawdzone 7.12). TrendForce 7.12: przychody pięciu największych producentów korporacyjnych SSD +48,2% kw/kw w III kw. dzięki zamówieniom z Ameryki Płn. i uzupełnianiu zapasów w Chinach – bez wpływu na DRAM. Kontrola 14.12: brak nowych komunikatów prasowych TrendForce od 7.12. Nowe (niepotwierdzone): Deutsche Bank (9.12) przyjął ostrożniejsze założenia co do dostaw serwerów AI i ilości DRAM na serwer, obniżając prognozę popytu na DRAM dla centrów danych do 2028 r. (Futu/BlockBeats/BTCC za notą DB – jedno źródło); investingLive (10.12): cel cenowy Micronu 1550 → 1000 USD, EPS 2027 −5%, 2028 −20%. Skala obniżki popytu na bity w 2027 r. niepodana; bank nadal widzi niedobór płytek do 2028 r. Potwierdzenie: tekst noty DB z liczbami dla 2027 r. lub obniżka prognozy popytu przez TrendForce/producenta pamięci. Wyszukiwania „Deutsche Bank DRAM bit demand 2027”, „도이치뱅크 메모리 수요 전망 하향” – tylko powtórzenia tej samej noty. Bernstein (nota): ceny DRAM osiągną szczyt w ciągu 12 miesięcy – prognoza cen powyżej 30 dni, do kalendarza. Kontrola 21.12: komunikaty TrendForce 16–18.12 (lasery EML, produkcja smartfonów −20% r/r w III kw. przy drożejącej pamięci, okulary AR, przychody firm fabless) – bez rewizji popytu na serwerowe DRAM ani prognozy popytu na bity. Nota Deutsche Bank nadal niepotwierdzona (wygasa 23.12). Kiwoom (14.12): spadek cen NAND w I kw. 2027 r., DRAM w II kw. – prognoza cen powyżej 30 dni, do kalendarza → 🟡 bez zmian. Wieczór 21.12: TrendForce (biuletyn badawczy 21.12, „2027 Memory Outlook: BIS Rules Ease Memory Shortage”, płatny – dostępne tylko streszczenie): ostrzejsze reguły eksportowe USA ograniczyły przepływy gotówkowe CSP i neocloudów i spowolniły ich zakupy serwerów, co łagodzi niedobór pamięci. Streszczenie bez liczb i bez wyraźnej obniżki prognozy popytu na bity – nie potwierdza noty Deutsche Bank; blisko progu 🔴 → 🟡 bez zmian, niepotwierdzone 🔴 wygasa 23.12.",
-      "note_en": "Demand: TrendForce (25/27 Nov, primary) – some Chinese CSPs have been cutting 2027 server DRAM orders outside LTAs since early Q4, and North American CSPs have largely absorbed the freed supply; share of global demand not given; reasons: post-election uncertainty in the US, BIS rules, power constraints, weaker electronics. One region cutting outside LTAs, others absorbing → 🟡. Contract prices still rising (Q4 conventional DRAM +10–15% q/q, including HBM +15–20%; TrendForce 1 Dec) → 🟢; the higher-risk measure → 🟡 unchanged. TrendForce 4 Dec – 2027 AI server shipment growth forecast cut from 36% to nearly 30% y/y, with no change to the DRAM bit-demand forecast; HBM: bit shipments +50–60% y/y in 2027, still below demand. Near the 🔴 threshold (a forecaster cutting its bit-demand forecast, or North American cuts). No new TrendForce releases since 4 Dec (checked 7 Dec). TrendForce 7 Dec: revenue of the top five enterprise SSD makers +48.2% q/q in Q3 on North American orders and Chinese restocking – no bearing on DRAM. Check 14 Dec: no new TrendForce press releases since 7 Dec. New (unconfirmed): Deutsche Bank (9 Dec) adopted more conservative assumptions for AI server shipments and DRAM content per server, lowering its data-center DRAM demand forecast through 2028 (Futu/BlockBeats/BTCC citing the DB note – one source); investingLive (10 Dec): Micron price target USD 1,550 → 1,000, 2027 EPS −5%, 2028 −20%. The size of the 2027 bit-demand cut is not given; the bank still sees a wafer shortage through 2028. Confirmation: the DB note text with 2027 figures, or a demand-forecast cut by TrendForce or a memory maker. Searches \"Deutsche Bank DRAM bit demand 2027\" and a Korean-language search found only repeats of the same note. Bernstein (note): DRAM prices to peak within 12 months – a price forecast beyond 30 days, calendar only. Check 21 Dec: TrendForce releases of 16–18 Dec (EML lasers, smartphone production −20% y/y in Q3 amid pricier memory, AR glasses, fabless revenue) – no revision of server DRAM demand or of the bit-demand forecast. The Deutsche Bank note remains unconfirmed (expires 23 Dec). Kiwoom (14 Dec): NAND prices to fall in Q1 2027, DRAM in Q2 – a price forecast beyond 30 days, for the calendar → 🟡 unchanged. Evening 21 Dec: TrendForce (research bulletin of 21 Dec, \"2027 Memory Outlook: BIS Rules Ease Memory Shortage\", paid – only the abstract is available): tighter US export rules have squeezed CSP and neocloud cash flow and slowed their server purchases, easing the memory shortage. The abstract has no figures and no explicit cut in the bit-demand forecast – it does not confirm the Deutsche Bank note; near the 🔴 threshold → 🟡 unchanged, the unconfirmed 🔴 expires on 23 Dec.",
-      "unconfirmed": {
-        "status": "red",
-        "as_of": "2026-12-09",
-        "source": "https://www.btcc.com/en-US/news/deep-article/16253",
-        "note": "Deutsche Bank (9.12) obniżył prognozę popytu na DRAM dla centrów danych do 2028 r. – jedno źródło wtórne, skala dla 2027 r. niepodana.",
-        "note_en": "Deutsche Bank (9 Dec) lowered its data-center DRAM demand forecast through 2028 – single secondary source, size for 2027 not given.",
-        "added_points": 6.25
-      },
+      "source": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
+      "note": "Popyt: TrendForce (25/27.11, źródło pierwotne) – część chińskich CSP od początku IV kw. ogranicza zamówienia na serwerowe DRAM na 2027 r. poza umowami LTA, uwolnioną podaż w dużej mierze przejęli CSP z Ameryki Płn.; udział w globalnym popycie nie podany; przyczyny: niepewność po wyborach w USA, reguły BIS, ograniczenia zasilania, słabsza elektronika. Jeden region tnie poza LTA, inne przejmują → 🟡. Ceny kontraktowe nadal rosną (IV kw. konwencjonalne DRAM +10–15% k/k, z HBM +15–20%; TrendForce 1.12) → 🟢; bardziej ryzykowna miara → 🟡 bez zmian. TrendForce 4.12 – prognoza dostaw serwerów AI w 2027 r. obniżona z 36% do blisko 30% r/r, bez zmiany prognozy popytu na bity DRAM; HBM: dostawy bitów +50–60% r/r w 2027 r., nadal poniżej popytu. Blisko progu 🔴 (obniżka prognozy popytu na bity przez prognostę lub cięcia w Ameryce Płn.). Brak nowych komunikatów TrendForce od 4.12 (sprawdzone 7.12). TrendForce 7.12: przychody pięciu największych producentów korporacyjnych SSD +48,2% kw/kw w III kw. dzięki zamówieniom z Ameryki Płn. i uzupełnianiu zapasów w Chinach – bez wpływu na DRAM. Kontrola 14.12: brak nowych komunikatów prasowych TrendForce od 7.12. Nowe (niepotwierdzone): Deutsche Bank (9.12) przyjął ostrożniejsze założenia co do dostaw serwerów AI i ilości DRAM na serwer, obniżając prognozę popytu na DRAM dla centrów danych do 2028 r. (Futu/BlockBeats/BTCC za notą DB – jedno źródło); investingLive (10.12): cel cenowy Micronu 1550 → 1000 USD, EPS 2027 −5%, 2028 −20%. Skala obniżki popytu na bity w 2027 r. niepodana; bank nadal widzi niedobór płytek do 2028 r. Potwierdzenie: tekst noty DB z liczbami dla 2027 r. lub obniżka prognozy popytu przez TrendForce/producenta pamięci. Wyszukiwania „Deutsche Bank DRAM bit demand 2027”, „도이치뱅크 메모리 수요 전망 하향” – tylko powtórzenia tej samej noty. Bernstein (nota): ceny DRAM osiągną szczyt w ciągu 12 miesięcy – prognoza cen powyżej 30 dni, do kalendarza. Kontrola 21.12: komunikaty TrendForce 16–18.12 (lasery EML, produkcja smartfonów −20% r/r w III kw. przy drożejącej pamięci, okulary AR, przychody firm fabless) – bez rewizji popytu na serwerowe DRAM ani prognozy popytu na bity. Nota Deutsche Bank nadal niepotwierdzona (wygasa 23.12). Kiwoom (14.12): spadek cen NAND w I kw. 2027 r., DRAM w II kw. – prognoza cen powyżej 30 dni, do kalendarza → 🟡 bez zmian. Wieczór 21.12: TrendForce (biuletyn badawczy 21.12, „2027 Memory Outlook: BIS Rules Ease Memory Shortage”, płatny – dostępne tylko streszczenie): ostrzejsze reguły eksportowe USA ograniczyły przepływy gotówkowe CSP i neocloudów i spowolniły ich zakupy serwerów, co łagodzi niedobór pamięci. Streszczenie bez liczb i bez wyraźnej obniżki prognozy popytu na bity – nie potwierdza noty Deutsche Bank; blisko progu 🔴 → 🟡 bez zmian, niepotwierdzone 🔴 wygasa 23.12. Rano 24.12: TrendForce (komunikat 23.12, źródło pierwotne) ponownie obniżył prognozę wzrostu dostaw serwerów AI w 2027 r. – do 28–29% r/r (4.12: blisko 30%), w 2028 r. ok. 8%; przyczyny: kontrole eksportu USA (reguła BIS o zdalnym dostępie, ustawa Export Controls Modernization Act czeka na podpis prezydenta), niedobory HBM, CPU, podłoży i MLCC; ostrzega przed dalszymi obniżkami. Komunikat nie obniża prognozy popytu na bity DRAM ani nie opisuje cięć zamówień pamięci przez CSP z Ameryki Płn. → warunek 🔴 niespełniony, blisko progu. TrendForce 24.12: Samsung ma w 2027 r. odzyskać pierwsze miejsce w przychodach z HBM – bez wpływu na status. Niepotwierdzona nota Deutsche Bank (9.12) wygasła po 14 dniach bez potwierdzenia → 🟡 bez zmian.",
+      "note_en": "Demand: TrendForce (25/27 Nov, primary) – some Chinese CSPs have been cutting 2027 server DRAM orders outside LTAs since early Q4, and North American CSPs have largely absorbed the freed supply; share of global demand not given; reasons: post-election uncertainty in the US, BIS rules, power constraints, weaker electronics. One region cutting outside LTAs, others absorbing → 🟡. Contract prices still rising (Q4 conventional DRAM +10–15% q/q, including HBM +15–20%; TrendForce 1 Dec) → 🟢; the higher-risk measure → 🟡 unchanged. TrendForce 4 Dec – 2027 AI server shipment growth forecast cut from 36% to nearly 30% y/y, with no change to the DRAM bit-demand forecast; HBM: bit shipments +50–60% y/y in 2027, still below demand. Near the 🔴 threshold (a forecaster cutting its bit-demand forecast, or North American cuts). No new TrendForce releases since 4 Dec (checked 7 Dec). TrendForce 7 Dec: revenue of the top five enterprise SSD makers +48.2% q/q in Q3 on North American orders and Chinese restocking – no bearing on DRAM. Check 14 Dec: no new TrendForce press releases since 7 Dec. New (unconfirmed): Deutsche Bank (9 Dec) adopted more conservative assumptions for AI server shipments and DRAM content per server, lowering its data-center DRAM demand forecast through 2028 (Futu/BlockBeats/BTCC citing the DB note – one source); investingLive (10 Dec): Micron price target USD 1,550 → 1,000, 2027 EPS −5%, 2028 −20%. The size of the 2027 bit-demand cut is not given; the bank still sees a wafer shortage through 2028. Confirmation: the DB note text with 2027 figures, or a demand-forecast cut by TrendForce or a memory maker. Searches \"Deutsche Bank DRAM bit demand 2027\" and a Korean-language search found only repeats of the same note. Bernstein (note): DRAM prices to peak within 12 months – a price forecast beyond 30 days, calendar only. Check 21 Dec: TrendForce releases of 16–18 Dec (EML lasers, smartphone production −20% y/y in Q3 amid pricier memory, AR glasses, fabless revenue) – no revision of server DRAM demand or of the bit-demand forecast. The Deutsche Bank note remains unconfirmed (expires 23 Dec). Kiwoom (14 Dec): NAND prices to fall in Q1 2027, DRAM in Q2 – a price forecast beyond 30 days, for the calendar → 🟡 unchanged. Evening 21 Dec: TrendForce (research bulletin of 21 Dec, \"2027 Memory Outlook: BIS Rules Ease Memory Shortage\", paid – only the abstract is available): tighter US export rules have squeezed CSP and neocloud cash flow and slowed their server purchases, easing the memory shortage. The abstract has no figures and no explicit cut in the bit-demand forecast – it does not confirm the Deutsche Bank note; near the 🔴 threshold → 🟡 unchanged, the unconfirmed 🔴 expires on 23 Dec. Morning 24 Dec: TrendForce (release of 23 Dec, primary source) again lowered its 2027 AI server shipment growth forecast – to 28–29% y/y (4 Dec: close to 30%), with about 8% in 2028; reasons: US export controls (BIS remote-access rule; the Export Controls Modernization Act awaits the President's signature), shortages of HBM, CPUs, substrates and MLCCs; it warns of further cuts. The release does not lower the DRAM bit-demand forecast nor describe memory order cuts by North American CSPs → 🔴 condition not met, near threshold. TrendForce 24 Dec: Samsung expected to regain the top spot in HBM revenue in 2027 – no effect on the status. The unconfirmed Deutsche Bank note (9 Dec) expired after 14 days without confirmation → 🟡 unchanged.",
       "status_since": "2026-12-01",
       "status_prev": "green"
     },
@@ -846,8 +851,8 @@
       "max_points": 50.0,
       "preliminary": false,
       "source": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
-      "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian. Nowe 13.12 (nota, lokalne): Orange County (Floryda) – 12-miesięczne moratorium na zatwierdzenia centrów danych o szczytowym poborze ≥ 20 MW, przyjęte 1.12 (Orlando Weekly, 2.12); lokalna pauza bez zmiany warunku q150 → q100 bez zmian. Kontrola 14.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych; PUCT – posiedzenie w sprawie raportów z audytu sieci 17.12 (Gibson Dunn) → q100 bez zmian. Kontrola 21.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych. Lokalne (nota): Bulloch County (Georgia) przedłużyło pauzę pozwoleń do VI 2027 (WTOC 2.12); Rapid City – ostateczne głosowanie nad regulacjami zamiast moratorium 21.12. Warunek q150 niespełniony → q100 bez zmian. Wieczór 21.12: FT (21.12): częściowe zawalenie konstrukcji w kampusie Monarch (Nscale) na początku grudnia – opóźnienie projektu bez roszczenia płatniczego; brak nowych moratoriów stanowych; warunek q150 niespełniony → q100 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów. Wieczór 23.12: ustawa S10642 (Responsible Data Center Development Act) – według The Intercept i NY Post termin decyzji gubernator mija 23.12 (bez działania ustawa staje się prawem); do publikacji brak podpisu ani weta; biuro gubernator negocjuje poprawki (próg z 20 do 50 MW, zgodnie z rozporządzeniem z lipca). Bez zmiany warunku q150 → q100 bez zmian.",
-      "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged. New 13 Dec (note, local): Orange County (Florida) – a 12-month moratorium on approvals of data centers with a peak load ≥ 20 MW, adopted on 1 Dec (Orlando Weekly, 2 Dec); a local pause that does not change the q150 condition → q100 unchanged. Check 14 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria; PUCT meeting on the grid audit reports 17 Dec (Gibson Dunn) → q100 unchanged. Check 21 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria. Local (note): Bulloch County (Georgia) extended its permit pause to June 2027 (WTOC 2 Dec); Rapid City – final vote on rules instead of a moratorium on 21 Dec. The q150 condition is not met → q100 unchanged. Evening 21 Dec: FT (21 Dec): partial structural collapse at the Monarch campus (Nscale) in early December – a project delay without a payment claim; no new state moratoria; q150 condition not met → q100 unchanged. Concerns Anthropic – potential conflict of interest. Evening 23 Dec: bill S10642 (Responsible Data Center Development Act) – per The Intercept and the NY Post the governor's deadline is 23 Dec (with no action the bill becomes law); no signature or veto as of publication; the governor's office is negotiating amendments (threshold from 20 to 50 MW, in line with the July order). No change to the q150 condition → q100 unchanged.",
+      "note": "Trwałe zdarzenia: Nowy Jork (rozporządzenie nr 62, od 14.07; pauza uznaniowych pozwoleń DEC dla centrów ≥ 50 MW do roku) i Oregon (polecenie DEQ do 1.07.2027) – kontrola 7.12: oba nadal obowiązują (Ballotpedia 2.12; brak informacji o uchyleniu). Moratoria stanowe w mocy obejmują Nowy Jork (9,9 GW, ok. 2,6%) i Oregon (poniżej 7,2 GW) – łącznie poniżej 10% planowanych mocy → warunek q150 niespełniony. Lokalne pauzy: Loudoun County (do 12 miesięcy), Denton (90 dni od 1.12), San Joaquin County; Blackridge (3.12): ponad tysiąc lokalnych pauz, zakazów lub zmian zoningu. Moratoria w dwóch stanach plus lokalne pauzy → q100 bez zmian. Federalny projekt moratorium (Sanders/Ocasio-Cortez) nadal w komisji. Ustawa S10642 w Nowym Jorku (decyzja gubernator do 31.12) zastąpiłaby rozporządzenie ustawowym moratorium dla centrów > 20 MW w tym samym stanie – bez zmiany warunku q150 (2+ stany i ≥ 10% mocy), więc bez prognozy w punktach. Salem (Oregon) – rada miasta rozważała 7.12 przedłużenie lokalnego moratorium; Cromwell (Connecticut) – sześciomiesięczne moratorium lokalne (4.12). Nowe 9.12 (nota, lokalne): Fayetteville (Karolina Płn.) – pauza zatwierdzeń do 180 dni (7.12, 7:3); San Diego przedłużyło moratorium o 10,5 miesiąca (8.12); Rapid City odrzuciło moratorium, przyjmując regulacje tymczasowe (ostateczne głosowanie 21.12). Bez zmiany warunku q150 → q100 bez zmian. Nowe 10.12 (nota): Nscale wstrzymuje budowę kampusu Monarch (Wirginia Zach., ok. 910 ha) do domknięcia finansowania w I kw. 2027 r. (AFP, 9.12) – opóźnienie projektu bez roszczenia płatniczego; nie zmienia warunku q150 → q100 bez zmian. Dotyczy kontraktu Anthropic – potencjalny konflikt interesów. Nowe 10.12 wieczorem (nota): Nscale rozpoczął „kontrolowane wygaszanie” prac w kampusie Monarch, a wg FT (za Investing.com – wtórne) rozważa sprzedaż tej lokalizacji w ostateczności; Rowan Digital Infrastructure wstrzymał projekt Stampede (300 MW, Temple, Teksas) do rozpatrzenia skargi przez PUCT w ramach stanowego audytu sieci (Bloomberg, za Crypto Briefing i StreetInsider – wtórne). Opóźnienia projektów bez roszczeń płatniczych; warunek q150 niespełniony → q100 bez zmian. Nowe 11.12 (nota): ERCOT opublikował 10–11.12 wyniki przeglądu zleconego przez gubernatora Abbotta – 286 z 429 proponowanych lokalizacji centrów danych w Teksasie (dwie trzecie) nie ma klienta końcowego z umową; w przeglądzie „Batch Zero” zdyskwalifikowano 18 z 362 projektów dużego poboru (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Opóźnienia bez roszczeń płatniczych i bez moratorium w mocy → q100 bez zmian. Nowe 13.12 (nota, lokalne): Orange County (Floryda) – 12-miesięczne moratorium na zatwierdzenia centrów danych o szczytowym poborze ≥ 20 MW, przyjęte 1.12 (Orlando Weekly, 2.12); lokalna pauza bez zmiany warunku q150 → q100 bez zmian. Kontrola 14.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych; PUCT – posiedzenie w sprawie raportów z audytu sieci 17.12 (Gibson Dunn) → q100 bez zmian. Kontrola 21.12: moratoria Nowego Jorku i Oregonu nadal w mocy (warunki końca niespełnione); bez nowych moratoriów stanowych. Lokalne (nota): Bulloch County (Georgia) przedłużyło pauzę pozwoleń do VI 2027 (WTOC 2.12); Rapid City – ostateczne głosowanie nad regulacjami zamiast moratorium 21.12. Warunek q150 niespełniony → q100 bez zmian. Wieczór 21.12: FT (21.12): częściowe zawalenie konstrukcji w kampusie Monarch (Nscale) na początku grudnia – opóźnienie projektu bez roszczenia płatniczego; brak nowych moratoriów stanowych; warunek q150 niespełniony → q100 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów. Wieczór 23.12: ustawa S10642 (Responsible Data Center Development Act) – według The Intercept i NY Post termin decyzji gubernator mija 23.12 (bez działania ustawa staje się prawem); do publikacji brak podpisu ani weta; biuro gubernator negocjuje poprawki (próg z 20 do 50 MW, zgodnie z rozporządzeniem z lipca). Bez zmiany warunku q150 → q100 bez zmian. Rano 24.12: tracker New York Focus (aktualizacja 23.12) – gubernator Hochul podpisała ustawę A11560/S10642 pod warunkiem poprawek rozdziałowych („To be amended”); strona Senatu NY nadal pokazuje „delivered to governor” (11.12), brak numeru rozdziału – jedno źródło, treść poprawek (wg Politico: próg 50 MW jak w rozporządzeniu nr 62) niepotwierdzona. Moratorium w Nowym Jorku już liczone (rozporządzenie nr 62); Nowy Jork i Oregon nadal poniżej 10% planowanych mocy → warunek q150 niespełniony, q100 bez zmian.",
+      "note_en": "Lasting events: New York (Executive Order 62, from 14 Jul; pause on discretionary DEC permits for data centers ≥ 50 MW for up to a year) and Oregon (DEQ directive until 1 Jul 2027) – check on 7 Dec: both still in force (Ballotpedia 2 Dec; no reports of repeal). State moratoria in force cover New York (9.9 GW, about 2.6%) and Oregon (below 7.2 GW) – together below 10% of planned capacity → q150 condition not met. Local pauses: Loudoun County (up to 12 months), Denton (90 days from 1 Dec), San Joaquin County; Blackridge (3 Dec): more than a thousand local pauses, bans or zoning changes. Moratoria in two states plus local pauses → q100 unchanged. The federal moratorium bill (Sanders/Ocasio-Cortez) is still in committee. New York bill S10642 (governor decision by 31 Dec) would replace the executive order with a statutory moratorium for data centers > 20 MW in the same state – no change to the q150 condition (2+ states and ≥ 10% of capacity), so no outlook in points. Salem (Oregon) – the city council considered extending its local moratorium on 7 Dec; Cromwell (Connecticut) – a six-month local moratorium (4 Dec). New 9 Dec (note, local): Fayetteville (North Carolina) – approvals paused for up to 180 days (7 Dec, 7–3); San Diego extended its moratorium by 10.5 months (8 Dec); Rapid City rejected a moratorium in favour of interim rules (final vote 21 Dec). The q150 condition is not met → q100 unchanged. New 10 Dec (note): Nscale is pausing construction of its Monarch campus (West Virginia, about 910 ha) until financing closes in Q1 2027 (AFP, 9 Dec) – a project delay without a payment claim; does not change the q150 condition → q100 unchanged. Concerns an Anthropic contract – potential conflict of interest. New on the evening of 10 Dec (note): Nscale began a 'managed ramp-down' at its Monarch campus and, per the FT (via Investing.com – secondary), is weighing a sale of the site as a last resort; Rowan Digital Infrastructure paused its Stampede project (300 MW, Temple, Texas) until the PUCT reviews its complaint under the statewide grid audit (Bloomberg, via Crypto Briefing and StreetInsider – secondary). Project delays without payment claims; q150 condition not met → q100 unchanged. New 11 Dec (note): ERCOT published on 10–11 Dec the results of the review ordered by Governor Abbott – 286 of 429 proposed data-center sites in Texas (two thirds) have no end-use customer under contract; the 'Batch Zero' review disqualified 18 of 362 large-load projects (Fortune, Utility Dive, Houston Chronicle, FT, Bloomberg). Delays without payment claims and no moratorium in force → q100 unchanged. New 13 Dec (note, local): Orange County (Florida) – a 12-month moratorium on approvals of data centers with a peak load ≥ 20 MW, adopted on 1 Dec (Orlando Weekly, 2 Dec); a local pause that does not change the q150 condition → q100 unchanged. Check 14 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria; PUCT meeting on the grid audit reports 17 Dec (Gibson Dunn) → q100 unchanged. Check 21 Dec: the New York and Oregon moratoria still in force (end conditions not met); no new state moratoria. Local (note): Bulloch County (Georgia) extended its permit pause to June 2027 (WTOC 2 Dec); Rapid City – final vote on rules instead of a moratorium on 21 Dec. The q150 condition is not met → q100 unchanged. Evening 21 Dec: FT (21 Dec): partial structural collapse at the Monarch campus (Nscale) in early December – a project delay without a payment claim; no new state moratoria; q150 condition not met → q100 unchanged. Concerns Anthropic – potential conflict of interest. Evening 23 Dec: bill S10642 (Responsible Data Center Development Act) – per The Intercept and the NY Post the governor's deadline is 23 Dec (with no action the bill becomes law); no signature or veto as of publication; the governor's office is negotiating amendments (threshold from 20 to 50 MW, in line with the July order). No change to the q150 condition → q100 unchanged. Morning 24 Dec: the New York Focus tracker (updated 23 Dec) – Governor Hochul signed bill A11560/S10642 subject to chapter amendments (\"To be amended\"); the NY Senate page still shows \"delivered to governor\" (11 Dec), no chapter number – single source, content of the amendments (per Politico: a 50 MW threshold as in Executive Order 62) unconfirmed. The New York moratorium is already counted (Executive Order 62); New York and Oregon still below 10% of planned capacity → q150 condition not met, q100 unchanged.",
       "conflict_of_interest": true,
       "status_since": "2026-11-20",
       "status_prev": "q150",
@@ -888,8 +893,8 @@
       "max_points": 31.25,
       "preliminary": false,
       "source": "https://www.vktr.com/ai-platforms/openai-launches-gpt6-sol-and-luna-cuts-api-prices-in-half/",
-      "note": "Obniżka na modelu frontier u jednego dostawcy (Opus 5.5 −20% wobec Opus 5, 30.9) → 🟡; GPT-6 Sol/Luna −50% (modele średnie i tanie). Od 1.12 podwyżki: Google zakończył ceny wprowadzające Gemini 4 Carbon i Argon (2/10 → 4/20 USD za mln tokenów), OpenAI zakończył promocję GPT-5.6 Sol (30.11). Wyszukiwanie 7.12 („API price cut frontier model December 2026”) bez nowych obniżek; brak wojny cenowej → 🟡 bez zmian (obniżka z 30.09 w oknie kwartału do 29.12). Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 14.12 („API price cut frontier model December 2026”): brak nowych obniżek → 🟡 bez zmian; obniżka Opus 5.5 z 30.09 wychodzi z okna kwartału 29.12. Kontrola 21.12: Google wprowadził 18.12 Gemini Helium (model średniej klasy) w cenie poprzednika Hydrogen – 1,50/7,50 USD za mln tokenów (Crypto Briefing, The New Stack) – to nie obniżka; brak nowych obniżek na modelach frontier → 🟡 bez zmian (obniżka Opus 5.5 z 30.09 wychodzi z okna kwartału 29.12). Wieczór 21.12: OpenAI (Reuters 21.12) – model GPT-Ada w programie Voyager tylko na zaproszenie, bez publicznego cennika; brak obniżek cen modeli frontier → 🟡 bez zmian.",
-      "note_en": "A frontier-model cut at one provider (Opus 5.5 −20% vs Opus 5, 30 Sep) → 🟡; GPT-6 Sol/Luna −50% (mid and cheap models). Increases from 1 Dec: Google ended introductory pricing for Gemini 4 Carbon and Argon (2/10 → 4/20 USD per million tokens), OpenAI ended the GPT-5.6 Sol promotion (30 Nov). A search on 7 Dec (\"API price cut frontier model December 2026\") found no new cuts; no price war → 🟡 unchanged (the 30 Sep cut stays in the quarter window until 29 Dec). Concerns Anthropic – potential conflict of interest; external sources only. Check 14 Dec (\"API price cut frontier model December 2026\"): no new cuts → 🟡 unchanged; the 30 Sep Opus 5.5 cut leaves the quarter window on 29 Dec. Check 21 Dec: Google launched Gemini Helium (a mid-tier model) on 18 Dec at its predecessor Hydrogen's price – USD 1.50/7.50 per million tokens (Crypto Briefing, The New Stack) – not a cut; no new frontier-model cuts → 🟡 unchanged (the 30 Sep Opus 5.5 cut leaves the quarter window on 29 Dec). Evening 21 Dec: OpenAI (Reuters 21 Dec) – GPT-Ada under the Voyager programme is invitation-only with no public price list; no frontier price cuts → 🟡 unchanged.",
+      "note": "Obniżka na modelu frontier u jednego dostawcy (Opus 5.5 −20% wobec Opus 5, 30.9) → 🟡; GPT-6 Sol/Luna −50% (modele średnie i tanie). Od 1.12 podwyżki: Google zakończył ceny wprowadzające Gemini 4 Carbon i Argon (2/10 → 4/20 USD za mln tokenów), OpenAI zakończył promocję GPT-5.6 Sol (30.11). Wyszukiwanie 7.12 („API price cut frontier model December 2026”) bez nowych obniżek; brak wojny cenowej → 🟡 bez zmian (obniżka z 30.09 w oknie kwartału do 29.12). Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 14.12 („API price cut frontier model December 2026”): brak nowych obniżek → 🟡 bez zmian; obniżka Opus 5.5 z 30.09 wychodzi z okna kwartału 29.12. Kontrola 21.12: Google wprowadził 18.12 Gemini Helium (model średniej klasy) w cenie poprzednika Hydrogen – 1,50/7,50 USD za mln tokenów (Crypto Briefing, The New Stack) – to nie obniżka; brak nowych obniżek na modelach frontier → 🟡 bez zmian (obniżka Opus 5.5 z 30.09 wychodzi z okna kwartału 29.12). Wieczór 21.12: OpenAI (Reuters 21.12) – model GPT-Ada w programie Voyager tylko na zaproszenie, bez publicznego cennika; brak obniżek cen modeli frontier → 🟡 bez zmian. Rano 24.12: Anthropic wprowadził 21.12 Claude Opus 5.6 w cenie Opus 5.5 – 4/20 USD za mln tokenów (Finout, Tech Insider – wtórne) – to nie obniżka; brak nowych obniżek na modelach frontier → 🟡 bez zmian (obniżka Opus 5.5 z 30.09 wychodzi z okna kwartału 29.12). Dotyczy Anthropic – potencjalny konflikt interesów.",
+      "note_en": "A frontier-model cut at one provider (Opus 5.5 −20% vs Opus 5, 30 Sep) → 🟡; GPT-6 Sol/Luna −50% (mid and cheap models). Increases from 1 Dec: Google ended introductory pricing for Gemini 4 Carbon and Argon (2/10 → 4/20 USD per million tokens), OpenAI ended the GPT-5.6 Sol promotion (30 Nov). A search on 7 Dec (\"API price cut frontier model December 2026\") found no new cuts; no price war → 🟡 unchanged (the 30 Sep cut stays in the quarter window until 29 Dec). Concerns Anthropic – potential conflict of interest; external sources only. Check 14 Dec (\"API price cut frontier model December 2026\"): no new cuts → 🟡 unchanged; the 30 Sep Opus 5.5 cut leaves the quarter window on 29 Dec. Check 21 Dec: Google launched Gemini Helium (a mid-tier model) on 18 Dec at its predecessor Hydrogen's price – USD 1.50/7.50 per million tokens (Crypto Briefing, The New Stack) – not a cut; no new frontier-model cuts → 🟡 unchanged (the 30 Sep Opus 5.5 cut leaves the quarter window on 29 Dec). Evening 21 Dec: OpenAI (Reuters 21 Dec) – GPT-Ada under the Voyager programme is invitation-only with no public price list; no frontier price cuts → 🟡 unchanged. Morning 24 Dec: Anthropic launched Claude Opus 5.6 on 21 Dec at the Opus 5.5 price – USD 4/20 per million tokens (Finout, Tech Insider – secondary) – not a cut; no new cuts on frontier models → 🟡 unchanged (the Opus 5.5 cut of 30 Sep leaves the quarter window on 29 Dec). Concerns Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -917,16 +922,16 @@
       "category": "G",
       "name": "Luka jakości open-weight vs zamknięte",
       "name_en": "Open-weight vs closed quality gap",
-      "value": 30.6,
+      "value": 33.8,
       "unit": "% (AA v5.1)",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-24",
       "status": "yellow",
       "points": 18.75,
       "max_points": 37.5,
       "preliminary": false,
       "source": "https://artificialanalysis.ai/leaderboards/models",
-      "note": "Zmiana wersji: Artificial Analysis przeszedł 18.12 na Intelligence Index v5.1 (FrontierPhysics zamiast CritPt v2, AutomationBench-AA 1.5, GDP.pdf v1.1) – porównania tylko w obrębie v5.1. v5.1 (sprawdzone 18.12, ustawienie max/xhigh): Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59; nowy Gemini Helium (xhigh) 55; najlepszy open-weight Kimi K3.1 Pro 43 → luka 19 pkt (30,6%); wobec najlepszego modelu spoza Anthropic 18 pkt (29,5%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Zastrzeżenie z 14.12 o statusie wag Kimi K3.1 Pro aktualne – wybrano mniejszą lukę. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 21.12 (Artificial Analysis): ranking bez zmian – Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59, najlepszy open-weight Kimi K3.1 Pro 43 → luka 19 pkt (30,6%) → 🟡 bez zmian. Wieczór 21.12: brak nowego modelu open-weight ani aktualizacji AA v5.1 → 🟡 bez zmian (luka 30,6%).",
-      "note_en": "Version change: Artificial Analysis moved to Intelligence Index v5.1 on 18 Dec (FrontierPhysics replaces CritPt v2, AutomationBench-AA 1.5, GDP.pdf v1.1) – comparisons within v5.1 only. v5.1 (checked 18 Dec, max/xhigh setting): Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59; the new Gemini Helium (xhigh) 55; best open-weight Kimi K3.1 Pro 43 → gap 19 pts (30.6%); vs the best non-Anthropic model 18 pts (29.5%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The 14 Dec caveat on the status of Kimi K3.1 Pro's weights still applies – the smaller gap was chosen. The best closed model is Anthropic's – potential conflict of interest; external sources only. Check 21 Dec (Artificial Analysis): ranking unchanged – Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59, best open-weight Kimi K3.1 Pro 43 → gap 19 points (30.6%) → 🟡 unchanged. Evening 21 Dec: no new open-weight model or AA v5.1 update → 🟡 unchanged (gap 30.6%).",
+      "note": "Zmiana wersji: Artificial Analysis przeszedł 18.12 na Intelligence Index v5.1 (FrontierPhysics zamiast CritPt v2, AutomationBench-AA 1.5, GDP.pdf v1.1) – porównania tylko w obrębie v5.1. v5.1 (sprawdzone 18.12, ustawienie max/xhigh): Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59; nowy Gemini Helium (xhigh) 55; najlepszy open-weight Kimi K3.1 Pro 43 → luka 19 pkt (30,6%); wobec najlepszego modelu spoza Anthropic 18 pkt (29,5%). Indeks daje 🟢 (> 10%), Epoch AI szacuje opóźnienie na ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Zastrzeżenie z 14.12 o statusie wag Kimi K3.1 Pro aktualne – wybrano mniejszą lukę. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Kontrola 21.12 (Artificial Analysis): ranking bez zmian – Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59, najlepszy open-weight Kimi K3.1 Pro 43 → luka 19 pkt (30,6%) → 🟡 bez zmian. Wieczór 21.12: brak nowego modelu open-weight ani aktualizacji AA v5.1 → 🟡 bez zmian (luka 30,6%). Rano 24.12 (Artificial Analysis, wersja indeksu na stronie niepodana – traktowana jako v5.1, bez zmiany metodologii od 18.12): nowy Claude Opus 5.6 (max) 65 pkt na czele, Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61; najlepszy open-weight Kimi K3.1 Pro (max) 43 → luka 22 pkt (33,8%); wobec najlepszego modelu spoza Anthropic (GPT-6.3 Astra, 61) 18 pkt (29,5%). Indeks daje 🟢 (> 10%), Epoch AI ok. 4 mies. (🟡); bardziej ryzykowna miara → 🟡 bez zmian. Najlepszy model zamknięty pochodzi od Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "Version change: Artificial Analysis moved to Intelligence Index v5.1 on 18 Dec (FrontierPhysics replaces CritPt v2, AutomationBench-AA 1.5, GDP.pdf v1.1) – comparisons within v5.1 only. v5.1 (checked 18 Dec, max/xhigh setting): Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59; the new Gemini Helium (xhigh) 55; best open-weight Kimi K3.1 Pro 43 → gap 19 pts (30.6%); vs the best non-Anthropic model 18 pts (29.5%). The index gives 🟢 (> 10%), Epoch AI estimates the lag at about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The 14 Dec caveat on the status of Kimi K3.1 Pro's weights still applies – the smaller gap was chosen. The best closed model is Anthropic's – potential conflict of interest; external sources only. Check 21 Dec (Artificial Analysis): ranking unchanged – Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59, best open-weight Kimi K3.1 Pro 43 → gap 19 points (30.6%) → 🟡 unchanged. Evening 21 Dec: no new open-weight model or AA v5.1 update → 🟡 unchanged (gap 30.6%). Morning 24 Dec (Artificial Analysis, index version not stated on the page – treated as v5.1, no methodology change since 18 Dec): the new Claude Opus 5.6 (max) leads with 65, Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61; best open-weight Kimi K3.1 Pro (max) 43 → gap 22 points (33.8%); vs the best model not made by Anthropic (GPT-6.3 Astra, 61) 18 points (29.5%). The index gives 🟢 (> 10%), Epoch AI about 4 months (🟡); the higher-risk measure → 🟡 unchanged. The best closed model is made by Anthropic – potential conflict of interest; external sources only.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -935,8 +940,8 @@
   "calendar": [
     {
       "date": "2026-12-24",
-      "title": "Skrócona sesja w USA; 25.12 giełdy zamknięte",
-      "title_en": "Shortened US session; markets closed on 25 Dec"
+      "title": "Skrócona sesja w USA; 25.12 giełdy w USA i Hongkongu zamknięte",
+      "title_en": "Shortened US session; US and Hong Kong markets closed on 25 Dec"
     },
     {
       "date": "2026-12-25",
@@ -944,9 +949,9 @@
       "title_en": "The 25 Nov CDS records leave the A5 window (Oracle's 4 Dec record stays); the unconfirmed WSJ reading on OpenAI expires (C3)"
     },
     {
-      "date": "2026-12-31",
-      "title": "Najpóźniejszy podawany termin decyzji gubernator Nowego Jorku w sprawie S10642",
-      "title_en": "Latest reported deadline for the New York governor's decision on S10642"
+      "date": "2026-12-29",
+      "title": "Obniżka cen Opus 5.5 z 30.09 wychodzi z okna kwartału (G2)",
+      "title_en": "The 30 Sep Opus 5.5 price cut leaves the quarter window (G2)"
     },
     {
       "date": "2027-01-01",

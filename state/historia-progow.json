@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -101,14 +101,6 @@
     ],
     "D1": [
       {
-        "period": "30d do 2026-12-11",
-        "as_of": "2026-12-11",
-        "measure": "spot_30d",
-        "change_pct": -13.8,
-        "direction": "down",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
         "period": "30d do 2026-12-12",
         "as_of": "2026-12-12",
         "measure": "spot_30d",
@@ -179,6 +171,14 @@
         "change_pct": -4.1,
         "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-23",
+        "as_of": "2026-12-23",
+        "measure": "spot_30d",
+        "change_pct": -14.9,
+        "direction": "down",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }
     ],
     "D3": [
@@ -238,11 +238,11 @@
     ],
     "G4": [
       {
-        "as_of": "2026-12-18",
-        "value": 30.6,
+        "as_of": "2026-12-24",
+        "value": 33.8,
         "unit": "%",
         "index_version": "v5.1",
-        "best_closed": "Claude Fable 5.2 (max) 62",
+        "best_closed": "Claude Opus 5.6 (max) 65",
         "best_open": "Kimi K3.1 Pro 43",
         "source": "https://artificialanalysis.ai/leaderboards/models"
       }
