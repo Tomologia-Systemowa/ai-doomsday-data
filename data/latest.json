@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "report_type": "short",
-  "score": 644,
+  "score": 625,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": -6,
-  "headline": "Wynik bez zmian – 644/1000: Trump zapowiedział, że podpisze ustawę zaostrzającą kontrolę eksportu chipów AI, a gubernator Nowego Jorku – według drugiego niezależnego źródła – podpisała ustawę znoszącą ulgi podatkowe dla dużych centrów danych.",
-  "headline_en": "Score unchanged at 644/1000: Trump said he will sign the bill tightening export controls on AI chips, and New York's governor – per a second independent source – signed a law ending tax breaks for large data centers.",
-  "summary": "Wynik bez zmian od porannego raportu – 644/1000. Rentowność 10-letnich obligacji USA wzrosła na skróconej sesji do 5,04%, a różnica między obligacjami 10- i 2-letnimi do 0,19 pp – w obu przypadkach przez droższy pieniądz. Trump zapowiedział podpis pod ustawą o kontroli eksportu chipów; Reuters ocenia, że bardziej uderzy w producentów maszyn do chipów niż w Nvidię. ABC7 potwierdziła, że Nowy Jork znosi ulgi podatkowe dla dużych centrów danych.",
-  "summary_en": "The score is unchanged since the morning report at 644/1000. The US 10-year Treasury yield rose to 5.04% in the shortened session, and the gap between 10- and 2-year bonds to 0.19 pp – in both cases on costlier money. Trump announced he will sign the chip export-control bill; Reuters judges it will hit chip-equipment makers harder than Nvidia. ABC7 confirmed that New York is ending tax breaks for large data centers.",
-  "report_file": "history/history-24-12-2026.json",
+  "change_vs_previous": -19,
+  "headline": "Barometr spada do 625/1000 (−19): z miesięcznego okna wypadły rekordowe ceny ochrony przed niewypłacalnością czterech spółek z 25 listopada, a niepotwierdzona informacja o słabszych przychodach OpenAI wygasła.",
+  "headline_en": "The barometer falls to 625/1000 (−19): the record prices of protection against default for four companies from 25 November have left the one-month window, and the unconfirmed report of weaker OpenAI revenue has expired.",
+  "summary": "Barometr spadł do 625/1000 z 644 w poprzednim raporcie i 650 w poniedziałek. Spadek wynika głównie z upływu czasu: rekordy cen ochrony przed niewypłacalnością (CDS) czterech spółek z 25 listopada wyszły z miesięcznego okna, a niepotwierdzona informacja WSJ o przychodach OpenAI wygasła. W górę ciągnie niepotwierdzona prognoza TrendForce: w 2027 r. pamięci DRAM może być za dużo. Do 1 stycznia prezydent USA musi podpisać lub zawetować ustawę o eksporcie chipów.",
+  "summary_en": "The barometer fell to 625/1000 from 644 in the previous report and 650 on Monday. The drop comes mainly from the passage of time: the record prices of protection against default (CDS) for four companies from 25 November left the one-month window, and the unconfirmed WSJ report on OpenAI revenue expired. Pulling the other way is an unconfirmed TrendForce forecast: in 2027 there may be too much DRAM memory. By 1 January the US President must sign or veto the chip export bill.",
+  "report_file": "history/history-25-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,161 +29,161 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Zamknięcie 24.12: 10Y 5,04% (+1 pb) – 🟡 bez zmian."
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 24.12: 10Y 5,04%; 25.12 rynek zamknięty – 🟡."
       },
       "A2": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI."
+        "note": "Brak nowego odczytu premii AI; IG 23.12: 0,96%."
       },
       "A3": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "unchanged",
-        "note": "FRED 22.12: 3,58% (21.12: 3,57%) – 🟡."
+        "result": "changed",
+        "note": "FRED 23.12: 3,55% – 🟡, blisko progu 🟢."
       },
       "A5": {
-        "date": "2026-12-24",
-        "source": "https://seekingalpha.com/news/4676499-ai-credit-risk-mounts-as-cds-spreads-for-oracle-coreweave-hit-record-levels",
-        "result": "unchanged",
-        "note": "Brak nowych emitentów z rekordem CDS; rekordy z 25.11 w oknie do 25.12."
+        "date": "2026-12-25",
+        "source": "https://www.newsquawk.com/headlines/oracle-orcl-cds-hit-a-fresh-record-high",
+        "result": "changed",
+        "note": "Rekordy z 25.11 poza oknem; w oknie tylko Oracle (4.12) → 🟡."
       },
       "A6": {
-        "date": "2026-12-24",
-        "source": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
+        "date": "2026-12-25",
+        "source": "https://www.paulweiss.com/insights/client-memos/private-credit-2026-year-in-review-2027-outlook",
         "result": "unchanged",
-        "note": "Brak nowych transakcji ABS/CMBS ani odczytu spreadów."
+        "note": "Brak nowych transakcji ABS/CMBS centrów danych ani odczytu spreadów."
       },
       "A7": {
-        "date": "2026-12-24",
-        "source": "https://ph.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-2765945",
+        "date": "2026-12-25",
+        "source": "https://www.amcompute.com/blog/coreweave-and-oracle-cds",
         "result": "unchanged",
         "note": "Brak nowego odczytu rentowności obligacji neocloudów."
       },
       "A8": {
-        "date": "2026-12-24",
-        "source": "https://ph.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-2765945",
+        "date": "2026-12-25",
+        "source": "https://fourweekmba.com/ai-cliffwater-caps-withdrawals-from-30b-credit-fund-again/",
         "result": "unchanged",
-        "note": "Brak nowych obniżek ratingów ani zdarzeń kredytowych; Akamai nadal BB+."
+        "note": "Brak nowych zdarzeń kredytowych; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-24",
-        "source": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
+        "date": "2026-12-25",
+        "source": "https://rhg.com/?p=23915",
         "result": "unchanged",
-        "note": "Brak nowych prognoz capeksu hiperskalerów; Goldman Sachs (prognoza banku, nie spółek): 1,2 bln USD w 2027 r."
+        "note": "Brak zmian prognoz capeksu hiperskalerów i chińskich platform."
       },
       "B2": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
         "result": "unchanged",
-        "note": "Zamknięcie 23.12; brak porównania MAGS vs S&P 500."
+        "note": "Brak porównania MAGS vs S&P 500 od początku roku; 25.12 rynki zamknięte."
       },
       "B4": {
-        "date": "2026-12-24",
-        "source": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/",
-        "result": "changed",
-        "note": "HSTECH 24.12: 3621 pkt, −41,2% od szczytu."
+        "date": "2026-12-25",
+        "source": "https://www.bastillepost.com/global/article/6476452-chinas-star-composite-index-closes-higher-monday-13",
+        "result": "unchanged",
+        "note": "25.12 giełda w Hongkongu zamknięta; HSTECH 24.12 −41,2%."
       },
       "B5": {
-        "date": "2026-12-24",
-        "source": "https://dailyreporter.com/2026/12/23/after-midterms-data-center-industry-tries-to-win-over-public/",
+        "date": "2026-12-25",
+        "source": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
         "result": "unchanged",
         "note": "Cleanview bez aktualizacji udziału."
       },
-      "C5": {
-        "date": "2026-12-24",
-        "source": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163",
+      "C3": {
+        "date": "2026-12-25",
+        "source": "https://proactiveinvestors.com/companies/news/1102992/openai-revenue-shortfall-rattles-nvidia-and-ai-chip-stocks-1102992.html",
         "result": "changed",
-        "note": "ABC7 potwierdza podpis ustawy NY (drugie źródło); skala na maksimum."
+        "note": "Niepotwierdzony odczyt WSJ (q50) wygasł; q25."
+      },
+      "C5": {
+        "date": "2026-12-25",
+        "source": "https://commercialobserver.com/2026/12/new-york-data-center-moratorium-2027-effects/",
+        "result": "unchanged",
+        "note": "Brak nowych działań; skala na maksimum."
       },
       "D1": {
-        "date": "2026-12-24",
-        "source": "https://data.ornn.com/markets/h100-sxm",
+        "date": "2026-12-25",
+        "source": "https://blog.barrack.ai/gpu-rental-price-indexes-ornn-silicon-data-december-2026/",
         "result": "unchanged",
-        "note": "Ostatnie rozliczenie Ornn nadal 23.12 (−14,9% w 30 dni)."
+        "note": "Brak nowego rozliczenia Ornn po 23.12 w wyszukiwaniach; brak odczytu kontraktów."
       },
       "D2": {
-        "date": "2026-12-24",
-        "source": "https://www.trendforce.com/presscenter/news",
-        "result": "unchanged",
-        "note": "Brak nowych komunikatów TrendForce po porannym raporcie."
+        "date": "2026-12-25",
+        "source": "https://finance.ifeng.com/c/8z46y3B0dpv",
+        "result": "changed",
+        "note": "Biuletyn TrendForce (Cailian, Newsquawk): możliwa nadpodaż DRAM w 2027 r. – niepotwierdzone 🔴."
       },
       "D6": {
-        "date": "2026-12-24",
-        "source": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+        "date": "2026-12-25",
+        "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
         "result": "unchanged",
-        "note": "Brak nowego odczytu (kolejny 1.01.2027)."
+        "note": "Kolejne dane 1.01.2027."
       },
       "E2": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "changed",
-        "note": "Zamknięcie 24.12: 0,19 pp; zaostrzenie w tygodniu i miesiącu – 🔴 bez zmian."
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 24.12: 0,19 pp; 25.12 rynek zamknięty – 🔴."
       },
       "E3": {
-        "date": "2026-12-24",
-        "source": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+        "date": "2026-12-25",
+        "source": "https://kalkine.com/news/general-news/why-the-feds-january-decision-is-dominating-traders-minds",
         "result": "unchanged",
-        "note": "Po PCE 3,4% rynek nieznacznie zwiększył zakłady na kolejne podwyżki; podwyżka 9.12 w oknie."
+        "note": "FedWatch ok. 85% szans na podwyżkę 27.01; podwyżka 9.12 w oknie – 🔴."
       },
       "E4": {
-        "date": "2026-12-24",
-        "source": "https://www.fxleaders.com/news/2026/12/24/usd-jpy-forecast-dollar-tests-161-92-after-uedas-ai-speech/",
-        "result": "unchanged",
-        "note": "USD/JPY ok. 161,9 po wystąpieniu Uedy 24.12 – w ramach ±3% w miesiąc."
+        "date": "2026-12-25",
+        "source": "https://www.google.com/finance/quote/usd-jpy",
+        "result": "unavailable",
+        "note": "Brak potwierdzonego kursu USD/JPY po 22.12 (ok. 161,6); święta – status z ostatniego odczytu."
       },
       "F1": {
-        "date": "2026-12-24",
-        "source": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163",
-        "result": "changed",
-        "note": "Przedłużenie moratorium NY – ten sam stan; q150 niespełniony."
+        "date": "2026-12-25",
+        "source": "https://commercialobserver.com/2026/12/new-york-data-center-moratorium-2027-effects/",
+        "result": "unchanged",
+        "note": "Moratoria NY i Oregon nadal w mocy; < 10% mocy."
       },
       "G2": {
-        "date": "2026-12-24",
-        "source": "https://www.finout.io/blog/claude-opus-5-6-pricing",
+        "date": "2026-12-25",
+        "source": "https://thenewstack.io/openai-spacexai-meta-price-war",
         "result": "unchanged",
-        "note": "Opus 5.6 w cenie Opus 5.5; brak obniżek."
+        "note": "Brak nowych obniżek cen modeli frontier."
       },
       "G3": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
-        "note": "Brak nowego odczytu Ramp."
+        "note": "Brak nowego odczytu Ramp; nadal pominięty."
       },
       "G4": {
-        "date": "2026-12-24",
-        "source": "https://artificialanalysis.ai/leaderboards/models",
-        "result": "changed",
-        "note": "Opus 5.6 (max) 65 vs Kimi K3.1 Pro 43 → luka 33,8%."
-      },
-      "D5": {
-        "date": "2026-12-24",
-        "source": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
-        "result": "changed",
-        "note": "Reuters: Trump podpisze pakiet eksportowy; nota, 🟢 bez zmian."
+        "date": "2026-12-25",
+        "source": "https://leanopstech.com/blog/best-open-weight-models-december-2026/",
+        "result": "unchanged",
+        "note": "Brak nowego modelu open-weight po 24.12; luka 33,8% (AA v5.1)."
       }
     },
-    "reuters": [
+    "reuters": [],
+    "trendforce": [
       {
         "date": "2026-12-24",
-        "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China",
-        "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
-        "signal": "D5"
+        "title": "Samsung expected to regain top spot in HBM revenue in 2027",
+        "url": "https://www.trendforce.com/presscenter/news",
+        "signal": "D2"
       }
     ],
-    "trendforce": [],
     "searches": {
-      "A": 4,
-      "B": 2,
-      "C": 3,
+      "A": 7,
+      "B": 3,
+      "C": 2,
       "D": 5,
       "E": 3,
-      "F": 2,
-      "G": 1
+      "F": 1,
+      "G": 2
     }
   },
   "lasting_events": [
@@ -337,14 +337,14 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-23",
       "status": "yellow",
       "points": 22.22,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 17.12: 3,71% (16.12: 3,89%; 15.12: 3,91%) – drugi spadek z rzędu, −18 pb w dzień po rajdzie akcji technologicznych. W przedziale 3,5–5% → 🟡 bez zmian, 21 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 17.12: 0,99% (16.12: 1,03%). Kontrola 21.12: FRED nadal z odczytem 17.12 (3,71%); dane za 18.12 zapowiedziane na 21.12 → 🟡 bez zmian. Wieczór 21.12: FRED BAMLH0A0HYM2 18.12: 3,65% (17.12: 3,71%; −6 pb). W przedziale 3,5–5% → 🟡 bez zmian, 15 pb nad progiem 🟢. Wieczór 22.12: FRED BAMLH0A0HYM2 21.12: 3,57% (18.12: 3,65%; −8 pb). W przedziale 3,5–5% → 🟡 bez zmian, blisko progu: 7 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 21.12: 0,96% (18.12: 0,97%).",
-      "note_en": "FRED BAMLH0A0HYM2 17 Dec: 3.71% (16 Dec: 3.89%; 15 Dec: 3.91%) – a second decline in a row, −18 bp on the day after the tech-stock rally. Within 3.5–5% → 🟡 unchanged, 21 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 17 Dec: 0.99% (16 Dec: 1.03%). Check 21 Dec: FRED still shows 17 Dec (3.71%); data for 18 Dec scheduled for 21 Dec → 🟡 unchanged. Evening 21 Dec: FRED BAMLH0A0HYM2 18 Dec: 3.65% (17 Dec: 3.71%; −6 bp). Within 3.5–5% → 🟡 unchanged, 15 bp above the 🟢 threshold. Evening 22 Dec: FRED BAMLH0A0HYM2 21 Dec: 3.57% (18 Dec: 3.65%; −8 bp). Within 3.5–5% → 🟡 unchanged, near threshold: 7 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 21 Dec: 0.96% (18 Dec: 0.97%).",
+      "note": "FRED BAMLH0A0HYM2 23.12: 3,55% (22.12: 3,58%; 21.12: 3,57%; 18.12: 3,65%; 15.12: 3,91%) – spadek o 36 pb w ciągu sześciu sesji. W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 5 pb nad progiem 🟢. Spread IG (BAMLC0A0CM) 23.12: 0,96% (22.12: 0,97%). 24.12 sesja skrócona, 25.12 rynki w USA zamknięte – kolejny odczyt FRED po świętach.",
+      "note_en": "FRED BAMLH0A0HYM2 23 Dec: 3.55% (22 Dec: 3.58%; 21 Dec: 3.57%; 18 Dec: 3.65%; 15 Dec: 3.91%) – down 36 bp over six sessions. Within 3.5–5% → 🟡 unchanged; near threshold – 5 bp above the 🟢 threshold. IG spread (BAMLC0A0CM) 23 Dec: 0.96% (22 Dec: 0.97%). 24 Dec was a shortened session and US markets are closed on 25 Dec – the next FRED reading comes after the holiday.",
       "status_since": "2026-12-07",
       "status_prev": "green"
     },
@@ -371,19 +371,19 @@
       "category": "A",
       "name": "CDS sektora AI",
       "name_en": "AI sector CDS",
-      "value": "4 emitentów z rekordem",
+      "value": "1 emitent z rekordem (Oracle)",
       "unit": null,
-      "as_of": "2026-11-25",
-      "status": "red",
-      "points": 38.89,
+      "as_of": "2026-12-04",
+      "status": "yellow",
+      "points": 19.45,
       "max_points": 38.89,
       "preliminary": false,
-      "source": "https://financefeeds.com/oracle-stock-plunges-47-in-2026-as-debt-default-insurance-costs-hit-record-highs/",
-      "note": "Reuters (25.11, dane S&P Global Market Intelligence): rekordowe 5-letnie CDS Oracle, Alphabetu, SpaceX i CoreWeave → 4 emitentów → 🔴. Nowe (nota): 4.12 CDS Oracle kolejny rekord – 384,87 pb, +21,27 pb (PrimeXBT za Crypto Briefing – wtórne; CNBC 4.12 potwierdza rekord bez poziomu); Oracle już liczony, liczba emitentów bez zmian. SoftBank – ostatni odczyt ok. 501 pb (najszerzej od X 2022 r., nie rekord). Wyszukiwania 7.12 („CDS record”, „SoftBank CDS”, „CoreWeave CDS” grudzień 2026) bez nowych emitentów; wcześniejsze rekordy Nvidii, Intela i Amazona (FT VII, Crypto Briefing X) są poza oknem miesiąca. Do ⚫ potrzeba 6+ emitentów; rekordy z 25.11 wypadają z okna 25.12. CoreWeave i SpaceX mają umowy z Anthropic – potencjalny konflikt interesów. Nowe 9.12 (nota): Bloomberg (7.12, za ad-hoc-news – wtórne) – ryzyko kredytowe SoftBanku najwyższe od 2009 r.; to maksimum wieloletnie, nie rekord, poziom w pb niepodany → liczba emitentów z rekordem bez zmian (4). Kontrola 14.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026): brak nowych emitentów z rekordem; SoftBank bez odczytu po 5.12. Rekordy z 25.11 wypadają z okna miesiąca 25.12 – bez nowych rekordów sygnał spadnie. Kontrola 21.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026): brak nowych rekordów; SoftBank ok. 585 pb 5.12 – najwyżej od 2009 r., nie rekord (Magica za Japan Times – wtórne). Po 25.12 w oknie miesiąca zostanie tylko rekord Oracle z 4.12 (1 emitent → 🟡), jeśli nie pojawią się nowe. Wieczór 21.12: wyszukiwania „credit default swaps record”, „SoftBank CDS” XII 2026 – brak nowych emitentów z rekordem; najnowsze odczyty z 11.12 (Oracle > 400 pb, CoreWeave > 1000 pb) już w oknie → 🔴 bez zmian. Wieczór 23.12: CDS Oracle ponownie przy rekordzie ok. 380–385 pb, chwilowo powyżej 400 pb (456x Research, Zerohedge – wtórne, poziomy przybliżone); Oracle już liczony, liczba emitentów bez zmian (4) → 🔴 bez zmian. CDS Nvidii ok. 127 pb po obniżce ratingu przez S&P – nie rekord. Rekordy z 25.11 wypadają z okna 25.12.",
-      "note_en": "Reuters (25 Nov, S&P Global Market Intelligence data): record 5-year CDS for Oracle, Alphabet, SpaceX and CoreWeave → 4 issuers → 🔴. New (note): on 4 Dec Oracle CDS set another record – 384.87 bp, +21.27 bp (PrimeXBT citing Crypto Briefing – secondary; CNBC 4 Dec confirms a record without a level); Oracle is already counted, issuer count unchanged. SoftBank – latest reading about 501 bp (widest since Oct 2022, not a record). Searches on 7 Dec (\"CDS record\", \"SoftBank CDS\", \"CoreWeave CDS\" December 2026) found no new issuers; earlier records for Nvidia, Intel and Amazon (FT July, Crypto Briefing October) fall outside the one-month window. ⚫ needs 6+ issuers; the 25 Nov records leave the window on 25 Dec. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest. New 9 Dec (note): Bloomberg (7 Dec, via ad-hoc-news – secondary) – SoftBank's credit risk at its highest since 2009; a multi-year high, not a record, level in bp not given → number of issuers with a record unchanged (4). Check 14 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026): no new issuers at a record; no SoftBank reading after 5 Dec. The 25 Nov records leave the one-month window on 25 Dec – without new records the signal will fall. Check 21 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026): no new records; SoftBank about 585 bp on 5 Dec – highest since 2009, not a record (Magica citing the Japan Times – secondary). After 25 Dec only Oracle's 4 Dec record stays in the one-month window (1 issuer → 🟡) unless new ones appear. Evening 21 Dec: searches \"credit default swaps record\", \"SoftBank CDS\" Dec 2026 – no new issuers with a record; latest readings of 11 Dec (Oracle > 400 bp, CoreWeave > 1,000 bp) already in the window → 🔴 unchanged. Evening 23 Dec: Oracle CDS again near its record at about 380–385 bp, briefly above 400 bp (456x Research, Zerohedge – secondary, approximate levels); Oracle already counted, issuer count unchanged (4) → 🔴 unchanged. Nvidia CDS about 127 bp after the S&P downgrade – not a record. The 25 Nov records leave the window on 25 Dec.",
+      "source": "https://www.newsquawk.com/headlines/oracle-orcl-cds-hit-a-fresh-record-high",
+      "note": "Okno miesiąca 26.11–25.12: rekordy z 25.11 (Oracle, Alphabet, SpaceX, CoreWeave; Reuters, dane S&P Global Market Intelligence) wypadły z okna 25.12. W oknie zostaje Oracle – rekord 5-letniego CDS 4.12 (384,87 pb, +21,27 pb; CNBC, PrimeXBT za Crypto Briefing, Newsquawk), później ponownie ok. 380–400 pb (11.12, 23.12 – wtórne). CoreWeave bez nowego rekordu: ok. 1208 pb 4.12 i ok. 1294 pb 15.12 (AmCompute – wtórne) wobec 1314 pb 25.11 (odczyty do 1447 pb). SoftBank ok. 585 pb 5.12 – najwyżej od 2009 r., nie rekord. Podwojenie w 3 miesiące: Crypto Briefing (14.12) pisze o wzroście CDS Oracle z ok. 200 do 400 pb, ale odczyty z 25.09 (ok. 227–232 pb; Yonhap Infomax, Coin Bureau – wtórne) dają ok. ×1,7 – warunek niespełniony. Wyszukiwania 25.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026) bez nowych rekordów. 1 emitent → 🟡 (wcześniej 🔴). Spadek wynika z upływu okna, nie z poprawy notowań: CDS Oracle i CoreWeave pozostają blisko maksimów. CoreWeave i SpaceX mają umowy z Anthropic – potencjalny konflikt interesów.",
+      "note_en": "One-month window 26 Nov–25 Dec: the 25 Nov records (Oracle, Alphabet, SpaceX, CoreWeave; Reuters, S&P Global Market Intelligence data) left the window on 25 Dec. Oracle stays in it – a record 5-year CDS on 4 Dec (384.87 bp, +21.27 bp; CNBC, PrimeXBT citing Crypto Briefing, Newsquawk), later again about 380–400 bp (11 Dec, 23 Dec – secondary). No new CoreWeave record: about 1,208 bp on 4 Dec and about 1,294 bp on 15 Dec (AmCompute – secondary) vs 1,314 bp on 25 Nov (readings up to 1,447 bp). SoftBank about 585 bp on 5 Dec – highest since 2009, not a record. Doubling within 3 months: Crypto Briefing (14 Dec) writes that Oracle CDS rose from about 200 to 400 bp, but readings for 25 Sep (about 227–232 bp; Yonhap Infomax, Coin Bureau – secondary) give about ×1.7 – condition not met. Searches on 25 Dec (\"CDS record\", \"SoftBank CDS\", \"credit default swaps\" Dec 2026) found no new records. 1 issuer → 🟡 (previously 🔴). The drop comes from the window expiring, not from better prices: Oracle and CoreWeave CDS remain near their highs. CoreWeave and SpaceX have contracts with Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
-      "status_since": "2026-11-26",
-      "status_prev": "yellow"
+      "status_since": "2026-12-25",
+      "status_prev": "red"
     },
     {
       "id": "A6",
@@ -579,21 +579,13 @@
       "unit": null,
       "as_of": "2026-10-08",
       "status": "q25",
-      "points": 14.67,
+      "points": 9.78,
       "max_points": 39.13,
       "preliminary": false,
       "source": "https://www.investing.com/news/stock-market-news/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-4939854",
-      "note": "Przychody laboratoriów i chmury dalej rosną: Google Cloud +103% r/r (III kw.), AWS +39%; CoreWeave III kw. 3,66 mld USD (+168% r/r); Nebius +571% r/r. OpenAI: run-rate blisko 50 mld USD na koniec IX (CFO Friar). Anthropic (S-1): przychody 16,3 mld USD w I poł. 2026, ok. 20–25% od dwóch klientów. q25 – nieaudytowany charakter run-rate i koncentracja klientów. Niepotwierdzone (do 17.12): WSJ (3.12) – run-rate OpenAI na koniec XI ok. 50 mld USD, bez wzrostu od dwóch miesięcy, ok. 20% poniżej planu na IV kw.; Reuters nie zweryfikował, OpenAI bez komentarza. Ponowne wyszukiwania 7.12 („OpenAI revenue run-rate December 2026”, „OpenAI annualized revenue $50 billion November”) dały tylko re-raporty WSJ; tekst FT/Bloomberg z 8.10 o ok. 50 mld USD dotyczy września. Potwierdzenie: komentarz OpenAI lub drugie niezależne źródło. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne. Nowe 14.12 (niepotwierdzone, przedłużone): WSJ (11.12, za Bloombergiem i investingLive – re-raporty jednego źródła) – w listopadzie przychody z produktu dla firm OpenAI 42% poniżej wewnętrznego celu, wydatki klientów firmowych +1% m/m, konsumenckie ok. +6%; run-rate nadal ok. 50 mld USD. Wyszukiwania „OpenAI 42% enterprise target”, „Reuters OpenAI revenue WSJ verify” – tylko re-raporty WSJ; OpenAI bez potwierdzenia liczb. Niepotwierdzone q50 z datą 11.12 (do 25.12). Kontrola 21.12 („OpenAI revenue December 2026 annualized”): tylko re-raporty WSJ (TechCrunch 4.12, Bloomberg Law), brak komentarza OpenAI ani drugiego niezależnego źródła → niepotwierdzone q50 wygasa 25.12; q25 bez zmian. Wieczór 21.12: brak potwierdzenia doniesień WSJ o przychodach OpenAI; Reuters (21.12): OpenAI udostępnia wybranym firmom wewnętrzne modele w programie Voyager – bez danych o przychodach → q25 bez zmian.",
-      "note_en": "Lab and cloud revenue keeps growing: Google Cloud +103% y/y (Q3), AWS +39%; CoreWeave Q3 USD 3.66bn (+168% y/y); Nebius +571% y/y. OpenAI: run-rate close to USD 50bn at end-September (CFO Friar). Anthropic (S-1): revenue USD 16.3bn in H1 2026, about 20–25% from two customers. q25 – the unaudited nature of run-rates and customer concentration. Unconfirmed (until 17 Dec): WSJ (3 Dec) – OpenAI run-rate at end-November about USD 50bn, no growth for two months, about 20% below its Q4 plan; Reuters could not verify, OpenAI did not comment. Repeat searches on 7 Dec (\"OpenAI revenue run-rate December 2026\", \"OpenAI annualized revenue $50 billion November\") found only re-reports of the WSJ; the FT/Bloomberg story of 8 Oct about USD 50bn refers to September. Confirmation: an OpenAI comment or a second independent source. Concerns Anthropic – potential conflict of interest; external sources only. New 14 Dec (unconfirmed, extended): WSJ (11 Dec, via Bloomberg and investingLive – re-reports of one source) – in November OpenAI's enterprise product revenue was 42% below its internal target, enterprise customer spending +1% m/m, consumer about +6%; run-rate still about USD 50bn. Searches \"OpenAI 42% enterprise target\" and \"Reuters OpenAI revenue WSJ verify\" found only WSJ re-reports; OpenAI has not confirmed the figures. Unconfirmed q50 dated 11 Dec (until 25 Dec). Check 21 Dec (\"OpenAI revenue December 2026 annualized\"): only re-reports of the WSJ (TechCrunch 4 Dec, Bloomberg Law), no OpenAI comment or second independent source → the unconfirmed q50 expires on 25 Dec; q25 unchanged. Evening 21 Dec: no confirmation of the WSJ reports on OpenAI revenue; Reuters (21 Dec): OpenAI is giving selected firms access to internal models under its Voyager programme – no revenue data → q25 unchanged.",
+      "note": "Przychody laboratoriów i chmury dalej rosną: Google Cloud +103% r/r (III kw.), AWS +39%; CoreWeave III kw. 3,66 mld USD (+168% r/r); Nebius +571% r/r. OpenAI: run-rate blisko 50 mld USD na koniec IX (CFO Friar). Anthropic (S-1): przychody 16,3 mld USD w I poł. 2026, ok. 20–25% od dwóch klientów. q25 – nieaudytowany charakter run-rate i koncentracja klientów. Niepotwierdzony odczyt q50 (WSJ 3.12 i 11.12: run-rate OpenAI ok. 20% poniżej planu, przychody z produktu dla firm 42% poniżej celu w listopadzie) wygasł 25.12 po 14 dniach bez drugiego niezależnego źródła ani komentarza OpenAI (wyszukiwania „OpenAI revenue December 2026”, „OpenAI 42% enterprise target” – tylko re-raporty WSJ). Nota: RPO Oracle 638 mld USD wobec 664 mld USD kwartał wcześniej. Dotyczy Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Lab and cloud revenue keeps growing: Google Cloud +103% y/y (Q3), AWS +39%; CoreWeave Q3 USD 3.66bn (+168% y/y); Nebius +571% y/y. OpenAI: run-rate close to USD 50bn at end-September (CFO Friar). Anthropic (S-1): revenue USD 16.3bn in H1 2026, about 20–25% from two customers. q25 – unaudited run-rate figures and customer concentration. The unconfirmed q50 reading (WSJ 3 and 11 Dec: OpenAI run-rate about 20% below plan, enterprise product revenue 42% below target in November) expired on 25 Dec after 14 days without a second independent source or comment from OpenAI (searches \"OpenAI revenue December 2026\", \"OpenAI 42% enterprise target\" – WSJ re-reports only). Note: Oracle RPO USD 638bn vs USD 664bn a quarter earlier. Concerns Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
-      "unconfirmed": {
-        "status": "q50",
-        "as_of": "2026-12-11",
-        "source": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-        "note": "WSJ (3.12 i 11.12): run-rate OpenAI ok. 50 mld USD, ok. 20% poniżej planu; przychody z produktu dla firm 42% poniżej celu w listopadzie – jedno źródło.",
-        "note_en": "WSJ (3 and 11 Dec): OpenAI run-rate about USD 50bn, about 20% below plan; enterprise product revenue 42% below target in November – single source.",
-        "added_points": 4.89
-      },
       "status_since": "2026-10-06",
       "status_prev": "q25"
     },
@@ -668,12 +660,20 @@
       "unit": null,
       "as_of": "2026-12-24",
       "status": "yellow",
-      "points": 12.5,
+      "points": 18.75,
       "max_points": 25.0,
       "preliminary": false,
       "source": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
-      "note": "Popyt: TrendForce (25/27.11, źródło pierwotne) – część chińskich CSP od początku IV kw. ogranicza zamówienia na serwerowe DRAM na 2027 r. poza umowami LTA, uwolnioną podaż w dużej mierze przejęli CSP z Ameryki Płn.; udział w globalnym popycie nie podany; przyczyny: niepewność po wyborach w USA, reguły BIS, ograniczenia zasilania, słabsza elektronika. Jeden region tnie poza LTA, inne przejmują → 🟡. Ceny kontraktowe nadal rosną (IV kw. konwencjonalne DRAM +10–15% k/k, z HBM +15–20%; TrendForce 1.12) → 🟢; bardziej ryzykowna miara → 🟡 bez zmian. TrendForce 4.12 – prognoza dostaw serwerów AI w 2027 r. obniżona z 36% do blisko 30% r/r, bez zmiany prognozy popytu na bity DRAM; HBM: dostawy bitów +50–60% r/r w 2027 r., nadal poniżej popytu. Blisko progu 🔴 (obniżka prognozy popytu na bity przez prognostę lub cięcia w Ameryce Płn.). Brak nowych komunikatów TrendForce od 4.12 (sprawdzone 7.12). TrendForce 7.12: przychody pięciu największych producentów korporacyjnych SSD +48,2% kw/kw w III kw. dzięki zamówieniom z Ameryki Płn. i uzupełnianiu zapasów w Chinach – bez wpływu na DRAM. Kontrola 14.12: brak nowych komunikatów prasowych TrendForce od 7.12. Nowe (niepotwierdzone): Deutsche Bank (9.12) przyjął ostrożniejsze założenia co do dostaw serwerów AI i ilości DRAM na serwer, obniżając prognozę popytu na DRAM dla centrów danych do 2028 r. (Futu/BlockBeats/BTCC za notą DB – jedno źródło); investingLive (10.12): cel cenowy Micronu 1550 → 1000 USD, EPS 2027 −5%, 2028 −20%. Skala obniżki popytu na bity w 2027 r. niepodana; bank nadal widzi niedobór płytek do 2028 r. Potwierdzenie: tekst noty DB z liczbami dla 2027 r. lub obniżka prognozy popytu przez TrendForce/producenta pamięci. Wyszukiwania „Deutsche Bank DRAM bit demand 2027”, „도이치뱅크 메모리 수요 전망 하향” – tylko powtórzenia tej samej noty. Bernstein (nota): ceny DRAM osiągną szczyt w ciągu 12 miesięcy – prognoza cen powyżej 30 dni, do kalendarza. Kontrola 21.12: komunikaty TrendForce 16–18.12 (lasery EML, produkcja smartfonów −20% r/r w III kw. przy drożejącej pamięci, okulary AR, przychody firm fabless) – bez rewizji popytu na serwerowe DRAM ani prognozy popytu na bity. Nota Deutsche Bank nadal niepotwierdzona (wygasa 23.12). Kiwoom (14.12): spadek cen NAND w I kw. 2027 r., DRAM w II kw. – prognoza cen powyżej 30 dni, do kalendarza → 🟡 bez zmian. Wieczór 21.12: TrendForce (biuletyn badawczy 21.12, „2027 Memory Outlook: BIS Rules Ease Memory Shortage”, płatny – dostępne tylko streszczenie): ostrzejsze reguły eksportowe USA ograniczyły przepływy gotówkowe CSP i neocloudów i spowolniły ich zakupy serwerów, co łagodzi niedobór pamięci. Streszczenie bez liczb i bez wyraźnej obniżki prognozy popytu na bity – nie potwierdza noty Deutsche Bank; blisko progu 🔴 → 🟡 bez zmian, niepotwierdzone 🔴 wygasa 23.12. Rano 24.12: TrendForce (komunikat 23.12, źródło pierwotne) ponownie obniżył prognozę wzrostu dostaw serwerów AI w 2027 r. – do 28–29% r/r (4.12: blisko 30%), w 2028 r. ok. 8%; przyczyny: kontrole eksportu USA (reguła BIS o zdalnym dostępie, ustawa Export Controls Modernization Act czeka na podpis prezydenta), niedobory HBM, CPU, podłoży i MLCC; ostrzega przed dalszymi obniżkami. Komunikat nie obniża prognozy popytu na bity DRAM ani nie opisuje cięć zamówień pamięci przez CSP z Ameryki Płn. → warunek 🔴 niespełniony, blisko progu. TrendForce 24.12: Samsung ma w 2027 r. odzyskać pierwsze miejsce w przychodach z HBM – bez wpływu na status. Niepotwierdzona nota Deutsche Bank (9.12) wygasła po 14 dniach bez potwierdzenia → 🟡 bez zmian.",
-      "note_en": "Demand: TrendForce (25/27 Nov, primary) – some Chinese CSPs have been cutting 2027 server DRAM orders outside LTAs since early Q4, and North American CSPs have largely absorbed the freed supply; share of global demand not given; reasons: post-election uncertainty in the US, BIS rules, power constraints, weaker electronics. One region cutting outside LTAs, others absorbing → 🟡. Contract prices still rising (Q4 conventional DRAM +10–15% q/q, including HBM +15–20%; TrendForce 1 Dec) → 🟢; the higher-risk measure → 🟡 unchanged. TrendForce 4 Dec – 2027 AI server shipment growth forecast cut from 36% to nearly 30% y/y, with no change to the DRAM bit-demand forecast; HBM: bit shipments +50–60% y/y in 2027, still below demand. Near the 🔴 threshold (a forecaster cutting its bit-demand forecast, or North American cuts). No new TrendForce releases since 4 Dec (checked 7 Dec). TrendForce 7 Dec: revenue of the top five enterprise SSD makers +48.2% q/q in Q3 on North American orders and Chinese restocking – no bearing on DRAM. Check 14 Dec: no new TrendForce press releases since 7 Dec. New (unconfirmed): Deutsche Bank (9 Dec) adopted more conservative assumptions for AI server shipments and DRAM content per server, lowering its data-center DRAM demand forecast through 2028 (Futu/BlockBeats/BTCC citing the DB note – one source); investingLive (10 Dec): Micron price target USD 1,550 → 1,000, 2027 EPS −5%, 2028 −20%. The size of the 2027 bit-demand cut is not given; the bank still sees a wafer shortage through 2028. Confirmation: the DB note text with 2027 figures, or a demand-forecast cut by TrendForce or a memory maker. Searches \"Deutsche Bank DRAM bit demand 2027\" and a Korean-language search found only repeats of the same note. Bernstein (note): DRAM prices to peak within 12 months – a price forecast beyond 30 days, calendar only. Check 21 Dec: TrendForce releases of 16–18 Dec (EML lasers, smartphone production −20% y/y in Q3 amid pricier memory, AR glasses, fabless revenue) – no revision of server DRAM demand or of the bit-demand forecast. The Deutsche Bank note remains unconfirmed (expires 23 Dec). Kiwoom (14 Dec): NAND prices to fall in Q1 2027, DRAM in Q2 – a price forecast beyond 30 days, for the calendar → 🟡 unchanged. Evening 21 Dec: TrendForce (research bulletin of 21 Dec, \"2027 Memory Outlook: BIS Rules Ease Memory Shortage\", paid – only the abstract is available): tighter US export rules have squeezed CSP and neocloud cash flow and slowed their server purchases, easing the memory shortage. The abstract has no figures and no explicit cut in the bit-demand forecast – it does not confirm the Deutsche Bank note; near the 🔴 threshold → 🟡 unchanged, the unconfirmed 🔴 expires on 23 Dec. Morning 24 Dec: TrendForce (release of 23 Dec, primary source) again lowered its 2027 AI server shipment growth forecast – to 28–29% y/y (4 Dec: close to 30%), with about 8% in 2028; reasons: US export controls (BIS remote-access rule; the Export Controls Modernization Act awaits the President's signature), shortages of HBM, CPUs, substrates and MLCCs; it warns of further cuts. The release does not lower the DRAM bit-demand forecast nor describe memory order cuts by North American CSPs → 🔴 condition not met, near threshold. TrendForce 24 Dec: Samsung expected to regain the top spot in HBM revenue in 2027 – no effect on the status. The unconfirmed Deutsche Bank note (9 Dec) expired after 14 days without confirmation → 🟡 unchanged.",
+      "note": "Popyt: TrendForce (25/27.11, źródło pierwotne) – część chińskich CSP od początku IV kw. ogranicza zamówienia na serwerowe DRAM na 2027 r. poza umowami LTA, uwolnioną podaż w dużej mierze przejęli CSP z Ameryki Płn. → 🟡. Ceny kontraktowe nadal rosną (IV kw. konwencjonalne DRAM +10–15% k/k; TrendForce 1.12) → 🟢; bardziej ryzykowna miara → 🟡. TrendForce 23.12 (komunikat, źródło pierwotne): prognoza wzrostu dostaw serwerów AI w 2027 r. obniżona do 28–29% r/r (4.12: blisko 30%) z powodu kontroli eksportu USA i niedoborów komponentów; bez liczbowej obniżki prognozy popytu na bity DRAM. Nowe 25.12 (niepotwierdzone 🔴): biuletyn TrendForce z 21.12 (płatny) w relacjach Newsquawk (22.12, nagłówek: łagodna nadpodaż DRAM w 2027 r. po obniżce prognozy popytu serwerowego) i Cailian Press (22.12, przedruk ifeng: niedobór DRAM złagodnieje, możliwa lekka nadpodaż; CSP mają ograniczyć zamówienia w przyszłym roku; rosną zapasy RDIMM; wzrost dostaw serwerów w 2027 r. niższy niż w 2026 r.). Obie relacje dotyczą jednego płatnego raportu i nie podają liczbowej prognozy popytu na bity ani regionu cięć, więc warunek 🔴 (obniżka prognozy popytu na bity przez prognostę lub cięcia CSP z Ameryki Płn.) nie jest potwierdzony w tekście źródła; inne relacje z listopadowego komunikatu mówią o napiętej podaży przez 2027 r. Potwierdzi: publiczny komunikat TrendForce z prognozą popytu na bity DRAM na 2027 r. lub cięcia zamówień CSP z Ameryki Płn. TrendForce 24.12: Samsung ma w 2027 r. odzyskać pierwsze miejsce w przychodach z HBM – bez wpływu na status. 🟡, blisko progu.",
+      "note_en": "Demand: TrendForce (25/27 Nov, primary source) – some Chinese CSPs have been cutting non-LTA 2027 server DRAM orders since early Q4, with the freed supply largely absorbed by North American CSPs → 🟡. Contract prices still rising (Q4 conventional DRAM +10–15% q/q; TrendForce 1 Dec) → 🟢; the higher-risk measure → 🟡. TrendForce 23 Dec (press release, primary source): 2027 AI server shipment growth forecast cut to 28–29% y/y (4 Dec: close to 30%) because of US export controls and component shortages; no numerical cut to the DRAM bit-demand forecast. New 25 Dec (unconfirmed 🔴): TrendForce's 21 Dec bulletin (paid) as reported by Newsquawk (22 Dec, headline: mild DRAM oversupply in 2027 after a downward revision of server demand) and Cailian Press (22 Dec, ifeng reprint: the DRAM shortage will ease, a slight oversupply is possible; CSPs are expected to cut orders next year; RDIMM inventories are building; 2027 server shipment growth below 2026). Both reports concern one paid report and give neither a numerical bit-demand forecast nor the region of the cuts, so the 🔴 condition (a forecaster lowering its bit-demand forecast, or North American CSP cuts) is not confirmed in the source text; other reports on the November release describe tight supply through 2027. Would confirm: a public TrendForce release with a 2027 DRAM bit-demand forecast, or order cuts by North American CSPs. TrendForce 24 Dec: Samsung expected to regain the top spot in HBM revenue in 2027 – no effect on status. 🟡, near threshold.",
+      "unconfirmed": {
+        "status": "red",
+        "as_of": "2026-12-22",
+        "source": "https://finance.ifeng.com/c/8z46y3B0dpv",
+        "note": "TrendForce (biuletyn 21.12, za Cailian Press i Newsquawk): łagodna nadpodaż DRAM w 2027 r., CSP mają ograniczyć zamówienia – bez liczbowej prognozy popytu na bity i regionu cięć.",
+        "note_en": "TrendForce (21 Dec bulletin, via Cailian Press and Newsquawk): mild DRAM oversupply in 2027, CSPs expected to cut orders – no numerical bit-demand forecast or region of the cuts.",
+        "added_points": 6.25
+      },
       "status_since": "2026-12-01",
       "status_prev": "green"
     },
@@ -920,9 +920,9 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-25",
-      "title": "Rekordy CDS z 25.11 wypadają z okna A5 (zostaje Oracle z 4.12); wygasa niepotwierdzony odczyt WSJ o OpenAI (C3)",
-      "title_en": "The 25 Nov CDS records leave the A5 window (Oracle's 4 Dec record stays); the unconfirmed WSJ reading on OpenAI expires (C3)"
+      "date": "2026-12-28",
+      "title": "Rozliczenie obligacji TeraWulf (Raylan Finance) 5,25 mld USD (A6, nota)",
+      "title_en": "Settlement of TeraWulf (Raylan Finance) USD 5.25bn bonds (A6, note)"
     },
     {
       "date": "2026-12-29",
@@ -930,9 +930,24 @@
       "title_en": "The 30 Sep Opus 5.5 price cut leaves the quarter window (G2)"
     },
     {
+      "date": "2026-12-31",
+      "title": "Koniec moratorium na centra danych w Oklahoma City, jeśli rada nie przyjmie wcześniej zmian w planie zagospodarowania (F1, nota)",
+      "title_en": "Oklahoma City data-center moratorium ends unless the council adopts zoning amendments earlier (F1, note)"
+    },
+    {
       "date": "2027-01-01",
-      "title": "Podpis prezydenta USA pod pakietem kontroli eksportu chipów zapowiedziany „wkrótce” (D5); eksport Korei za grudzień (D6)",
-      "title_en": "US President's signature on the chip export-control package announced as 'soon' (D5); Korea's December exports (D6)"
+      "title": "Termin decyzji prezydenta USA w sprawie ustawy o kontroli eksportu chipów (podpis lub weto) (D5); eksport Korei za grudzień (D6)",
+      "title_en": "Deadline for the US President to sign or veto the chip export-control bill (D5); Korea's December exports (D6)"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "ISM Manufacturing PMI za grudzień (E1)",
+      "title_en": "ISM Manufacturing PMI for December (E1)"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Wygasa niepotwierdzony odczyt TrendForce o nadpodaży DRAM (D2), jeśli nie zostanie potwierdzony",
+      "title_en": "The unconfirmed TrendForce reading on DRAM oversupply expires (D2) unless confirmed"
     }
   ],
   "disclaimer": "To nie jest porada inwestycyjna.",
