@@ -6,10 +6,10 @@
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Barometr bez zmian: 625/1000 – świąteczny weekend bez nowych danych rynkowych, zdarzeń kredytowych i zmian statusów.",
-  "headline_en": "Barometer unchanged at 625/1000 – a holiday weekend with no new market data, credit events or status changes.",
-  "summary": "Wynik pozostaje na poziomie 625/1000, tak jak w piątek. Rynki w USA i Hongkongu nie działały po Bożym Narodzeniu, a przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian prognoz inwestycji ani cenników modeli. Indeks cen wynajmu procesorów H100 (Ornn) jest o 14,5% niżej niż przed miesiącem, ale w tydzień odbił o 5,2%. Prognoza TrendForce o nadpodaży DRAM w 2027 r. nadal ma jedno źródło. 1 stycznia: decyzja prezydenta USA ws. ustawy o eksporcie chipów i eksport Korei.",
-  "summary_en": "The score stays at 625/1000, as on Friday. US and Hong Kong markets were closed after Christmas, and the news sweep brought no new credit events, capex guidance changes or model price-list changes. The H100 GPU rental price index (Ornn) is 14.5% lower than a month ago, but rebounded 5.2% over the week. TrendForce's forecast of DRAM oversupply in 2027 still has one source. 1 January: the US President's decision on the chip export bill and Korea's exports.",
+  "headline": "Wieczorem 26 grudnia bez zmian: 625/1000, w świąteczną sobotę brak nowych zdarzeń.",
+  "headline_en": "No change on the evening of 26 December: 625/1000, no new events on the holiday Saturday.",
+  "summary": "Wynik pozostaje na poziomie 625/1000, tak jak rano. W świąteczną sobotę rynki były zamknięte, a wieczorny przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian planów inwestycyjnych, cenników modeli ani nowych modeli otwartych. Indeks cen wynajmu procesorów H100 (Ornn) nadal jest o 14,5% niżej niż przed miesiącem. Prognoza TrendForce o nadpodaży DRAM w 2027 r. wciąż ma jedno źródło. W poniedziałek wracają notowania; 1 stycznia decyzja prezydenta USA ws. ustawy o eksporcie chipów i eksport Korei.",
+  "summary_en": "The score stays at 625/1000, as in the morning. Markets were closed on the holiday Saturday, and the evening news sweep brought no new credit events, changes to investment plans, model price lists or new open models. The H100 rental price index (Ornn) is still 14.5% lower than a month ago. TrendForce's forecast of a DRAM oversupply in 2027 still has a single source. Trading resumes on Monday; on 1 January, the US President's decision on the chip export bill and Korea's exports.",
   "report_file": "history/history-26-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -32,145 +32,145 @@
         "date": "2026-12-26",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Rynek obligacji USA zamknięty 25.12, 26.12 sobota; ostatnie zamknięcie 24.12: 10Y 5,04% – 🟡."
+        "note": "Wieczór 26.12: sobota, brak nowego zamknięcia; ostatnie 24.12: 10Y 5,04% – 🟡."
       },
       "A2": {
         "date": "2026-12-26",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI ani spreadu IG (święto, weekend)."
+        "note": "Wieczór 26.12: brak nowego odczytu premii AI ani spreadu IG."
       },
       "A3": {
         "date": "2026-12-26",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "Brak nowego odczytu po 23.12 (3,55%); rynek zamknięty 25.12."
+        "note": "Wieczór 26.12: brak nowego odczytu po 23.12 (3,55%)."
       },
       "A5": {
         "date": "2026-12-26",
-        "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
+        "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/",
         "result": "unchanged",
-        "note": "Wyszukiwania „CDS record”, „credit default swaps”, „SoftBank CDS” XII 2026 bez nowych rekordów; w oknie tylko Oracle (4.12)."
+        "note": "Wieczór 26.12: wyszukiwanie „credit default swaps AI downgrade refinancing” XII 2026 bez nowych rekordów CDS; w oknie nadal tylko Oracle (4.12)."
       },
       "A6": {
         "date": "2026-12-26",
-        "source": "https://blockspace.media/insight/bloomberg-cuts-neocloud-capex-forecast/",
+        "source": "https://www.bis.org/publications/financing-ai-infrastructure-boom-on-and-off-balance-sheet-borrowing",
         "result": "unchanged",
-        "note": "Brak nowych transakcji, spreadów ABS/CMBS centrów danych ani wyłączeń; rozliczenie obligacji TeraWulf 28.12."
+        "note": "Wieczór 26.12: brak nowych transakcji, spreadów ABS/CMBS centrów danych ani wyłączeń."
       },
       "A7": {
         "date": "2026-12-26",
-        "source": "https://blockspace.media/insight/nscale-monarch-campus-financing-pause/",
+        "source": "https://data.ornn.com/markets/h100-sxm",
         "result": "unchanged",
-        "note": "Brak nowego odczytu rentowności długu neocloudów po 24.12."
+        "note": "Wieczór 26.12: brak nowego odczytu kosztu długu neocloudów."
       },
       "A8": {
         "date": "2026-12-26",
-        "source": "https://news.bloombergtax.com/bankruptcy-law/neocloud-industry-faces-shakeup-on-financing-pressure-bain-says",
+        "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/",
         "result": "unchanged",
-        "note": "Wyszukiwania „downgrade”, „refinancing”, „GPU-backed loan” XII 2026 bez nowych zdarzeń; Akamai nadal BB+."
+        "note": "Wieczór 26.12: brak nowych obniżek ratingów, nieudanych refinansowań ani limitów wypłat; Akamai nadal BB+."
       },
       "B1": {
         "date": "2026-12-26",
-        "source": "https://techinsights.com/ja/node/62015",
+        "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu hiperskalerów ani chińskich platform."
+        "note": "Wieczór 26.12: brak zmian prognoz capeksu hiperskalerów ani chińskich platform."
       },
       "B2": {
         "date": "2026-12-26",
         "source": "https://finance.yahoo.com/",
         "result": "unchanged",
-        "note": "Rynki USA 25.12 zamknięte, 26.12 sobota; brak nowego porównania."
+        "note": "Wieczór 26.12: sobota, brak nowych notowań."
       },
       "B4": {
         "date": "2026-12-26",
         "source": "https://www.cnfin.com/gs-lb/detail/20261224/4513393_1.html",
         "result": "unchanged",
-        "note": "Hongkong zamknięty 25–26.12; STAR 50 24.12: 1263,06 pkt (+1,35%; Xinhua Finance) – brak potwierdzonego zamknięcia 25.12; HSTECH −41,2% (24.12) → 🔴 bez zmian."
+        "note": "Wieczór 26.12: sobota, rynki zamknięte; HSTECH −41,2% (24.12) → 🔴 bez zmian."
       },
       "B5": {
         "date": "2026-12-26",
-        "source": "https://www.ncsl.org/state-legislatures-news/details/new-york-hits-pause-on-data-centers-will-other-states-follow",
+        "source": "https://governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
         "result": "unchanged",
-        "note": "Brak nowych moratoriów ani aktualizacji Cleanview."
+        "note": "Wieczór 26.12: brak nowych moratoriów ani aktualizacji Cleanview."
       },
       "C5": {
         "date": "2026-12-26",
         "source": "https://legiscan.com/US/bill/HB9442/",
         "result": "unchanged",
-        "note": "Brak nowych działań stanowych; federalne projekty moratorium (S.4214, H.R.9442) nadal w komisjach."
+        "note": "Wieczór 26.12: brak nowych działań stanowych ani federalnych."
       },
       "D1": {
         "date": "2026-12-26",
         "source": "https://data.ornn.com/markets/h100-sxm",
         "result": "unchanged",
-        "note": "Ornn OCPI H100 (rozliczenie 25.12): 0,0% d/d, +5,2% w 7 dni, −14,5% w 30 dni – poniżej progu −15%; brak odczytu kontraktów → 🟡 bez zmian."
+        "note": "Wieczór 26.12: Ornn OCPI H100 nadal z rozliczeniem 25.12 (0,0% d/d, +5,2% w 7 dni, −14,5% w 30 dni); brak odczytu kontraktów → 🟡 bez zmian."
       },
       "D2": {
         "date": "2026-12-26",
         "source": "https://www.trendforce.com/presscenter",
         "result": "unchanged",
-        "note": "Brak nowych komunikatów TrendForce po 24.12; ponowne wyszukiwanie (TrendForce DRAM grudzień 2026, RDIMM) bez drugiego niezależnego źródła dla nadpodaży 2027 – odczyt nadal niepotwierdzony."
+        "note": "Wieczór 26.12: brak nowych komunikatów TrendForce; ponowne wyszukiwanie („DRAM oversupply 2027 TrendForce”, „server DRAM orders cut”) znalazło tylko Newsquawk (22.12) i relacje z komunikatu 25.11 o napiętej podaży w 2027 r. – brak drugiego niezależnego źródła, odczyt nadal niepotwierdzony."
       },
       "D6": {
         "date": "2026-12-26",
         "source": "https://www.trendforce.com/presscenter",
         "result": "unchanged",
-        "note": "Brak nowych danych; kolejne 1.01.2027."
+        "note": "Wieczór 26.12: brak nowych danych; kolejne 1.01.2027."
       },
       "E2": {
         "date": "2026-12-26",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Rynek zamknięty 25.12, 26.12 sobota; ostatnie zamknięcie 24.12: 0,19 pp – 🔴."
+        "note": "Wieczór 26.12: sobota; ostatnie zamknięcie 24.12: 0,19 pp – 🔴."
       },
       "E3": {
         "date": "2026-12-26",
         "source": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
         "result": "unchanged",
-        "note": "Brak nowych wypowiedzi Fed; Kalshi nadal wycenia podwyżkę 27.01 powyżej 50%."
+        "note": "Wieczór 26.12: brak nowych wypowiedzi Fed."
       },
       "E4": {
         "date": "2026-12-26",
-        "source": "https://tradingeconomics.com/japan/currency",
+        "source": "https://www.babypips.com/news/headline-jpy-next-test-watch-yen-before-january-boj-meeting-2026-12-23",
         "result": "unchanged",
-        "note": "Brak nowego odczytu USD/JPY z ruchem > 3%; BoJ bez nowych decyzji → 🟡 bez zmian."
+        "note": "Wieczór 26.12: brak nowych decyzji BoJ; USD/JPY ok. 161–162 (bez ruchu > 3%) → 🟡 bez zmian."
       },
       "F1": {
         "date": "2026-12-26",
-        "source": "https://www.sanders.senate.gov/wp-content/uploads/AI-Data-Center-Moratorium.-FINAL-Text.pdf",
+        "source": "https://governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
         "result": "unchanged",
-        "note": "Moratoria NY i Oregon nadal w mocy; brak moratorium federalnego (projekty w komisjach)."
+        "note": "Wieczór 26.12: moratoria NY i Oregon nadal w mocy; brak moratorium federalnego."
       },
       "G2": {
         "date": "2026-12-26",
         "source": "https://markets.financialcontent.com/startribune/article/abnewswire-2026-12-21-llm-api-prices-november-2026-what-changed-and-which-models-got-cheaper",
         "result": "unchanged",
-        "note": "Brak nowych zmian cenników frontier; Straitly (21.12, dostawca bramki API – wtórne) pisze o ok. 20% tańszym najdroższym poziomie u dwóch laboratoriów – poniżej progu 30% dla 🔴."
+        "note": "Wieczór 26.12: brak nowych zmian cenników modeli frontier."
       },
       "G3": {
         "date": "2026-12-26",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
-        "note": "Brak nowego odczytu Ramp; nadal pominięty."
+        "note": "Wieczór 26.12: brak nowego odczytu Ramp; nadal pominięty."
       },
       "G4": {
         "date": "2026-12-26",
         "source": "https://artificialanalysis.ai/",
         "result": "unchanged",
-        "note": "Brak nowej premiery open-weight po 24.12; luka 33,8% (AA v5.1)."
+        "note": "Wieczór 26.12: brak nowej premiery open-weight po 24.12; luka 33,8% (AA v5.1)."
       }
     },
     "reuters": [],
     "trendforce": [],
     "searches": {
-      "A": 4,
-      "B": 3,
-      "C": 2,
-      "D": 5,
-      "E": 3,
-      "F": 2,
-      "G": 2
+      "A": 2,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 1,
+      "F": 1,
+      "G": 1
     }
   },
   "lasting_events": [
