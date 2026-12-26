@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "report_type": "short",
   "score": 625,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": -19,
-  "headline": "Barometr bez zmian: 625/1000 – świąteczny piątek bez nowych danych z rynków USA, Hongkongu i Korei, bez nowych zdarzeń kredytowych i bez zmian statusów.",
-  "headline_en": "The barometer is unchanged at 625/1000 – a holiday Friday with no new data from the US, Hong Kong and Korean markets, no new credit events and no status changes.",
-  "summary": "Wynik pozostaje na poziomie 625/1000, tak jak w porannym raporcie (w poniedziałek 650). W Boże Narodzenie rynki w USA, Hongkongu i Korei były zamknięte, a przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian prognoz inwestycji ani cenników modeli. Prognoza TrendForce o możliwej nadpodaży pamięci DRAM w 2027 r. nadal ma tylko jedno źródło. Najbliższe ważne daty: 1 stycznia – termin decyzji prezydenta USA w sprawie ustawy o eksporcie chipów i dane o eksporcie Korei.",
-  "summary_en": "The score stays at 625/1000, as in the morning report (650 on Monday). On Christmas Day markets in the US, Hong Kong and Korea were closed, and the news sweep brought no new credit events, capex guidance changes or model price-list changes. The TrendForce forecast of a possible DRAM memory oversupply in 2027 still has only one source. The next key dates: 1 January – the deadline for the US President's decision on the chip export bill, and Korea's export data.",
-  "report_file": "history/history-25-12-2026.json",
+  "change_vs_previous": 0,
+  "headline": "Barometr bez zmian: 625/1000 – świąteczny weekend bez nowych danych rynkowych, zdarzeń kredytowych i zmian statusów.",
+  "headline_en": "Barometer unchanged at 625/1000 – a holiday weekend with no new market data, credit events or status changes.",
+  "summary": "Wynik pozostaje na poziomie 625/1000, tak jak w piątek. Rynki w USA i Hongkongu nie działały po Bożym Narodzeniu, a przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian prognoz inwestycji ani cenników modeli. Indeks cen wynajmu procesorów H100 (Ornn) jest o 14,5% niżej niż przed miesiącem, ale w tydzień odbił o 5,2%. Prognoza TrendForce o nadpodaży DRAM w 2027 r. nadal ma jedno źródło. 1 stycznia: decyzja prezydenta USA ws. ustawy o eksporcie chipów i eksport Korei.",
+  "summary_en": "The score stays at 625/1000, as on Friday. US and Hong Kong markets were closed after Christmas, and the news sweep brought no new credit events, capex guidance changes or model price-list changes. The H100 GPU rental price index (Ornn) is 14.5% lower than a month ago, but rebounded 5.2% over the week. TrendForce's forecast of DRAM oversupply in 2027 still has one source. 1 January: the US President's decision on the chip export bill and Korea's exports.",
+  "report_file": "history/history-26-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,154 +29,147 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Rynek obligacji USA zamknięty 25.12; ostatnie zamknięcie 24.12: 10Y 5,04% – 🟡."
+        "note": "Rynek obligacji USA zamknięty 25.12, 26.12 sobota; ostatnie zamknięcie 24.12: 10Y 5,04% – 🟡."
       },
       "A2": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Brak nowego odczytu premii AI ani spreadu IG (święto)."
+        "note": "Brak nowego odczytu premii AI ani spreadu IG (święto, weekend)."
       },
       "A3": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
         "note": "Brak nowego odczytu po 23.12 (3,55%); rynek zamknięty 25.12."
       },
       "A5": {
-        "date": "2026-12-25",
-        "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/",
+        "date": "2026-12-26",
+        "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
         "result": "unchanged",
-        "note": "Brak nowych rekordów CDS po porannym raporcie; w oknie tylko Oracle (4.12)."
+        "note": "Wyszukiwania „CDS record”, „credit default swaps”, „SoftBank CDS” XII 2026 bez nowych rekordów; w oknie tylko Oracle (4.12)."
       },
       "A6": {
-        "date": "2026-12-25",
-        "source": "https://www.paulweiss.com/insights/client-memos/private-credit-2026-year-in-review-2027-outlook",
+        "date": "2026-12-26",
+        "source": "https://blockspace.media/insight/bloomberg-cuts-neocloud-capex-forecast/",
         "result": "unchanged",
-        "note": "Brak nowych transakcji ABS/CMBS centrów danych."
+        "note": "Brak nowych transakcji, spreadów ABS/CMBS centrów danych ani wyłączeń; rozliczenie obligacji TeraWulf 28.12."
       },
       "A7": {
-        "date": "2026-12-25",
-        "source": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
+        "date": "2026-12-26",
+        "source": "https://blockspace.media/insight/nscale-monarch-campus-financing-pause/",
         "result": "unchanged",
-        "note": "Brak nowego odczytu rentowności długu neocloudów; pożyczka CoreWeave z 14.12 (A-, ok. 7,4%) to dług zabezpieczony w SPV – nie zmienia odczytu obligacji."
+        "note": "Brak nowego odczytu rentowności długu neocloudów po 24.12."
       },
       "A8": {
-        "date": "2026-12-25",
-        "source": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+        "date": "2026-12-26",
+        "source": "https://news.bloombergtax.com/bankruptcy-law/neocloud-industry-faces-shakeup-on-financing-pressure-bain-says",
         "result": "unchanged",
-        "note": "Brak nowych zdarzeń kredytowych od rana; Akamai nadal BB+."
+        "note": "Wyszukiwania „downgrade”, „refinancing”, „GPU-backed loan” XII 2026 bez nowych zdarzeń; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-25",
-        "source": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html",
+        "date": "2026-12-26",
+        "source": "https://techinsights.com/ja/node/62015",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu hiperskalerów; doniesienie NYT o zakupach SpaceX (23.12) nie dotyczy spółek z listy B1."
+        "note": "Brak zmian prognoz capeksu hiperskalerów ani chińskich platform."
       },
       "B2": {
-        "date": "2026-12-25",
-        "source": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/",
+        "date": "2026-12-26",
+        "source": "https://finance.yahoo.com/",
         "result": "unchanged",
-        "note": "Rynki USA i Korei zamknięte 25.12; brak nowego porównania."
+        "note": "Rynki USA 25.12 zamknięte, 26.12 sobota; brak nowego porównania."
       },
       "B4": {
-        "date": "2026-12-25",
-        "source": "https://ca.investing.com/indices/sse-star-50",
+        "date": "2026-12-26",
+        "source": "https://www.cnfin.com/gs-lb/detail/20261224/4513393_1.html",
         "result": "unchanged",
-        "note": "HSTECH zamknięty 25.12; brak potwierdzonego zamknięcia STAR 50 z 25.12 – status z 24.12."
+        "note": "Hongkong zamknięty 25–26.12; STAR 50 24.12: 1263,06 pkt (+1,35%; Xinhua Finance) – brak potwierdzonego zamknięcia 25.12; HSTECH −41,2% (24.12) → 🔴 bez zmian."
       },
       "B5": {
-        "date": "2026-12-25",
-        "source": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+        "date": "2026-12-26",
+        "source": "https://www.ncsl.org/state-legislatures-news/details/new-york-hits-pause-on-data-centers-will-other-states-follow",
         "result": "unchanged",
         "note": "Brak nowych moratoriów ani aktualizacji Cleanview."
       },
       "C5": {
-        "date": "2026-12-25",
-        "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
+        "date": "2026-12-26",
+        "source": "https://legiscan.com/US/bill/HB9442/",
         "result": "unchanged",
-        "note": "Brak nowych działań stanowych ani federalnych od rana."
+        "note": "Brak nowych działań stanowych; federalne projekty moratorium (S.4214, H.R.9442) nadal w komisjach."
       },
       "D1": {
-        "date": "2026-12-25",
-        "source": "https://blog.barrack.ai/gpu-rental-price-indexes-ornn-silicon-data-december-2026/",
+        "date": "2026-12-26",
+        "source": "https://data.ornn.com/markets/h100-sxm",
         "result": "unchanged",
-        "note": "Brak nowego rozliczenia Ornn/Silicon Data po porannym raporcie."
+        "note": "Ornn OCPI H100 (rozliczenie 25.12): 0,0% d/d, +5,2% w 7 dni, −14,5% w 30 dni – poniżej progu −15%; brak odczytu kontraktów → 🟡 bez zmian."
       },
       "D2": {
-        "date": "2026-12-25",
-        "source": "https://www.newsquawk.com/headlines/trendforce-expects-dram-market-to-move-into-mild-oversupply-in-2027-as-server-demand-forecast-is-revised-downwards",
+        "date": "2026-12-26",
+        "source": "https://www.trendforce.com/presscenter",
         "result": "unchanged",
-        "note": "Ponowne wyszukiwania (TrendForce + oversupply 2027; TrendForce press center grudzień) bez drugiego niezależnego źródła – odczyt nadal niepotwierdzony."
+        "note": "Brak nowych komunikatów TrendForce po 24.12; ponowne wyszukiwanie (TrendForce DRAM grudzień 2026, RDIMM) bez drugiego niezależnego źródła dla nadpodaży 2027 – odczyt nadal niepotwierdzony."
       },
       "D6": {
-        "date": "2026-12-25",
-        "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/south-korea039s-exports-hit-record-high-in-20-days-of-december-on-semiconductor-boom",
+        "date": "2026-12-26",
+        "source": "https://www.trendforce.com/presscenter",
         "result": "unchanged",
         "note": "Brak nowych danych; kolejne 1.01.2027."
       },
       "E2": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Rynek zamknięty 25.12; ostatnie zamknięcie 24.12: 0,19 pp – 🔴."
+        "note": "Rynek zamknięty 25.12, 26.12 sobota; ostatnie zamknięcie 24.12: 0,19 pp – 🔴."
       },
       "E3": {
-        "date": "2026-12-25",
-        "source": "https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12",
+        "date": "2026-12-26",
+        "source": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
         "result": "unchanged",
-        "note": "Brak nowych wypowiedzi Fed; rynek nadal wycenia podwyżkę w styczniu powyżej 50%."
+        "note": "Brak nowych wypowiedzi Fed; Kalshi nadal wycenia podwyżkę 27.01 powyżej 50%."
       },
       "E4": {
-        "date": "2026-12-25",
-        "source": "https://www.fxstreet.com/news/the-japanese-yen-has-gone-quiet-just-short-of-where-tokyo-last-stepped-in-202612222315",
+        "date": "2026-12-26",
+        "source": "https://tradingeconomics.com/japan/currency",
         "result": "unchanged",
-        "note": "USD/JPY w okolicach 161 przy niskiej płynności; brak ruchu jena > 3% – 🟡 bez zmian."
+        "note": "Brak nowego odczytu USD/JPY z ruchem > 3%; BoJ bez nowych decyzji → 🟡 bez zmian."
       },
       "F1": {
-        "date": "2026-12-25",
-        "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
+        "date": "2026-12-26",
+        "source": "https://www.sanders.senate.gov/wp-content/uploads/AI-Data-Center-Moratorium.-FINAL-Text.pdf",
         "result": "unchanged",
-        "note": "Moratoria NY i Oregon nadal w mocy; brak nowych."
+        "note": "Moratoria NY i Oregon nadal w mocy; brak moratorium federalnego (projekty w komisjach)."
       },
       "G2": {
-        "date": "2026-12-25",
-        "source": "https://thenewstack.io/gpt-5-6-api-price-cuts/",
+        "date": "2026-12-26",
+        "source": "https://markets.financialcontent.com/startribune/article/abnewswire-2026-12-21-llm-api-prices-november-2026-what-changed-and-which-models-got-cheaper",
         "result": "unchanged",
-        "note": "Brak nowych zmian cenników modeli frontier."
+        "note": "Brak nowych zmian cenników frontier; Straitly (21.12, dostawca bramki API – wtórne) pisze o ok. 20% tańszym najdroższym poziomie u dwóch laboratoriów – poniżej progu 30% dla 🔴."
       },
       "G3": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
         "note": "Brak nowego odczytu Ramp; nadal pominięty."
       },
       "G4": {
-        "date": "2026-12-25",
-        "source": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "date": "2026-12-26",
+        "source": "https://artificialanalysis.ai/",
         "result": "unchanged",
-        "note": "Brak nowej premiery open-weight od rana; luka 33,8% (AA v5.1)."
+        "note": "Brak nowej premiery open-weight po 24.12; luka 33,8% (AA v5.1)."
       }
     },
-    "reuters": [
-      {
-        "date": "2026-12-24",
-        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Reuters, przedruk Yahoo)",
-        "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
-        "signal": "D5"
-      }
-    ],
+    "reuters": [],
     "trendforce": [],
     "searches": {
       "A": 4,
       "B": 3,
       "C": 2,
-      "D": 4,
-      "E": 4,
-      "F": 1,
+      "D": 5,
+      "E": 3,
+      "F": 2,
       "G": 2
     }
   },
