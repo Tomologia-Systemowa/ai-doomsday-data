@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "report_type": "short",
   "score": 625,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "Wieczorem 26 grudnia bez zmian: 625/1000, w świąteczną sobotę brak nowych zdarzeń.",
-  "headline_en": "No change on the evening of 26 December: 625/1000, no new events on the holiday Saturday.",
-  "summary": "Wynik pozostaje na poziomie 625/1000, tak jak rano. W świąteczną sobotę rynki były zamknięte, a wieczorny przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian planów inwestycyjnych, cenników modeli ani nowych modeli otwartych. Indeks cen wynajmu procesorów H100 (Ornn) nadal jest o 14,5% niżej niż przed miesiącem. Prognoza TrendForce o nadpodaży DRAM w 2027 r. wciąż ma jedno źródło. W poniedziałek wracają notowania; 1 stycznia decyzja prezydenta USA ws. ustawy o eksporcie chipów i eksport Korei.",
-  "summary_en": "The score stays at 625/1000, as in the morning. Markets were closed on the holiday Saturday, and the evening news sweep brought no new credit events, changes to investment plans, model price lists or new open models. The H100 rental price index (Ornn) is still 14.5% lower than a month ago. TrendForce's forecast of a DRAM oversupply in 2027 still has a single source. Trading resumes on Monday; on 1 January, the US President's decision on the chip export bill and Korea's exports.",
-  "report_file": "history/history-26-12-2026.json",
+  "headline": "Niedziela 27 grudnia bez zmian: 625/1000, rynki zamknięte, brak nowych zdarzeń.",
+  "headline_en": "No change on Sunday 27 December: 625/1000, markets closed, no new events.",
+  "summary": "Wynik pozostaje na poziomie 625/1000, tak jak w sobotę. W weekend rynki były zamknięte, a przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian planów inwestycyjnych, obniżek cen modeli ani nowych modeli otwartych. Indeks cen wynajmu procesorów H100 (Ornn) jest o 16,6% niżej niż przed miesiącem. Prognoza TrendForce o nadpodaży DRAM w 2027 r. wciąż ma jedno źródło. W poniedziałek wracają notowania; do 1 stycznia decyzja prezydenta USA ws. ustawy o eksporcie chipów.",
+  "summary_en": "The score stays at 625/1000, as on Saturday. Markets were closed over the weekend, and the news sweep brought no new credit events, changes to investment plans, model price cuts or new open models. The H100 rental price index (Ornn) is 16.6% lower than a month ago. TrendForce's forecast of a DRAM oversupply in 2027 still has a single source. Trading resumes on Monday; by 1 January, the US President's decision on the chip export bill.",
+  "report_file": "history/history-27-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,148 +29,148 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Wieczór 26.12: sobota, brak nowego zamknięcia; ostatnie 24.12: 10Y 5,04% – 🟡."
+        "note": "Niedziela, brak nowego zamknięcia; ostatnie 24.12: 10Y 5,04% – 🟡."
       },
       "A2": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowego odczytu premii AI ani spreadu IG."
+        "note": "Brak nowego odczytu premii AI ani spreadu IG w weekend."
       },
       "A3": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowego odczytu po 23.12 (3,55%)."
+        "note": "Brak nowego odczytu FRED po 23.12 (3,55%)."
       },
       "A5": {
-        "date": "2026-12-26",
-        "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/",
+        "date": "2026-12-27",
+        "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
         "result": "unchanged",
-        "note": "Wieczór 26.12: wyszukiwanie „credit default swaps AI downgrade refinancing” XII 2026 bez nowych rekordów CDS; w oknie nadal tylko Oracle (4.12)."
+        "note": "Wyszukiwanie „CDS record credit default swaps AI” XII 2026 bez nowych rekordów; w oknie nadal Oracle (4.12)."
       },
       "A6": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://www.bis.org/publications/financing-ai-infrastructure-boom-on-and-off-balance-sheet-borrowing",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych transakcji, spreadów ABS/CMBS centrów danych ani wyłączeń."
+        "note": "Brak nowych transakcji, spreadów ABS/CMBS centrów danych ani wyłączeń; rozliczenie obligacji TeraWulf 28.12."
       },
       "A7": {
-        "date": "2026-12-26",
-        "source": "https://data.ornn.com/markets/h100-sxm",
+        "date": "2026-12-27",
+        "source": "https://capacityglobal.com/news/coreweaves-debt-hits-35bn/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowego odczytu kosztu długu neocloudów."
+        "note": "Brak nowego odczytu rentowności obligacji CoreWeave ani kosztu kredytów pod GPU."
       },
       "A8": {
-        "date": "2026-12-26",
-        "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/",
+        "date": "2026-12-27",
+        "source": "https://www.ctol.digital/news/nebius-bridge-loan-neocloud-capital-nvidia-commitments/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych obniżek ratingów, nieudanych refinansowań ani limitów wypłat; Akamai nadal BB+."
+        "note": "Wyszukiwanie „downgrade refinancing neocloud GPU-backed loan” XII 2026 bez nowych zdarzeń; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak zmian prognoz capeksu hiperskalerów ani chińskich platform."
+        "note": "Brak zmian prognoz capeksu hiperskalerów ani chińskich platform."
       },
       "B2": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://finance.yahoo.com/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: sobota, brak nowych notowań."
+        "note": "Weekend – brak notowań; ostatnie zamknięcie 24.12."
       },
       "B4": {
-        "date": "2026-12-26",
-        "source": "https://www.cnfin.com/gs-lb/detail/20261224/4513393_1.html",
+        "date": "2026-12-27",
+        "source": "https://www.hsi.com.hk/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: sobota, rynki zamknięte; HSTECH −41,2% (24.12) → 🔴 bez zmian."
+        "note": "Weekend – giełdy w Hongkongu i Szanghaju zamknięte; HSTECH −41,2% (24.12)."
       },
       "B5": {
-        "date": "2026-12-26",
-        "source": "https://governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
+        "date": "2026-12-27",
+        "source": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych moratoriów ani aktualizacji Cleanview."
+        "note": "Brak aktualizacji Cleanview; ustawa NY (podpisana 23.12) już ujęta."
       },
       "C5": {
-        "date": "2026-12-26",
-        "source": "https://legiscan.com/US/bill/HB9442/",
+        "date": "2026-12-27",
+        "source": "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych działań stanowych ani federalnych."
+        "note": "Ustawa NY (Responsible Data Center Development Act) już ujęta 24.12; brak nowych działań stanowych ani federalnych."
       },
       "D1": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://data.ornn.com/markets/h100-sxm",
         "result": "unchanged",
-        "note": "Wieczór 26.12: Ornn OCPI H100 nadal z rozliczeniem 25.12 (0,0% d/d, +5,2% w 7 dni, −14,5% w 30 dni); brak odczytu kontraktów → 🟡 bez zmian."
+        "note": "Ornn OCPI H100 (rozliczenie 26.12): −16,6% w 30 dni; brak odczytu kontraktów → 🟡 bez zmian."
       },
       "D2": {
-        "date": "2026-12-26",
-        "source": "https://www.trendforce.com/presscenter",
+        "date": "2026-12-27",
+        "source": "https://www.newsquawk.com/headlines/trendforce-expects-dram-market-to-move-into-mild-oversupply-in-2027-as-server-demand-forecast-is-revised-downwards",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych komunikatów TrendForce; ponowne wyszukiwanie („DRAM oversupply 2027 TrendForce”, „server DRAM orders cut”) znalazło tylko Newsquawk (22.12) i relacje z komunikatu 25.11 o napiętej podaży w 2027 r. – brak drugiego niezależnego źródła, odczyt nadal niepotwierdzony."
+        "note": "Ponowne wyszukiwanie (TrendForce 2027 nadpodaż DRAM, zamówienia CSP): nadal tylko Newsquawk/Cailian; komunikat TrendForce 25.11 mówi o napiętej podaży w 2027 r. – odczyt 🔴 nadal niepotwierdzony."
       },
       "D6": {
-        "date": "2026-12-26",
-        "source": "https://www.trendforce.com/presscenter",
+        "date": "2026-12-27",
+        "source": "https://www.customs.go.kr/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych danych; kolejne 1.01.2027."
+        "note": "Brak nowych danych celnych; eksport za grudzień 1.01."
       },
       "E2": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
         "result": "unchanged",
-        "note": "Wieczór 26.12: sobota; ostatnie zamknięcie 24.12: 0,19 pp – 🔴."
+        "note": "Brak nowego zamknięcia po 24.12 (0,19 pp)."
       },
       "E3": {
-        "date": "2026-12-26",
-        "source": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
+        "date": "2026-12-27",
+        "source": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych wypowiedzi Fed."
+        "note": "Brak nowych wypowiedzi Fed; posiedzenie 27.01."
       },
       "E4": {
-        "date": "2026-12-26",
-        "source": "https://www.babypips.com/news/headline-jpy-next-test-watch-yen-before-january-boj-meeting-2026-12-23",
+        "date": "2026-12-27",
+        "source": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych decyzji BoJ; USD/JPY ok. 161–162 (bez ruchu > 3%) → 🟡 bez zmian."
+        "note": "Brak nowej decyzji BoJ; Bloomberg (26.12, przez The Edge Singapore) – podwyżka nie umocniła trwale jena."
       },
       "F1": {
-        "date": "2026-12-26",
-        "source": "https://governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
+        "date": "2026-12-27",
+        "source": "https://newsweek.com/hochul-signs-strongest-data-center-crackdown-in-u-s-the-projects-at-risk-12868860",
         "result": "unchanged",
-        "note": "Wieczór 26.12: moratoria NY i Oregon nadal w mocy; brak moratorium federalnego."
+        "note": "Brak nowych moratoriów stanowych; NY i Oregon nadal poniżej 10% mocy."
       },
       "G2": {
-        "date": "2026-12-26",
-        "source": "https://markets.financialcontent.com/startribune/article/abnewswire-2026-12-21-llm-api-prices-november-2026-what-changed-and-which-models-got-cheaper",
+        "date": "2026-12-27",
+        "source": "https://venturebeat.com/ai/ai-price-wars-openai-cuts-gpt-5-6-luna-prices-by-80-as-model-competition-shifts-toward-cost/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowych zmian cenników modeli frontier."
+        "note": "Brak obniżek cen modeli frontier w grudniu."
       },
       "G3": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://ramp.com/data/ai-index",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowego odczytu Ramp; nadal pominięty."
+        "note": "Brak nowego odczytu Ramp."
       },
       "G4": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "https://artificialanalysis.ai/",
         "result": "unchanged",
-        "note": "Wieczór 26.12: brak nowej premiery open-weight po 24.12; luka 33,8% (AA v5.1)."
+        "note": "Brak nowego modelu open-weight po 24.12; luka 33,8% (AA v5.1)."
       }
     },
     "reuters": [],
     "trendforce": [],
     "searches": {
-      "A": 2,
+      "A": 3,
       "B": 2,
-      "C": 1,
-      "D": 3,
+      "C": 2,
+      "D": 5,
       "E": 1,
       "F": 1,
-      "G": 1
+      "G": 2
     }
   },
   "lasting_events": [
@@ -627,14 +627,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-26",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian. Rano 23.12: Ornn OCPI H100 (rozliczenie 22.12): −1,1% d/d, +2,2% w 7 dni, −4,1% w 30 dni – spot w miesiąc nadal w dół, ale daleko od progu −15%; brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian. Rano 24.12: Ornn OCPI H100 (rozliczenie 23.12): −7,5% d/d, −2,3% w 7 dni, −14,9% w 30 dni – spot w miesiąc tuż przy progu wczesnego ostrzeżenia (−15%), ale go nie przekroczył; blisko progu. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian.",
-      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged. Morning 23 Dec: Ornn OCPI H100 (22 Dec settlement): −1.1% d/d, +2.2% over 7 days, −4.1% over 30 days – spot still down on the month, but far from the −15% threshold; no contract-rate (1-year+) reading → 🟡 unchanged. Morning 24 Dec: Ornn OCPI H100 (settlement of 23 Dec): −7.5% d/d, −2.3% over 7 days, −14.9% over 30 days – spot over the month right at the early-warning threshold (−15%) but not past it; near threshold. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged.",
+      "note": "Ornn OCPI H100 (rozliczenie 20.12): +0,4% d/d, −7,7% w 7 dni, −9,3% w 30 dni (19.12: −5,8%) – spot nadal spada, ale wolniej niż 15% w miesiąc (próg wczesnego ostrzeżenia). Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Wieczór 21.12: brak nowego rozliczenia Ornn po 20.12 w wyszukiwaniach; brak odczytu kontraktów → 🟡 bez zmian. Rano 22.12: Ornn OCPI H100 (rozliczenie 21.12): +7,2% d/d, +4,1% w 7 dni, −2,4% w 30 dni – spadek spotu wyraźnie zwolnił; brak odczytu stawek kontraktowych → 🟡 bez zmian. Rano 23.12: Ornn OCPI H100 (rozliczenie 22.12): −1,1% d/d, +2,2% w 7 dni, −4,1% w 30 dni – spot w miesiąc nadal w dół, ale daleko od progu −15%; brak odczytu stawek kontraktowych (1 rok+) → 🟡 bez zmian. Rano 24.12: Ornn OCPI H100 (rozliczenie 23.12): −7,5% d/d, −2,3% w 7 dni, −14,9% w 30 dni – spot w miesiąc tuż przy progu wczesnego ostrzeżenia (−15%), ale go nie przekroczył; blisko progu. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian. Rano 27.12: Ornn OCPI H100 (rozliczenie 26.12, źródło pierwotne): +0,4% d/d, +1,5% w 7 dni, −16,6% w 30 dni – spot w miesiąc poniżej progu wczesnego ostrzeżenia (−15%), co samo w sobie daje 🟡; Barrack.ai (blog, 18.12): Ornn −19,5% od końca listopada przy Silicon Data +4,9% – rozbieżność indeksów. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów lub równoczesnego spadku spotu i kontraktów → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (20 Dec settlement): +0.4% d/d, −7.7% over 7 days, −9.3% over 30 days (19 Dec: −5.8%) – spot still falling, but by less than 15% a month (the early-warning threshold). No contract-rate (1-year+) reading; 🔴 requires falling contracts → 🟡 unchanged. Evening 21 Dec: no new Ornn settlement after 20 Dec in searches; no contract reading → 🟡 unchanged. Morning 22 Dec: Ornn OCPI H100 (21 Dec settlement): +7.2% d/d, +4.1% over 7 days, −2.4% over 30 days – the spot decline has slowed markedly; no contract-rate reading → 🟡 unchanged. Morning 23 Dec: Ornn OCPI H100 (22 Dec settlement): −1.1% d/d, +2.2% over 7 days, −4.1% over 30 days – spot still down on the month, but far from the −15% threshold; no contract-rate (1-year+) reading → 🟡 unchanged. Morning 24 Dec: Ornn OCPI H100 (settlement of 23 Dec): −7.5% d/d, −2.3% over 7 days, −14.9% over 30 days – spot over the month right at the early-warning threshold (−15%) but not past it; near threshold. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged. Morning 27 Dec: Ornn OCPI H100 (26 Dec settlement, primary source): +0.4% d/d, +1.5% over 7 days, −16.6% over 30 days – spot over the month below the early-warning threshold (−15%), which on its own gives 🟡; Barrack.ai (blog, 18 Dec): Ornn −19.5% since end-November while Silicon Data +4.9% – the indices diverge. No contract-rate (1-year+) reading; 🔴 requires falling contracts or spot and contracts falling together → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
