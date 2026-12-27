@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T07:55:40+01:00",
+  "updated_at": "2026-12-27T21:54:45+01:00",
   "entry": {
     "kind": "short",
     "score": 625,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "Niedziela 27 grudnia bez zmian: 625/1000, rynki zamknięte, brak nowych zdarzeń.",
-    "headline_en": "No change on Sunday 27 December: 625/1000, markets closed, no new events."
+    "headline": "Niedziela 27 grudnia wieczorem bez zmian: 625/1000, rynki zamknięte, brak nowych zdarzeń.",
+    "headline_en": "Sunday 27 December evening unchanged: 625/1000, markets closed, no new events."
   },
   "events": [],
   "report": {
-    "summary": "Wynik pozostaje na poziomie 625/1000, tak jak w sobotę. W weekend rynki były zamknięte, a przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian planów inwestycyjnych, obniżek cen modeli ani nowych modeli otwartych. Indeks cen wynajmu procesorów H100 (Ornn) jest o 16,6% niżej niż przed miesiącem. Prognoza TrendForce o nadpodaży DRAM w 2027 r. wciąż ma jedno źródło. W poniedziałek wracają notowania; do 1 stycznia decyzja prezydenta USA ws. ustawy o eksporcie chipów.",
-    "summary_en": "The score stays at 625/1000, as on Saturday. Markets were closed over the weekend, and the news sweep brought no new credit events, changes to investment plans, model price cuts or new open models. The H100 rental price index (Ornn) is 16.6% lower than a month ago. TrendForce's forecast of a DRAM oversupply in 2027 still has a single source. Trading resumes on Monday; by 1 January, the US President's decision on the chip export bill.",
+    "summary": "Wynik pozostaje na poziomie 625/1000, tak jak w porannym raporcie. Niedzielny wieczorny przegląd wiadomości nie przyniósł nowych zdarzeń kredytowych, zmian planów inwestycyjnych, nowych ograniczeń dla centrów danych ani nowych modeli otwartych. Indeks cen wynajmu procesorów H100 (Ornn) jest o 16,6% niżej niż przed miesiącem. Prognoza TrendForce o nadpodaży DRAM w 2027 r. wciąż ma jedno źródło. W poniedziałek wracają notowania; do 1 stycznia decyzja prezydenta USA ws. ustawy o eksporcie chipów.",
+    "summary_en": "The score stays at 625/1000, as in the morning report. Sunday evening's news sweep brought no new credit events, changes to investment plans, new restrictions on data centers or new open models. The H100 rental price index (Ornn) is 16.6% lower than a month ago. The TrendForce forecast of DRAM oversupply in 2027 still has a single source. Trading resumes on Monday; the US President's decision on the chip export bill is due by 1 January.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -63,9 +63,9 @@
         },
         "A5": {
           "date": "2026-12-27",
-          "source": "https://www.risk.net/our-take/7965307/ai-has-taken-over-the-cds-market",
+          "source": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/",
           "result": "unchanged",
-          "note": "Wyszukiwanie „CDS record credit default swaps AI” XII 2026 bez nowych rekordów; w oknie nadal Oracle (4.12)."
+          "note": "Wieczorne wyszukiwanie „AI credit default swaps downgrade refinancing GPU-backed loan” XII 2026: najnowsze rekordy z listopada (poza oknem); w oknie nadal Oracle (4.12)."
         },
         "A6": {
           "date": "2026-12-27",
@@ -81,15 +81,15 @@
         },
         "A8": {
           "date": "2026-12-27",
-          "source": "https://www.ctol.digital/news/nebius-bridge-loan-neocloud-capital-nvidia-commitments/",
+          "source": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/",
           "result": "unchanged",
-          "note": "Wyszukiwanie „downgrade refinancing neocloud GPU-backed loan” XII 2026 bez nowych zdarzeń; Akamai nadal BB+."
+          "note": "Wieczorne wyszukiwanie bez nowych obniżek ratingów ani zdarzeń refinansowania; Akamai nadal BB+."
         },
         "B1": {
           "date": "2026-12-27",
           "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
           "result": "unchanged",
-          "note": "Brak zmian prognoz capeksu hiperskalerów ani chińskich platform."
+          "note": "Wieczorne wyszukiwanie „hyperscaler capex guidance” – brak nowych prognoz capeksu."
         },
         "B2": {
           "date": "2026-12-27",
@@ -113,19 +113,19 @@
           "date": "2026-12-27",
           "source": "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
           "result": "unchanged",
-          "note": "Ustawa NY (Responsible Data Center Development Act) już ujęta 24.12; brak nowych działań stanowych ani federalnych."
+          "note": "Brak nowych działań stanowych ani federalnych wobec centrów danych; wyszukiwanie „data center moratorium governor pause” bez nowych wyników."
         },
         "D1": {
           "date": "2026-12-27",
           "source": "https://data.ornn.com/markets/h100-sxm",
           "result": "unchanged",
-          "note": "Ornn OCPI H100 (rozliczenie 26.12): −16,6% w 30 dni; brak odczytu kontraktów → 🟡 bez zmian."
+          "note": "Ornn OCPI H100 (rozliczenie 26.12): −16,6% w 30 dni, bez nowego rozliczenia w niedzielę; brak odczytu kontraktów → 🟡 bez zmian."
         },
         "D2": {
           "date": "2026-12-27",
-          "source": "https://www.newsquawk.com/headlines/trendforce-expects-dram-market-to-move-into-mild-oversupply-in-2027-as-server-demand-forecast-is-revised-downwards",
+          "source": "https://iconnect007.com/article/152528/chinese-csp-demand-cuts-slow-memory-revenue-growth-outlook-for-2027/152525/smt",
           "result": "unchanged",
-          "note": "Ponowne wyszukiwanie (TrendForce 2027 nadpodaż DRAM, zamówienia CSP): nadal tylko Newsquawk/Cailian; komunikat TrendForce 25.11 mówi o napiętej podaży w 2027 r. – odczyt 🔴 nadal niepotwierdzony."
+          "note": "Ponowne wyszukiwanie wieczorne: brak nowego komunikatu TrendForce; przedruki komunikatu z 25.11 mówią o napiętej podaży DRAM w 2027 r., nadpodaż dotyczy NAND – odczyt 🔴 (Newsquawk) nadal niepotwierdzony."
         },
         "D6": {
           "date": "2026-12-27",
@@ -149,11 +149,11 @@
           "date": "2026-12-27",
           "source": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/",
           "result": "unchanged",
-          "note": "Brak nowej decyzji BoJ; Bloomberg (26.12, przez The Edge Singapore) – podwyżka nie umocniła trwale jena."
+          "note": "Brak nowej decyzji BoJ ani ruchu jena w weekend; wyszukiwanie „Bank of Japan yen carry trade SoftBank CDS” bez nowych odczytów."
         },
         "F1": {
           "date": "2026-12-27",
-          "source": "https://newsweek.com/hochul-signs-strongest-data-center-crackdown-in-u-s-the-projects-at-risk-12868860",
+          "source": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
           "result": "unchanged",
           "note": "Brak nowych moratoriów stanowych; NY i Oregon nadal poniżej 10% mocy."
         },
@@ -173,19 +173,19 @@
           "date": "2026-12-27",
           "source": "https://artificialanalysis.ai/",
           "result": "unchanged",
-          "note": "Brak nowego modelu open-weight po 24.12; luka 33,8% (AA v5.1)."
+          "note": "Wyszukiwanie wieczorne: ostatni model open-weight DeepSeek-V4.1-Flash (14.12) już ujęty; brak nowych po 24.12; luka 33,8% (AA v5.1)."
         }
       },
       "reuters": [],
       "trendforce": [],
       "searches": {
-        "A": 3,
-        "B": 2,
-        "C": 2,
-        "D": 5,
-        "E": 1,
-        "F": 1,
-        "G": 2
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 6,
+        "E": 2,
+        "F": 2,
+        "G": 3
       }
     },
     "lasting_events": [
