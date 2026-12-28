@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T08:02:57+01:00",
+  "updated_at": "2026-12-28T21:59:05+01:00",
   "entry": {
     "kind": "full",
     "score": 612,
@@ -16,8 +16,8 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "612/1000: TrendForce potwierdza słabszy popyt na pamięci w 2027 r., a obligacje CoreWeave odbijają.",
-    "headline_en": "612/1000: TrendForce confirms weaker memory demand in 2027, while CoreWeave bonds rebound."
+    "headline": "612/1000 bez zmian wieczorem: chińskie spółki technologiczne tracą 3,5% po wejściu w życie amerykańskiej ustawy o eksporcie chipów.",
+    "headline_en": "612/1000 unchanged in the evening: Chinese tech stocks lose 3.5% after the US chip export law is allowed to take effect."
   },
   "events": [
     {
@@ -42,38 +42,38 @@
     }
   ],
   "report": {
-    "summary": "Barometr pokazuje 612/1000, o 13 punktów mniej niż w niedzielę (625). Dwie zmiany idą w przeciwne strony. TrendForce, firma badająca rynek pamięci, potwierdził na własnej stronie, że obniżył prognozę popytu na pamięci DRAM na 2027 r.: amerykańskie ograniczenia eksportu chipów zmniejszyły zakupy serwerów, zwłaszcza w Chinach. Z kolei obligacje CoreWeave, firmy wynajmującej moce obliczeniowe dla AI, odbiły – ich rentowność spadła z ok. 17,5% do ok. 15%, więc dopłata za jej dług wobec bezpiecznych firm zmalała z ok. 11,5 do ok. 9,3 punktu procentowego. Bloomberg podał, że SoftBank wstrzymał wejście na giełdę spółki budującej kampus centrów danych dla OpenAI w Ohio. Prezydent USA nie podpisze ustawy o kontroli eksportu chipów, ale pozwoli jej wejść w życie 1 stycznia. TrendForce obniża prognozę popytu na pamięci na 2027 r., a ceny kontraktowe DRAM w tym kwartale rosną o 10–15%.",
-    "summary_en": "The barometer shows 612/1000, 13 points lower than on Sunday (625). Two changes pull in opposite directions. TrendForce, a memory-market research firm, confirmed on its own website that it has lowered its forecast for DRAM memory demand in 2027: US chip export controls have reduced server purchases, especially in China. Meanwhile, bonds of CoreWeave, a company renting out AI computing capacity, rebounded – their yield fell from about 17.5% to about 15%, so the extra cost of its debt over safe companies narrowed from about 11.5 to about 9.3 percentage points. Bloomberg reported that SoftBank has put on hold the stock-market listing of the company building a data-center campus for OpenAI in Ohio. The US President will not sign the chip export-control bill but will let it take effect on 1 January. TrendForce cuts its forecast for memory demand in 2027, while DRAM contract prices are rising by 10–15% this quarter.",
-    "curve_comment": "Ostatnie zamknięcie (24.12): 2Y 4,85%, 10Y 5,04%, spread 0,19 pp. W tydzień obie rentowności wzrosły równolegle (2Y +4 pb, 10Y +5 pb), co zaostrza warunki finansowe; w miesiąc 2Y wzrosła o 22 pb, a 10Y o 13 pb – spłaszczenie przez wzrost krótkiego końca, czyli rynek wycenia dalsze podwyżki Fed (FedWatch ok. 85% na styczeń). Oba okresy wskazują zaostrzenie → 🔴.",
-    "curve_comment_en": "Last close (24 Dec): 2Y 4.85%, 10Y 5.04%, spread 0.19 pp. Over the week both yields rose in parallel (2Y +4 bp, 10Y +5 bp), which tightens financial conditions; over the month the 2Y rose by 22 bp and the 10Y by 13 bp – flattening via the short end, i.e. the market prices further Fed hikes (FedWatch about 85% for January). Both periods point to tightening → 🔴.",
+    "summary": "Barometr pokazuje 612/1000 – tyle samo co w porannym raporcie i o 13 punktów mniej niż w niedzielę (625). Wieczorny przegląd nie zmienił żadnego statusu. Najmocniej poruszyła się giełda w Hongkongu: indeks Hang Seng Tech, czyli największe chińskie spółki technologiczne, spadł w pierwszej sesji po świętach o 3,48% i jest już o ok. 43% niżej niż na tegorocznym szczycie. Inwestorzy zareagowali na to, że prezydent USA pozwoli wejść w życie ustawie zaostrzającej kontrolę eksportu chipów do Chin, a Pekin zapowiada odwet. Akcje producentów chipów spadły też w USA. Rentowność 10-letnich obligacji USA pozostała na poziomie 5,04%, a jen osłabł do ok. 162,7 za dolara. Financial Times napisał, że koszt ubezpieczenia długu kilku dużych firm technologicznych od niewypłacalności (CDS) osiągnął nowe szczyty, ale bez dat i poziomów, więc na razie się nie liczy.",
+    "summary_en": "The barometer shows 612/1000 – the same as in the morning report and 13 points lower than on Sunday (625). The evening review changed no status. The biggest move came from the Hong Kong stock market: the Hang Seng Tech index, i.e. the largest Chinese technology companies, fell 3.48% in the first session after the holidays and is now about 43% below this year's peak. Investors reacted to the US President letting a law tightening chip export controls to China take effect, while Beijing promises retaliation. Chipmakers' shares also fell in the US. The US 10-year Treasury yield stayed at 5.04%, and the yen weakened to about 162.7 per dollar. The Financial Times wrote that the cost of insuring several large tech companies' debt against default (CDS) reached new highs, but without dates or levels, so it does not count for now.",
+    "curve_comment": "Zamknięcie 28.12: 2Y 4,85%, 10Y 5,04%, spread 0,19 pp – bez zmian wobec 24.12. W tydzień krzywa lekko się wystromiła przez wzrost 10Y (+2 pb przy 2Y −1 pb), co zaostrza warunki finansowe; w miesiąc 2Y wzrosła o 16 pb, a 10Y o 10 pb – spłaszczenie przez wzrost krótkiego końca, zgodne z wyceną podwyżki Fed w styczniu (ok. 85–86%). Oba okresy wskazują zaostrzenie → 🔴.",
+    "curve_comment_en": "28 Dec close: 2Y 4.85%, 10Y 5.04%, spread 0.19 pp – unchanged from 24 Dec. Over a week the curve steepened slightly via a rising 10Y (+2 bp with 2Y −1 bp), which tightens financial conditions; over a month 2Y rose 16 bp and 10Y 10 bp – flattening via the short end, consistent with pricing of a January Fed hike (about 85–86%). Both periods point to tightening → 🔴.",
     "category_comments": {
       "A": {
-        "comment": "Dług 227,78/300: spada wraz z A7 (⚫⚫→⚫ po odbiciu obligacji CoreWeave), ale trwała obniżka Akamai do poziomu spekulacyjnego, poszerzające się spready ABS centrów danych i rekord CDS Oracle w oknie miesiąca utrzymują kategorię wysoko.",
-        "comment_en": "Debt 227.78/300: lower with A7 (⚫⚫→⚫ after CoreWeave bonds rebounded), but the lasting Akamai downgrade to speculative grade, widening data-center ABS spreads and Oracle's CDS record within the month window keep the category high."
+        "comment": "Dług 227,78/300 bez zmian: trwała obniżka Akamai do poziomu spekulacyjnego, poszerzające się spready ABS centrów danych, premia CoreWeave powyżej 800 pb i rekord CDS Oracle w oknie miesiąca; spread high yield 3,53% tuż nad progiem 🟢.",
+        "comment_en": "Debt 227.78/300 unchanged: the lasting Akamai downgrade to speculative grade, widening data-center ABS spreads, a CoreWeave premium above 800 bp and Oracle's CDS record within the month window; the high-yield spread at 3.53% is just above the 🟢 threshold."
       },
       "B": {
-        "comment": "Capex i przepływy 97,5/150: ujemny łączny FCF Wielkiej Czwórki i ponad 40-procentowe przeceny Hang Seng Tech oraz 41% planowanych mocy zagrożonych politycznie przy wciąż rosnących prognozach capeksu.",
-        "comment_en": "Capex and cash flows 97.5/150: negative combined Big Four FCF, Hang Seng Tech down more than 40% and 41% of planned capacity at political risk, while capex guidance is still rising."
+        "comment": "Capex i przepływy 97,5/150: ujemny łączny FCF Wielkiej Czwórki w III kw., Hang Seng Tech −43,3% od szczytu (blisko progu ⚫) i 41% planowanych mocy w stanach z pauzą; prognozy capeksu bez cięć.",
+        "comment_en": "Capex and cash flows 97.5/150: negative combined Big Four FCF in Q3, Hang Seng Tech −43.3% from its peak (near the ⚫ threshold) and 41% of planned capacity in states with a pause; no capex guidance cuts."
       },
       "C": {
-        "comment": "Popyt i adopcja 61,96/150: adopcja (Ramp, BTOS) stabilna, wynik niesie opór polityczny (C5 na maksimum, nowe trwałe zdarzenie w Nowym Jorku).",
-        "comment_en": "Demand and adoption 61.96/150: adoption (Ramp, BTOS) stable; the score is carried by political backlash (C5 at its maximum, a new lasting event in New York)."
+        "comment": "Popyt i adopcja 61,96/150: wydatki firm na AI i odsetek firm używających AI stabilne, a punkty wynikają głównie z sześciu obowiązujących stanowych przepisów ograniczających ulgi dla centrów danych.",
+        "comment_en": "Demand and adoption 61.96/150: corporate AI spend and the share of firms using AI are stable; the points come mainly from six state measures in force curbing data-center tax breaks."
       },
       "D": {
-        "comment": "Sprzęt 45/150: wzrost przez D2 – TrendForce obniżył prognozę popytu na bity DRAM na 2027 r. (cięcia chińskich CSP po regułach BIS); stawki spot H100 słabe, wąskie gardła i eksport Korei nadal silne.",
-        "comment_en": "Hardware 45/150: up on D2 – TrendForce lowered its 2027 DRAM bit-demand forecast (Chinese CSP cuts after the BIS rules); H100 spot rates weak, bottlenecks and Korean exports still strong."
+        "comment": "Sprzęt 45/150: TrendForce obniżył prognozę popytu na bity DRAM na 2027 r., stawki spot H100 słabną; zapasy pamięci, eksport chipów z Korei i wąskie gardła bez oznak nadpodaży.",
+        "comment_en": "Hardware 45/150: TrendForce lowered its 2027 DRAM bit-demand forecast and H100 spot rates are weakening; memory inventories, Korea's chip exports and bottlenecks show no sign of oversupply."
       },
       "E": {
-        "comment": "Makro 80/100: grudniowa podwyżka Fed, wyceniana kolejna w styczniu i zaostrzająca się krzywa; BoJ po podwyżce przy słabym jenie.",
-        "comment_en": "Macro 80/100: the December Fed hike, another priced for January and a tightening curve; the BoJ after a hike with a weak yen."
+        "comment": "Makro 80/100: grudniowa podwyżka Fed i ok. 85–86% szans na kolejną w styczniu, krzywa w trybie zaostrzenia, BoJ po podwyżce przy słabym jenie.",
+        "comment_en": "Macro 80/100: the December Fed hike and about 85–86% odds of another in January, the curve in tightening mode, the BoJ after a hike with a weak yen."
       },
       "F": {
-        "comment": "Energia i infrastruktura 50/50: moratoria w Nowym Jorku (przedłużone ustawą) i Oregonie plus lokalne pauzy; poniżej progu q150 (10% mocy).",
-        "comment_en": "Power and infrastructure 50/50: moratoria in New York (extended by law) and Oregon plus local pauses; below the q150 threshold (10% of capacity)."
+        "comment": "Energia i infrastruktura 50/50: moratoria w Nowym Jorku i Oregonie nadal w mocy.",
+        "comment_en": "Power and infrastructure 50/50: the New York and Oregon moratoria remain in force."
       },
       "G": {
-        "comment": "Ceny tokenów i modele open-weight 49,99/100: spadające ceny tokenów przy płaskich wydatkach, jedna obniżka frontier w oknie kwartału (wygasa 29.12) i luka open-weight ok. 4 miesięcy.",
-        "comment_en": "Token prices and open-weight models 49.99/100: falling token prices with flat spend, one frontier cut in the quarter window (expires 29 Dec) and an open-weight gap of about 4 months."
+        "comment": "Ceny tokenów i modele open-weight 49,99/100: spadające ceny tokenów, obniżka ceny modelu frontier w kwartale i luka ok. 34% między najlepszym modelem zamkniętym a otwartym.",
+        "comment_en": "Token prices and open-weight models 49.99/100: falling token prices, a frontier model price cut within the quarter and a gap of about 34% between the best closed and open model."
       }
     },
     "top_signals": [
@@ -95,18 +95,19 @@
       "checked": {
         "A1": {
           "date": "2026-12-28",
-          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged"
+          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+          "result": "changed"
         },
         "A2": {
           "date": "2026-12-28",
-          "source": "https://www.lseg.com/en/insights/ftse-russell/ais-borrowing-boom-what-it-means-for-bond-indices",
+          "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged"
         },
         "A3": {
           "date": "2026-12-28",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "result": "unchanged"
+          "result": "changed",
+          "note": "Nowy odczyt FRED (24.12), status bez zmian."
         },
         "A4": {
           "date": "2026-12-28",
@@ -122,12 +123,12 @@
         "A6": {
           "date": "2026-12-28",
           "source": "https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/",
-          "result": "changed"
+          "result": "unchanged"
         },
         "A7": {
           "date": "2026-12-28",
           "source": "https://bondterminal.com/issuers/coreweave-inc",
-          "result": "changed"
+          "result": "unchanged"
         },
         "A8": {
           "date": "2026-12-28",
@@ -142,7 +143,7 @@
         "B2": {
           "date": "2026-12-28",
           "source": "https://historyofmarket.com/mag7/performance/",
-          "result": "changed"
+          "result": "unchanged"
         },
         "B3": {
           "date": "2026-12-28",
@@ -151,8 +152,8 @@
         },
         "B4": {
           "date": "2026-12-28",
-          "source": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/",
-          "result": "unchanged"
+          "source": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
+          "result": "changed"
         },
         "B5": {
           "date": "2026-12-28",
@@ -183,17 +184,17 @@
         "C5": {
           "date": "2026-12-28",
           "source": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
-          "result": "changed"
+          "result": "unchanged"
         },
         "D1": {
           "date": "2026-12-28",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed"
+          "result": "unchanged"
         },
         "D2": {
           "date": "2026-12-28",
           "source": "https://www.trendforce.com/research/download/RP261218KL",
-          "result": "changed"
+          "result": "unchanged"
         },
         "D3": {
           "date": "2026-12-28",
@@ -222,8 +223,8 @@
         },
         "E2": {
           "date": "2026-12-28",
-          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "result": "unchanged"
+          "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+          "result": "changed"
         },
         "E3": {
           "date": "2026-12-28",
@@ -232,7 +233,7 @@
         },
         "E4": {
           "date": "2026-12-28",
-          "source": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+          "source": "https://tradingeconomics.com/japan/currency",
           "result": "changed"
         },
         "F1": {
@@ -265,9 +266,21 @@
       "reuters": [
         {
           "date": "2026-12-27",
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "url": "https://www.marketscreener.com/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-ce7959dbdc88f624",
-          "signal": null
+          "title": "SK Hynix starts production of next-generation HBM4E chips",
+          "url": "https://www.manilatimes.net/2026/12/28/business/foreign-business/sk-hynix-starts-making-hbm4e-chips/2497962",
+          "signal": "D5"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "China warns of resolute countermeasures against new U.S. chip export rules",
+          "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+          "signal": "D5"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+          "url": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
+          "signal": "A8"
         },
         {
           "date": "2026-12-28",
@@ -278,26 +291,26 @@
       ],
       "trendforce": [
         {
-          "date": "2026-12-21",
-          "title": "2027 Memory Outlook: BIS Rules Ease Memory Shortage",
-          "url": "https://www.trendforce.com/research/download/RP261218KL",
+          "date": "2026-12-23",
+          "title": "2027 AI server shipment growth forecast lowered to 28–29% on stricter US export controls",
+          "url": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
           "signal": "D2"
         },
         {
           "date": "2026-12-24",
-          "title": "Memory Outlook 2027: BIS Curbs Strain LTAs",
-          "url": "https://www.trendforce.com/research/download/RP261223JX",
-          "signal": "D2"
+          "title": "Samsung poised to regain HBM revenue leadership in 2027",
+          "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+          "signal": "D5"
         }
       ],
       "searches": {
-        "A": 9,
+        "A": 7,
         "B": 6,
-        "C": 5,
-        "D": 7,
-        "E": 3,
-        "F": 4,
-        "G": 3
+        "C": 3,
+        "D": 6,
+        "E": 4,
+        "F": 2,
+        "G": 1
       }
     },
     "lasting_events": [
@@ -428,14 +441,14 @@
         "name_en": "US 10Y Treasury yield",
         "value": 5.04,
         "unit": "%",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "status": "yellow",
         "points": 27.78,
         "max_points": 55.56,
         "preliminary": false,
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury (zamknięcie 24.12, sesja skrócona; 25.12 rynki zamknięte – brak nowszego zamknięcia): 10Y 5,04% (23.12: 5,03%; 17.12: 4,99%). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 21 pb.",
-        "note_en": "Treasury (24 Dec close, shortened session; markets closed 25 Dec – no newer close): 10Y 5.04% (23 Dec: 5.03%; 17 Dec: 4.99%). Within 4.5–5.25% → 🟡 unchanged; 21 bp below the 🔴 threshold.",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+        "note": "Treasury (zamknięcie 28.12): 10Y 5,04% – bez zmian wobec 24.12 (21.12: 5,02%; 17.12: 4,99%); FRED DGS10 z opóźnieniem (ostatnio 22.12: 5,02%). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 21 pb.",
+        "note_en": "Treasury (28 Dec close): 10Y 5.04% – unchanged from 24 Dec (21 Dec: 5.02%; 17 Dec: 4.99%); FRED DGS10 lags (latest 22 Dec: 5.02%). Within 4.5–5.25% → 🟡 unchanged; 21 bp below the 🔴 threshold.",
         "status_since": "2026-10-08",
         "status_prev": "red"
       },
@@ -452,8 +465,8 @@
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://www.lseg.com/en/insights/ftse-russell/ais-borrowing-boom-what-it-means-for-bond-indices",
-        "note": "Ostatni potwierdzony odczyt premii AI: 33 pb (FTSE Russell/LSEG, dane do 21.10) → 🟡. Spread całego rynku IG (FRED BAMLC0A0CM) 23.12: 0,96% (17.12: 0,99%). Przegląd 28.12 bez nowego poziomu premii AI wobec całego rynku IG → 🟡 bez zmian. Odczyt wygaśnie po 90 dniach (19.01.2027).",
-        "note_en": "Last confirmed AI premium reading: 33 bp (FTSE Russell/LSEG, data to 21 Oct) → 🟡. Whole IG market spread (FRED BAMLC0A0CM) 23 Dec: 0.96% (17 Dec: 0.99%). The 28 Dec sweep found no new AI premium over the whole IG market → 🟡 unchanged. The reading goes stale after 90 days (19 Jan 2027).",
+        "note": "Ostatni potwierdzony odczyt premii AI: 33 pb (FTSE Russell/LSEG, dane do 21.10) → 🟡. Spread całego rynku IG (FRED BAMLC0A0CM) 24.12: 0,96% (23.12: 0,96%; 17.12: 0,99%). Wieczorny przegląd 28.12 bez nowego poziomu premii AI wobec całego rynku IG → 🟡 bez zmian. Odczyt wygaśnie po 90 dniach (19.01.2027).",
+        "note_en": "Last confirmed AI premium reading: 33 bp (FTSE Russell/LSEG, data to 21 Oct) → 🟡. Whole IG market spread (FRED BAMLC0A0CM) 24 Dec: 0.96% (23 Dec: 0.96%; 17 Dec: 0.99%). The evening 28 Dec sweep found no new AI premium over the whole IG market → 🟡 unchanged. The reading goes stale after 90 days (19 Jan 2027).",
         "status_since": "2026-10-31",
         "status_prev": "skipped"
       },
@@ -464,14 +477,14 @@
         "name_en": "High-yield spread",
         "value": null,
         "unit": "%",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "status": "yellow",
         "points": 22.22,
         "max_points": 44.44,
         "preliminary": false,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "note": "FRED BAMLH0A0HYM2 23.12: 3,55% (22.12: 3,58%; 18.12: 3,65%; 17.12: 3,71%); po świętach brak nowszego odczytu (strona zaktualizowana 24.12). W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 5 pb nad progiem 🟢.",
-        "note_en": "FRED BAMLH0A0HYM2 23 Dec: 3.55% (22 Dec: 3.58%; 18 Dec: 3.65%; 17 Dec: 3.71%); no newer reading after the holiday (page updated 24 Dec). Within 3.5–5% → 🟡 unchanged; near threshold – 5 bp above the 🟢 threshold.",
+        "note": "FRED BAMLH0A0HYM2 24.12: 3,53% (23.12: 3,55%; 22.12: 3,58%; 17.12: 3,71%); brak nowszego odczytu. W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 3 pb nad progiem 🟢.",
+        "note_en": "FRED BAMLH0A0HYM2 24 Dec: 3.53% (23 Dec: 3.55%; 22 Dec: 3.58%; 17 Dec: 3.71%); no newer reading. Within 3.5–5% → 🟡 unchanged; near threshold – 3 bp above the 🟢 threshold.",
         "status_since": "2026-12-07",
         "status_prev": "green"
       },
@@ -506,8 +519,8 @@
         "max_points": 38.89,
         "preliminary": false,
         "source": "https://www.newsquawk.com/headlines/oracle-orcl-cds-hit-a-fresh-record-high",
-        "note": "Okno miesiąca 29.11–28.12: jedyny emitent z rekordem 5-letniego CDS to Oracle (4.12, 384,87 pb; CNBC, Newsquawk), później ok. 376–400 pb (AmCompute 15.12, Tikr 11.12 – wtórne). CoreWeave ok. 1294 pb 15.12 – bez nowego rekordu (25.11: 1314 pb). SoftBank ok. 585–605 pb (początek–połowa XII) – najwyżej od 2009 r., nie rekord. Wyszukiwania 28.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026) bez nowych rekordów. 1 emitent → 🟡 bez zmian; rekord Oracle wypada z okna 4.01.2027. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
-        "note_en": "Month window 29 Nov–28 Dec: the only issuer with a record 5-year CDS is Oracle (4 Dec, 384.87 bp; CNBC, Newsquawk), later about 376–400 bp (AmCompute 15 Dec, Tikr 11 Dec – secondary). CoreWeave about 1,294 bp on 15 Dec – no new record (25 Nov: 1,314 bp). SoftBank about 585–605 bp (early to mid-Dec) – highest since 2009, not a record. 28 Dec searches ('CDS record', 'SoftBank CDS', 'credit default swaps' Dec 2026) found no new records. 1 issuer → 🟡 unchanged; Oracle's record leaves the window on 4 Jan 2027. CoreWeave has contracts with Anthropic – potential conflict of interest.",
+        "note": "Okno miesiąca 29.11–28.12: jedyny emitent z rekordem 5-letniego CDS to Oracle (4.12, 384,87 pb; CNBC, Newsquawk), później ok. 376–400 pb (AmCompute 15.12, Tikr 11.12 – wtórne). CoreWeave ok. 1294 pb 15.12 – bez nowego rekordu (25.11: 1314 pb). SoftBank ok. 585–605 pb (początek–połowa XII) – najwyżej od 2009 r., nie rekord. Wyszukiwania 28.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026) bez nowych rekordów. 1 emitent → 🟡 bez zmian; rekord Oracle wypada z okna 4.01.2027. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów. Wieczorny przegląd 28.12 (nota): FT (27.12; przedruki Archyde, Zhitong/Longbridge, TokenPost – jedno źródło) pisze, że w grudniu CDS Oracle przekroczył 420 pb, a CDS Alphabetu, Amazona i Mety „osiągnęły nowe szczyty” – bez poziomów i dat dla tych trzech emitentów; The Capex Report (21.12): Meta 111 pb, Alphabet 84 pb, Amazon 84 pb, „poniżej szczytów”. Dwa ukierunkowane wyszukiwania (emitent + „CDS record” + XII 2026) nie dały datowanego odczytu rekordu tych trzech firm w oknie – odczyt niedatowany nie liczy się; ponowna kontrola w kolejnym raporcie. SoftBank ok. 600 pb – najwyżej od 2009 r., nie rekord.",
+        "note_en": "Month window 29 Nov–28 Dec: the only issuer with a record 5-year CDS is Oracle (4 Dec, 384.87 bp; CNBC, Newsquawk), later about 376–400 bp (AmCompute 15 Dec, Tikr 11 Dec – secondary). CoreWeave about 1,294 bp on 15 Dec – no new record (25 Nov: 1,314 bp). SoftBank about 585–605 bp (early to mid-Dec) – highest since 2009, not a record. 28 Dec searches ('CDS record', 'SoftBank CDS', 'credit default swaps' Dec 2026) found no new records. 1 issuer → 🟡 unchanged; Oracle's record leaves the window on 4 Jan 2027. CoreWeave has contracts with Anthropic – potential conflict of interest. Evening 28 Dec sweep (note): the FT (27 Dec; reprinted by Archyde, Zhitong/Longbridge, TokenPost – one source) writes that Oracle CDS topped 420 bp in December and that Alphabet, Amazon and Meta CDS \"reached new highs\" – with no levels or dates for those three issuers; The Capex Report (21 Dec): Meta 111 bp, Alphabet 84 bp, Amazon 84 bp, \"below their highs\". Two targeted searches (issuer + \"CDS record\" + Dec 2026) found no dated record reading for these three within the window – an undated reading does not count; to be re-checked in the next report. SoftBank about 600 bp – highest since 2009, not a record.",
         "conflict_of_interest": true,
         "status_since": "2026-12-25",
         "status_prev": "red"
@@ -603,8 +616,8 @@
         "max_points": 25.0,
         "preliminary": false,
         "source": "https://historyofmarket.com/mag7/performance/",
-        "note": "USA: Wspaniała Siódemka razem +0,6% od początku roku do 24.12 wobec +9,8% S&P 500 (indeks całkowitego zwrotu; History of Market) → ok. −9,2 pp; Visual Capitalist (do 21.12): średnio +0,4% wobec +7,4% (−7 pp); 24/7 Wall St (26.12): Nvidia −24,0% od początku roku (141,83 USD, 24.12), S&P 500 +8,6%, RSP +13,7%. Różnica 7–9 pp, poniżej progu 10 pp – blisko progu. Korea: KOSPI 28.12 rano ok. −1,2% (5181,61; SK hynix −3,1%, Samsung −2,0%; The Korea Times), porównanie od początku roku niepoliczone; Japonia: brak porównania. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian.",
-        "note_en": "US: the Magnificent Seven together +0.6% year to date to 24 Dec versus +9.8% for the S&P 500 (total return; History of Market) → about −9.2 pp; Visual Capitalist (to 21 Dec): average +0.4% versus +7.4% (−7 pp); 24/7 Wall St (26 Dec): Nvidia −24.0% year to date (USD 141.83, 24 Dec), S&P 500 +8.6%, RSP +13.7%. Gap 7–9 pp, below the 10 pp threshold – near threshold. Korea: KOSPI on the morning of 28 Dec about −1.2% (5,181.61; SK hynix −3.1%, Samsung −2.0%; The Korea Times), year-to-date comparison not computed; Japan: no comparison. Highest-risk available measure – US → 🟡 unchanged.",
+        "note": "USA: Wspaniała Siódemka razem +0,6% od początku roku do 24.12 wobec +9,8% S&P 500 (indeks całkowitego zwrotu; History of Market) → ok. −9,2 pp; Visual Capitalist (do 21.12): średnio +0,4% wobec +7,4% (−7 pp); 24/7 Wall St (26.12): Nvidia −24,0% od początku roku (141,83 USD, 24.12), S&P 500 +8,6%, RSP +13,7%. Różnica 7–9 pp, poniżej progu 10 pp – blisko progu. Korea: KOSPI 28.12 rano ok. −1,2% (5181,61; SK hynix −3,1%, Samsung −2,0%; The Korea Times), porównanie od początku roku niepoliczone; Japonia: brak porównania. Najbardziej ryzykowna dostępna miara – USA → 🟡 bez zmian. Sesja 28.12 (nota): Nasdaq −0,8–1,0%, S&P 500 ok. −0,5–0,6%, Nvidia ok. −1,6–2,2% (Investing.com, Yahoo Finance – wtórne, różne momenty sesji) po wejściu w życie ustawy o kontroli eksportu chipów i ataku USA na Kubę; brak pełnego odczytu YTD na 28.12 – status bez zmian.",
+        "note_en": "US: the Magnificent Seven together +0.6% year to date to 24 Dec versus +9.8% for the S&P 500 (total return; History of Market) → about −9.2 pp; Visual Capitalist (to 21 Dec): average +0.4% versus +7.4% (−7 pp); 24/7 Wall St (26 Dec): Nvidia −24.0% year to date (USD 141.83, 24 Dec), S&P 500 +8.6%, RSP +13.7%. Gap 7–9 pp, below the 10 pp threshold – near threshold. Korea: KOSPI on the morning of 28 Dec about −1.2% (5,181.61; SK hynix −3.1%, Samsung −2.0%; The Korea Times), year-to-date comparison not computed; Japan: no comparison. Highest-risk available measure – US → 🟡 unchanged. 28 Dec session (note): Nasdaq −0.8–1.0%, S&P 500 about −0.5–0.6%, Nvidia about −1.6–2.2% (Investing.com, Yahoo Finance – secondary, different points of the session) after the chip export-control law took effect and the US strike on Cuba; no full YTD reading for 28 Dec – status unchanged.",
         "status_since": "2026-10-06",
         "status_prev": "yellow"
       },
@@ -631,16 +644,16 @@
         "category": "B",
         "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
         "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-        "value": 41.2,
+        "value": 43.3,
         "unit": "%",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "status": "red",
         "points": 15.0,
         "max_points": 15.0,
         "preliminary": false,
-        "source": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/",
-        "note": "Hang Seng Tech – ostatnie zamknięcie 24.12 (skrócona sesja): 3621 pkt (+0,8%; Dimsum Daily, The Standard – wtórne) → −41,2% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 3,8 pp. Giełda w Hongkongu zamknięta 25.12; wyszukiwania 28.12 bez nowszego zamknięcia. STAR 50 – brak potwierdzonego zamknięcia z ostatnich sesji. Przyczyny w tym tygodniu głównie regulacyjne USA–Chiny (pakiet kontroli eksportu chipów). Nadal > 30% → 🔴 bez zmian.",
-        "note_en": "Hang Seng Tech – last close 24 Dec (half-day session): 3,621 points (+0.8%; Dimsum Daily, The Standard – secondary) → −41.2% from the 52-week closing high of 6,162.47; about 3.8 pp short of the ⚫ threshold (> 45%, about 3,389). Hong Kong closed on 25 Dec; 28 Dec searches found no newer close. STAR 50 – no confirmed close from recent sessions. Causes this week mainly US–China regulatory (chip export-control package). Still > 30% → 🔴 unchanged.",
+        "source": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
+        "note": "Hang Seng Tech – zamknięcie 28.12 (pierwsza sesja po świętach): 3495,72 pkt (−3,48%; The Standard, Cailian Press/Futu – wtórne, zgodne) → −43,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 1,7 pp – blisko progu. Spadek prowadziły chipy (Hua Hong −6,4%, SMIC −5,6%) i spółki AI (Zhipu/Z.AI −19,3%, MiniMax −11,1%) po wejściu w życie bez podpisu prezydenta USA ustawy o kontroli eksportu chipów – przyczyna głównie regulacyjna USA–Chiny. STAR 50 – brak potwierdzonego zamknięcia z 28.12. Nadal > 30% → 🔴 bez zmian.",
+        "note_en": "Hang Seng Tech – 28 Dec close (first session after the holidays): 3,495.72 points (−3.48%; The Standard, Cailian Press/Futu – secondary, consistent) → −43.3% from the 52-week closing high of 6,162.47; about 1.7 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. The fall was led by chipmakers (Hua Hong −6.4%, SMIC −5.6%) and AI names (Zhipu/Z.AI −19.3%, MiniMax −11.1%) after the US chip export-control law was allowed to take effect without the President's signature – a mainly US–China regulatory cause. STAR 50 – no confirmed 28 Dec close. Still > 30% → 🔴 unchanged.",
         "status_since": "2026-11-30",
         "status_prev": "black"
       },
@@ -748,8 +761,8 @@
         "max_points": 26.09,
         "preliminary": false,
         "source": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
-        "note": "Trwałe zdarzenia 🔴 (prawo w mocy): Ohio, Arizona, Illinois, Waszyngton, Karolina Płn. – kontrola 28.12: warunki końca niespełnione. Nowe trwałe zdarzenie: Nowy Jork – gubernator Hochul podpisała 23–24.12 Responsible Data Center Development Act (komunikat gubernatora 24.12, źródło pierwotne; rozdział 595 wg jednego źródła): koniec stanowych zwolnień z podatku od sprzedaży dla centrów danych ≥ 20 MW, koniec tańszej energii wodnej i zachęt NYPA, nowe zasady dla lokalnych ulg; poprawki rozdziałowe Legislatura rozpatrzy w styczniu. Sześć zdarzeń aktywnych – skala na maksimum 200%. Noty: Kalshi – rynek na stanową ustawę o moratorium przed końcem roku ok. 57–60% (niski wolumen, bez weryfikacji kryteriów – nie jest odczytem); 12 stanów zapowiada ograniczenie ulg na sesjach od stycznia (Stateline 11.12).",
-        "note_en": "Lasting 🔴 events (law in force): Ohio, Arizona, Illinois, Washington, North Carolina – 28 Dec check: end conditions not met. New lasting event: New York – Governor Hochul signed the Responsible Data Center Development Act on 23–24 Dec (governor's release of 24 Dec, primary source; Chapter 595 per one source): end of state sales-tax exemptions for data centers ≥ 20 MW, end of discounted hydropower and NYPA incentives, new rules for local incentives; the Legislature takes up chapter amendments in January. Six active events – scale at the 200% maximum. Notes: Kalshi – market on a state moratorium law before year-end about 57–60% (low volume, criteria not verified – not a reading); 12 states plan to curb incentives in sessions from January (Stateline 11 Dec).",
+        "note": "Trwałe zdarzenia 🔴 (prawo w mocy): Ohio, Arizona, Illinois, Waszyngton, Karolina Płn. – kontrola 28.12: warunki końca niespełnione. Nowe trwałe zdarzenie: Nowy Jork – gubernator Hochul podpisała 23–24.12 Responsible Data Center Development Act (komunikat gubernatora 24.12, źródło pierwotne; rozdział 595 wg jednego źródła): koniec stanowych zwolnień z podatku od sprzedaży dla centrów danych ≥ 20 MW, koniec tańszej energii wodnej i zachęt NYPA, nowe zasady dla lokalnych ulg; poprawki rozdziałowe Legislatura rozpatrzy w styczniu. Sześć zdarzeń aktywnych – skala na maksimum 200%. Noty: Kalshi – rynek na stanową ustawę o moratorium przed końcem roku ok. 57–60% (niski wolumen, bez weryfikacji kryteriów – nie jest odczytem); 12 stanów zapowiada ograniczenie ulg na sesjach od stycznia (Stateline 11.12). Wieczór 28.12: bez nowych przepisów; projekt federalnego moratorium Hawleya (9.12) nadal bez głosowania (nota).",
+        "note_en": "Lasting 🔴 events (law in force): Ohio, Arizona, Illinois, Washington, North Carolina – 28 Dec check: end conditions not met. New lasting event: New York – Governor Hochul signed the Responsible Data Center Development Act on 23–24 Dec (governor's release of 24 Dec, primary source; Chapter 595 per one source): end of state sales-tax exemptions for data centers ≥ 20 MW, end of discounted hydropower and NYPA incentives, new rules for local incentives; the Legislature takes up chapter amendments in January. Six active events – scale at the 200% maximum. Notes: Kalshi – market on a state moratorium law before year-end about 57–60% (low volume, criteria not verified – not a reading); 12 states plan to curb incentives in sessions from January (Stateline 11 Dec). Evening 28 Dec: no new measures; Senator Hawley's federal moratorium bill (9 Dec) still without a vote (note).",
         "status_since": "2026-05-27",
         "stacked_events": 5,
         "stacked_points": 26.09,
@@ -847,8 +860,8 @@
         "max_points": 20.0,
         "preliminary": false,
         "source": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
-        "note": "Wąskie gardła trwają (SK hynix: HBM wyprzedane na 2027 r.; CoWoS ograniczony; SK hynix rozpoczął 27.12 masową produkcję HBM4E – Digitimes; wykorzystanie odlewni na Tajwanie > 90%). Handel chipami AI (nota): Trump ogłosił 27.12, że nie podpisze Export Controls Modernization Act, ale pozwoli mu wejść w życie bez podpisu – według AP 1.01.2027 (CNBC, ABC, PBS); Chiny zapowiadają środki odwetowe; ASML obawia się o serwis w Chinach. Roczne licencje USA dla fabryk Samsunga i SK hynix w Chinach wygasają 31.12, decyzji o 2027 r. brak (Korea Herald 15.12). Brak odpisu zapasów ani obniżki prognozy przez dostawcę → 🟢 bez zmian.",
-        "note_en": "Bottlenecks persist (SK hynix: HBM sold out for 2027; CoWoS constrained; SK hynix began HBM4E mass production on 27 Dec – Digitimes; Taiwan foundry utilisation > 90%). AI chip trade (note): Trump said on 27 Dec he will not sign the Export Controls Modernization Act but will let it become law without his signature – per AP on 1 Jan 2027 (CNBC, ABC, PBS); China threatens countermeasures; ASML is concerned about servicing in China. US annual licences for Samsung's and SK hynix's China fabs expire on 31 Dec, no decision on 2027 (Korea Herald 15 Dec). No vendor inventory write-down or guidance cut → 🟢 unchanged.",
+        "note": "Wąskie gardła trwają (SK hynix: HBM wyprzedane na 2027 r.; CoWoS ograniczony; SK hynix rozpoczął 27.12 masową produkcję HBM4E – Digitimes; wykorzystanie odlewni na Tajwanie > 90%). Handel chipami AI (nota): Trump ogłosił 27.12, że nie podpisze Export Controls Modernization Act, ale pozwoli mu wejść w życie bez podpisu – według AP 1.01.2027 (CNBC, ABC, PBS); Chiny zapowiadają środki odwetowe; ASML obawia się o serwis w Chinach. Roczne licencje USA dla fabryk Samsunga i SK hynix w Chinach wygasają 31.12, decyzji o 2027 r. brak (Korea Herald 15.12). Brak odpisu zapasów ani obniżki prognozy przez dostawcę → 🟢 bez zmian. Wieczór 28.12 (nota): Chiny zapowiadają „zdecydowane środki odwetowe” (MOFCOM 25.12; Reuters); TSMC potwierdza podwyżki cen na 2027 r. (wtórne); spadki akcji chipów w USA i Hongkongu 28.12. Brak obniżki prognozy ani odpisu zapasów przez producenta → status bez zmian.",
+        "note_en": "Bottlenecks persist (SK hynix: HBM sold out for 2027; CoWoS constrained; SK hynix began HBM4E mass production on 27 Dec – Digitimes; Taiwan foundry utilisation > 90%). AI chip trade (note): Trump said on 27 Dec he will not sign the Export Controls Modernization Act but will let it become law without his signature – per AP on 1 Jan 2027 (CNBC, ABC, PBS); China threatens countermeasures; ASML is concerned about servicing in China. US annual licences for Samsung's and SK hynix's China fabs expire on 31 Dec, no decision on 2027 (Korea Herald 15 Dec). No vendor inventory write-down or guidance cut → 🟢 unchanged. Evening 28 Dec (note): China promises \"resolute countermeasures\" (MOFCOM 25 Dec; Reuters); TSMC confirms 2027 price increases (secondary); chip stocks fell in the US and Hong Kong on 28 Dec. No vendor guidance cut or inventory write-down → status unchanged.",
         "status_since": "2026-10-06",
         "status_prev": "green"
       },
@@ -894,14 +907,14 @@
         "name_en": "10Y–2Y yield curve",
         "value": 0.19,
         "unit": "pp",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "status": "red",
         "points": 20.0,
         "max_points": 20.0,
         "preliminary": false,
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "note": "Treasury 24.12: 2Y 4,85%, 10Y 5,04% → 0,19 pp. W tydzień (od 17.12: 2Y 4,81%, 10Y 4,99%): 2Y +4 pb, 10Y +5 pb – równoległy wzrost rentowności (zaostrzenie warunków finansowych); w miesiąc (od 24.11: 2Y 4,63%, 10Y 4,91%): 2Y +22 pb, 10Y +13 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian.",
-        "note_en": "Treasury 24 Dec: 2Y 4.85%, 10Y 5.04% → 0.19 pp. Over a week (from 17 Dec: 2Y 4.81%, 10Y 4.99%): 2Y +4 bp, 10Y +5 bp – parallel rise in yields (tighter financial conditions); over a month (from 24 Nov: 2Y 4.63%, 10Y 4.91%): 2Y +22 bp, 10Y +13 bp – flattening via a rising 2Y (tighter monetary policy). Both periods point to tightening → 🔴 unchanged.",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+        "note": "Treasury 28.12: 2Y 4,85%, 10Y 5,04% → 0,19 pp. W tydzień (od 21.12: 2Y 4,86%, 10Y 5,02%): 2Y −1 pb, 10Y +2 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 27.11: 2Y 4,69%, 10Y 4,94%): 2Y +16 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian. FRED T10Y2Y 24.12: 0,19.",
+        "note_en": "Treasury 28 Dec: 2Y 4.85%, 10Y 5.04% → 0.19 pp. Over a week (from 21 Dec: 2Y 4.86%, 10Y 5.02%): 2Y −1 bp, 10Y +2 bp – slight steepening via a rising 10Y (tightening financial conditions); over a month (from 27 Nov: 2Y 4.69%, 10Y 4.94%): 2Y +16 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged. FRED T10Y2Y 24 Dec: 0.19.",
         "status_since": "2026-12-21",
         "status_prev": "yellow"
       },
@@ -918,8 +931,8 @@
         "max_points": 40.0,
         "preliminary": false,
         "source": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-        "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% – podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. CME FedWatch: ok. 85–86% szans na podwyżkę na posiedzeniu 26–27.01 (Reuters 22.12; odczyty 23–25.12 – wtórne). Bazowy PCE za listopad 3,4% r/r (BEA 23.12). 10Y 5,04% (< 5,25%) → bez wyzwalacza E.",
-        "note_en": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec – a hike within the last 3 months → 🔴 unchanged. CME FedWatch: about 85–86% probability of a hike at the 26–27 Jan meeting (Reuters 22 Dec; readings of 23–25 Dec – secondary). November core PCE 3.4% y/y (BEA 23 Dec). 10Y 5.04% (< 5.25%) → no E trigger.",
+        "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% – podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. CME FedWatch: ok. 85–86% szans na podwyżkę na posiedzeniu 26–27.01 (Reuters 22.12; odczyty 23–25.12 – wtórne). Bazowy PCE za listopad 3,4% r/r (BEA 23.12). 10Y 5,04% (< 5,25%) → bez wyzwalacza E. Wieczór 28.12: Kalshi – podwyżka na posiedzeniu 27.01 ok. 86% (wtórne); FedWatch ok. 85% (stan z piątku, wtórne).",
+        "note_en": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec – a hike within the last 3 months → 🔴 unchanged. CME FedWatch: about 85–86% probability of a hike at the 26–27 Jan meeting (Reuters 22 Dec; readings of 23–25 Dec – secondary). November core PCE 3.4% y/y (BEA 23 Dec). 10Y 5.04% (< 5.25%) → no E trigger. Evening 28 Dec: Kalshi – a hike at the 27 Jan meeting about 86% (secondary); FedWatch about 85% (Friday reading, secondary).",
         "status_since": "2026-10-06",
         "status_prev": "red"
       },
@@ -928,16 +941,16 @@
         "category": "E",
         "name": "Bank Japonii i carry trade na jenie",
         "name_en": "Bank of Japan and the yen carry trade",
-        "value": 162.0,
+        "value": 162.7,
         "unit": "JPY/USD",
         "as_of": "2026-12-28",
         "status": "yellow",
         "points": 10.0,
         "max_points": 20.0,
         "preliminary": false,
-        "source": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-        "note": "BoJ podniósł 18.12 stopę do 1,5% (7–2). Podsumowanie opinii z posiedzenia (28.12; Reuters): członkowie dyskutowali inflacyjny wpływ słabego jena, jeden uznał wstrzymanie się z podwyżką za ryzykowne; kolejne posiedzenie 21–22.01. USD/JPY ok. 162 – najwyżej od 30.07 (HK MoneyClub, TMGM – wtórne; 22.12: ok. 161,6) – jen słabszy, w ramach ±3% w miesiąc. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 6% w miesiąc lub > 3% w 5 sesji przy jastrzębiej niespodziance.",
-        "note_en": "The BoJ raised its rate to 1.5% on 18 Dec (7–2). Summary of opinions from the meeting (28 Dec; Reuters): members debated the inflationary impact of the weak yen, one saw holding off on a hike as risky; next meeting 21–22 Jan. USD/JPY about 162 – highest since 30 Jul (HK MoneyClub, TMGM – secondary; 22 Dec: about 161.6) – a weaker yen, within ±3% over a month. A BoJ hike within the last 3 months → 🟡 unchanged; 🔴 would need the yen to strengthen by > 6% in a month or > 3% in 5 sessions alongside a hawkish surprise.",
+        "source": "https://tradingeconomics.com/japan/currency",
+        "note": "BoJ podniósł 18.12 stopę do 1,5% (7–2); podsumowanie opinii (28.12; Reuters) – dyskusja o inflacyjnym wpływie słabego jena; kolejne posiedzenie 21–22.01. USD/JPY 28.12 ok. 162,7–162,8 – najsłabszy jen od lipca (Trading Economics – wtórne); w miesiąc jen słabszy o ok. 1,9% – w ramach ±3%. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 6% w miesiąc lub > 3% w 5 sesji przy podwyżce.",
+        "note_en": "The BoJ raised its rate to 1.5% on 18 Dec (7–2); summary of opinions (28 Dec; Reuters) – debate on the inflationary impact of the weak yen; next meeting 21–22 Jan. USD/JPY on 28 Dec about 162.7–162.8 – weakest yen since July (Trading Economics – secondary); over a month the yen is about 1.9% weaker – within ±3%. A BoJ hike in the last 3 months → 🟡 unchanged; 🔴 would need the yen to strengthen > 6% in a month or > 3% in 5 sessions alongside a hike.",
         "status_since": "2026-10-16"
       },
       {
