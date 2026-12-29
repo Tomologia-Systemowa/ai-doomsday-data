@@ -6,10 +6,10 @@
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "612/1000 bez zmian: cena wynajmu chipów AI spadła o ponad 16% w miesiąc, ale żaden status się nie zmienił.",
-  "headline_en": "612/1000 unchanged: the rental price of AI chips fell by more than 16% in a month, but no status changed.",
-  "summary": "Barometr pokazuje 612/1000 – tyle samo co w poniedziałek. Godzinowy koszt wynajmu chipów Nvidia H100 jest o 16,3% niższy niż miesiąc temu (indeks Ornn), ale bez danych o umowach długoterminowych to wciąż wczesne ostrzeżenie. Financial Times pisze o rekordowych cenach ubezpieczenia długu Alphabetu, Amazona i Mety, lecz bez potwierdzenia z drugiego źródła. W najbliższych dniach: protokół Fed (30.12) i wejście w życie amerykańskiej ustawy o eksporcie chipów (1.01).",
-  "summary_en": "The barometer shows 612/1000 – the same as on Monday. The hourly cost of renting Nvidia H100 chips is 16.3% lower than a month ago (Ornn index), but without data on long-term contracts it is still an early warning. The Financial Times writes about record prices of insurance on Alphabet's, Amazon's and Meta's debt, but without confirmation from a second source. In the coming days: the Fed minutes (30 Dec) and the US chip export law taking effect (1 Jan).",
+  "headline": "612/1000 bez zmian: TrendForce widzi wyraźnie słabsze zakupy serwerów w Azji, ale ceny pamięci w kontraktach na początek 2027 r. wciąż mają rosnąć.",
+  "headline_en": "612/1000 unchanged: TrendForce sees clearly weaker server purchases in Asia, yet memory contract prices for early 2027 are still expected to rise.",
+  "summary": "Barometr pokazuje 612/1000 – tyle samo co w poniedziałek. TrendForce pisze, że chińscy operatorzy chmur i mniejsi dostawcy mocy obliczeniowej wyraźnie ograniczają zakupy serwerów przez amerykańskie ograniczenia eksportu. Rentowność 10-letnich obligacji USA wzrosła do 5,07%. Jutro protokół Fed, 1 stycznia wchodzi w życie ustawa o eksporcie chipów. Rynek pamięci zachowuje się niespójnie: popyt na 2027 r. jest obniżany, a ceny kontraktowe DRAM na pierwszy kwartał nadal mają rosnąć o 3–8%.",
+  "summary_en": "The barometer shows 612/1000 – the same as on Monday. TrendForce writes that Chinese cloud operators and smaller compute providers are clearly cutting server purchases because of US export restrictions. The US 10-year Treasury yield rose to 5.07%. Tomorrow brings the Fed minutes; on 1 January the chip export law takes effect. The memory market behaves inconsistently: 2027 demand is being revised down, yet DRAM contract prices for the first quarter are still expected to rise by 3–8%.",
   "report_file": "history/history-29-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -30,13 +30,15 @@
     "checked": {
       "A1": {
         "date": "2026-12-29",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged"
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+        "result": "changed",
+        "note": "Nowe zamknięcie 29.12 (5,07%); status bez zmian."
       },
       "E2": {
         "date": "2026-12-29",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-        "result": "unchanged"
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+        "result": "changed",
+        "note": "Nowe zamknięcie 29.12 (0,22 pp); status bez zmian."
       },
       "A2": {
         "date": "2026-12-29",
@@ -46,7 +48,8 @@
       "A3": {
         "date": "2026-12-29",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "unchanged"
+        "result": "changed",
+        "note": "Nowy odczyt 28.12 (3,52%); status bez zmian."
       },
       "A5": {
         "date": "2026-12-29",
@@ -61,13 +64,15 @@
       },
       "A7": {
         "date": "2026-12-29",
-        "source": "https://bondterminal.com/issuers/coreweave-inc",
-        "result": "unchanged"
+        "source": "https://www.amcompute.com/gpu-risk/defaults",
+        "result": "unchanged",
+        "note": "Brak nowych odczytów rentowności CoreWeave po 24.12."
       },
       "A8": {
         "date": "2026-12-29",
-        "source": "https://www.spglobal.com/ratings/en/",
-        "result": "unchanged"
+        "source": "https://www.amcompute.com/gpu-risk/defaults",
+        "result": "unchanged",
+        "note": "Brak nowych zdarzeń kredytowych 29.12."
       },
       "B1": {
         "date": "2026-12-29",
@@ -81,8 +86,9 @@
       },
       "B4": {
         "date": "2026-12-29",
-        "source": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
-        "result": "unchanged"
+        "source": "https://longbridge.com/en/news/309956375",
+        "result": "changed",
+        "note": "Zamknięcie 29.12 (−43,0%); status bez zmian."
       },
       "B5": {
         "date": "2026-12-29",
@@ -91,19 +97,20 @@
       },
       "C5": {
         "date": "2026-12-29",
-        "source": "https://www.timesunion.com/capitol/article/hochul-approves-data-center-moratorium-22591271.php",
+        "source": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
         "result": "unchanged"
       },
       "D1": {
         "date": "2026-12-29",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "changed",
-        "note": "Nowy odczyt 28.12; status bez zmian."
+        "result": "unchanged",
+        "note": "Wieczorem nadal rozliczenie 28.12; brak nowszego."
       },
       "D2": {
         "date": "2026-12-29",
-        "source": "https://www.trendforce.com/presscenter",
-        "result": "unchanged"
+        "source": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+        "result": "changed",
+        "note": "Nowy komunikat TrendForce 29.12; status bez zmian."
       },
       "D6": {
         "date": "2026-12-29",
@@ -112,12 +119,13 @@
       },
       "E3": {
         "date": "2026-12-29",
-        "source": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
-        "result": "unchanged"
+        "source": "https://kalshi.com/economics/fed-rate-odds",
+        "result": "unchanged",
+        "note": "Kalshi ok. 85% na podwyżkę w styczniu – bez zmian."
       },
       "E4": {
         "date": "2026-12-29",
-        "source": "https://tradingeconomics.com/japan/currency",
+        "source": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
         "result": "unchanged"
       },
       "F1": {
@@ -140,7 +148,8 @@
       "G4": {
         "date": "2026-12-29",
         "source": "https://artificialanalysis.ai/leaderboards/models",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Claude Opus 5.6 65 vs Kimi K3.1 Pro 43 – bez zmian."
       }
     },
     "reuters": [
@@ -148,6 +157,18 @@
         "date": "2026-12-28",
         "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
         "url": "https://lufkindailynews.com/news_reuters/business/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article_a406ffc4-83c0-50c0-8cc6-e9943f6a4048.html",
+        "signal": null
+      },
+      {
+        "date": "2026-12-29",
+        "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
+        "signal": null
+      },
+      {
+        "date": "2026-12-29",
+        "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
         "signal": null
       }
     ],
@@ -163,16 +184,28 @@
         "title": "CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates",
         "url": "https://trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut",
         "signal": null
+      },
+      {
+        "date": "2026-12-29",
+        "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
+        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+        "signal": "D2"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
+        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+        "signal": "D2"
       }
     ],
     "searches": {
-      "A": 6,
-      "B": 4,
-      "C": 2,
-      "D": 4,
-      "E": 3,
-      "F": 2,
-      "G": 4
+      "A": 14,
+      "B": 8,
+      "C": 4,
+      "D": 8,
+      "E": 9,
+      "F": 4,
+      "G": 8
     }
   },
   "lasting_events": [
@@ -301,16 +334,16 @@
       "category": "A",
       "name": "Rentowność 10Y USA",
       "name_en": "US 10Y Treasury yield",
-      "value": 5.04,
+      "value": 5.07,
       "unit": "%",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "yellow",
       "points": 27.78,
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "note": "Treasury (zamknięcie 28.12): 10Y 5,04% – bez zmian wobec 24.12 (21.12: 5,02%; 17.12: 4,99%); FRED DGS10 z opóźnieniem (ostatnio 22.12: 5,02%). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 21 pb.",
-      "note_en": "Treasury (28 Dec close): 10Y 5.04% – unchanged from 24 Dec (21 Dec: 5.02%; 17 Dec: 4.99%); FRED DGS10 lags (latest 22 Dec: 5.02%). Within 4.5–5.25% → 🟡 unchanged; 21 bp below the 🔴 threshold.",
+      "note": "Treasury (zamknięcie 29.12): 10Y 5,07% (28.12 i 24.12: 5,04%; 21.12: 5,02%); FRED DGS10 z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 18 pb.",
+      "note_en": "Treasury (29 Dec close): 10Y 5.07% (28 and 24 Dec: 5.04%; 21 Dec: 5.02%); FRED DGS10 lags. Within 4.5–5.25% → 🟡 unchanged; 18 bp below the 🔴 threshold.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -339,14 +372,14 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "status": "yellow",
       "points": 22.22,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 24.12: 3,53% (23.12: 3,55%; 22.12: 3,58%; 17.12: 3,71%); brak nowszego odczytu. W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 3 pb nad progiem 🟢.",
-      "note_en": "FRED BAMLH0A0HYM2 24 Dec: 3.53% (23 Dec: 3.55%; 22 Dec: 3.58%; 17 Dec: 3.71%); no newer reading. Within 3.5–5% → 🟡 unchanged; near threshold – 3 bp above the 🟢 threshold.",
+      "note": "FRED BAMLH0A0HYM2 28.12: 3,52% (24.12: 3,53%; 23.12: 3,55%; 22.12: 3,58%). W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 2 pb nad progiem 🟢.",
+      "note_en": "FRED BAMLH0A0HYM2 28 Dec: 3.52% (24 Dec: 3.53%; 23 Dec: 3.55%; 22 Dec: 3.58%). Within 3.5–5% → 🟡 unchanged; near threshold – 2 bp above the 🟢 threshold.",
       "status_since": "2026-12-07",
       "status_prev": "green"
     },
@@ -506,16 +539,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 43.3,
+      "value": 43.0,
       "unit": "%",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
-      "note": "Hang Seng Tech – zamknięcie 28.12 (pierwsza sesja po świętach): 3495,72 pkt (−3,48%; The Standard, Cailian Press/Futu – wtórne, zgodne) → −43,3% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt; do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 1,7 pp – blisko progu. Spadek prowadziły chipy (Hua Hong −6,4%, SMIC −5,6%) i spółki AI (Zhipu/Z.AI −19,3%, MiniMax −11,1%) po wejściu w życie bez podpisu prezydenta USA ustawy o kontroli eksportu chipów – przyczyna głównie regulacyjna USA–Chiny. STAR 50 – brak potwierdzonego zamknięcia z 28.12. Nadal > 30% → 🔴 bez zmian.",
-      "note_en": "Hang Seng Tech – 28 Dec close (first session after the holidays): 3,495.72 points (−3.48%; The Standard, Cailian Press/Futu – secondary, consistent) → −43.3% from the 52-week closing high of 6,162.47; about 1.7 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. The fall was led by chipmakers (Hua Hong −6.4%, SMIC −5.6%) and AI names (Zhipu/Z.AI −19.3%, MiniMax −11.1%) after the US chip export-control law was allowed to take effect without the President's signature – a mainly US–China regulatory cause. STAR 50 – no confirmed 28 Dec close. Still > 30% → 🔴 unchanged.",
+      "source": "https://longbridge.com/en/news/309956375",
+      "note": "Hang Seng Tech – zamknięcie 29.12: 3512,56 pkt (+0,48%; Longbridge, Futu – wtórne, zgodne) → −43,0% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (28.12: −43,3%); do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2 pp – blisko progu. Lekkie odbicie po poniedziałkowym spadku wywołanym wejściem w życie amerykańskiej ustawy o kontroli eksportu chipów (przyczyna głównie regulacyjna USA–Chiny). STAR 50 – brak potwierdzonego zamknięcia z 29.12. Nadal > 30% → 🔴 bez zmian.",
+      "note_en": "Hang Seng Tech – 29 Dec close: 3,512.56 points (+0.48%; Longbridge, Futu – secondary, consistent) → −43.0% from the 52-week closing high of 6,162.47 (28 Dec: −43.3%); about 2 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. A slight rebound after Monday's fall triggered by the US chip export-control law taking effect (a mainly US–China regulatory cause). STAR 50 – no confirmed 29 Dec close. Still > 30% → 🔴 unchanged.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -662,14 +695,14 @@
       "name_en": "DRAM prices and demand",
       "value": null,
       "unit": null,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-29",
       "status": "red",
       "points": 25.0,
       "max_points": 25.0,
       "preliminary": false,
-      "source": "https://www.trendforce.com/research/download/RP261218KL",
-      "note": "Potwierdzone (wcześniej niepotwierdzone 🔴): TrendForce na własnej stronie raportu „2027 Memory Outlook: BIS Rules Ease Memory Shortage” (aktualizacja 21.12, źródło pierwotne) pisze, że obniżył prognozy popytu na bity DRAM i NAND na 2027 r. – zaostrzone reguły BIS ograniczyły przepływy pieniężne CSP i neocloudów i spowolniły zakupy serwerów; chińscy CSP ograniczyli zamówienia, rosną zapasy RDIMM; wzrost dostaw serwerów w 2027 r. poniżej 2026 r. Raport z 24.12 („BIS Curbs Strain LTAs”): część chińskich CSP chce zmniejszyć wolumeny DRAM w umowach LTA. Obniżka prognozy popytu na bity przez prognostę branżowego → 🔴 (wcześniej 🟡). Region cięć: Chiny; przyczyna: kontrola eksportu USA, nie słabszy popyt na AI w USA; brak liczbowej skali obniżki. Ceny kontraktowe nadal rosną (IV kw. +10–15% k/k, I kw. 2027 +3–8%; TrendForce za VLSI), spot DDR5 −16,5% od końca X. Potwierdzenie wtórne: TechPowerUp (23.12), VLSI (23.12).",
-      "note_en": "Confirmed (previously unconfirmed 🔴): TrendForce, on its own page for the report '2027 Memory Outlook: BIS Rules Ease Memory Shortage' (updated 21 Dec, primary source), says it has lowered its 2027 bit-demand forecasts for DRAM and NAND – tighter BIS rules squeezed CSP and neocloud cash flow and slowed server purchases; Chinese CSPs cut orders and RDIMM inventory is building; 2027 server shipment growth below 2026. Report of 24 Dec ('BIS Curbs Strain LTAs'): some Chinese CSPs want lower DRAM volumes under LTAs. A bit-demand forecast cut by an industry forecaster → 🔴 (previously 🟡). Region of the cuts: China; cause: US export controls, not weaker US AI demand; no numerical size of the cut. Contract prices still rising (Q4 +10–15% q/q, Q1 2027 +3–8%; TrendForce via VLSI), DDR5 spot −16.5% since end-October. Secondary confirmation: TechPowerUp (23 Dec), VLSI (23 Dec).",
+      "source": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "note": "TrendForce (komunikat 29.12, źródło pierwotne): zakupy serwerów w Azji „znacząco osłabły” – reguły BIS skłoniły chińskich CSP i zagranicznych neocloudów do ograniczenia planów serwerowych i obniżenia wolumenów RDIMM; popyt północnoamerykańskich CSP na 2027 r. też rewidowany w dół przez nowe reguły BIS, choć wchłaniają nadwyżkę; producenci PC i smartfonów obniżyli cele na 2027 r.; dostawcy DRAM przekierują przydziały z Wielkich Chin do Ameryki Płn. lub do zapasów w I kw. 2027. Ceny kontraktowe DRAM w I kw. 2027 nadal +3–8% k/k (wzrost hamuje), NAND −3–8%. Wcześniej (21.12) TrendForce obniżył prognozę popytu na bity DRAM na 2027 r. Cięcia w więcej niż jednym regionie i obniżona prognoza popytu → 🔴 bez zmian. Przyczyna: kontrola eksportu USA, nie słabszy popyt na AI w USA; brak liczbowej skali cięć.",
+      "note_en": "TrendForce (press release of 29 Dec, primary source): server procurement in Asia has 'weakened significantly' – BIS rules led Chinese CSPs and overseas neoclouds to scale back server plans and cut RDIMM volumes; North American CSPs' 2027 demand is also being revised down because of the new BIS rules, though they are absorbing the excess; PC and smartphone makers lowered 2027 targets; DRAM suppliers will redirect Greater China allocations to North America or into inventory in Q1 2027. DRAM contract prices in Q1 2027 still +3–8% q/q (increases slowing), NAND −3–8%. Earlier (21 Dec) TrendForce lowered its 2027 DRAM bit-demand forecast. Cuts in more than one region and a lowered demand forecast → 🔴 unchanged. Cause: US export controls, not weaker US AI demand; no numerical size of the cuts.",
       "status_since": "2026-12-28",
       "status_prev": "yellow"
     },
@@ -767,16 +800,16 @@
       "category": "E",
       "name": "Krzywa 10Y–2Y",
       "name_en": "10Y–2Y yield curve",
-      "value": 0.19,
+      "value": 0.22,
       "unit": "pp",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "red",
       "points": 20.0,
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "note": "Treasury 28.12: 2Y 4,85%, 10Y 5,04% → 0,19 pp. W tydzień (od 21.12: 2Y 4,86%, 10Y 5,02%): 2Y −1 pb, 10Y +2 pb – lekkie wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 27.11: 2Y 4,69%, 10Y 4,94%): 2Y +16 pb, 10Y +10 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian. FRED T10Y2Y 24.12: 0,19.",
-      "note_en": "Treasury 28 Dec: 2Y 4.85%, 10Y 5.04% → 0.19 pp. Over a week (from 21 Dec: 2Y 4.86%, 10Y 5.02%): 2Y −1 bp, 10Y +2 bp – slight steepening via a rising 10Y (tightening financial conditions); over a month (from 27 Nov: 2Y 4.69%, 10Y 4.94%): 2Y +16 bp, 10Y +10 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged. FRED T10Y2Y 24 Dec: 0.19.",
+      "note": "Treasury 29.12: 2Y 4,85%, 10Y 5,07% → 0,22 pp. W tydzień (od 22.12: 2Y 4,85%, 10Y 5,02%): 2Y bez zmian, 10Y +5 pb – wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 27.11: 2Y 4,69%, 10Y 4,94%): 2Y +16 pb, 10Y +13 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian.",
+      "note_en": "Treasury 29 Dec: 2Y 4.85%, 10Y 5.07% → 0.22 pp. Over a week (from 22 Dec: 2Y 4.85%, 10Y 5.02%): 2Y unchanged, 10Y +5 bp – steepening via a rising 10Y (tightening financial conditions); over a month (from 27 Nov: 2Y 4.69%, 10Y 4.94%): 2Y +16 bp, 10Y +13 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged.",
       "status_since": "2026-12-21",
       "status_prev": "yellow"
     },
@@ -805,14 +838,14 @@
       "name_en": "Bank of Japan and the yen carry trade",
       "value": 162.7,
       "unit": "JPY/USD",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "yellow",
       "points": 10.0,
       "max_points": 20.0,
       "preliminary": false,
-      "source": "https://tradingeconomics.com/japan/currency",
-      "note": "BoJ podniósł 18.12 stopę do 1,5% (7–2); podsumowanie opinii (28.12; Reuters) – dyskusja o inflacyjnym wpływie słabego jena; kolejne posiedzenie 21–22.01. USD/JPY 28.12 ok. 162,7–162,8 – najsłabszy jen od lipca (Trading Economics – wtórne); w miesiąc jen słabszy o ok. 1,9% – w ramach ±3%. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian; 🔴 wymagałby umocnienia jena o > 6% w miesiąc lub > 3% w 5 sesji przy podwyżce.",
-      "note_en": "The BoJ raised its rate to 1.5% on 18 Dec (7–2); summary of opinions (28 Dec; Reuters) – debate on the inflationary impact of the weak yen; next meeting 21–22 Jan. USD/JPY on 28 Dec about 162.7–162.8 – weakest yen since July (Trading Economics – secondary); over a month the yen is about 1.9% weaker – within ±3%. A BoJ hike in the last 3 months → 🟡 unchanged; 🔴 would need the yen to strengthen > 6% in a month or > 3% in 5 sessions alongside a hike.",
+      "source": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
+      "note": "BoJ podniósł 18.12 stopę do 1,5%; kolejne posiedzenie 21–22.01. USD/JPY 29.12 ok. 162,6–162,7 (FXStreet, Trading Economics – wtórne, zgodne) – bez zmian wobec 28.12; w miesiąc jen słabszy o ok. 1,9% – w ramach ±3%; rynek mówi o ryzyku interwencji. Podwyżka BoJ w ostatnich 3 miesiącach → 🟡 bez zmian.",
+      "note_en": "The BoJ raised its rate to 1.5% on 18 Dec; next meeting 21–22 Jan. USD/JPY on 29 Dec about 162.6–162.7 (FXStreet, Trading Economics – secondary, consistent) – unchanged from 28 Dec; over a month the yen is about 1.9% weaker – within ±3%; the market talks of intervention risk. A BoJ hike in the last 3 months → 🟡 unchanged.",
       "status_since": "2026-10-16"
     },
     {
