@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-28",
-  "report_type": "full",
+  "date": "2026-12-29",
+  "report_type": "short",
   "score": 612,
   "band": "Korekta",
   "band_en": "Correction",
-  "change_vs_previous": -13,
-  "headline": "612/1000 bez zmian wieczorem: chińskie spółki technologiczne tracą 3,5% po wejściu w życie amerykańskiej ustawy o eksporcie chipów.",
-  "headline_en": "612/1000 unchanged in the evening: Chinese tech stocks lose 3.5% after the US chip export law is allowed to take effect.",
-  "summary": "Barometr pokazuje 612/1000 – tyle samo co w porannym raporcie i o 13 punktów mniej niż w niedzielę (625). Wieczorny przegląd nie zmienił żadnego statusu. Najmocniej poruszyła się giełda w Hongkongu: indeks Hang Seng Tech, czyli największe chińskie spółki technologiczne, spadł w pierwszej sesji po świętach o 3,48% i jest już o ok. 43% niżej niż na tegorocznym szczycie. Inwestorzy zareagowali na to, że prezydent USA pozwoli wejść w życie ustawie zaostrzającej kontrolę eksportu chipów do Chin, a Pekin zapowiada odwet. Akcje producentów chipów spadły też w USA. Rentowność 10-letnich obligacji USA pozostała na poziomie 5,04%, a jen osłabł do ok. 162,7 za dolara. Financial Times napisał, że koszt ubezpieczenia długu kilku dużych firm technologicznych od niewypłacalności (CDS) osiągnął nowe szczyty, ale bez dat i poziomów, więc na razie się nie liczy.",
-  "summary_en": "The barometer shows 612/1000 – the same as in the morning report and 13 points lower than on Sunday (625). The evening review changed no status. The biggest move came from the Hong Kong stock market: the Hang Seng Tech index, i.e. the largest Chinese technology companies, fell 3.48% in the first session after the holidays and is now about 43% below this year's peak. Investors reacted to the US President letting a law tightening chip export controls to China take effect, while Beijing promises retaliation. Chipmakers' shares also fell in the US. The US 10-year Treasury yield stayed at 5.04%, and the yen weakened to about 162.7 per dollar. The Financial Times wrote that the cost of insuring several large tech companies' debt against default (CDS) reached new highs, but without dates or levels, so it does not count for now.",
-  "report_file": "history/history-28-12-2026.json",
+  "change_vs_previous": 0,
+  "headline": "612/1000 bez zmian: cena wynajmu chipów AI spadła o ponad 16% w miesiąc, ale żaden status się nie zmienił.",
+  "headline_en": "612/1000 unchanged: the rental price of AI chips fell by more than 16% in a month, but no status changed.",
+  "summary": "Barometr pokazuje 612/1000 – tyle samo co w poniedziałek. Godzinowy koszt wynajmu chipów Nvidia H100 jest o 16,3% niższy niż miesiąc temu (indeks Ornn), ale bez danych o umowach długoterminowych to wciąż wczesne ostrzeżenie. Financial Times pisze o rekordowych cenach ubezpieczenia długu Alphabetu, Amazona i Mety, lecz bez potwierdzenia z drugiego źródła. W najbliższych dniach: protokół Fed (30.12) i wejście w życie amerykańskiej ustawy o eksporcie chipów (1.01).",
+  "summary_en": "The barometer shows 612/1000 – the same as on Monday. The hourly cost of renting Nvidia H100 chips is 16.3% lower than a month ago (Ornn index), but without data on long-term contracts it is still an early warning. The Financial Times writes about record prices of insurance on Alphabet's, Amazon's and Meta's debt, but without confirmation from a second source. In the coming days: the Fed minutes (30 Dec) and the US chip export law taking effect (1 Jan).",
+  "report_file": "history/history-29-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,223 +29,150 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-28",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "changed"
+        "date": "2026-12-29",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "result": "unchanged"
+      },
+      "E2": {
+        "date": "2026-12-29",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "result": "unchanged"
       },
       "A2": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged"
       },
       "A3": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "Nowy odczyt FRED (24.12), status bez zmian."
-      },
-      "A4": {
-        "date": "2026-12-28",
-        "source": "https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow",
-        "result": "unavailable",
-        "note": "Brak nowego odczytu – źródło nie opublikowało nowych danych od ostatniego odczytu."
-      },
-      "A5": {
-        "date": "2026-12-28",
-        "source": "https://www.newsquawk.com/headlines/oracle-orcl-cds-hit-a-fresh-record-high",
         "result": "unchanged"
       },
+      "A5": {
+        "date": "2026-12-29",
+        "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008913818",
+        "result": "changed",
+        "note": "Nowy rekord Oracle 7.12 (422 pb); status bez zmian."
+      },
       "A6": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/",
         "result": "unchanged"
       },
       "A7": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://bondterminal.com/issuers/coreweave-inc",
         "result": "unchanged"
       },
       "A8": {
-        "date": "2026-12-28",
-        "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
+        "date": "2026-12-29",
+        "source": "https://www.spglobal.com/ratings/en/",
         "result": "unchanged"
       },
       "B1": {
-        "date": "2026-12-28",
-        "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+        "date": "2026-12-29",
+        "source": "https://www.amcompute.com/hyperscaler-capex",
         "result": "unchanged"
       },
       "B2": {
-        "date": "2026-12-28",
-        "source": "https://historyofmarket.com/mag7/performance/",
-        "result": "unchanged"
-      },
-      "B3": {
-        "date": "2026-12-28",
-        "source": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+        "date": "2026-12-29",
+        "source": "https://en.fnnews.com/news/202612281553229969",
         "result": "unchanged"
       },
       "B4": {
-        "date": "2026-12-28",
-        "source": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
-        "result": "changed"
+        "date": "2026-12-29",
+        "source": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
+        "result": "unchanged"
       },
       "B5": {
-        "date": "2026-12-28",
-        "source": "https://www.useluminix.com/reports/industry-analysis/data-center-moratoriums-after-the-midterms",
+        "date": "2026-12-29",
+        "source": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
         "result": "unchanged"
-      },
-      "C1": {
-        "date": "2026-12-28",
-        "source": "https://ramp.com/data/ai-index",
-        "result": "unchanged"
-      },
-      "C2": {
-        "date": "2026-12-28",
-        "source": "https://www.census.gov/hfp/btos/downloads/National.xlsx",
-        "result": "unchanged"
-      },
-      "C3": {
-        "date": "2026-12-28",
-        "source": "https://www.investing.com/news/stock-market-news/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-4939854",
-        "result": "unchanged"
-      },
-      "C4": {
-        "date": "2026-12-28",
-        "source": "https://enterprisedna.co/resources/news/mckinsey-state-of-ai-2026-enterprise-roi-gap/",
-        "result": "unavailable",
-        "note": "Brak nowego odczytu – źródło nie opublikowało nowych danych od ostatniego odczytu."
       },
       "C5": {
-        "date": "2026-12-28",
-        "source": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+        "date": "2026-12-29",
+        "source": "https://www.timesunion.com/capitol/article/hochul-approves-data-center-moratorium-22591271.php",
         "result": "unchanged"
       },
       "D1": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged"
+        "result": "changed",
+        "note": "Nowy odczyt 28.12; status bez zmian."
       },
       "D2": {
-        "date": "2026-12-28",
-        "source": "https://www.trendforce.com/research/download/RP261218KL",
-        "result": "unchanged"
-      },
-      "D3": {
-        "date": "2026-12-28",
-        "source": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-        "result": "unchanged"
-      },
-      "D4": {
-        "date": "2026-12-28",
-        "source": "https://cryptobriefing.com/nvidia-h100-gpu-value-rises-30-percent/",
-        "result": "unchanged"
-      },
-      "D5": {
-        "date": "2026-12-28",
-        "source": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
+        "date": "2026-12-29",
+        "source": "https://www.trendforce.com/presscenter",
         "result": "unchanged"
       },
       "D6": {
-        "date": "2026-12-28",
-        "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
+        "date": "2026-12-29",
+        "source": "https://www.customs.go.kr/english/main.do",
         "result": "unchanged"
-      },
-      "E1": {
-        "date": "2026-12-28",
-        "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
-        "result": "unchanged"
-      },
-      "E2": {
-        "date": "2026-12-28",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "changed"
       },
       "E3": {
-        "date": "2026-12-28",
-        "source": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+        "date": "2026-12-29",
+        "source": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
         "result": "unchanged"
       },
       "E4": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://tradingeconomics.com/japan/currency",
-        "result": "changed"
-      },
-      "F1": {
-        "date": "2026-12-28",
-        "source": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
         "result": "unchanged"
       },
-      "G1": {
-        "date": "2026-12-28",
-        "source": "https://ramp.com/data/ai-index",
+      "F1": {
+        "date": "2026-12-29",
+        "source": "https://modoenergy.com/research/us-data-center-cancellations-local-opposition-2026",
         "result": "unchanged"
       },
       "G2": {
-        "date": "2026-12-28",
-        "source": "https://www.vktr.com/ai-platforms/openai-launches-gpt6-sol-and-luna-cuts-api-prices-in-half/",
-        "result": "unchanged"
+        "date": "2026-12-29",
+        "source": "https://modelpricewatch.com/reports/state-of-llm-pricing-2026-12/",
+        "result": "changed",
+        "note": "Podstawa 🟡 zmieniona z Opus 5.5 (wygasła) na GPT-6.2 Astra (17.11)."
       },
       "G3": {
-        "date": "2026-12-28",
-        "source": "https://ramp.com/data/ai-index-sept-2026",
+        "date": "2026-12-29",
+        "source": "https://openrouter.ai/state-of-ai/2026",
         "result": "unavailable",
-        "note": "Brak nowego odczytu – źródło nie opublikowało nowych danych od ostatniego odczytu."
+        "note": "Brak nowego odczytu udziału open-source w Ramp AI Index; OpenRouter bez nowych danych od 23.11."
       },
       "G4": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "https://artificialanalysis.ai/leaderboards/models",
         "result": "unchanged"
       }
     },
     "reuters": [
       {
-        "date": "2026-12-27",
-        "title": "SK Hynix starts production of next-generation HBM4E chips",
-        "url": "https://www.manilatimes.net/2026/12/28/business/foreign-business/sk-hynix-starts-making-hbm4e-chips/2497962",
-        "signal": "D5"
-      },
-      {
-        "date": "2026-12-25",
-        "title": "China warns of resolute countermeasures against new U.S. chip export rules",
-        "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
-        "signal": "D5"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
-        "url": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
-        "signal": "A8"
-      },
-      {
         "date": "2026-12-28",
-        "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-        "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-        "signal": "E4"
+        "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+        "url": "https://lufkindailynews.com/news_reuters/business/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article_a406ffc4-83c0-50c0-8cc6-e9943f6a4048.html",
+        "signal": null
       }
     ],
     "trendforce": [
       {
-        "date": "2026-12-23",
-        "title": "2027 AI server shipment growth forecast lowered to 28–29% on stricter US export controls",
-        "url": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
+        "date": "2026-12-28",
+        "title": "Daily Express Dec.28,2026 Spot Market Today – DRAM spot momentum stalled, demand weak",
+        "url": "http://www.dramexchange.com/market/daily.aspx",
         "signal": "D2"
       },
       {
-        "date": "2026-12-24",
-        "title": "Samsung poised to regain HBM revenue leadership in 2027",
-        "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
-        "signal": "D5"
+        "date": "2026-12-28",
+        "title": "CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates",
+        "url": "https://trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut",
+        "signal": null
       }
     ],
     "searches": {
-      "A": 7,
-      "B": 6,
-      "C": 3,
-      "D": 6,
-      "E": 4,
+      "A": 6,
+      "B": 4,
+      "C": 2,
+      "D": 4,
+      "E": 3,
       "F": 2,
-      "G": 1
+      "G": 4
     }
   },
   "lasting_events": [
@@ -448,14 +375,14 @@
       "name_en": "AI sector CDS",
       "value": "1 emitent z rekordem (Oracle)",
       "unit": null,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "status": "yellow",
       "points": 19.45,
       "max_points": 38.89,
       "preliminary": false,
-      "source": "https://www.newsquawk.com/headlines/oracle-orcl-cds-hit-a-fresh-record-high",
-      "note": "Okno miesiąca 29.11–28.12: jedyny emitent z rekordem 5-letniego CDS to Oracle (4.12, 384,87 pb; CNBC, Newsquawk), później ok. 376–400 pb (AmCompute 15.12, Tikr 11.12 – wtórne). CoreWeave ok. 1294 pb 15.12 – bez nowego rekordu (25.11: 1314 pb). SoftBank ok. 585–605 pb (początek–połowa XII) – najwyżej od 2009 r., nie rekord. Wyszukiwania 28.12 („CDS record”, „SoftBank CDS”, „credit default swaps” XII 2026) bez nowych rekordów. 1 emitent → 🟡 bez zmian; rekord Oracle wypada z okna 4.01.2027. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów. Wieczorny przegląd 28.12 (nota): FT (27.12; przedruki Archyde, Zhitong/Longbridge, TokenPost – jedno źródło) pisze, że w grudniu CDS Oracle przekroczył 420 pb, a CDS Alphabetu, Amazona i Mety „osiągnęły nowe szczyty” – bez poziomów i dat dla tych trzech emitentów; The Capex Report (21.12): Meta 111 pb, Alphabet 84 pb, Amazon 84 pb, „poniżej szczytów”. Dwa ukierunkowane wyszukiwania (emitent + „CDS record” + XII 2026) nie dały datowanego odczytu rekordu tych trzech firm w oknie – odczyt niedatowany nie liczy się; ponowna kontrola w kolejnym raporcie. SoftBank ok. 600 pb – najwyżej od 2009 r., nie rekord.",
-      "note_en": "Month window 29 Nov–28 Dec: the only issuer with a record 5-year CDS is Oracle (4 Dec, 384.87 bp; CNBC, Newsquawk), later about 376–400 bp (AmCompute 15 Dec, Tikr 11 Dec – secondary). CoreWeave about 1,294 bp on 15 Dec – no new record (25 Nov: 1,314 bp). SoftBank about 585–605 bp (early to mid-Dec) – highest since 2009, not a record. 28 Dec searches ('CDS record', 'SoftBank CDS', 'credit default swaps' Dec 2026) found no new records. 1 issuer → 🟡 unchanged; Oracle's record leaves the window on 4 Jan 2027. CoreWeave has contracts with Anthropic – potential conflict of interest. Evening 28 Dec sweep (note): the FT (27 Dec; reprinted by Archyde, Zhitong/Longbridge, TokenPost – one source) writes that Oracle CDS topped 420 bp in December and that Alphabet, Amazon and Meta CDS \"reached new highs\" – with no levels or dates for those three issuers; The Capex Report (21 Dec): Meta 111 bp, Alphabet 84 bp, Amazon 84 bp, \"below their highs\". Two targeted searches (issuer + \"CDS record\" + Dec 2026) found no dated record reading for these three within the window – an undated reading does not count; to be re-checked in the next report. SoftBank about 600 bp – highest since 2009, not a record.",
+      "source": "https://thecapexreport.substack.com/p/oracle-paid-nearly-four-times-amazons",
+      "note": "Okno miesiąca 30.11–29.12: potwierdzony rekord 5-letniego CDS ma tylko Oracle – nowy szczyt 422 pb 7.12 (The Capex Report, dane rynkowe) i według FT (27–28.12) ponad 420 pb po raz pierwszy w grudniu; wcześniejszy rekord 4.12 (384,87 pb). Rekord Oracle wypada z okna 6.01.2027. FT (przedruki: AI Weekly 27.12, SBS 29.12, Archyde, TokenPost – jedno źródło) pisze też o rekordach CDS Mety (108 pb, „w tym miesiącu”), Alphabetu, Amazona, Broadcomu i Nvidii („w ostatnich tygodniach”) oraz SpaceX (> 300 pb). Dla Alphabetu i Amazona brak poziomu i daty; The Capex Report (21.12): Alphabet 84 pb, Amazon 84 pb, Meta 111 pb – „poniżej szczytów”, a Bloomberg (22.10, ICE) podał szczyt Mety ok. 119 pb – odczyt FT o rekordzie Mety jest sprzeczny z tymi danymi. Trzy ukierunkowane wyszukiwania 29.12 (emitent + „CDS record” + XII 2026; „FT” + CDS hiperskalerów; poziomy w pb) nie dały drugiego niezależnego, datowanego odczytu → bez zmiany statusu; potwierdziłby go datowany rekord co najmniej dwóch kolejnych emitentów z danych ICE/S&P Global/Bloomberg. SoftBank ok. 600 pb – najwyżej od 2009 r., nie rekord. CoreWeave ma umowy z Anthropic – potencjalny konflikt interesów.",
+      "note_en": "Month window 30 Nov–29 Dec: only Oracle has a confirmed record 5-year CDS – a new high of 422 bp on 7 Dec (The Capex Report, market data) and, per the FT (27–28 Dec), above 420 bp for the first time in December; earlier record on 4 Dec (384.87 bp). Oracle's record leaves the window on 6 Jan 2027. The FT (reprints: AI Weekly 27 Dec, SBS 29 Dec, Archyde, TokenPost – one source) also reports records in the CDS of Meta (108 bp, \"this month\"), Alphabet, Amazon, Broadcom and Nvidia (\"in recent weeks\") and SpaceX (> 300 bp). For Alphabet and Amazon there is no level and no date; The Capex Report (21 Dec): Alphabet 84 bp, Amazon 84 bp, Meta 111 bp – \"below peaks\", and Bloomberg (22 Oct, ICE) gave Meta's peak at about 119 bp – the FT's Meta record conflicts with these data. Three targeted searches on 29 Dec (issuer + \"CDS record\" + Dec 2026; \"FT\" + hyperscaler CDS; bp levels) found no second independent, dated reading → no status change; it would be confirmed by a dated record of at least two more issuers in ICE/S&P Global/Bloomberg data. SoftBank about 600 bp – highest since 2009, not a record. CoreWeave has contracts with Anthropic – potential conflict of interest.",
       "conflict_of_interest": true,
       "status_since": "2026-12-25",
       "status_prev": "red"
@@ -717,14 +644,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-27",
+      "as_of": "2026-12-28",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 27.12, źródło pierwotne): 0,0% d/d, +1,1% w 7 dni, −13,4% w 30 dni (26.12: −16,6%; 23.12: −14,9%) – spot w ostatnim tygodniu poniżej i tuż powyżej progu wczesnego ostrzeżenia (−15% w miesiąc); przy kilku odczytach liczy się ostrożniejszy → 🟡. Silicon Data – stawki najmu H100 rosły w roku do początku XII (Apollo za Bloomberg – wtórne) – rozbieżność indeksów. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian, blisko progu.",
-      "note_en": "Ornn OCPI H100 (27 Dec settlement, primary source): 0.0% d/d, +1.1% over 7 days, −13.4% over 30 days (26 Dec: −16.6%; 23 Dec: −14.9%) – spot in the last week below and just above the early-warning threshold (−15% in a month); with several readings the more cautious counts → 🟡. Silicon Data – H100 rental rates rose over the year to early December (Apollo via Bloomberg – secondary) – the indices diverge. No reading of contract (1-year+) rates; 🔴 requires falling contracts → 🟡 unchanged, near threshold.",
+      "note": "Ornn OCPI H100 (rozliczenie 28.12, źródło pierwotne): −1,5% d/d, −7,1% w 7 dni, −16,3% w 30 dni (27.12: −13,4%) – spot ponownie spadł o ponad 15% w miesiąc (próg wczesnego ostrzeżenia 🟡). Silicon Data – stawki H100 rosły w roku do początku XII (Apollo za Bloomberg – wtórne) – rozbieżność indeksów. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian, blisko progu.",
+      "note_en": "Ornn OCPI H100 (28 Dec settlement, primary source): −1.5% d/d, −7.1% over 7 days, −16.3% over 30 days (27 Dec: −13.4%) – spot again down more than 15% in a month (🟡 early-warning threshold). Silicon Data – H100 rates rose over the year to early December (Apollo via Bloomberg – secondary) – the indices diverge. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged, near threshold.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -937,14 +864,14 @@
       "name_en": "Frontier model pricing",
       "value": null,
       "unit": null,
-      "as_of": "2026-09-30",
+      "as_of": "2026-11-17",
       "status": "yellow",
       "points": 15.62,
       "max_points": 31.25,
       "preliminary": false,
-      "source": "https://www.vktr.com/ai-platforms/openai-launches-gpt6-sol-and-luna-cuts-api-prices-in-half/",
-      "note": "Obniżka na modelu frontier u jednego dostawcy (Opus 5.5 −20%, 30.9) → 🟡; obniżka wychodzi z okna kwartału 29.12 (odczyt wygasa po 90 dniach). Od 1.12 podwyżki (koniec cen wprowadzających Gemini 4 Carbon/Argon, koniec promocji GPT-5.6 Sol); Opus 5.6 (21.12) i Gemini Helium (18.12) w cenach poprzedników. Wyszukiwanie 28.12 („API price cut frontier model December 2026”) bez nowych obniżek; brak wojny cenowej → 🟡 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
-      "note_en": "A frontier-model cut at one provider (Opus 5.5 −20%, 30 Sep) → 🟡; the cut leaves the quarter window on 29 Dec (the reading goes stale after 90 days). Increases since 1 Dec (end of introductory pricing for Gemini 4 Carbon/Argon, end of the GPT-5.6 Sol promotion); Opus 5.6 (21 Dec) and Gemini Helium (18 Dec) at their predecessors' prices. 28 Dec search ('API price cut frontier model December 2026') found no new cuts; no price war → 🟡 unchanged. Involves Anthropic – potential conflict of interest; external sources only.",
+      "source": "https://modelpricewatch.com/reports/state-of-llm-pricing-2026-12/",
+      "note": "Obniżka Opus 5.5 (−20%, 30.09) wyszła 29.12 z okna kwartału. W oknie pozostaje obniżka u jednego dostawcy: GPT-6.2 Astra (premiera 17.11) za 8/40 USD za mln tokenów wejścia/wyjścia, o 20% taniej niż GPT-6 Astra (10/50 USD) – zgodnie podają niezależne cenniki (ModelPriceWatch, CompareAIBots, Emergent; brak dostępu do cennika OpenAI – wtórne); okno do ok. 15.02.2027. Od 1.12 podwyżki (koniec cen wprowadzających Gemini 4 Argon/Carbon, koniec promocji GPT-5.6 Sol); 1.01.2027 Google podwaja ceny Gemini 3.6/3.8 Flash. Brak wojny cenowej (≥ 30% u dwóch dostawców) → 🟡 bez zmian. Dotyczy Anthropic – potencjalny konflikt interesów; tylko źródła zewnętrzne.",
+      "note_en": "The Opus 5.5 cut (−20%, 30 Sep) left the quarter window on 29 Dec. A cut at one provider remains in the window: GPT-6.2 Astra (launched 17 Nov) at USD 8/40 per million input/output tokens, 20% cheaper than GPT-6 Astra (USD 10/50) – consistently reported by independent price trackers (ModelPriceWatch, CompareAIBots, Emergent; OpenAI's price page not reachable – secondary); window until about 15 Feb 2027. Since 1 Dec, increases (end of Gemini 4 Argon/Carbon introductory prices, end of the GPT-5.6 Sol promotion); on 1 Jan 2027 Google doubles Gemini 3.6/3.8 Flash prices. No price war (≥ 30% at two providers) → 🟡 unchanged. Concerns Anthropic – potential conflict of interest; external sources only.",
       "conflict_of_interest": true,
       "status_since": "2026-10-06",
       "status_prev": "yellow"
@@ -989,11 +916,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-29",
-      "title": "Obniżka cen Opus 5.5 z 30.09 wychodzi z okna kwartału – G2 może spaść do 🟢",
-      "title_en": "The 30 Sep Opus 5.5 price cut leaves the quarter window – G2 may fall to 🟢"
-    },
-    {
       "date": "2026-12-30",
       "title": "Protokół grudniowego posiedzenia FOMC (E3)",
       "title_en": "Minutes of the December FOMC meeting (E3)"
@@ -1005,18 +927,18 @@
     },
     {
       "date": "2027-01-01",
-      "title": "Ustawa o kontroli eksportu chipów wchodzi w życie bez podpisu prezydenta (D5); eksport Korei za grudzień (D6)",
-      "title_en": "The chip export-control law takes effect without the President's signature (D5); Korea's December exports (D6)"
+      "title": "Ustawa o kontroli eksportu chipów wchodzi w życie (D5); eksport Korei za grudzień (D6); Google podwaja ceny Gemini 3.6/3.8 Flash (G2, nota)",
+      "title_en": "The chip export-control law takes effect (D5); Korea's December exports (D6); Google doubles Gemini 3.6/3.8 Flash prices (G2, note)"
     },
     {
       "date": "2027-01-04",
-      "title": "ISM Manufacturing PMI za grudzień (E1); rekord CDS Oracle z 4.12 wypada z okna A5",
-      "title_en": "ISM Manufacturing PMI for December (E1); Oracle's 4 Dec CDS record leaves the A5 window"
+      "title": "ISM Manufacturing PMI za grudzień (E1)",
+      "title_en": "ISM Manufacturing PMI for December (E1)"
     },
     {
       "date": "2027-01-06",
-      "title": "Odczyt C3 (8.10) wygasa po 90 dniach, jeśli nie będzie nowszego",
-      "title_en": "The C3 reading (8 Oct) goes stale after 90 days unless a newer one appears"
+      "title": "Rekord CDS Oracle z 7.12 wypada z okna A5; odczyt C3 (8.10) wygasa, jeśli nie będzie nowszego; CES 2027 (6–9.01)",
+      "title_en": "Oracle's 7 Dec CDS record leaves the A5 window; the C3 reading (8 Oct) goes stale unless a newer one appears; CES 2027 (6–9 Jan)"
     },
     {
       "date": "2027-01-08",
