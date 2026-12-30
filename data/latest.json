@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "report_type": "short",
   "score": 612,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "612/1000 bez zmian: TrendForce widzi wyraźnie słabsze zakupy serwerów w Azji, ale ceny pamięci w kontraktach na początek 2027 r. wciąż mają rosnąć.",
-  "headline_en": "612/1000 unchanged: TrendForce sees clearly weaker server purchases in Asia, yet memory contract prices for early 2027 are still expected to rise.",
-  "summary": "Barometr pokazuje 612/1000 – tyle samo co w poniedziałek. TrendForce pisze, że chińscy operatorzy chmur i mniejsi dostawcy mocy obliczeniowej wyraźnie ograniczają zakupy serwerów przez amerykańskie ograniczenia eksportu. Rentowność 10-letnich obligacji USA wzrosła do 5,07%. Jutro protokół Fed, 1 stycznia wchodzi w życie ustawa o eksporcie chipów. Rynek pamięci zachowuje się niespójnie: popyt na 2027 r. jest obniżany, a ceny kontraktowe DRAM na pierwszy kwartał nadal mają rosnąć o 3–8%.",
-  "summary_en": "The barometer shows 612/1000 – the same as on Monday. TrendForce writes that Chinese cloud operators and smaller compute providers are clearly cutting server purchases because of US export restrictions. The US 10-year Treasury yield rose to 5.07%. Tomorrow brings the Fed minutes; on 1 January the chip export law takes effect. The memory market behaves inconsistently: 2027 demand is being revised down, yet DRAM contract prices for the first quarter are still expected to rise by 3–8%.",
-  "report_file": "history/history-29-12-2026.json",
+  "headline": "612/1000 bez zmian: Oracle pożycza u dostawcy do 15,7 mld USD na sprzęt AI na stałe 5,5%, choć ochrona przed jego niewypłacalnością jest rekordowo droga.",
+  "headline_en": "612/1000, unchanged: Oracle borrows up to USD 15.7bn from a supplier for AI hardware at a fixed 5.5%, even though protection against its default is at a record price.",
+  "summary": "Wynik 612/1000, bez zmian wobec poprzedniego raportu. Nowość dnia: Oracle zaciągnął u dostawcy (według The Information – Broadcom) pożyczkę do 15,7 mld USD na szafy AI z chipami OpenAI, zabezpieczoną samym sprzętem, na stałe 5,5% rocznie. Spotowe stawki wynajmu GPU H100 są wciąż o ok. 16% niższe niż miesiąc temu. Dziś protokół Fed, 1 stycznia wchodzi w życie ustawa o kontroli eksportu chipów. Dostawca pożycza Oracle na 5,5% rocznie, a ubezpieczenie od niewypłacalności Oracle (CDS) kosztuje rekordowe ponad 4,2% rocznie.",
+  "summary_en": "Score 612/1000, unchanged from the previous report. New today: Oracle took a loan of up to USD 15.7bn from a supplier (Broadcom, according to The Information) for AI racks with OpenAI chips, secured only by the equipment, at a fixed 5.5% a year. Spot rental rates for H100 GPUs are still about 16% lower than a month ago. The Fed minutes are out today, and the chip export-control law takes effect on 1 January. A supplier lends to Oracle at 5.5% a year, while insurance against Oracle defaulting (CDS) costs a record of more than 4.2% a year.",
+  "report_file": "history/history-30-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,124 +29,133 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "changed",
-        "note": "Nowe zamknięcie 29.12 (5,07%); status bez zmian."
-      },
-      "E2": {
-        "date": "2026-12-29",
-        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "changed",
-        "note": "Nowe zamknięcie 29.12 (0,22 pp); status bez zmian."
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie nadal 29.12 (5,07%); zamknięcie 30.12 jeszcze niedostępne."
       },
       "A2": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "IG 28.12: 0,96%; brak nowego poziomu premii AI."
       },
       "A3": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "Nowy odczyt 28.12 (3,52%); status bez zmian."
+        "result": "unchanged",
+        "note": "Ostatni odczyt 28.12: 3,52%."
       },
       "A5": {
-        "date": "2026-12-29",
-        "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008913818",
-        "result": "changed",
-        "note": "Nowy rekord Oracle 7.12 (422 pb); status bez zmian."
+        "date": "2026-12-30",
+        "source": "https://biz.heraldcorp.com/article/10981155",
+        "result": "unchanged",
+        "note": "Herald (28.12) powtarza FT – to samo jedno źródło; brak nowego niezależnego rekordu."
       },
       "A6": {
-        "date": "2026-12-29",
-        "source": "https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
+        "result": "changed",
+        "note": "Nota: pożyczka dostawcy dla Oracle do 15,7 mld USD; status bez zmian."
       },
       "A7": {
-        "date": "2026-12-29",
-        "source": "https://www.amcompute.com/gpu-risk/defaults",
+        "date": "2026-12-30",
+        "source": "https://bondterminal.com/issuers/coreweave-inc",
         "result": "unchanged",
-        "note": "Brak nowych odczytów rentowności CoreWeave po 24.12."
+        "note": "Brak nowszych odczytów rentowności CoreWeave po 24.12."
       },
       "A8": {
-        "date": "2026-12-29",
-        "source": "https://www.amcompute.com/gpu-risk/defaults",
+        "date": "2026-12-30",
+        "source": "https://aa.com.tr/en/economy/rising-bond-yields-debt-to-test-ai-boom-in-2027/4170188",
         "result": "unchanged",
-        "note": "Brak nowych zdarzeń kredytowych 29.12."
+        "note": "Brak nowych zdarzeń kredytowych; Akamai nadal BB+."
       },
       "B1": {
-        "date": "2026-12-29",
-        "source": "https://www.amcompute.com/hyperscaler-capex",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
+        "result": "unchanged",
+        "note": "Brak zmian prognoz capeksu."
       },
       "B2": {
-        "date": "2026-12-29",
-        "source": "https://en.fnnews.com/news/202612281553229969",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://historyofmarket.com/mag7/performance/",
+        "result": "unchanged",
+        "note": "Brak pełnego odczytu YTD po 24.12."
       },
       "B4": {
-        "date": "2026-12-29",
-        "source": "https://longbridge.com/en/news/309956375",
-        "result": "changed",
-        "note": "Zamknięcie 29.12 (−43,0%); status bez zmian."
+        "date": "2026-12-30",
+        "source": "https://longbridge.com/en/news/310032596",
+        "result": "unchanged",
+        "note": "30.12 w południe HSTECH ok. 3520 pkt (+0,2%); zamknięcie 29.12 −43,0% od szczytu."
       },
       "B5": {
-        "date": "2026-12-29",
-        "source": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://letsdatascience.com/news/new-york-governor-signs-law-extending-data-center-moratorium-1fc5f2ad",
+        "result": "unchanged",
+        "note": "Brak aktualizacji Cleanview."
       },
       "C5": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
-        "result": "unchanged"
+        "result": "unchanged",
+        "note": "Brak nowych przepisów od 24.12."
       },
       "D1": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Wieczorem nadal rozliczenie 28.12; brak nowszego."
+        "result": "changed",
+        "note": "Nowe rozliczenie 29.12 (−16,3% w 30 dni); status bez zmian."
       },
       "D2": {
-        "date": "2026-12-29",
-        "source": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-        "result": "changed",
-        "note": "Nowy komunikat TrendForce 29.12; status bez zmian."
+        "date": "2026-12-30",
+        "source": "https://www.trendforce.com/presscenter/news",
+        "result": "unchanged",
+        "note": "Nowy komunikat TrendForce 30.12 dotyczy MLCC, nie DRAM."
       },
       "D6": {
-        "date": "2026-12-29",
-        "source": "https://www.customs.go.kr/english/main.do",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/south-korea039s-exports-hit-record-high-in-20-days-of-december-on-semiconductor-boom",
+        "result": "unchanged",
+        "note": "Pełny grudzień 1.01.2027."
+      },
+      "E2": {
+        "date": "2026-12-30",
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 29.12: 0,22 pp."
       },
       "E3": {
-        "date": "2026-12-29",
-        "source": "https://kalshi.com/economics/fed-rate-odds",
+        "date": "2026-12-30",
+        "source": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85",
         "result": "unchanged",
-        "note": "Kalshi ok. 85% na podwyżkę w styczniu – bez zmian."
+        "note": "FedWatch ok. 84–85% na podwyżkę w styczniu; protokół FOMC 30.12."
       },
       "E4": {
-        "date": "2026-12-29",
-        "source": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
+        "result": "unchanged",
+        "note": "USD/JPY ok. 162,7; podsumowanie opinii BoJ (28.12) bez sygnału styczniowej podwyżki."
       },
       "F1": {
-        "date": "2026-12-29",
-        "source": "https://modoenergy.com/research/us-data-center-cancellations-local-opposition-2026",
-        "result": "unchanged"
+        "date": "2026-12-30",
+        "source": "https://letsdatascience.com/news/new-york-governor-signs-law-extending-data-center-moratorium-1fc5f2ad",
+        "result": "unchanged",
+        "note": "Oba trwałe moratoria w mocy; brak nowych."
       },
       "G2": {
-        "date": "2026-12-29",
-        "source": "https://modelpricewatch.com/reports/state-of-llm-pricing-2026-12/",
-        "result": "changed",
-        "note": "Podstawa 🟡 zmieniona z Opus 5.5 (wygasła) na GPT-6.2 Astra (17.11)."
+        "date": "2026-12-30",
+        "source": "https://pricingsaas.com/news/ai/2026W52",
+        "result": "unchanged",
+        "note": "Brak nowych obniżek cen modeli frontier."
       },
       "G3": {
-        "date": "2026-12-29",
-        "source": "https://openrouter.ai/state-of-ai/2026",
+        "date": "2026-12-30",
+        "source": "https://ramp.com/data/ai-index",
         "result": "unavailable",
-        "note": "Brak nowego odczytu udziału open-source w Ramp AI Index; OpenRouter bez nowych danych od 23.11."
+        "note": "Brak nowego odczytu udziału open-source w Ramp AI Index."
       },
       "G4": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "https://artificialanalysis.ai/leaderboards/models",
         "result": "unchanged",
         "note": "Claude Opus 5.6 65 vs Kimi K3.1 Pro 43 – bez zmian."
@@ -154,58 +163,28 @@
     },
     "reuters": [
       {
-        "date": "2026-12-28",
-        "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-        "url": "https://lufkindailynews.com/news_reuters/business/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article_a406ffc4-83c0-50c0-8cc6-e9943f6a4048.html",
-        "signal": null
-      },
-      {
         "date": "2026-12-29",
-        "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-        "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
-        "signal": null
-      },
-      {
-        "date": "2026-12-29",
-        "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-        "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
-        "signal": null
+        "title": "Oracle arranges to borrow nearly $16 billion to buy OpenAI chips, The Information reports",
+        "url": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
+        "signal": "A6"
       }
     ],
     "trendforce": [
       {
-        "date": "2026-12-28",
-        "title": "Daily Express Dec.28,2026 Spot Market Today – DRAM spot momentum stalled, demand weak",
-        "url": "http://www.dramexchange.com/market/daily.aspx",
-        "signal": "D2"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates",
-        "url": "https://trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut",
+        "date": "2026-12-30",
+        "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks",
+        "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
         "signal": null
-      },
-      {
-        "date": "2026-12-29",
-        "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
-        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-        "signal": "D2"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
-        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-        "signal": "D2"
       }
     ],
     "searches": {
-      "A": 14,
-      "B": 8,
-      "C": 4,
-      "D": 8,
-      "E": 9,
-      "F": 4,
-      "G": 8
+      "A": 6,
+      "B": 4,
+      "C": 2,
+      "D": 5,
+      "E": 3,
+      "F": 1,
+      "G": 2
     }
   },
   "lasting_events": [
@@ -433,8 +412,8 @@
       "max_points": 33.33,
       "preliminary": false,
       "source": "https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/",
-      "note": "Mierzone poszerzenie spreadów ABS centrów danych w kolejnych odczytach: CREFC (dane do 18.12, za IREI) – pięcioletnie ABS z ratingiem A średnio T+257 pb w trzech miesiącach do początku grudnia wobec T+195 w I kw.; LSEG (24.11) – nowe emisje ABS A- ok. 192 pb w II kw., 225 pb w III kw., 274 pb w IV kw. do dziś; AAA ABS ok. 120 → 150 pb od IV do XII (Apollo za Bloomberg – wtórne). Emisja sekurytyzacji centrów danych w USA 23,2 mld USD do 18.12 (−13,8% wobec całego 2025 r.; CMBS −29,8%); od ośmiu tygodni brak nowej wyceny ABS centrów danych (CREFC). Poszerzenie w co najmniej dwóch odczytach → 🔴 bez zmian. Noty: TeraWulf (Raylan Finance) – rozliczenie obligacji 5,25 mld USD 28.12, Anthropic pokrywa odsetki powyżej ok. 8,6%; finansowanie zakupu chipów Nvidii przez Anthropic (ok. 17 mld USD; Apollo, Blackstone, Goldman) wciąż w negocjacjach; Meta – SPV ok. 30 mld USD na kampus w Luizjanie (Reuters za Bloomberg).",
-      "note_en": "Measured widening of data-center ABS spreads over successive readings: CREFC (data to 18 Dec, via IREI) – five-year A-rated ABS averaging T+257 bp over the three months to early December versus T+195 in Q1; LSEG (24 Nov) – new-issue A- ABS about 192 bp in Q2, 225 bp in Q3, 274 bp in Q4 to date; AAA ABS about 120 → 150 bp from April to December (Apollo via Bloomberg – secondary). US data-center securitization issuance USD 23.2bn through 18 Dec (−13.8% versus full-year 2025; CMBS −29.8%); no data-center ABS priced for eight weeks (CREFC). Widening over at least two readings → 🔴 unchanged. Notes: TeraWulf (Raylan Finance) – settlement of USD 5.25bn bonds on 28 Dec, Anthropic covers interest above about 8.6%; financing of Anthropic's Nvidia chip purchases (about USD 17bn; Apollo, Blackstone, Goldman) still in negotiation; Meta – about USD 30bn SPV for its Louisiana campus (Reuters citing Bloomberg).",
+      "note": "Mierzone poszerzenie spreadów ABS centrów danych w kolejnych odczytach: CREFC (dane do 18.12, za IREI) – pięcioletnie ABS z ratingiem A średnio T+257 pb w trzech miesiącach do początku grudnia wobec T+195 w I kw.; LSEG (24.11) – nowe emisje ABS A- ok. 192 pb w II kw., 225 pb w III kw., 274 pb w IV kw. do dziś; AAA ABS ok. 120 → 150 pb od IV do XII (Apollo za Bloomberg – wtórne). Emisja sekurytyzacji centrów danych w USA 23,2 mld USD do 18.12 (−13,8% wobec całego 2025 r.; CMBS −29,8%); od ośmiu tygodni brak nowej wyceny ABS centrów danych (CREFC). Poszerzenie w co najmniej dwóch odczytach → 🔴 bez zmian. Noty: TeraWulf (Raylan Finance) – rozliczenie obligacji 5,25 mld USD 28.12, Anthropic pokrywa odsetki powyżej ok. 8,6%; finansowanie zakupu chipów Nvidii przez Anthropic (ok. 17 mld USD; Apollo, Blackstone, Goldman) wciąż w negocjacjach; Meta – SPV ok. 30 mld USD na kampus w Luizjanie (Reuters za Bloomberg). Nowa nota (30.12): Oracle zaciągnął pożyczkę dostawcy do 15,7 mld USD na zakup szaf AI (chipy OpenAI) – zabezpieczoną kupowanym sprzętem, stałe 5,5% rocznie, spłata w 20 kwartalnych ratach, niewykorzystaną na 30.11 (10-Q Oracle, 10-K Broadcom – źródła pierwotne, bez nazwy pożyczkodawcy); The Information (29.12, za nią Reuters, bez niezależnej weryfikacji) wskazuje Broadcom. Finansowanie sprzętem po stronie dostawcy – nota, bez zmiany statusu.",
+      "note_en": "Measured widening of data-center ABS spreads over successive readings: CREFC (data to 18 Dec, via IREI) – five-year A-rated ABS averaging T+257 bp over the three months to early December versus T+195 in Q1; LSEG (24 Nov) – new-issue A- ABS about 192 bp in Q2, 225 bp in Q3, 274 bp in Q4 to date; AAA ABS about 120 → 150 bp from April to December (Apollo via Bloomberg – secondary). US data-center securitization issuance USD 23.2bn through 18 Dec (−13.8% versus full-year 2025; CMBS −29.8%); no data-center ABS priced for eight weeks (CREFC). Widening over at least two readings → 🔴 unchanged. Notes: TeraWulf (Raylan Finance) – settlement of USD 5.25bn bonds on 28 Dec, Anthropic covers interest above about 8.6%; financing of Anthropic's Nvidia chip purchases (about USD 17bn; Apollo, Blackstone, Goldman) still in negotiation; Meta – about USD 30bn SPV for its Louisiana campus (Reuters citing Bloomberg). New note (30 Dec): Oracle took a vendor loan of up to USD 15.7bn to buy AI racks (OpenAI chips) – secured by the equipment purchased, fixed 5.5% a year, repaid in 20 quarterly instalments, undrawn as of 30 Nov (Oracle 10-Q, Broadcom 10-K – primary sources, lender not named); The Information (29 Dec, followed by Reuters, not independently verified) names Broadcom. Vendor equipment financing – note, no status change.",
       "conflict_of_interest": true,
       "status_since": "2026-10-29",
       "status_prev": "yellow"
@@ -677,14 +656,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 28.12, źródło pierwotne): −1,5% d/d, −7,1% w 7 dni, −16,3% w 30 dni (27.12: −13,4%) – spot ponownie spadł o ponad 15% w miesiąc (próg wczesnego ostrzeżenia 🟡). Silicon Data – stawki H100 rosły w roku do początku XII (Apollo za Bloomberg – wtórne) – rozbieżność indeksów. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian, blisko progu.",
-      "note_en": "Ornn OCPI H100 (28 Dec settlement, primary source): −1.5% d/d, −7.1% over 7 days, −16.3% over 30 days (27 Dec: −13.4%) – spot again down more than 15% in a month (🟡 early-warning threshold). Silicon Data – H100 rates rose over the year to early December (Apollo via Bloomberg – secondary) – the indices diverge. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged, near threshold.",
+      "note": "Ornn OCPI H100 (rozliczenie 29.12, źródło pierwotne): +2,3% d/d, −3,9% w 7 dni, −16,3% w 30 dni (28.12: −16,3%) – spot nadal ponad 15% niżej niż przed miesiącem (próg wczesnego ostrzeżenia 🟡). Silicon Data – stawki H100 rosły w roku do początku XII (Apollo za Bloomberg – wtórne) – rozbieżność indeksów. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian, blisko progu.",
+      "note_en": "Ornn OCPI H100 (29 Dec settlement, primary source): +2.3% d/d, −3.9% over 7 days, −16.3% over 30 days (28 Dec: −16.3%) – spot still more than 15% below a month ago (🟡 early-warning threshold). Silicon Data – H100 rates rose over the year to early December (Apollo via Bloomberg – secondary) – the indices diverge. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged, near threshold.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
