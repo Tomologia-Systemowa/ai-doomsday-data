@@ -6,10 +6,10 @@
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "612/1000 bez zmian: Oracle pożycza u dostawcy do 15,7 mld USD na sprzęt AI na stałe 5,5%, choć ochrona przed jego niewypłacalnością jest rekordowo droga.",
-  "headline_en": "612/1000, unchanged: Oracle borrows up to USD 15.7bn from a supplier for AI hardware at a fixed 5.5%, even though protection against its default is at a record price.",
-  "summary": "Wynik 612/1000, bez zmian wobec poprzedniego raportu. Nowość dnia: Oracle zaciągnął u dostawcy (według The Information – Broadcom) pożyczkę do 15,7 mld USD na szafy AI z chipami OpenAI, zabezpieczoną samym sprzętem, na stałe 5,5% rocznie. Spotowe stawki wynajmu GPU H100 są wciąż o ok. 16% niższe niż miesiąc temu. Dziś protokół Fed, 1 stycznia wchodzi w życie ustawa o kontroli eksportu chipów. Dostawca pożycza Oracle na 5,5% rocznie, a ubezpieczenie od niewypłacalności Oracle (CDS) kosztuje rekordowe ponad 4,2% rocznie.",
-  "summary_en": "Score 612/1000, unchanged from the previous report. New today: Oracle took a loan of up to USD 15.7bn from a supplier (Broadcom, according to The Information) for AI racks with OpenAI chips, secured only by the equipment, at a fixed 5.5% a year. Spot rental rates for H100 GPUs are still about 16% lower than a month ago. The Fed minutes are out today, and the chip export-control law takes effect on 1 January. A supplier lends to Oracle at 5.5% a year, while insurance against Oracle defaulting (CDS) costs a record of more than 4.2% a year.",
+  "headline": "612/1000 bez zmian: protokół Fed zapowiada kolejne podwyżki stóp, a dodatkowe oprocentowanie żądane od najsłabszych firm spadło do 3,51%.",
+  "headline_en": "612/1000, unchanged: the Fed minutes point to further rate hikes, while the extra interest demanded from the weakest companies fell to 3.51%.",
+  "summary": "Wynik 612/1000, bez zmian wobec porannego raportu. Protokół grudniowego posiedzenia Fed pokazuje, że prawie wszyscy członkowie komitetu uważają kolejne podwyżki stóp za prawdopodobnie właściwe, a kilku dopuszcza większe kroki. Rentowność 10-letnich obligacji USA: 5,06%. Jutro wygasają amerykańskie licencje dla chińskich fabryk Samsunga i SK hynix. Fed zapowiada dalsze podwyżki, a dodatkowe oprocentowanie, którego inwestorzy żądają od najsłabszych firm (spread obligacji śmieciowych), spadło do 3,51%.",
+  "summary_en": "Score 612/1000, unchanged from the morning report. The minutes of the Fed's December meeting show that almost all committee members consider further rate hikes likely appropriate, and a few are open to larger steps. US 10-year Treasury yield: 5.06%. Tomorrow the US licences for Samsung's and SK hynix's Chinese fabs expire. The Fed signals further hikes, while the extra interest investors demand from the weakest companies (the junk-bond spread) fell to 3.51%.",
   "report_file": "history/history-30-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -31,32 +31,32 @@
       "A1": {
         "date": "2026-12-30",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "unchanged",
-        "note": "Ostatnie zamknięcie nadal 29.12 (5,07%); zamknięcie 30.12 jeszcze niedostępne."
+        "result": "changed",
+        "note": "Zamknięcie 30.12: 5,06%."
       },
       "A2": {
         "date": "2026-12-30",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "IG 28.12: 0,96%; brak nowego poziomu premii AI."
+        "note": "IG 29.12: 0,96%; brak nowego poziomu premii AI."
       },
       "A3": {
         "date": "2026-12-30",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "unchanged",
-        "note": "Ostatni odczyt 28.12: 3,52%."
+        "result": "changed",
+        "note": "29.12: 3,51%."
       },
       "A5": {
         "date": "2026-12-30",
-        "source": "https://biz.heraldcorp.com/article/10981155",
+        "source": "https://dealroom.co/news/other-1slno87-ai-debt-insurance-cost-surges-to-record-level/",
         "result": "unchanged",
-        "note": "Herald (28.12) powtarza FT – to samo jedno źródło; brak nowego niezależnego rekordu."
+        "note": "Brak nowego rekordu CDS po 7.12 poza powtórzeniami FT; SoftBank powyżej 600 pb to odczyt grudniowy już znany."
       },
       "A6": {
         "date": "2026-12-30",
-        "source": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
-        "result": "changed",
-        "note": "Nota: pożyczka dostawcy dla Oracle do 15,7 mld USD; status bez zmian."
+        "source": "https://restructuringnewsletter.com/p/data-center-financing-primer",
+        "result": "unchanged",
+        "note": "Brak nowych transakcji ABS/SPV od porannego raportu."
       },
       "A7": {
         "date": "2026-12-30",
@@ -66,9 +66,9 @@
       },
       "A8": {
         "date": "2026-12-30",
-        "source": "https://aa.com.tr/en/economy/rising-bond-yields-debt-to-test-ai-boom-in-2027/4170188",
+        "source": "https://au.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-4850057",
         "result": "unchanged",
-        "note": "Brak nowych zdarzeń kredytowych; Akamai nadal BB+."
+        "note": "Brak nowych zdarzeń kredytowych 30.12; Akamai nadal BB+."
       },
       "B1": {
         "date": "2026-12-30",
@@ -84,33 +84,33 @@
       },
       "B4": {
         "date": "2026-12-30",
-        "source": "https://longbridge.com/en/news/310032596",
-        "result": "unchanged",
-        "note": "30.12 w południe HSTECH ok. 3520 pkt (+0,2%); zamknięcie 29.12 −43,0% od szczytu."
+        "source": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
+        "result": "changed",
+        "note": "HSTECH 30.12: 3525,40 (−42,8% od szczytu)."
       },
       "B5": {
         "date": "2026-12-30",
-        "source": "https://letsdatascience.com/news/new-york-governor-signs-law-extending-data-center-moratorium-1fc5f2ad",
+        "source": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
         "result": "unchanged",
-        "note": "Brak aktualizacji Cleanview."
+        "note": "Brak aktualizacji Cleanview; obietnice gubernatorów-elektów bez zmian."
       },
       "C5": {
         "date": "2026-12-30",
-        "source": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
+        "source": "https://qz.com/ways-texas-and-local-governments-pushed-back-on-data-centers-in-2026",
         "result": "unchanged",
         "note": "Brak nowych przepisów od 24.12."
       },
       "D1": {
         "date": "2026-12-30",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "changed",
-        "note": "Nowe rozliczenie 29.12 (−16,3% w 30 dni); status bez zmian."
+        "result": "unchanged",
+        "note": "Ostatnie rozliczenie nadal 29.12 (−16,3% w 30 dni)."
       },
       "D2": {
         "date": "2026-12-30",
         "source": "https://www.trendforce.com/presscenter/news",
         "result": "unchanged",
-        "note": "Nowy komunikat TrendForce 30.12 dotyczy MLCC, nie DRAM."
+        "note": "Brak nowego komunikatu TrendForce po porannym (30.12, MLCC)."
       },
       "D6": {
         "date": "2026-12-30",
@@ -121,32 +121,32 @@
       "E2": {
         "date": "2026-12-30",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "unchanged",
-        "note": "Ostatnie zamknięcie 29.12: 0,22 pp."
+        "result": "changed",
+        "note": "30.12: 0,23 pp."
       },
       "E3": {
         "date": "2026-12-30",
-        "source": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85",
-        "result": "unchanged",
-        "note": "FedWatch ok. 84–85% na podwyżkę w styczniu; protokół FOMC 30.12."
+        "source": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+        "result": "changed",
+        "note": "Protokół FOMC 30.12 – nota; status bez zmian."
       },
       "E4": {
         "date": "2026-12-30",
-        "source": "https://fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
+        "source": "https://www.ig.com/uk/news/yen-intervention--what-history-tells-us-when-usd-jpy-returns-to--260903",
         "result": "unchanged",
-        "note": "USD/JPY ok. 162,7; podsumowanie opinii BoJ (28.12) bez sygnału styczniowej podwyżki."
+        "note": "Brak nowego odczytu USD/JPY z 30.12 w wyszukiwaniu; ostatni 29.12 ok. 162,7; brak interwencji."
       },
       "F1": {
         "date": "2026-12-30",
-        "source": "https://letsdatascience.com/news/new-york-governor-signs-law-extending-data-center-moratorium-1fc5f2ad",
+        "source": "https://www.timesunion.com/capitol/article/hochul-approves-data-center-moratorium-22591271.php",
         "result": "unchanged",
         "note": "Oba trwałe moratoria w mocy; brak nowych."
       },
       "G2": {
         "date": "2026-12-30",
-        "source": "https://pricingsaas.com/news/ai/2026W52",
+        "source": "https://capitalandcompute.net/ai-model-releases/",
         "result": "unchanged",
-        "note": "Brak nowych obniżek cen modeli frontier."
+        "note": "Brak nowych obniżek cen modeli frontier; GLM 5.4 (28.12) to model open-weight."
       },
       "G3": {
         "date": "2026-12-30",
@@ -158,30 +158,23 @@
         "date": "2026-12-30",
         "source": "https://artificialanalysis.ai/leaderboards/models",
         "result": "unchanged",
-        "note": "Claude Opus 5.6 65 vs Kimi K3.1 Pro 43 – bez zmian."
+        "note": "Claude Opus 5.6 (max) 65 vs Kimi K3.1 Pro (max) 43; GLM-5.4 (max) 37–42 – poniżej Kimi."
       }
     },
     "reuters": [
       {
-        "date": "2026-12-29",
-        "title": "Oracle arranges to borrow nearly $16 billion to buy OpenAI chips, The Information reports",
-        "url": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
-        "signal": "A6"
-      }
-    ],
-    "trendforce": [
-      {
         "date": "2026-12-30",
-        "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks",
-        "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
-        "signal": null
+        "title": "Indonesia says it does not re-export Nvidia chips",
+        "url": "https://kfgo.com/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
+        "signal": "D5"
       }
     ],
+    "trendforce": [],
     "searches": {
-      "A": 6,
-      "B": 4,
-      "C": 2,
-      "D": 5,
+      "A": 3,
+      "B": 3,
+      "C": 1,
+      "D": 3,
       "E": 3,
       "F": 1,
       "G": 2
@@ -313,16 +306,16 @@
       "category": "A",
       "name": "Rentowność 10Y USA",
       "name_en": "US 10Y Treasury yield",
-      "value": 5.07,
+      "value": 5.06,
       "unit": "%",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "status": "yellow",
       "points": 27.78,
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "note": "Treasury (zamknięcie 29.12): 10Y 5,07% (28.12 i 24.12: 5,04%; 21.12: 5,02%); FRED DGS10 z opóźnieniem. W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 18 pb.",
-      "note_en": "Treasury (29 Dec close): 10Y 5.07% (28 and 24 Dec: 5.04%; 21 Dec: 5.02%); FRED DGS10 lags. Within 4.5–5.25% → 🟡 unchanged; 18 bp below the 🔴 threshold.",
+      "note": "Treasury (zamknięcie 30.12): 10Y 5,06% (29.12: 5,07%; 28.12: 5,04%); FRED DGS10 z opóźnieniem (ostatni 28.12: 5,04%). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 19 pb.",
+      "note_en": "Treasury (30 Dec close): 10Y 5.06% (29 Dec: 5.07%; 28 Dec: 5.04%); FRED DGS10 lags (latest 28 Dec: 5.04%). Within 4.5–5.25% → 🟡 unchanged; 19 bp below the 🔴 threshold.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -351,14 +344,14 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "yellow",
       "points": 22.22,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 28.12: 3,52% (24.12: 3,53%; 23.12: 3,55%; 22.12: 3,58%). W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 2 pb nad progiem 🟢.",
-      "note_en": "FRED BAMLH0A0HYM2 28 Dec: 3.52% (24 Dec: 3.53%; 23 Dec: 3.55%; 22 Dec: 3.58%). Within 3.5–5% → 🟡 unchanged; near threshold – 2 bp above the 🟢 threshold.",
+      "note": "FRED BAMLH0A0HYM2 29.12: 3,51% (28.12: 3,52%; 24.12: 3,53%; 23.12: 3,55%). W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 1 pb nad progiem 🟢.",
+      "note_en": "FRED BAMLH0A0HYM2 29 Dec: 3.51% (28 Dec: 3.52%; 24 Dec: 3.53%; 23 Dec: 3.55%). Within 3.5–5% → 🟡 unchanged; near threshold – 1 bp above the 🟢 threshold.",
       "status_since": "2026-12-07",
       "status_prev": "green"
     },
@@ -518,16 +511,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 43.0,
+      "value": 42.8,
       "unit": "%",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://longbridge.com/en/news/309956375",
-      "note": "Hang Seng Tech – zamknięcie 29.12: 3512,56 pkt (+0,48%; Longbridge, Futu – wtórne, zgodne) → −43,0% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (28.12: −43,3%); do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2 pp – blisko progu. Lekkie odbicie po poniedziałkowym spadku wywołanym wejściem w życie amerykańskiej ustawy o kontroli eksportu chipów (przyczyna głównie regulacyjna USA–Chiny). STAR 50 – brak potwierdzonego zamknięcia z 29.12. Nadal > 30% → 🔴 bez zmian.",
-      "note_en": "Hang Seng Tech – 29 Dec close: 3,512.56 points (+0.48%; Longbridge, Futu – secondary, consistent) → −43.0% from the 52-week closing high of 6,162.47 (28 Dec: −43.3%); about 2 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. A slight rebound after Monday's fall triggered by the US chip export-control law taking effect (a mainly US–China regulatory cause). STAR 50 – no confirmed 29 Dec close. Still > 30% → 🔴 unchanged.",
+      "source": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
+      "note": "Hang Seng Tech – zamknięcie 30.12: 3525,40 pkt (+0,37%; Hang Seng Indexes – źródło pierwotne; Longbridge zgodnie) → −42,8% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (29.12: −43,0%); do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2 pp – blisko progu. Wzrost ograniczony przez wygasanie blokad akcji spółek AI po debiutach (przyczyna podażowa, nie kredytowa). STAR 50 – brak potwierdzonego zamknięcia z 30.12. Nadal > 30% → 🔴 bez zmian.",
+      "note_en": "Hang Seng Tech – 30 Dec close: 3,525.40 points (+0.37%; Hang Seng Indexes – primary source; Longbridge consistent) → −42.8% from the 52-week closing high of 6,162.47 (29 Dec: −43.0%); about 2 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. Gains capped by lock-up expiries of AI stocks after their IPOs (a supply cause, not a credit one). STAR 50 – no confirmed 30 Dec close. Still > 30% → 🔴 unchanged.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -779,16 +772,16 @@
       "category": "E",
       "name": "Krzywa 10Y–2Y",
       "name_en": "10Y–2Y yield curve",
-      "value": 0.22,
+      "value": 0.23,
       "unit": "pp",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "status": "red",
       "points": 20.0,
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "note": "Treasury 29.12: 2Y 4,85%, 10Y 5,07% → 0,22 pp. W tydzień (od 22.12: 2Y 4,85%, 10Y 5,02%): 2Y bez zmian, 10Y +5 pb – wystromienie przez wzrost 10Y (zaostrzenie warunków finansowych); w miesiąc (od 27.11: 2Y 4,69%, 10Y 4,94%): 2Y +16 pb, 10Y +13 pb – spłaszczenie przez wzrost 2Y (zaostrzenie polityki pieniężnej). Oba okresy wskazują zaostrzenie → 🔴 bez zmian.",
-      "note_en": "Treasury 29 Dec: 2Y 4.85%, 10Y 5.07% → 0.22 pp. Over a week (from 22 Dec: 2Y 4.85%, 10Y 5.02%): 2Y unchanged, 10Y +5 bp – steepening via a rising 10Y (tightening financial conditions); over a month (from 27 Nov: 2Y 4.69%, 10Y 4.94%): 2Y +16 bp, 10Y +13 bp – flattening via a rising 2Y (tightening monetary policy). Both periods point to tightening → 🔴 unchanged.",
+      "note": "Treasury 30.12: 2Y 4,83%, 10Y 5,06% → 0,23 pp. W tydzień (od 23.12: 2Y 4,86%, 10Y 5,03%): 2Y −3 pb, 10Y +3 pb – wystromienie po równo przez spadek 2Y i wzrost 10Y (obraz mieszany); w miesiąc (od 30.11: 2Y 4,74%, 10Y 4,93%): 2Y +9 pb, 10Y +13 pb – wystromienie przez wzrost 10Y przy rosnącym 2Y (zaostrzenie warunków finansowych). Miesiąc wskazuje zaostrzenie, tydzień jest mieszany – przyjęto status wyższego ryzyka → 🔴 bez zmian.",
+      "note_en": "Treasury 30 Dec: 2Y 4.83%, 10Y 5.06% → 0.23 pp. Over a week (from 23 Dec: 2Y 4.86%, 10Y 5.03%): 2Y −3 bp, 10Y +3 bp – steepening equally via a falling 2Y and a rising 10Y (mixed picture); over a month (from 30 Nov: 2Y 4.74%, 10Y 4.93%): 2Y +9 bp, 10Y +13 bp – steepening via a rising 10Y with a rising 2Y (tightening financial conditions). The month points to tightening, the week is mixed – the higher-risk status is taken → 🔴 unchanged.",
       "status_since": "2026-12-21",
       "status_prev": "yellow"
     },
@@ -799,14 +792,14 @@
       "name_en": "Fed policy",
       "value": "4,00–4,25",
       "unit": "%",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-30",
       "status": "red",
       "points": 40.0,
       "max_points": 40.0,
       "preliminary": false,
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-      "note": "Fed podniósł 9.12 stopę o 25 pb do 4,00–4,25% – podwyżka w ostatnich 3 miesiącach → 🔴 bez zmian. CME FedWatch: ok. 85–86% szans na podwyżkę na posiedzeniu 26–27.01 (Reuters 22.12; odczyty 23–25.12 – wtórne). Bazowy PCE za listopad 3,4% r/r (BEA 23.12). 10Y 5,04% (< 5,25%) → bez wyzwalacza E. Wieczór 28.12: Kalshi – podwyżka na posiedzeniu 27.01 ok. 86% (wtórne); FedWatch ok. 85% (stan z piątku, wtórne).",
-      "note_en": "The Fed raised rates by 25 bp to 4.00–4.25% on 9 Dec – a hike within the last 3 months → 🔴 unchanged. CME FedWatch: about 85–86% probability of a hike at the 26–27 Jan meeting (Reuters 22 Dec; readings of 23–25 Dec – secondary). November core PCE 3.4% y/y (BEA 23 Dec). 10Y 5.04% (< 5.25%) → no E trigger. Evening 28 Dec: Kalshi – a hike at the 27 Jan meeting about 86% (secondary); FedWatch about 85% (Friday reading, secondary).",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+      "note": "Protokół posiedzenia 8–9.12 (opublikowany 30.12; Bloomberg, AP przez KELO, Korea Times – zgodnie): podwyżka do 4,00–4,25% jednogłośna; prawie wszyscy uczestnicy uznali dalsze podwyżki za prawdopodobnie właściwe, „kilku” gotowych do ruchów większych niż 25 pb, jeśli inflacja nie pokaże przekonującego postępu; większość uznała, że postęp ku 2% się zatrzymał. Podwyżka w ostatnich 3 miesiącach i rynek wyceniający podwyżkę 26–27.01 (FedWatch ok. 84–85%, wtórne) → 🔴 bez zmian. 10Y 5,06% (< 5,25%) → bez wyzwalacza E.",
+      "note_en": "Minutes of the 8–9 Dec meeting (released 30 Dec; Bloomberg, AP via KELO, Korea Times – consistent): the hike to 4.00–4.25% was unanimous; almost all participants judged further increases likely appropriate, and 'a couple' were ready to move by more than 25 bp if inflation failed to show convincing progress; most judged that progress toward 2% had stalled. A hike within the last 3 months and the market pricing a hike on 26–27 Jan (FedWatch about 84–85%, secondary) → 🔴 unchanged. 10Y 5.06% (< 5.25%) → no E trigger.",
       "status_since": "2026-10-06",
       "status_prev": "red"
     },
@@ -927,11 +920,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-12-30",
-      "title": "Protokół grudniowego posiedzenia FOMC (E3)",
-      "title_en": "Minutes of the December FOMC meeting (E3)"
-    },
     {
       "date": "2026-12-31",
       "title": "Wygasają roczne licencje USA dla fabryk Samsunga i SK hynix w Chinach (D5, nota); koniec moratorium w Oklahoma City (F1, nota); dane BTOS (C2)",
