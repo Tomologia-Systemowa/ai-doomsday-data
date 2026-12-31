@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "report_type": "short",
   "score": 612,
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "612/1000 bez zmian: protokół Fed zapowiada kolejne podwyżki stóp, a dodatkowe oprocentowanie żądane od najsłabszych firm spadło do 3,51%.",
-  "headline_en": "612/1000, unchanged: the Fed minutes point to further rate hikes, while the extra interest demanded from the weakest companies fell to 3.51%.",
-  "summary": "Wynik 612/1000, bez zmian wobec porannego raportu. Protokół grudniowego posiedzenia Fed pokazuje, że prawie wszyscy członkowie komitetu uważają kolejne podwyżki stóp za prawdopodobnie właściwe, a kilku dopuszcza większe kroki. Rentowność 10-letnich obligacji USA: 5,06%. Jutro wygasają amerykańskie licencje dla chińskich fabryk Samsunga i SK hynix. Fed zapowiada dalsze podwyżki, a dodatkowe oprocentowanie, którego inwestorzy żądają od najsłabszych firm (spread obligacji śmieciowych), spadło do 3,51%.",
-  "summary_en": "Score 612/1000, unchanged from the morning report. The minutes of the Fed's December meeting show that almost all committee members consider further rate hikes likely appropriate, and a few are open to larger steps. US 10-year Treasury yield: 5.06%. Tomorrow the US licences for Samsung's and SK hynix's Chinese fabs expire. The Fed signals further hikes, while the extra interest investors demand from the weakest companies (the junk-bond spread) fell to 3.51%.",
-  "report_file": "history/history-30-12-2026.json",
+  "headline": "612/1000 bez zmian na koniec roku: ceny wynajmu GPU odbiły, a licencje dla chińskich fabryk Samsunga i SK hynix wygasają bez ogłoszonego odnowienia.",
+  "headline_en": "612/1000, unchanged at year-end: GPU rental prices rebounded, while the licences for Samsung's and SK hynix's Chinese fabs expire with no renewal announced.",
+  "summary": "Wynik 612/1000, bez zmian wobec wczorajszego wieczornego raportu. Indeks cen wynajmu procesorów graficznych H100 (Ornn) odbił o 7,4% w tydzień; w miesiąc jest już tylko 11,5% niżej. Indeks chińskich spółek technologicznych Hang Seng Tech zamknął rok 42,7% poniżej szczytu. Dziś wygasają amerykańskie licencje na sprzęt dla chińskich fabryk Samsunga i SK hynix – odnowienia na 2027 r. nie ogłoszono. Jutro wchodzi w życie ustawa o kontroli eksportu chipów, a Korea poda dane o grudniowym eksporcie.",
+  "summary_en": "Score 612/1000, unchanged from yesterday's evening report. The H100 graphics-processor rental price index (Ornn) rebounded 7.4% over the week; over the month it is now only 11.5% lower. The Hang Seng Tech index of Chinese technology companies ended the year 42.7% below its peak. Today the US licences for equipment for Samsung's and SK hynix's Chinese fabs expire – no 2027 renewal has been announced. Tomorrow the chip export-control law takes effect, and Korea will publish its December export data.",
+  "report_file": "history/history-31-12-2026.json",
   "triggers": [],
   "triggers_en": [],
   "heavy_credit_event": true,
@@ -29,155 +29,168 @@
   "coverage": {
     "checked": {
       "A1": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "changed",
-        "note": "Zamknięcie 30.12: 5,06%."
+        "result": "unchanged",
+        "note": "Ostatnie zamknięcie 30.12: 5,06%; sesja 31.12 jeszcze się nie odbyła (wcześniejsze zamknięcie rynku obligacji w Sylwestra); FRED DGS10 29.12: 5,07%."
       },
       "A2": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "IG 29.12: 0,96%; brak nowego poziomu premii AI."
+        "note": "IG 29.12: 0,96%; brak nowego odczytu premii AI – nadal 33 pb (LSEG, 21.10)."
       },
       "A3": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "changed",
-        "note": "29.12: 3,51%."
+        "result": "unchanged",
+        "note": "29.12: 3,51% (bez nowszego odczytu)."
       },
       "A5": {
-        "date": "2026-12-30",
-        "source": "https://dealroom.co/news/other-1slno87-ai-debt-insurance-cost-surges-to-record-level/",
+        "date": "2026-12-31",
+        "source": "https://technews.tw/2026/12/28/ai-debt-insurance-cost-surges-to-record-level/",
         "result": "unchanged",
-        "note": "Brak nowego rekordu CDS po 7.12 poza powtórzeniami FT; SoftBank powyżej 600 pb to odczyt grudniowy już znany."
+        "note": "Wyszukiwanie „CDS record” XII 2026: tylko przedruki raportu FT z 27–28.12 (CNA, TechNews) – to samo jedno źródło; brak nowych datowanych rekordów."
       },
       "A6": {
-        "date": "2026-12-30",
-        "source": "https://restructuringnewsletter.com/p/data-center-financing-primer",
+        "date": "2026-12-31",
+        "source": "https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/",
         "result": "unchanged",
-        "note": "Brak nowych transakcji ABS/SPV od porannego raportu."
+        "note": "Brak nowych odczytów spreadów ABS centrów danych po 18.12."
       },
       "A7": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://bondterminal.com/issuers/coreweave-inc",
         "result": "unchanged",
-        "note": "Brak nowszych odczytów rentowności CoreWeave po 24.12."
+        "note": "Akcje CoreWeave −4–5% 30.12 (FourWeekMBA, Benzinga – wtórne) bez nowego odczytu rentowności obligacji."
       },
       "A8": {
-        "date": "2026-12-30",
-        "source": "https://au.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-4850057",
+        "date": "2026-12-31",
+        "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
         "result": "unchanged",
-        "note": "Brak nowych zdarzeń kredytowych 30.12; Akamai nadal BB+."
+        "note": "Wyszukiwania „downgrade”, „refinancing”, „force majeure” XII 2026: brak nowych zdarzeń; trafienia (Oracle/Blue Owl, Project Jupiter) to zdarzenia z IX–XI już ujęte."
       },
       "B1": {
-        "date": "2026-12-30",
-        "source": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
+        "date": "2026-12-31",
+        "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
         "result": "unchanged",
-        "note": "Brak zmian prognoz capeksu."
+        "note": "Brak zmian prognoz capeksu po 14.12."
       },
       "B2": {
-        "date": "2026-12-30",
-        "source": "https://historyofmarket.com/mag7/performance/",
+        "date": "2026-12-31",
+        "source": "https://www.fool.com/research/magnificent-seven-sp-500/",
         "result": "unchanged",
-        "note": "Brak pełnego odczytu YTD po 24.12."
+        "note": "Brak nowego pełnego zestawienia YTD po 24.12; Nvidia ok. −25% r/r wg Yahoo za Benzinga (30.12)."
       },
       "B4": {
-        "date": "2026-12-30",
-        "source": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
+        "date": "2026-12-31",
+        "source": "https://longbridge.com/en/news/310141180",
         "result": "changed",
-        "note": "HSTECH 30.12: 3525,40 (−42,8% od szczytu)."
+        "note": "HSTECH 31.12: 3528,55 pkt, −42,7% od szczytu."
       },
       "B5": {
-        "date": "2026-12-30",
-        "source": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
+        "date": "2026-12-31",
+        "source": "https://www.useluminix.com/reports/industry-analysis/data-center-moratoriums-after-the-midterms",
         "result": "unchanged",
-        "note": "Brak aktualizacji Cleanview; obietnice gubernatorów-elektów bez zmian."
+        "note": "Cleanview bez aktualizacji udziału; nowe lokalne moratoria (Cass County ND, przedłużenie w Columbus County NC) – bez wpływu na udział."
       },
       "C5": {
-        "date": "2026-12-30",
-        "source": "https://qz.com/ways-texas-and-local-governments-pushed-back-on-data-centers-in-2026",
+        "date": "2026-12-31",
+        "source": "https://www.mondaq.com/unitedstates/water/1850754/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-entitlement-and-disclosure-rules-for-hyperscalers-developers-and-power-producers",
         "result": "unchanged",
-        "note": "Brak nowych przepisów od 24.12."
+        "note": "Kalifornijskie ustawy o taryfach dla centrów danych wchodzą w życie 1.01.2027 (nota); sygnał już na maksimum 200%."
       },
       "D1": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "unchanged",
-        "note": "Ostatnie rozliczenie nadal 29.12 (−16,3% w 30 dni)."
+        "result": "changed",
+        "note": "Rozliczenie 30.12: −11,5% w 30 dni."
       },
       "D2": {
-        "date": "2026-12-30",
-        "source": "https://www.trendforce.com/presscenter/news",
+        "date": "2026-12-31",
+        "source": "https://www.trendforce.com/presscenter/news?page=1",
         "result": "unchanged",
-        "note": "Brak nowego komunikatu TrendForce po porannym (30.12, MLCC)."
+        "note": "Nowe komunikaty TrendForce 30–31.12 dotyczą MLCC i transceiverów optycznych – bez wpływu na DRAM."
       },
       "D6": {
-        "date": "2026-12-30",
-        "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/south-korea039s-exports-hit-record-high-in-20-days-of-december-on-semiconductor-boom",
+        "date": "2026-12-31",
+        "source": "https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on",
         "result": "unchanged",
         "note": "Pełny grudzień 1.01.2027."
       },
       "E2": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "changed",
-        "note": "30.12: 0,23 pp."
+        "result": "unchanged",
+        "note": "30.12: 2Y 4,83%, 10Y 5,06% (0,23 pp; FRED T10Y2Y 30.12: 0,23)."
       },
       "E3": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
-        "result": "changed",
-        "note": "Protokół FOMC 30.12 – nota; status bez zmian."
+        "result": "unchanged",
+        "note": "Brak nowych wypowiedzi Fed po protokole z 30.12."
       },
       "E4": {
-        "date": "2026-12-30",
-        "source": "https://www.ig.com/uk/news/yen-intervention--what-history-tells-us-when-usd-jpy-returns-to--260903",
+        "date": "2026-12-31",
+        "source": "https://fred.stlouisfed.org/series/DEXJPUS",
         "result": "unchanged",
-        "note": "Brak nowego odczytu USD/JPY z 30.12 w wyszukiwaniu; ostatni 29.12 ok. 162,7; brak interwencji."
+        "note": "FRED DEXJPUS 24.12: 161,83 (24.11: 159,15) – jen słabszy o ok. 1,7% w miesiąc."
       },
       "F1": {
-        "date": "2026-12-30",
-        "source": "https://www.timesunion.com/capitol/article/hochul-approves-data-center-moratorium-22591271.php",
+        "date": "2026-12-31",
+        "source": "https://www.northcountrypublicradio.org/news/story/54416/20261230/a-new-state-law-appears-to-halt-a-controversial-data-center-in-massena-for-now",
         "result": "unchanged",
-        "note": "Oba trwałe moratoria w mocy; brak nowych."
+        "note": "Nowojorska ustawa wstrzymuje projekt w Massena (30.12) – ten sam stan, już liczony."
       },
       "G2": {
-        "date": "2026-12-30",
-        "source": "https://capitalandcompute.net/ai-model-releases/",
+        "date": "2026-12-31",
+        "source": "https://modelpricewatch.com/reports/state-of-llm-pricing-2026-12/",
         "result": "unchanged",
-        "note": "Brak nowych obniżek cen modeli frontier; GLM 5.4 (28.12) to model open-weight."
+        "note": "Brak nowych obniżek; 1.01 podwyżka Gemini 3.6/3.8 Flash."
       },
       "G3": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://ramp.com/data/ai-index",
-        "result": "unavailable",
-        "note": "Brak nowego odczytu udziału open-source w Ramp AI Index."
+        "result": "unchanged",
+        "note": "Brak nowego odczytu Ramp."
       },
       "G4": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "https://artificialanalysis.ai/leaderboards/models",
         "result": "unchanged",
-        "note": "Claude Opus 5.6 (max) 65 vs Kimi K3.1 Pro (max) 43; GLM-5.4 (max) 37–42 – poniżej Kimi."
+        "note": "Brak nowego modelu open-weight powyżej Kimi K3.1 Pro."
       }
     },
     "reuters": [
       {
         "date": "2026-12-30",
-        "title": "Indonesia says it does not re-export Nvidia chips",
-        "url": "https://kfgo.com/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
-        "signal": "D5"
+        "title": "China weighs broader rare-earth export curbs in retaliation for US chip export law (Reuters, via Fortune)",
+        "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+        "signal": null
       }
     ],
-    "trendforce": [],
+    "trendforce": [
+      {
+        "date": "2026-12-30",
+        "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks",
+        "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+        "signal": null
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs",
+        "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+        "signal": null
+      }
+    ],
     "searches": {
-      "A": 3,
-      "B": 3,
-      "C": 1,
-      "D": 3,
-      "E": 3,
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 5,
+      "E": 2,
       "F": 1,
-      "G": 2
+      "G": 1
     }
   },
   "lasting_events": [
@@ -511,16 +524,16 @@
       "category": "B",
       "name": "Chińskie spółki AI (STAR 50, Hang Seng Tech)",
       "name_en": "Chinese AI stocks (STAR 50, Hang Seng Tech)",
-      "value": 42.8,
+      "value": 42.7,
       "unit": "%",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "status": "red",
       "points": 15.0,
       "max_points": 15.0,
       "preliminary": false,
-      "source": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
-      "note": "Hang Seng Tech – zamknięcie 30.12: 3525,40 pkt (+0,37%; Hang Seng Indexes – źródło pierwotne; Longbridge zgodnie) → −42,8% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (29.12: −43,0%); do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2 pp – blisko progu. Wzrost ograniczony przez wygasanie blokad akcji spółek AI po debiutach (przyczyna podażowa, nie kredytowa). STAR 50 – brak potwierdzonego zamknięcia z 30.12. Nadal > 30% → 🔴 bez zmian.",
-      "note_en": "Hang Seng Tech – 30 Dec close: 3,525.40 points (+0.37%; Hang Seng Indexes – primary source; Longbridge consistent) → −42.8% from the 52-week closing high of 6,162.47 (29 Dec: −43.0%); about 2 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. Gains capped by lock-up expiries of AI stocks after their IPOs (a supply cause, not a credit one). STAR 50 – no confirmed 30 Dec close. Still > 30% → 🔴 unchanged.",
+      "source": "https://longbridge.com/en/news/310141180",
+      "note": "Hang Seng Tech – zamknięcie sesji skróconej 31.12: 3528,55 pkt (+0,09%; Longbridge, Futu – wtórne, zgodne; strona Hang Seng Indexes bez danych w odczycie) → −42,7% od 52-tygodniowego szczytu zamknięcia 6162,47 pkt (30.12: −42,8%); do progu ⚫ (> 45%, ok. 3389 pkt) brakuje ok. 2 pp – blisko progu. W całym 2026 r. indeks stracił ok. 36% (WorldAttention – wtórne). Napływ środków z Chin kontynentalnych (Southbound) na sesji 31.12 – nota. STAR 50 – brak potwierdzonego zamknięcia z 31.12. Nadal > 30% → 🔴 bez zmian.",
+      "note_en": "Hang Seng Tech – 31 Dec half-day session close: 3,528.55 points (+0.09%; Longbridge, Futu – secondary, consistent; Hang Seng Indexes page returned no data) → −42.7% from the 52-week closing high of 6,162.47 (30 Dec: −42.8%); about 2 pp short of the ⚫ threshold (> 45%, about 3,389) – near threshold. Over 2026 as a whole the index lost about 36% (WorldAttention – secondary). Southbound inflows from mainland China in the 31 Dec session – note. STAR 50 – no confirmed 31 Dec close. Still > 30% → 🔴 unchanged.",
       "status_since": "2026-11-30",
       "status_prev": "black"
     },
@@ -649,14 +662,14 @@
       "name_en": "GPU rental rates",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "status": "yellow",
       "points": 20.0,
       "max_points": 40.0,
       "preliminary": false,
       "source": "https://data.ornn.com/markets/h100-sxm",
-      "note": "Ornn OCPI H100 (rozliczenie 29.12, źródło pierwotne): +2,3% d/d, −3,9% w 7 dni, −16,3% w 30 dni (28.12: −16,3%) – spot nadal ponad 15% niżej niż przed miesiącem (próg wczesnego ostrzeżenia 🟡). Silicon Data – stawki H100 rosły w roku do początku XII (Apollo za Bloomberg – wtórne) – rozbieżność indeksów. Brak odczytu stawek kontraktowych (1 rok+); 🔴 wymaga spadku kontraktów → 🟡 bez zmian, blisko progu.",
-      "note_en": "Ornn OCPI H100 (29 Dec settlement, primary source): +2.3% d/d, −3.9% over 7 days, −16.3% over 30 days (28 Dec: −16.3%) – spot still more than 15% below a month ago (🟡 early-warning threshold). Silicon Data – H100 rates rose over the year to early December (Apollo via Bloomberg – secondary) – the indices diverge. No reading of contract rates (1 year+); 🔴 requires falling contracts → 🟡 unchanged, near threshold.",
+      "note": "Ornn OCPI H100 (rozliczenie 30.12, źródło pierwotne): +3,4% d/d, +7,4% w 7 dni, −11,5% w 30 dni (29.12: −16,3%) – spot odbił i spadek w miesiąc jest już mniejszy niż 15% (próg wczesnego ostrzeżenia przestał być spełniony). Silicon Data – stawki H100 rosły w roku do początku XII (Apollo za Bloomberg – wtórne). Brak odczytu stawek kontraktowych (1 rok+); jak w raportach z 21–23.12, gdy spadek spotu był mniejszy niż 15%, utrzymano 🟡 do czasu odczytu kontraktów; 🔴 wymaga spadku kontraktów → 🟡 bez zmian.",
+      "note_en": "Ornn OCPI H100 (30 Dec settlement, primary source): +3.4% d/d, +7.4% over 7 days, −11.5% over 30 days (29 Dec: −16.3%) – spot rebounded and the monthly fall is now under 15% (the early-warning threshold is no longer met). Silicon Data – H100 rates rose over the year to early December (Apollo via Bloomberg – secondary). No reading of contract rates (1 year+); as in the 21–23 Dec reports, when the spot fall was under 15%, 🟡 is kept until a contract reading; 🔴 requires falling contracts → 🟡 unchanged.",
       "status_since": "2026-10-06",
       "status_prev": "yellow"
     },
@@ -922,18 +935,18 @@
   "calendar": [
     {
       "date": "2026-12-31",
-      "title": "Wygasają roczne licencje USA dla fabryk Samsunga i SK hynix w Chinach (D5, nota); koniec moratorium w Oklahoma City (F1, nota); dane BTOS (C2)",
-      "title_en": "US annual licences for Samsung's and SK hynix's China fabs expire (D5, note); Oklahoma City moratorium ends (F1, note); BTOS data (C2)"
+      "title": "Wygasają roczne licencje USA dla fabryk Samsunga i SK hynix w Chinach – brak ogłoszonego odnowienia na 2027 r. (D5, nota); koniec moratorium w Oklahoma City (F1, nota)",
+      "title_en": "US annual licences for Samsung's and SK hynix's China fabs expire – no 2027 renewal announced (D5, note); Oklahoma City moratorium ends (F1, note)"
     },
     {
       "date": "2027-01-01",
-      "title": "Ustawa o kontroli eksportu chipów wchodzi w życie (D5); eksport Korei za grudzień (D6); Google podwaja ceny Gemini 3.6/3.8 Flash (G2, nota)",
-      "title_en": "The chip export-control law takes effect (D5); Korea's December exports (D6); Google doubles Gemini 3.6/3.8 Flash prices (G2, note)"
+      "title": "Ustawa o kontroli eksportu chipów wchodzi w życie (D5); kalifornijskie ustawy o taryfach dla centrów danych wchodzą w życie (C5); eksport Korei za grudzień (D6); Google podwaja ceny Gemini 3.6/3.8 Flash (G2, nota)",
+      "title_en": "The chip export-control law takes effect (D5); California's data-center tariff laws take effect (C5); Korea's December exports (D6); Google doubles Gemini 3.6/3.8 Flash prices (G2, note)"
     },
     {
       "date": "2027-01-04",
-      "title": "ISM Manufacturing PMI za grudzień (E1)",
-      "title_en": "ISM Manufacturing PMI for December (E1)"
+      "title": "ISM Manufacturing PMI za grudzień (E1); wznowienie handlu w Hongkongu (B4)",
+      "title_en": "ISM Manufacturing PMI for December (E1); Hong Kong trading resumes (B4)"
     },
     {
       "date": "2027-01-06",
