@@ -6,10 +6,10 @@
   "band": "Korekta",
   "band_en": "Correction",
   "change_vs_previous": 0,
-  "headline": "612/1000 bez zmian na koniec roku: ceny wynajmu GPU odbiły, a licencje dla chińskich fabryk Samsunga i SK hynix wygasają bez ogłoszonego odnowienia.",
-  "headline_en": "612/1000, unchanged at year-end: GPU rental prices rebounded, while the licences for Samsung's and SK hynix's Chinese fabs expire with no renewal announced.",
-  "summary": "Wynik 612/1000, bez zmian wobec wczorajszego wieczornego raportu. Indeks cen wynajmu procesorów graficznych H100 (Ornn) odbił o 7,4% w tydzień; w miesiąc jest już tylko 11,5% niżej. Indeks chińskich spółek technologicznych Hang Seng Tech zamknął rok 42,7% poniżej szczytu. Dziś wygasają amerykańskie licencje na sprzęt dla chińskich fabryk Samsunga i SK hynix – odnowienia na 2027 r. nie ogłoszono. Jutro wchodzi w życie ustawa o kontroli eksportu chipów, a Korea poda dane o grudniowym eksporcie.",
-  "summary_en": "Score 612/1000, unchanged from yesterday's evening report. The H100 graphics-processor rental price index (Ornn) rebounded 7.4% over the week; over the month it is now only 11.5% lower. The Hang Seng Tech index of Chinese technology companies ended the year 42.7% below its peak. Today the US licences for equipment for Samsung's and SK hynix's Chinese fabs expire – no 2027 renewal has been announced. Tomorrow the chip export-control law takes effect, and Korea will publish its December export data.",
+  "headline": "612/1000 bez zmian, ale rentowność 10-letnich obligacji USA skoczyła na koniec roku do 5,21% – 4 pb od progu czerwonego.",
+  "headline_en": "612/1000 unchanged, but the US 10-year Treasury yield jumped to 5.21% at year-end – 4 bp from the red threshold.",
+  "summary": "Wynik 612/1000, bez zmian wobec porannego raportu. W ostatniej, skróconej sesji roku rentowność 10-letnich obligacji USA wzrosła o 15 pb, do 5,21%, a 2-letnich do 4,98% – po doniesieniu New York Times, że USA rozważają uderzenia na Iran, ropa podrożała o 6–7%. To podnosi koszt pożyczania pieniędzy dla firm budujących infrastrukturę AI. Jutro: dane o eksporcie Korei za grudzień i wejście w życie ustawy o kontroli eksportu chipów.",
+  "summary_en": "Score 612/1000, unchanged from the morning report. In the last, shortened session of the year the US 10-year Treasury yield rose by 15 bp to 5.21%, and the 2-year to 4.98% – after a New York Times report that the US is weighing strikes on Iran, oil rose 6–7%. This raises the cost of borrowing for companies building AI infrastructure. Tomorrow: Korea's December export data and the chip export-control law taking effect.",
   "report_file": "history/history-31-12-2026.json",
   "triggers": [],
   "triggers_en": [],
@@ -31,20 +31,20 @@
       "A1": {
         "date": "2026-12-31",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "unchanged",
-        "note": "Ostatnie zamknięcie 30.12: 5,06%; sesja 31.12 jeszcze się nie odbyła (wcześniejsze zamknięcie rynku obligacji w Sylwestra); FRED DGS10 29.12: 5,07%."
+        "result": "changed",
+        "note": "Zamknięcie 31.12 (sesja skrócona): 10Y 5,21% (+15 pb); FRED DGS10 ostatni 29.12: 5,07%."
       },
       "A2": {
         "date": "2026-12-31",
         "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "result": "unchanged",
-        "note": "IG 29.12: 0,96%; brak nowego odczytu premii AI – nadal 33 pb (LSEG, 21.10)."
+        "note": "IG 30.12: 0,96%; brak nowego odczytu premii AI – nadal 33 pb (LSEG, 21.10)."
       },
       "A3": {
         "date": "2026-12-31",
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "result": "unchanged",
-        "note": "29.12: 3,51% (bez nowszego odczytu)."
+        "result": "changed",
+        "note": "30.12: 3,56% (29.12: 3,51%)."
       },
       "A5": {
         "date": "2026-12-31",
@@ -103,8 +103,8 @@
       "D1": {
         "date": "2026-12-31",
         "source": "https://data.ornn.com/markets/h100-sxm",
-        "result": "changed",
-        "note": "Rozliczenie 30.12: −11,5% w 30 dni."
+        "result": "unchanged",
+        "note": "Ostatnie rozliczenie nadal 30.12: −11,5% w 30 dni."
       },
       "D2": {
         "date": "2026-12-31",
@@ -121,26 +121,26 @@
       "E2": {
         "date": "2026-12-31",
         "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "result": "unchanged",
-        "note": "30.12: 2Y 4,83%, 10Y 5,06% (0,23 pp; FRED T10Y2Y 30.12: 0,23)."
+        "result": "changed",
+        "note": "31.12: 2Y 4,98%, 10Y 5,21% → 0,23 pp; FRED T10Y2Y 30.12: 0,23."
       },
       "E3": {
         "date": "2026-12-31",
-        "source": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+        "source": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
         "result": "unchanged",
-        "note": "Brak nowych wypowiedzi Fed po protokole z 30.12."
+        "note": "Brak nowych wypowiedzi Fed; skok rentowności 31.12 wiązany z raportem NYT o rozważanych uderzeniach na Iran i ropą (+6–7%) oraz oczekiwaniem dalszych podwyżek po protokole FOMC."
       },
       "E4": {
         "date": "2026-12-31",
         "source": "https://fred.stlouisfed.org/series/DEXJPUS",
         "result": "unchanged",
-        "note": "FRED DEXJPUS 24.12: 161,83 (24.11: 159,15) – jen słabszy o ok. 1,7% w miesiąc."
+        "note": "FRED DEXJPUS bez nowszego odczytu niż 24.12 (161,83); doniesienia o dolarze na wieloletnim szczycie 31.12 (TradingView/Stocktwits – wtórne) – jen nie umacnia się."
       },
       "F1": {
         "date": "2026-12-31",
-        "source": "https://www.northcountrypublicradio.org/news/story/54416/20261230/a-new-state-law-appears-to-halt-a-controversial-data-center-in-massena-for-now",
+        "source": "https://www.govtech.com/artificial-intelligence/new-york-town-rejects-data-center-moratorium-making-it-an-outlier",
         "result": "unchanged",
-        "note": "Nowojorska ustawa wstrzymuje projekt w Massena (30.12) – ten sam stan, już liczony."
+        "note": "Wieczorny przegląd moratoriów: brak nowych w mocy na poziomie stanowym; Prince George's County (MD) – dwuletnie moratorium od stycznia 2027 (lokalne, nota)."
       },
       "G2": {
         "date": "2026-12-31",
@@ -159,6 +159,12 @@
         "source": "https://artificialanalysis.ai/leaderboards/models",
         "result": "unchanged",
         "note": "Brak nowego modelu open-weight powyżej Kimi K3.1 Pro."
+      },
+      "D5": {
+        "date": "2026-12-31",
+        "source": "https://www.koreaherald.com/article/10565298",
+        "result": "unchanged",
+        "note": "Brak ogłoszenia odnowienia licencji na 2027 r. dla chińskich fabryk Samsunga i SK hynix (nota)."
       }
     },
     "reuters": [
@@ -166,6 +172,24 @@
         "date": "2026-12-30",
         "title": "China weighs broader rare-earth export curbs in retaliation for US chip export law (Reuters, via Fortune)",
         "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+        "signal": null
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 (Reuters)",
+        "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819",
+        "signal": null
+      },
+      {
+        "date": "2026-12-30",
+        "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers (Reuters)",
+        "url": "https://www.mvariety.com/business/business_news/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers/article_f2e29762-d2b7-4149-a989-9115e2c8af6a.html",
+        "signal": null
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion (Reuters)",
+        "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html",
         "signal": null
       }
     ],
@@ -184,12 +208,12 @@
       }
     ],
     "searches": {
-      "A": 4,
-      "B": 5,
+      "A": 7,
+      "B": 6,
       "C": 2,
-      "D": 5,
-      "E": 2,
-      "F": 1,
+      "D": 7,
+      "E": 5,
+      "F": 2,
       "G": 1
     }
   },
@@ -319,16 +343,16 @@
       "category": "A",
       "name": "Rentowność 10Y USA",
       "name_en": "US 10Y Treasury yield",
-      "value": 5.06,
+      "value": 5.21,
       "unit": "%",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "status": "yellow",
       "points": 27.78,
       "max_points": 55.56,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "note": "Treasury (zamknięcie 30.12): 10Y 5,06% (29.12: 5,07%; 28.12: 5,04%); FRED DGS10 z opóźnieniem (ostatni 28.12: 5,04%). W przedziale 4,5–5,25% → 🟡 bez zmian; do progu 🔴 brakuje 19 pb.",
-      "note_en": "Treasury (30 Dec close): 10Y 5.06% (29 Dec: 5.07%; 28 Dec: 5.04%); FRED DGS10 lags (latest 28 Dec: 5.04%). Within 4.5–5.25% → 🟡 unchanged; 19 bp below the 🔴 threshold.",
+      "note": "Treasury (zamknięcie 31.12, sesja skrócona): 10Y 5,21% (30.12: 5,06%; +15 pb w jeden dzień – najwyżej od października wg ROIC/Bloomingbit, wtórne); FRED DGS10 z opóźnieniem (ostatni 29.12: 5,07%). Skok po raporcie New York Times o rozważanych przez USA uderzeniach na Iran (ropa WTI +5,9%, Brent +7% – CNBC) przy cienkim handlu na koniec roku. W przedziale 4,5–5,25% → 🟡 bez zmian; blisko progu – do 🔴 brakuje 4 pb.",
+      "note_en": "Treasury (31 Dec close, shortened session): 10Y 5.21% (30 Dec: 5.06%; +15 bp in a single day – highest since October per ROIC/Bloomingbit, secondary); FRED DGS10 lags (latest 29 Dec: 5.07%). The jump followed a New York Times report that the US is weighing strikes on Iran (WTI crude +5.9%, Brent +7% – CNBC) in thin year-end trading. Within 4.5–5.25% → 🟡 unchanged; near threshold – 4 bp below 🔴.",
       "status_since": "2026-10-08",
       "status_prev": "red"
     },
@@ -357,14 +381,14 @@
       "name_en": "High-yield spread",
       "value": null,
       "unit": "%",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "status": "yellow",
       "points": 22.22,
       "max_points": 44.44,
       "preliminary": false,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "note": "FRED BAMLH0A0HYM2 29.12: 3,51% (28.12: 3,52%; 24.12: 3,53%; 23.12: 3,55%). W przedziale 3,5–5% → 🟡 bez zmian; blisko progu – 1 pb nad progiem 🟢.",
-      "note_en": "FRED BAMLH0A0HYM2 29 Dec: 3.51% (28 Dec: 3.52%; 24 Dec: 3.53%; 23 Dec: 3.55%). Within 3.5–5% → 🟡 unchanged; near threshold – 1 bp above the 🟢 threshold.",
+      "note": "FRED BAMLH0A0HYM2 30.12: 3,56% (29.12: 3,51%; 28.12: 3,52%; 24.12: 3,53%). W przedziale 3,5–5% → 🟡 bez zmian; odczyt za 31.12 jeszcze nieopublikowany.",
+      "note_en": "FRED BAMLH0A0HYM2 30 Dec: 3.56% (29 Dec: 3.51%; 28 Dec: 3.52%; 24 Dec: 3.53%). Within 3.5–5% → 🟡 unchanged; the 31 Dec reading is not yet published.",
       "status_since": "2026-12-07",
       "status_prev": "green"
     },
@@ -787,14 +811,14 @@
       "name_en": "10Y–2Y yield curve",
       "value": 0.23,
       "unit": "pp",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "status": "red",
       "points": 20.0,
       "max_points": 20.0,
       "preliminary": false,
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "note": "Treasury 30.12: 2Y 4,83%, 10Y 5,06% → 0,23 pp. W tydzień (od 23.12: 2Y 4,86%, 10Y 5,03%): 2Y −3 pb, 10Y +3 pb – wystromienie po równo przez spadek 2Y i wzrost 10Y (obraz mieszany); w miesiąc (od 30.11: 2Y 4,74%, 10Y 4,93%): 2Y +9 pb, 10Y +13 pb – wystromienie przez wzrost 10Y przy rosnącym 2Y (zaostrzenie warunków finansowych). Miesiąc wskazuje zaostrzenie, tydzień jest mieszany – przyjęto status wyższego ryzyka → 🔴 bez zmian.",
-      "note_en": "Treasury 30 Dec: 2Y 4.83%, 10Y 5.06% → 0.23 pp. Over a week (from 23 Dec: 2Y 4.86%, 10Y 5.03%): 2Y −3 bp, 10Y +3 bp – steepening equally via a falling 2Y and a rising 10Y (mixed picture); over a month (from 30 Nov: 2Y 4.74%, 10Y 4.93%): 2Y +9 bp, 10Y +13 bp – steepening via a rising 10Y with a rising 2Y (tightening financial conditions). The month points to tightening, the week is mixed – the higher-risk status is taken → 🔴 unchanged.",
+      "note": "Treasury 31.12: 2Y 4,98%, 10Y 5,21% → 0,23 pp (bez zmian wobec 30.12, obie stopy +15 pb w jeden dzień). W tydzień (od 23.12: 2Y 4,86%, 10Y 5,03%): 2Y +12 pb, 10Y +18 pb; w miesiąc (od 30.11: 2Y 4,74%, 10Y 4,93%): 2Y +24 pb, 10Y +28 pb – w obu horyzontach wystromienie przez wzrost 10Y przy rosnącym 2Y (zaostrzenie warunków finansowych i polityki pieniężnej) → 🔴 bez zmian.",
+      "note_en": "Treasury 31 Dec: 2Y 4.98%, 10Y 5.21% → 0.23 pp (unchanged from 30 Dec, both yields +15 bp in one day). Over a week (from 23 Dec: 2Y 4.86%, 10Y 5.03%): 2Y +12 bp, 10Y +18 bp; over a month (from 30 Nov: 2Y 4.74%, 10Y 4.93%): 2Y +24 bp, 10Y +28 bp – in both horizons steepening via a rising 10Y with a rising 2Y (tightening financial conditions and monetary policy) → 🔴 unchanged.",
       "status_since": "2026-12-21",
       "status_prev": "yellow"
     },
