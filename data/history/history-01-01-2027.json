@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T07:57:23+01:00",
+  "updated_at": "2027-01-01T21:55:12+01:00",
   "entry": {
     "kind": "short",
     "score": 612,
@@ -16,13 +16,13 @@
       "F": 50.0,
       "G": 50.0
     },
-    "headline": "612/1000 bez zmian: Korea wyeksportowała w grudniu rekordowe 74,45 mld USD chipów, a godzina wynajmu H100 potaniała w miesiąc o 9,8%.",
-    "headline_en": "612/1000 unchanged: Korea exported a record USD 74.45bn of chips in December, while an hour of H100 rental got 9.8% cheaper in a month."
+    "headline": "612/1000 bez zmian także wieczorem: Korea wyeksportowała w grudniu rekordowe 74,45 mld USD chipów, a godzina wynajmu H100 potaniała w miesiąc o 9,8%.",
+    "headline_en": "612/1000 unchanged in the evening too: Korea exported a record USD 74.45bn of chips in December, while an hour of H100 rental got 9.8% cheaper in a month."
   },
   "events": [],
   "report": {
-    "summary": "Wynik 612/1000, bez zmian wobec wczorajszego raportu i o 13 punktów niżej niż na koniec poprzedniego tygodnia (625). Korea wyeksportowała w grudniu chipy za rekordowe 74,45 mld USD (+258,5% r/r), głównie dzięki wysokim cenom pamięci. Rynki w USA i Hongkongu były dziś zamknięte. W poniedziałek dane ISM i wznowienie handlu. Korea sprzedaje rekordowo dużo chipów, a wynajem jednej karty H100 potaniał w ciągu miesiąca o 9,8%.",
-    "summary_en": "Score 612/1000, unchanged from yesterday's report and 13 points lower than at the end of the previous week (625). Korea exported a record USD 74.45bn of chips in December (+258.5% y/y), mainly thanks to high memory prices. US and Hong Kong markets were closed today. On Monday: ISM data and the resumption of trading. Korea is selling a record amount of chips, while renting a single H100 card got 9.8% cheaper in a month.",
+    "summary": "Wynik 612/1000, bez zmian wobec porannego i wczorajszego raportu oraz o 13 punktów niżej niż na koniec poprzedniego tygodnia (625). Wieczorny przegląd wiadomości nie przyniósł nowych odczytów ani zdarzeń – rynki w USA i Hongkongu były w Nowy Rok zamknięte. Korea wyeksportowała w grudniu chipy za rekordowe 74,45 mld USD (+258,5% r/r), głównie dzięki wysokim cenom pamięci. W poniedziałek dane ISM i wznowienie handlu. Korea sprzedaje rekordowo dużo chipów, a wynajem jednej karty H100 potaniał w ciągu miesiąca o 9,8%.",
+    "summary_en": "Score 612/1000, unchanged from this morning's and yesterday's reports and 13 points lower than at the end of the previous week (625). The evening news review brought no new readings or events – US and Hong Kong markets were closed for New Year's Day. Korea exported a record USD 74.45bn of chips in December (+258.5% y/y), mainly thanks to high memory prices. On Monday: ISM data and the resumption of trading. Korea is selling a record amount of chips, while renting a single H100 card got 9.8% cheaper in a month.",
     "curve_comment": null,
     "curve_comment_en": null,
     "category_comments": null,
@@ -47,133 +47,133 @@
           "date": "2027-01-01",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
           "result": "unchanged",
-          "note": "1.01 rynki zamknięte (Nowy Rok); ostatnie zamknięcie 31.12: 10Y 5,21%; FRED DGS10 ostatni 30.12: 5,06%."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. 1.01 rynki zamknięte (Nowy Rok); ostatnie zamknięcie 31.12: 10Y 5,21%; FRED DGS10 ostatni 30.12: 5,06%."
         },
         "A2": {
           "date": "2027-01-01",
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
           "result": "unchanged",
-          "note": "IG 30.12: 0,96%; brak nowego odczytu premii AI – nadal 33 pb (LSEG, 21.10)."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. IG 30.12: 0,96%; brak nowego odczytu premii AI – nadal 33 pb (LSEG, 21.10)."
         },
         "A3": {
           "date": "2027-01-01",
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
           "result": "unchanged",
-          "note": "FRED: ostatni odczyt 30.12: 3,56%; 31.12 jeszcze nieopublikowany."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. FRED: ostatni odczyt 30.12: 3,56%; 31.12 jeszcze nieopublikowany."
         },
         "A5": {
           "date": "2027-01-01",
           "source": "https://www.ifre.com/topic-codes/2509450/cds-market-flashes-warning-on-ai-ratings-downgrades",
           "result": "unchanged",
-          "note": "Wyszukiwania „CDS record”, „credit default swaps” XII 2026/I 2027: brak nowych datowanych rekordów po 7.12."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Wyszukiwania „CDS record”, „credit default swaps” XII 2026/I 2027: brak nowych datowanych rekordów po 7.12."
         },
         "A6": {
           "date": "2027-01-01",
           "source": "https://irei.com/news/u-s-data-center-securitization-volume-declines-14-in-2026/",
           "result": "unchanged",
-          "note": "Brak nowych odczytów spreadów ABS centrów danych po 18.12."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Brak nowych odczytów spreadów ABS centrów danych po 18.12."
         },
         "A7": {
           "date": "2027-01-01",
           "source": "https://bondterminal.com/issuers/coreweave-inc",
           "result": "unchanged",
-          "note": "Brak nowego odczytu rentowności obligacji CoreWeave po 24.12; rynki zamknięte 1.01."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Brak nowego odczytu rentowności obligacji CoreWeave po 24.12; rynki zamknięte 1.01."
         },
         "A8": {
           "date": "2027-01-01",
           "source": "https://www.investing.com/news/stock-market-news/moodys-and-sp-downgrade-akamai-on-debtfueled-ai-infrastructure-buildout-5012804",
           "result": "unchanged",
-          "note": "Wyszukiwania „downgrade”, „refinancing”, „force majeure” 31.12–1.01: brak nowych zdarzeń; Akamai nadal BB+."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Wyszukiwania „downgrade”, „refinancing”, „force majeure” 31.12–1.01: brak nowych zdarzeń; Akamai nadal BB+."
         },
         "B1": {
           "date": "2027-01-01",
           "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
           "result": "unchanged",
-          "note": "Brak zmian prognoz capeksu po 14.12."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Brak zmian prognoz capeksu po 14.12."
         },
         "B2": {
           "date": "2027-01-01",
           "source": "https://www.fool.com/research/magnificent-seven-sp-500/",
           "result": "unchanged",
-          "note": "Brak nowego pełnego zestawienia YTD za 2026 r. po 24.12."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Brak nowego pełnego zestawienia YTD za 2026 r. po 24.12."
         },
         "B4": {
           "date": "2027-01-01",
           "source": "https://longbridge.com/en/news/310141180",
           "result": "unchanged",
-          "note": "Giełda w Hongkongu zamknięta 1.01; ostatnie zamknięcie 31.12: 3528,55 pkt (−42,7%)."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Giełda w Hongkongu zamknięta 1.01; ostatnie zamknięcie 31.12: 3528,55 pkt (−42,7%)."
         },
         "B5": {
           "date": "2027-01-01",
           "source": "https://commercialobserver.com/2026/12/new-york-data-center-moratorium-2027-effects/",
           "result": "unchanged",
-          "note": "Cleanview bez aktualizacji udziału; brak nowych pauz stanowych."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Cleanview bez aktualizacji udziału; brak nowych pauz stanowych."
         },
         "C5": {
           "date": "2027-01-01",
           "source": "https://www.mondaq.com/unitedstates/water/1850754/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-entitlement-and-disclosure-rules-for-hyperscalers-developers-and-power-producers",
           "result": "unchanged",
-          "note": "Kalifornijskie ustawy o taryfach dla centrów danych weszły w życie 1.01.2027 (nota); sygnał już na maksimum 200%."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Kalifornijskie ustawy o taryfach dla centrów danych weszły w życie 1.01.2027 (nota); sygnał już na maksimum 200%."
         },
         "D1": {
           "date": "2027-01-01",
           "source": "https://data.ornn.com/markets/h100-sxm",
-          "result": "changed",
-          "note": "Rozliczenie 31.12: −6,5% d/d, −2,3% w 7 dni, −9,8% w 30 dni."
+          "result": "unchanged",
+          "note": "Kontrola wieczorna 1.01: strona ornn.com bez nowego rozliczenia w odczycie; obowiązuje rozliczenie 31.12 (−9,8% w 30 dni). Rozliczenie 31.12: −6,5% d/d, −2,3% w 7 dni, −9,8% w 30 dni."
         },
         "D2": {
           "date": "2027-01-01",
           "source": "https://www.trendforce.com/presscenter/news?page=1",
           "result": "unchanged",
-          "note": "Komunikaty 30–31.12 (MLCC, transceivery optyczne) bez wpływu na DRAM; ostatni o DRAM 29.12 już ujęty."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Komunikaty 30–31.12 (MLCC, transceivery optyczne) bez wpływu na DRAM; ostatni o DRAM 29.12 już ujęty."
         },
         "D6": {
           "date": "2027-01-01",
           "source": "https://srnnews.com/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/",
-          "result": "changed",
-          "note": "Pełny grudzień (MOTIR, 1.01; Reuters): chipy 74,45 mld USD, +258,5% r/r; ta sama liczba dni roboczych."
+          "result": "unchanged",
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Pełny grudzień (MOTIR, 1.01; Reuters): chipy 74,45 mld USD, +258,5% r/r; ta sama liczba dni roboczych."
         },
         "E2": {
           "date": "2027-01-01",
           "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
           "result": "unchanged",
-          "note": "Ostatnie zamknięcie 31.12: 2Y 4,98%, 10Y 5,21% → 0,23 pp; FRED T10Y2Y 31.12: 0,23."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Ostatnie zamknięcie 31.12: 2Y 4,98%, 10Y 5,21% → 0,23 pp; FRED T10Y2Y 31.12: 0,23."
         },
         "E3": {
           "date": "2027-01-01",
           "source": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
           "result": "unchanged",
-          "note": "Brak nowych wypowiedzi Fed 31.12–1.01."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Brak nowych wypowiedzi Fed 31.12–1.01."
         },
         "E4": {
           "date": "2027-01-01",
           "source": "https://fred.stlouisfed.org/series/DEXJPUS",
           "result": "unchanged",
-          "note": "FRED DEXJPUS ostatni 24.12 (161,83); doniesienia o 162,7–162,8 pod koniec grudnia (wtórne) – jen nie umacnia się."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. FRED DEXJPUS ostatni 24.12 (161,83); doniesienia o 162,7–162,8 pod koniec grudnia (wtórne) – jen nie umacnia się."
         },
         "F1": {
           "date": "2027-01-01",
           "source": "https://commercialobserver.com/2026/12/new-york-data-center-moratorium-2027-effects/",
           "result": "unchanged",
-          "note": "Moratoria Nowego Jorku i Oregonu w mocy; brak nowych moratoriów stanowych od 1.01."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Moratoria Nowego Jorku i Oregonu w mocy; brak nowych moratoriów stanowych od 1.01."
         },
         "G2": {
           "date": "2027-01-01",
           "source": "https://ai.google.dev/pricing",
           "result": "unchanged",
-          "note": "1.01.2027 Google podwoił ceny Gemini Flash (0,75/3,75 → 1,50/7,50 USD za mln tokenów) – podwyżka; obniżka GPT-6.2 Astra nadal w oknie."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. 1.01.2027 Google podwoił ceny Gemini Flash (0,75/3,75 → 1,50/7,50 USD za mln tokenów) – podwyżka; obniżka GPT-6.2 Astra nadal w oknie."
         },
         "G3": {
           "date": "2027-01-01",
           "source": "https://ramp.com/data/ai-index",
           "result": "unchanged",
-          "note": "Brak nowego odczytu Ramp (grudniowy ok. 9–10.01)."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Brak nowego odczytu Ramp (grudniowy ok. 9–10.01)."
         },
         "G4": {
           "date": "2027-01-01",
           "source": "https://artificialanalysis.ai/",
           "result": "unchanged",
-          "note": "Strona pokazuje wersję indeksu v5.1.1 (9 ewaluacji); Claude Opus 5.6 nadal na 1. miejscu; brak nowego modelu open-weight powyżej Kimi K3.1 Pro."
+          "note": "Kontrola wieczorna 1.01: brak nowych odczytów i zdarzeń od porannego raportu. Strona pokazuje wersję indeksu v5.1.1 (9 ewaluacji); Claude Opus 5.6 nadal na 1. miejscu; brak nowego modelu open-weight powyżej Kimi K3.1 Pro."
         }
       },
       "reuters": [
@@ -205,13 +205,13 @@
         }
       ],
       "searches": {
-        "A": 3,
-        "B": 2,
-        "C": 2,
-        "D": 5,
-        "E": 3,
-        "F": 2,
-        "G": 3
+        "A": 9,
+        "B": 5,
+        "C": 5,
+        "D": 12,
+        "E": 7,
+        "F": 5,
+        "G": 7
       }
     },
     "lasting_events": [
