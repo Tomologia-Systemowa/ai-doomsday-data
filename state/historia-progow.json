@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Odbudowane 2026-10-06 z odczytów w data/latest.json (pierwszy zapis pliku stanu).",
   "series": {
     "A4": [
@@ -101,14 +101,6 @@
     ],
     "D1": [
       {
-        "period": "30d do 2026-12-19",
-        "as_of": "2026-12-19",
-        "measure": "spot_30d",
-        "change_pct": -5.8,
-        "direction": "down",
-        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
-      },
-      {
         "period": "30d do 2026-12-20",
         "as_of": "2026-12-20",
         "measure": "spot_30d",
@@ -177,6 +169,14 @@
         "as_of": "2026-12-30",
         "measure": "spot_30d",
         "change_pct": -11.5,
+        "direction": "down",
+        "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
+      },
+      {
+        "period": "30d do 2026-12-31",
+        "as_of": "2026-12-31",
+        "measure": "spot_30d",
+        "change_pct": -9.8,
         "direction": "down",
         "source": "Ornn OCPI H100 (https://data.ornn.com/markets/h100-sxm)"
       }
@@ -266,6 +266,13 @@
         "value": 257,
         "unit": "% r/r na dzień roboczy",
         "source": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling (62,98 mld USD, +264,9% r/r; łączny eksport na dzień roboczy +96% wobec +100,2% bez korekty – wyliczenie własne)"
+      },
+      {
+        "period": "2026-12",
+        "as_of": "2027-01-01",
+        "value": 258.5,
+        "unit": "% r/r na dzień roboczy",
+        "source": "https://srnnews.com/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/ (Reuters: 74,45 mld USD, +258,5% r/r; ta sama liczba dni roboczych co w XII 2025 – wyliczenie własne)"
       }
     ]
   }
